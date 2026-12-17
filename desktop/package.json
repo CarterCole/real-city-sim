@@ -1,7 +1,7 @@
 {
   "name": "real-city-sim-desktop",
   "productName": "Real City Sim",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Real City Sim as a desktop app",
   "private": true,
   "main": "main.cjs",
