@@ -63,6 +63,7 @@ the city and the game year, and nothing about the player:
 | `budget` | the tax rate, a service budget or the council is changed | which one and its new value |
 | `tool`, `panel`, `lens`, `pace`, `pause` | those controls | which one |
 | `save_export` | "Save to a file" | |
+| `city_pick` | another city is chosen | which city, and from where (the start screen or a game) |
 | `outbound` | a source link in the Almanac is followed | the host and path |
 
 ## What you control, and what history controls
@@ -191,8 +192,9 @@ A city is three layers, and each one plays on its own:
 
 `python3 tools/curate.py <id>` joins the research and the design into the pack,
 `node tools/check_city.mjs <id>` checks that everything the design names exists on the map
-and in the rules, and `node tools/sim_check.mjs <id>` replays the history. Open the city
-with `?city=<id>`.
+and in the rules, and `node tools/sim_check.mjs <id>` replays the history. A built city is
+listed on the start screen and under the city's name in a game (`data/cities/index.json`,
+written by the build), and opens directly with `?city=<id>`.
 
 The whole procedure, with the research briefs and a field reference for the design file,
 is written up as a skill for Claude Code in `.claude/skills/add-city/`.
@@ -200,7 +202,7 @@ is written up as a skill for Claude Code in `.claude/skills/add-city/`.
 Cities come in as pull requests: [CONTRIBUTING.md](CONTRIBUTING.md) says what goes in one.
 `node tools/check_all.mjs` runs what a pull request is checked with.
 
-Denver (`?city=denver`) is a test of the first layer only: its real map, weather and census
+Denver is a test of the first layer only: its real map, weather and census
 curve, with no research behind it yet. Its 1880s boom is the reason blocks can crowd.
 
 National rules that are the same for every city (technologies and the year each was
@@ -218,7 +220,7 @@ js/render/              sprites drawn in code, and the isometric map view
 js/ui.js                panels, tools, pop-ups
 js/track.js             what the public site counts
 data/usa.json           national rules
-data/cities/            built city packs
+data/cities/            built city packs, and index.json: the list the start screen offers
 tools/build_city.py     fetches and builds a pack
 tools/new_city.py       starts a city: writes its config
 tools/curate.py         joins a city's research and design files into its curated layer

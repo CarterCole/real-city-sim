@@ -25,6 +25,8 @@ import argparse
 import json
 import math
 import re
+import shutil
+import subprocess
 import sys
 import time
 import urllib.parse
@@ -553,6 +555,11 @@ def main():
     out = ROOT / "data" / "cities" / f"{a.city}.json"
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(json.dumps(pack, separators=(",", ":")))
+    # the start screen's list of cities
+    if shutil.which("node"):
+        subprocess.run(["node", str(ROOT / "tools" / "city_index.mjs")], check=True, stdout=subprocess.DEVNULL)
+    else:
+        print("node is not on PATH: run `node tools/city_index.mjs` to list this city on the start screen", file=sys.stderr)
     land = sum(1 for w in water if w != 1)
     print(json.dumps({
         "ok": True, "pack": str(out.relative_to(ROOT)), "bytes": out.stat().st_size,

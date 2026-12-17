@@ -11,7 +11,9 @@ const qs = new URLSearchParams(location.search);
 const CITY = qs.get("city") || "houston";
 const SAVE_KEY = `rcs.save.${CITY}`;
 
-const [pack, usa] = await Promise.all([fetch(`data/cities/${CITY}.json`).then((r) => r.json()), fetch("data/usa.json").then((r) => r.json())]);
+const load = (url) => fetch(url).then((r) => { if (!r.ok) throw new Error(`${url}: ${r.status}`); return r.json(); });
+// The city list is only for the picker, and a city that is not there (a mistyped ?city=) gets the picker too.
+const [pack, usa, cities] = await Promise.all([load(`data/cities/${CITY}.json`).catch(() => null), load("data/usa.json"), load("data/cities/index.json").catch(() => [])]);
 
 let city, view, ui;
 let paused = false, acc = 0, last = performance.now(), sinceSave = 0;
@@ -40,7 +42,7 @@ function start(saved, opts = {}) {
   if (opts.pace) city.s.pace = opts.pace;
   const canvas = document.getElementById("map");
   view = new View(canvas, city);
-  ui = new UI(city, view, { save, reset, setPaused: (p) => { paused = p; city.s.paused = p; }, isPaused: () => paused, secondsPerMonth, step });
+  ui = new UI(city, view, { save, reset, cities, setPaused: (p) => { paused = p; city.s.paused = p; }, isPaused: () => paused, secondsPerMonth, step });
   bindMap(canvas);
   trackIn(city, saved ? "game_resume" : "game_start", { pace: city.s.pace });
   city.on((type, r) => { if (type === "census") trackIn(city, "census", { pop: r.pop, real: r.real, vs_real_pct: r.real ? Math.round((r.pop / r.real - 1) * 100) : 0, council: city.s.council, non_interaction: true }); });
@@ -144,6 +146,7 @@ function bindMap(cv) {
 let saved = null;
 try { saved = JSON.parse(localStorage.getItem(SAVE_KEY) || "null"); } catch { saved = null; }
 if (qs.get("new")) saved = null;
-if (saved && saved.s?.city === CITY) start(saved);
+if (!pack) UI.noCity(CITY, cities);
+else if (saved && saved.s?.city === CITY) start(saved);
 else if (qs.get("pace")) start(null, { pace: qs.get("pace") });
-else UI.newGame(pack, usa, (pace) => start(null, { pace }));
+else UI.newGame(pack, usa, (pace) => start(null, { pace }), cities);

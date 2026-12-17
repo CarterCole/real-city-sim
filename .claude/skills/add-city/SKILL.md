@@ -246,7 +246,8 @@ node tools/check_all.mjs <id>
 It must pass: this is what the pull request is checked with. Then, on a branch named for the
 city, commit the city's own files and nothing else: `tools/cities/<id>.config.json`,
 `tools/cities/<id>.design.py`, `tools/cities/<id>.curated.json`, `research/<id>_*.json`,
-`data/cities/<id>.json` and the `README.md` lines. `tools/cache/` is ignored by git; leave it
+`data/cities/<id>.json`, `data/cities/index.json` (the start screen's list of cities, which
+`build_city.py` rewrites) and the `README.md` lines. `tools/cache/` is ignored by git; leave it
 that way. A change to `data/usa.json` or the engine goes in its own pull request, with the
 other cities' replays quoted.
 

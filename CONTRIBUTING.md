@@ -48,6 +48,7 @@ For a city with the id `galveston`:
 | `tools/cities/galveston.design.py` | which projects are playable and what decisions do |
 | `tools/cities/galveston.curated.json` | written by `tools/curate.py` |
 | `data/cities/galveston.json` | the built pack the game loads |
+| `data/cities/index.json` | the start screen's list of cities, rewritten by the build |
 | `README.md` | a line for the city, and what is approximate about it |
 
 Leave out `tools/cache/` (the downloads; it is ignored by git).

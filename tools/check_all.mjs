@@ -12,7 +12,7 @@ import { fileURLToPath } from "node:url";
 
 const root = fileURLToPath(new URL("..", import.meta.url));
 const verify = ".claude/skills/verify-real-city-sim/verify.mjs";
-const all = readdirSync(new URL("../data/cities/", import.meta.url)).filter((f) => f.endsWith(".json")).map((f) => f.slice(0, -5)).sort();
+const all = readdirSync(new URL("../data/cities/", import.meta.url)).filter((f) => f.endsWith(".json") && f !== "index.json").map((f) => f.slice(0, -5)).sort();
 const ids = process.argv.slice(2).length ? process.argv.slice(2) : all;
 
 // Each tool prints JSON and exits 1 on failure; either way the JSON is what we want.
@@ -30,6 +30,9 @@ const step = (city, name, r, detail) => {
 
 const doctor = run([verify, "doctor"]);
 step("(project)", "doctor", { ok: doctor.ok, errors: (doctor.checks || []).filter((c) => !c.ok).map((c) => `${c.name}: ${c.detail}`) }, `${(doctor.checks || []).length} checks`);
+
+const index = run(["tools/city_index.mjs", "--check"]);
+step("(project)", "cities", index, `${index.cities} cities in the start screen's list`);
 
 for (const id of ids) {
   if (!all.includes(id)) { step(id, "pack", { ok: false, errors: [`data/cities/${id}.json is missing`] }); continue; }

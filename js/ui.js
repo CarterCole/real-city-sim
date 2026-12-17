@@ -2,7 +2,7 @@
 
 import { USE, ZONE } from "./sim/city.js";
 import { money, num, MONTHS, clamp } from "./sim/util.js";
-import { trackIn } from "./track.js";
+import { track, trackIn } from "./track.js";
 
 const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
@@ -15,6 +15,12 @@ export class UI {
     this.city = city; this.view = view; this.host = host;
     this.tool = { id: "inspect" }; this.panel = null; this.seenNews = city.s.news.length; this.queue = [];
     $("cityName").textContent = city.pack.name;
+    if ((host.cities || []).length > 1) { // the city's name opens the list of cities
+      const brand = $("cityName").parentElement;
+      brand.classList.add("pick"); brand.title = "Choose another city"; brand.tabIndex = 0; brand.setAttribute("role", "button");
+      brand.onclick = () => this.cities();
+      brand.onkeydown = (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); this.cities(); } };
+    }
     const pace = $("pace");
     pace.innerHTML = city.usa.pace.modes.map((m) => `<option value="${m.id}">${m.name}</option>`).join("");
     pace.value = city.s.pace;
@@ -244,7 +250,7 @@ export class UI {
     h += `<p class="why">Coverage is the share of residents within reach of a school, station or hospital you have placed (Build). Streets & drainage sets how fast the real arterial roads follow newly opened land.</p>
     <h3>While you are away</h3><div class="row"><label>City council</label><select data-in="council"><option value="off"${s.council === "off" ? " selected" : ""}>Does nothing</option><option value="keepup"${s.council === "keepup" ? " selected" : ""}>Opens land and sites schools</option><option value="historian"${s.council === "historian" ? " selected" : ""}>Does what the real city did, when it did it</option></select></div>
     <p class="why">Time keeps passing for up to ${c.usa.pace.offline_cap_hours} hours after you close the page, then waits for you.</p>
-    <h3>Game</h3><p><button class="btn ghost" data-act="export">Save to a file</button> <button class="btn ghost" data-act="reset">Start over</button></p>`;
+    <h3>Game</h3><p><button class="btn ghost" data-act="export">Save to a file</button> <button class="btn ghost" data-act="reset">Start over</button>${(this.host.cities || []).length > 1 ? ` <button class="btn ghost" data-act="cities">Another city</button>` : ""}</p>`;
     return h;
   }
 
@@ -307,6 +313,7 @@ export class UI {
     let r;
     if (act === "start") r = c.start(id);
     if (act === "adopt") r = c.adopt(id);
+    if (act === "cities") { this.cities(); return; }
     if (act === "reset") { if (confirm("Abandon this city and found a new one?")) this.host.reset(); return; }
     if (act === "export") { trackIn(c, "save_export"); const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([JSON.stringify(c.toJSON())], { type: "application/json" })); a.download = `${c.pack.id}-${c.year}.json`; a.click(); return; }
     if (r && !r.ok) this.toast(r.why, true);
@@ -333,6 +340,8 @@ export class UI {
   showModal(html, dismiss = true) { $("modalCard").innerHTML = html; $("modal").hidden = false; this.modalDismiss = dismiss; }
   closeModal() { $("modal").hidden = true; this.pump(); }
   modalClick(e) {
+    const pick = e.target.closest("[data-city]");
+    if (pick) { if (pick.dataset.city === this.city.pack.id) this.closeModal(); else UI.goCity(pick.dataset.city, "game"); return; }
     const b = e.target.closest("[data-m]"); if (!b) return;
     if (b.dataset.m === "close") this.closeModal();
     if (b.dataset.m === "later") { trackIn(this.city, "decision_later"); this.closeModal(); }
@@ -363,14 +372,49 @@ export class UI {
       ${c.s.news.slice(-6).reverse().map((n) => `<div class="news ${n.big ? "big" : ""}"><time>${MONTHS[n.m]} ${n.y}</time><b>${esc(n.title)}</b></div>`).join("")}<p style="text-align:right"><button class="btn" data-m="close">Back to work</button></p>`);
   }
 
-  static newGame(pack, usa, go) {
+  // ---------------------------------------------------------------- choosing a city
+  // One button per city in data/cities/index.json. A saved game is marked; a city with no
+  // projects is a map and a census curve with nothing researched, and says so.
+  static cityButtons(cities, current, compact) {
+    const playing = (id) => { try { return !!localStorage.getItem(`rcs.save.${id}`); } catch { return false; } };
+    return `<div class="${compact ? "cities" : "citylist"}">${cities.map((c) => {
+      const what = c.projects ? `${c.projects} real projects and ${c.decisions} decisions to play` : "Map, weather and census only: nothing researched yet";
+      return compact
+        ? `<button data-city="${esc(c.id)}"${c.id === current ? ' class="on" aria-current="true"' : ""} title="${esc(what)}">${esc(c.name)} <small>${c.founded}${playing(c.id) && c.id !== current ? " · in progress" : ""}</small></button>`
+        : `<button class="opt${c.id === current ? " on" : ""}" data-city="${esc(c.id)}"><b>${esc(c.name)}, ${esc(c.state)} · ${c.founded}</b><small>${what}.${c.id === current ? " You are here." : playing(c.id) ? " You have a game in progress." : ""}</small></button>`;
+    }).join("")}</div>`;
+  }
+
+  static goCity(id, from) {
+    track("city_pick", { to: id, from });
+    location.href = location.pathname + (id === "houston" ? "" : `?city=${encodeURIComponent(id)}`);
+  }
+
+  // In a game: the list, opened from the city's name or the Budget panel.
+  cities() {
+    const c = this.city;
+    this.showModal(`<div class="kicker">Real City Sim</div><h2>Choose a city</h2>${UI.cityButtons(this.host.cities, c.pack.id)}
+      <p class="why">Each city is its own game. ${esc(c.pack.name)} is saved and, unless you paused it, time there keeps passing for up to ${c.usa.pace.offline_cap_hours} hours, as it does when the page is closed.</p><p style="text-align:right"><button class="btn ghost" data-m="close">Stay in ${esc(c.pack.name)}</button></p>`);
+  }
+
+  // A ?city= that is not here.
+  static noCity(id, cities) {
+    $("modalCard").innerHTML = `<div class="kicker">Real City Sim</div><h2>No city called “${esc(id)}”</h2><p>These are the cities that have been built so far.</p>${UI.cityButtons(cities, null)}`;
+    $("modal").hidden = false;
+    $("modalCard").onclick = (e) => { const b = e.target.closest("[data-city]"); if (b) UI.goCity(b.dataset.city, "missing"); };
+  }
+
+  static newGame(pack, usa, go, cities = []) {
     const years = 2026 - pack.founded.year;
-    $("modalCard").innerHTML = `<div class="kicker">${esc(pack.county)}, ${esc(pack.state)} · ${pack.founded.year}</div><h2>${esc(pack.name)}</h2>
+    $("modalCard").innerHTML = `${cities.length > 1 ? UI.cityButtons(cities, pack.id, true) : ""}<div class="kicker">${esc(pack.county)}, ${esc(pack.state)} · ${pack.founded.year}</div><h2>${esc(pack.name)}</h2>
       <p>${esc(pack.start?.text || "")}</p><p>The land, the ${esc(pack.terms?.streams || "rivers and creeks")}, the weather, the prices and the dates are real. Roads, rails, airports and the other great works go where the real ones went; you decide when to pay for them, how to tax, whether to zone, where the city opens land and what public buildings go up. Play it better than history and it outgrows the real ${esc(pack.name)}; play it worse and it never becomes it.</p>
       <p><b>How fast should time pass?</b></p><div class="paces">${usa.pace.modes.map((m) => `<button class="opt" data-pace="${m.id}"><b>${m.name}${m.id === usa.pace.default ? " (as intended)" : ""}</b><small>${m.blurb} All ${years} years: about ${fmtDur(years * 12 * m.seconds_per_month)}.</small></button>`).join("")}</div>
       <p class="why">You can change pace at any time. Time keeps passing for up to ${usa.pace.offline_cap_hours} hours after you close the page.</p>`;
     $("modal").hidden = false;
-    $("modalCard").onclick = (e) => { const b = e.target.closest("[data-pace]"); if (!b) return; $("modalCard").onclick = null; $("modal").hidden = true; go(b.dataset.pace); };
+    $("modalCard").onclick = (e) => {
+      const pick = e.target.closest("[data-city]");
+      if (pick) { if (pick.dataset.city !== pack.id) UI.goCity(pick.dataset.city, "start"); return; }
+      const b = e.target.closest("[data-pace]"); if (!b) return; $("modalCard").onclick = null; $("modal").hidden = true; go(b.dataset.pace); };
   }
 }
 

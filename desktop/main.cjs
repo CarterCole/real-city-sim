@@ -44,7 +44,7 @@ function writeSettings(s) { try { fs.writeFileSync(settingsFile(), JSON.stringif
 function cities() {
   const dir = path.join(ROOT, "data", "cities");
   const out = [];
-  for (const f of fs.readdirSync(dir).filter((n) => n.endsWith(".json")).sort()) {
+  for (const f of fs.readdirSync(dir).filter((n) => n.endsWith(".json") && n !== "index.json").sort()) {
     try {
       const p = JSON.parse(fs.readFileSync(path.join(dir, f), "utf8"));
       out.push({ id: p.id || path.basename(f, ".json"), label: [p.name, p.state].filter(Boolean).join(", ") || f });
@@ -93,6 +93,14 @@ function createWindow() {
   const external = (url) => { if (/^https?:\/\//i.test(url)) shell.openExternal(url); };
   win.webContents.setWindowOpenHandler(({ url }) => { external(url); return { action: "deny" }; });
   win.webContents.on("will-navigate", (ev, url) => { if (!url.startsWith(ORIGIN + "/")) { ev.preventDefault(); external(url); } });
+  // The page has its own city picker: remember what it chose, and keep the City menu in step.
+  win.webContents.on("did-navigate", (_e, url) => {
+    let u;
+    try { u = new URL(url); } catch { return; }
+    if (!url.startsWith(ORIGIN + "/") || !/^\/(index\.html)?$/.test(u.pathname)) return;
+    const id = u.searchParams.get("city") || "houston";
+    if (id !== (readSettings().city || "houston") && cities().some((c) => c.id === id)) { writeSettings({ ...readSettings(), city: id }); buildMenu(); }
+  });
   win.on("closed", () => { win = null; });
   win.loadURL(gameURL(readSettings().city));
 }
