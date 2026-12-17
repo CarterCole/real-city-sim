@@ -1,3 +1,5 @@
+![REAL CITY SIM](.github/banner.png)
+
 # Real City Sim
 
 An isometric city builder where the city is a real one and its history is the tech tree.
