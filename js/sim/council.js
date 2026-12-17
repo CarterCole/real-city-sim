@@ -22,6 +22,8 @@ export function councilStep(city, mode) {
     for (const t of city.usa.techs) {
       if (adopt[t.id] != null && city.yearFrac >= adopt[t.id] - (t.policy ? 3 : 10) / 12 && !city.has(t.id) && !s.techWip[t.id] && afford(city.techCost(t))) city.adopt(t.id);
     }
+    // Past the end of the record there is no history left to follow: the council takes each imagined thing as it becomes possible.
+    if (city.beyondRecord()) for (const t of city.usa.techs) if (t.future && !city.has(t.id) && !s.techWip[t.id] && city.canAdopt(t).ok && afford(city.techCost(t))) city.adopt(t.id);
     for (const p of city.pack.projects || []) {
       if (s.proj[p.id] || p.auto) continue;
       const due = p.hist_start ? city.year >= p.hist_start : p.year && city.yearFrac >= p.year - (p.build_months || 24) / 12;

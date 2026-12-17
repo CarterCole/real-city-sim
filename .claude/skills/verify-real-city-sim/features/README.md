@@ -6,6 +6,7 @@
 | Real projects on real sites | `js/sim/city.js` `projectTiles`, `siteTile` | Projects panel; hover a card to see the alignment | last lines of `tools/sim_check.mjs` (miles from real site) |
 | Floods from real rain | `js/sim/city.js` `_weather` | Flood risk lens; storms in the News panel | flood lines of `tools/sim_check.mjs` against recorded homes |
 | Crowding before cars | `js/sim/city.js` `crowdLimit`, `_land` | demand meter tooltip; "crowded" on a block in Look; "No room left within reach of town" in the news | Houston never crowds (history replay unchanged); Denver left to itself crowds from the 1870s: in the browser at `?city=denver&new=1`, turn the council on and run to 1885 |
+| Past the end of the record | `js/sim/city.js` `realPop`, `weatherRow`, `beyondRecord`; `future` and the techs marked `future` in `data/usa.json` | play past the last census estimate: the top bar says "vs projected", the weather dot becomes ↻, Progress gains "Tomorrow (imagined)" | `node tools/sim_check.mjs houston --until 2100` (the history council adopts imagined technologies once the record ends); `verify.mjs history` must be unchanged up to the record's last year |
 | Land, zoning, buildings | `js/sim/city.js` `apply()` | tools 2 to 5 | in the browser: open land, place a park, adopt Zoning, zone |
 | Pace, save, time away | `js/main.js` | pace menu; reload | `?away=7200` at Season pace advances 72 months |
 

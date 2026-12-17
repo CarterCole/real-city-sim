@@ -59,6 +59,8 @@ export class City {
     this.techById = Object.fromEntries(usa.techs.map((t) => [t.id, t]));
     this.projById = Object.fromEntries((pack.projects || []).map((p) => [p.id, p]));
     this.bench = pack.benchmark.population;
+    this.recordEnd = this.bench[this.bench.length - 1][0]; // the last year the real curve has a figure for
+    this._trend = this._benchTrend();
     this.listeners = [];
     this.dirtyTiles = new Set();
     this.allDirty = true;
@@ -81,9 +83,39 @@ export class City {
   get year() { return this.pack.founded.year + Math.floor((this.pack.founded.month - 1 + this.s.t) / 12); }
   get month() { return (this.pack.founded.month - 1 + this.s.t) % 12; } // 0..11
   get yearFrac() { return this.year + (this.month + 0.5) / 12; }
-  ipc(y = this.yearFrac) { return lerpSeries(this.usa.income_per_capita.points, y); }
-  cpi(y = this.year) { const c = this.pack.cpi.years; return c[y] ?? c[Math.max(...Object.keys(c).map(Number))]; }
-  realPop(y = this.yearFrac) { return logSeries(this.bench, y); }
+  // Wages and prices keep climbing past the last figure on record, at the pace data/usa.json gives for the future.
+  ipc(y = this.yearFrac) {
+    const pts = this.usa.income_per_capita.points, last = pts[pts.length - 1];
+    return y <= last[0] ? lerpSeries(pts, y) : last[1] * Math.exp((this.usa.future?.income_growth ?? 0) * (y - last[0]));
+  }
+  cpi(y = this.year) {
+    const c = this.pack.cpi.years;
+    if (c[y] != null) return c[y];
+    const last = (this._cpiLast ??= Math.max(...Object.keys(c).map(Number)));
+    return y < last ? c[last] : c[last] * Math.exp((this.usa.future?.price_growth ?? 0) * (y - last));
+  }
+  // The yardstick. Up to the end of the record it is the real population. Past it there is no history to follow,
+  // so it becomes a projection: the growth rate of the record's last years, fading over a generation toward the long-run rate.
+  realPop(y = this.yearFrac) {
+    const dt = y - this.recordEnd;
+    if (dt <= 0) return logSeries(this.bench, y);
+    const F = this.usa.future || {}, gInf = F.long_run_growth ?? 0, tau = F.fade_years ?? 30;
+    return this.bench[this.bench.length - 1][1] * Math.exp(gInf * dt + (this._trend - gInf) * tau * (1 - Math.exp(-dt / tau)));
+  }
+  _benchTrend() {
+    const F = this.usa.future || {}, b = this.bench, [y1, p1] = b[b.length - 1];
+    const y0 = Math.max(b[0][0], y1 - (F.trend_years ?? 10));
+    if (y1 <= y0) return 0;
+    return clamp(Math.log(p1 / Math.max(1, logSeries(b, y0))) / (y1 - y0), F.trend_min ?? -0.01, F.trend_max ?? 0.025);
+  }
+  // The yardstick as points for a chart: the real record, then one projected point a year up to y.
+  benchTo(y) {
+    const out = this.bench.slice();
+    for (let yy = Math.floor(this.recordEnd) + 1; yy <= y; yy++) out.push([yy, Math.round(this.realPop(yy))]);
+    return out;
+  }
+  // True once the game has run past the real record: from here "real" figures are projections.
+  beyondRecord(y = this.year) { return y > this.recordEnd; }
   has(tech) { return this.s.techs[tech] !== undefined; }
   flag(f) { return !!this.s.flags[f]; }
   idx(x, y) { return y * this.n + x; }
@@ -302,6 +334,7 @@ export class City {
     let d = 1;
     if (this.has("steel_frame")) d = this.techById.steel_frame.density;
     if (this.year >= 1960 && this.has("ac_commercial")) d *= 2.4;
+    for (const t of this.usa.techs) if (t.density_mult && this.has(t.id)) d *= t.density_mult;
     return d;
   }
 
@@ -318,6 +351,8 @@ export class City {
     if (this.zone[i] === ZONE.R_LOW) cap = Math.min(cap, 950);
     if (this.transit[i]) cap *= 1.25;
     if (this.road[i] >= 5) cap *= 0.85;
+    if (this._homeMult === undefined || this._homeMultT !== this.s.t) { let m = 1; for (const t of this.usa.techs) if (t.home_density && this.has(t.id)) m *= t.home_density; this._homeMult = m; this._homeMultT = this.s.t; }
+    if (this.zone[i] !== ZONE.R_LOW) cap *= this._homeMult;
     return cap;
   }
 
@@ -397,7 +432,9 @@ export class City {
     const adopt = this.pack.real_adoption || {};
     for (const t of this.usa.techs) {
       const b = t.climate === "heat" ? t.boost * this._heat : t.boost;
-      consider(t.id, t.name, b, adopt[t.id], this.has(t.id));
+      // an imagined technology has no real year to be ahead of or behind: it simply helps once the city has it
+      if (t.future) { if (b && this.has(t.id)) { drivers += b; lead.push({ id: t.id, name: t.name, boost: b, realYear: null }); } }
+      else consider(t.id, t.name, b, adopt[t.id], this.has(t.id));
     }
     for (const p of this.pack.projects || []) {
       const st = s.proj[p.id];
@@ -1046,25 +1083,34 @@ export class City {
     // no record that far back: borrow the same month from a recorded year, chosen by a fixed hash
     const ys = this._wYears || (this._wYears = Object.keys(W.years).map(Number).filter((y) => W.source_by_year[y] === "era5" && W.years[y].every(Boolean)));
     if (!ys.length) return { row: [3.5, 1, 1.5, 80, 50, 25], source: "none" };
+    if (yr > ys[ys.length - 1]) {
+      // past the end of the record: one of the last recorded years comes round again whole, storms and all
+      const recent = ys.slice(-(this.usa.future?.weather_years ?? 30));
+      const pick = recent[Math.floor(hash2(yr, (this.s?.seed ?? 0) % 9973) * recent.length)];
+      return { row: W.years[pick][mo], source: "projected", from: pick };
+    }
     const pick = ys[Math.floor(hash2(yr * 12 + mo, this.pack.lat * 1000) * ys.length)];
     return { row: W.years[pick][mo], source: "reconstructed", from: pick };
   }
 
   _weather(yr, mo) {
-    const s = this.s, { row, source } = this.weatherRow(yr, mo);
+    const s = this.s, { row, source, from } = this.weatherRow(yr, mo);
     const [rain, d1, d3, hi, lo, gust] = row;
-    s.stat.weather = { rain, d1, d3, hi, lo, gust, source };
-    const storms = (this.pack.storms || []).filter((st) => st.year === yr && st.month === mo + 1);
+    const again = source === "projected"; // a recorded year's weather, replayed in a year the record has not reached
+    s.stat.weather = { rain, d1, d3, hi, lo, gust, source, from };
+    this._again = again ? from : null;
+    const stormYear = again ? from : yr;
+    const storms = (this.pack.storms || []).filter((st) => st.year === stormYear && st.month === mo + 1).map((st) => (again ? { ...st, name: null } : st));
     let r3 = d3 ?? rain * 0.42;
     if (source === "reconstructed") r3 = Math.min(r3, 7); // borrowed weather never invents a catastrophe
     let forced = null;
     for (const m of s.mods) if (m.flood && m.until > s.t && !m.used) { forced = m; m.used = 1; }
     if (forced) r3 = forced.flood; // a named historical storm: the pack's figure stands in for the gridded record, which smooths out the worst cells
     const strongest = storms.sort((a, b) => b.felt_kt - a.felt_kt)[0];
-    if (strongest && source !== "era5" && !forced) r3 = Math.max(r3, 3 + strongest.felt_kt / 12);
+    if (strongest && source !== "era5" && !again && !forced) r3 = Math.max(r3, 3 + strongest.felt_kt / 12);
     this._flood(r3, strongest, yr, mo);
     if (strongest && strongest.felt_kt >= 50) this._wind(strongest);
-    if (source === "era5" && lo != null && lo < (this.freezeLine ??= this._freezeLine())) this._freeze(lo);
+    if ((source === "era5" || again) && lo != null && lo < (this.freezeLine ??= this._freezeLine())) this._freeze(lo);
     s.stat.fmemDecay = 1;
   }
 
@@ -1106,10 +1152,11 @@ export class City {
     s.money -= cityCost;
     s.stat.flood5 = (s.stat.flood5 || 0) + people;
     const name = storm ? (storm.name ? `${storm.category ? "Hurricane" : "Tropical Storm"} ${storm.name}` : storm.category ? "A hurricane" : "A tropical storm") : null;
-    const real = (this.pack.weather_notes || {})[`${yr}-${mo + 1}`];
+    const real = this._again ? null : (this.pack.weather_notes || {})[`${yr}-${mo + 1}`];
+    const again = this._again ? ` (The record has run out: this is the weather of ${this._again} come round again.)` : "";
     this.news({
       title: name ? `${name} floods ${this.pack.name}` : stage > 3 ? `${((w) => w[0].toUpperCase() + w.slice(1))(this.pack.terms?.streams || "rivers")} out of their banks` : "Flooding after heavy rain",
-      text: `${r3.toFixed(1)} in. of rain in three days${surge > 0 ? ` and a ${Math.round(surge)} ft surge` : ""}. About ${Math.round(homes).toLocaleString("en-US")} homes took water; damage near ${fmtUSD(dmg)}.` + (real ? ` Real ${this.pack.name}: ${real}` : ""),
+      text: `${r3.toFixed(1)} in. of rain in three days${surge > 0 ? ` and a ${Math.round(surge)} ft surge` : ""}. About ${Math.round(homes).toLocaleString("en-US")} homes took water; damage near ${fmtUSD(dmg)}.` + (real ? ` Real ${this.pack.name}: ${real}` : "") + again,
       cat: "flood", big: people > s.pop * 0.02, homes: Math.round(homes),
     });
   }
@@ -1130,7 +1177,9 @@ export class City {
   }
 
   _freeze(lo) {
-    const s = this.s, codes = this.has("wind_codes") ? 0.4 : 1;
+    const s = this.s;
+    let codes = this.has("wind_codes") ? 0.4 : 1;
+    for (const t of this.usa.techs) if (t.freeze_proof && this.has(t.id)) codes *= t.freeze_proof;
     if (!this.has("electric_light")) return;
     const sev = clamp((this.freezeLine + 2 - lo) / 14, 0, 1) * codes;
     const dmg = s.pop * this.ipc() * 0.02 * sev;
@@ -1260,6 +1309,7 @@ export class City {
       if (p.gives?.jobs_share) special += p.gives.jobs_share * s.pop * 0.42;
       if (p.cost && !p.auto) maint += (p.cost / this.ipc(p.cost_year || p.year)) * this.projectShare(p) * 0.6;
     }
+    for (const t of this.usa.techs) if (this.has(t.id)) { if (t.flood_cap) floodCap += t.flood_cap; if (t.road_capacity) capMi *= t.road_capacity; }
     for (let i = 0; i < n2; i++) if (this.use[i] === USE.R && this.pop[i] > 0) {
       nuisR += this.nuis[i] * this.pop[i]; popR += this.pop[i];
       const cv = this.cover[i];
@@ -1304,7 +1354,7 @@ export class City {
     const rec = { year: yr, pop: Math.round(s.pop), real, sqmi: Math.round(landMi * 10) / 10, density: Math.round(s.pop / landMi), groups: s.groups ? { ...s.groups } : null, jobs: Math.round(s.jobs), gdp: s.stat.gdp };
     s.census.push(rec);
     const pct = real ? Math.round((s.pop / real - 1) * 100) : 0;
-    this.news({ title: `Census of ${yr}: ${Math.round(s.pop).toLocaleString("en-US")} people`, text: `The real ${this.pack.name} area counted ${real.toLocaleString("en-US")}. You are ${pct >= 0 ? pct + "% ahead of" : -pct + "% behind"} history.`, cat: "census", big: true, census: yr });
+    this.news({ title: `Census of ${yr}: ${Math.round(s.pop).toLocaleString("en-US")} people`, text: this.beyondRecord(yr) ? `The projection for the ${this.pack.name} area was ${real.toLocaleString("en-US")}: the real record ended in ${Math.floor(this.recordEnd)}. You are ${pct >= 0 ? pct + "% ahead of" : -pct + "% behind"} it.` : `The real ${this.pack.name} area counted ${real.toLocaleString("en-US")}. You are ${pct >= 0 ? pct + "% ahead of" : -pct + "% behind"} history.`, cat: "census", big: true, census: yr });
     this.emit("census", rec);
   }
 

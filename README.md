@@ -127,6 +127,19 @@ Time keeps passing while the page is closed, up to 12 hours per absence, unless 
 the game paused. A city council you choose in the Budget panel acts while you are away: it
 can do nothing, keep land open and site schools, or do what the real city did.
 
+## After the record ends
+
+The real population curve stops at the latest census estimate. The game does not: play on
+and the yardstick becomes a projection (the growth of the record's last ten years, fading
+over a generation toward a slow long-run rate), and the top bar says "vs projected". Wages
+and prices keep rising at about their recent pace. Each year one of the last thirty recorded
+years of weather comes round again whole, with its storms and freezes, and the news says
+which year it was. The Progress panel gains a group called "Tomorrow (imagined)": denser
+housing, driverless fleets, surge gates, fusion. None of that is history and the game says
+so. The numbers are in `future` in `data/usa.json`. Real works that are planned or were
+never built (a city's coastal barrier, a rail line voted down) are ordinary projects and
+can be funded in any year.
+
 ## What is real
 
 Everything below is in `data/cities/houston.json`, with its source and licence listed in

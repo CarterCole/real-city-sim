@@ -236,6 +236,12 @@
    "from": 2010,
    "name": "Today",
    "style": 6
+  },
+  {
+   "id": "next",
+   "from": 2040,
+   "name": "Tomorrow",
+   "style": 6
   }
  ],
  "commute": {
@@ -740,6 +746,120 @@
    "group": "Law & plans",
    "policy": true,
    "does": "Post-Hurricane Andrew building codes and a weatherised grid: storms and freezes do about half the damage. Building costs a little more."
+  },
+  {
+   "id": "solar_storage",
+   "name": "Solar and battery grid",
+   "year": 2030,
+   "cost": 600,
+   "boost": 0.002,
+   "needs": [
+    "internet"
+   ],
+   "group": "Tomorrow (imagined)",
+   "future": true,
+   "freeze_proof": 0.5,
+   "does": "Rooftop solar, big batteries and a grid that can island itself in a storm. Freezes do half the damage."
+  },
+  {
+   "id": "cool_roofs",
+   "name": "Cool roofs and shade",
+   "year": 2030,
+   "cost": 300,
+   "boost": 0.003,
+   "needs": [
+    "ac_home"
+   ],
+   "group": "Tomorrow (imagined)",
+   "future": true,
+   "climate": "heat",
+   "does": "White roofs, street trees and shaded stops. Worth more the hotter your real summers."
+  },
+  {
+   "id": "infill",
+   "name": "Apartments on every block",
+   "year": 2032,
+   "cost": 200,
+   "boost": 0.001,
+   "needs": [],
+   "group": "Tomorrow (imagined)",
+   "future": true,
+   "policy": true,
+   "min_pop": 100000,
+   "home_density": 1.5,
+   "does": "Flats, courtyard blocks and homes over shops allowed wherever there are streets. Every neighbourhood that is not held to houses only can hold half as many people again."
+  },
+  {
+   "id": "driverless",
+   "name": "Driverless fleets",
+   "year": 2034,
+   "cost": 900,
+   "boost": 0.002,
+   "needs": [
+    "internet",
+    "automobile"
+   ],
+   "group": "Tomorrow (imagined)",
+   "future": true,
+   "min_pop": 250000,
+   "road_capacity": 1.35,
+   "does": "Cars that drive themselves run closer together: the same roads carry about a third more."
+  },
+  {
+   "id": "sponge_streets",
+   "name": "Sponge streets and surge gates",
+   "year": 2036,
+   "cost": 1800,
+   "boost": 0.002,
+   "needs": [
+    "flood_control"
+   ],
+   "group": "Tomorrow (imagined)",
+   "future": true,
+   "flood_cap": 1.5,
+   "does": "Streets, parks and roofs that hold rain where it falls, and gates on the tidal channels. The city takes about an inch and a half more storm before the water rises."
+  },
+  {
+   "id": "tall_timber",
+   "name": "Tall timber and factory-built towers",
+   "year": 2038,
+   "cost": 700,
+   "boost": 0.002,
+   "needs": [
+    "steel_frame"
+   ],
+   "group": "Tomorrow (imagined)",
+   "future": true,
+   "density_mult": 1.2,
+   "does": "Towers that go up in months from parts made in a factory. Central blocks hold a fifth more."
+  },
+  {
+   "id": "fast_trains",
+   "name": "High-speed rail",
+   "year": 2040,
+   "cost": 3000,
+   "boost": 0.003,
+   "needs": [
+    "railroad"
+   ],
+   "group": "Tomorrow (imagined)",
+   "future": true,
+   "min_pop": 1500000,
+   "does": "Trains at 200 miles an hour to the next big cities: a day trip where there was a flight."
+  },
+  {
+   "id": "fusion",
+   "name": "Fusion power",
+   "year": 2055,
+   "cost": 4000,
+   "boost": 0.004,
+   "needs": [
+    "solar_storage"
+   ],
+   "group": "Tomorrow (imagined)",
+   "future": true,
+   "min_pop": 1000000,
+   "does": "Power too cheap to be worth metering, at last. Industry comes for it."
   }
  ],
  "services": {
@@ -911,5 +1031,16 @@
    "sprite": "reservoir",
    "does": "Holds storm water: the blocks around it flood about 1.5 ft less."
   }
- ]
+ ],
+ "future": {
+  "note": "Past the end of a city's real record the game carries on. The yardstick becomes a projection: the growth rate of the record's last ten years, fading over a generation toward a long-run rate. Wages and prices keep rising at about their recent pace, one of the last thirty recorded years of weather comes round again each year with its storms, and the technologies marked future are imagined. None of it is history: these are game design.",
+  "trend_years": 10,
+  "trend_min": -0.01,
+  "trend_max": 0.025,
+  "fade_years": 30,
+  "long_run_growth": 0.003,
+  "income_growth": 0.035,
+  "price_growth": 0.024,
+  "weather_years": 30
+ }
 }

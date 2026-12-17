@@ -118,7 +118,7 @@ for (const t of usa.techs) {
   for (const nd of t.needs || []) { const yn = pack.real_adoption?.[nd]; if (typeof yn !== "number") warn(`${at}: it comes after '${nd}', which has no real_adoption year, so the history council never gets either`); else if (yn > y) warn(`${at}: it comes after '${nd}', which is dated ${yn}`); }
   if (t.needs_flag && !flagSet.has(t.needs_flag)) warn(`${at}: it waits for the flag '${t.needs_flag}', which nothing in this city sets (a project's gives.flags or an event effect)`);
 }
-for (const t of usa.techs) if (pack.real_adoption && !(t.id in pack.real_adoption) && !(`${t.id}_note` in pack.real_adoption)) warn(`real_adoption has no year for '${t.id}': the player is never ahead of or behind history on it`);
+for (const t of usa.techs) if (!t.future && pack.real_adoption && !(t.id in pack.real_adoption) && !(`${t.id}_note` in pack.real_adoption)) warn(`real_adoption has no year for '${t.id}': the player is never ahead of or behind history on it`);
 for (const r of pack.highway_routes || []) if (!pack.routes[r]) err(`highway_routes: '${r}' is not on the map (see --names)`);
 for (const b of pack.businesses || []) if (b.needs_flag && !given.has(b.needs_flag)) err(`business ${b.id}: waits for flag '${b.needs_flag}', which nothing sets`);
 if (!projects.length) warn("no projects: the player has nothing to fund. Run python3 tools/curate.py <city> --draft once the research is in");

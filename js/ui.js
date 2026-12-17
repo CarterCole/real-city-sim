@@ -52,12 +52,12 @@ export class UI {
     $("era").textContent = era ? era.name : "";
     $("pop").textContent = num(s.pop);
     const real = c.realPop(), d = real > 0 ? s.pop / real - 1 : 0;
-    const vs = $("popVs"); vs.textContent = `${d >= 0 ? "+" : ""}${Math.round(d * 100)}% vs real ${num(real)}`; vs.className = d >= 0 ? "up" : "down";
+    const vs = $("popVs"); vs.textContent = `${d >= 0 ? "+" : ""}${Math.round(d * 100)}% vs ${c.beyondRecord() ? "projected" : "real"} ${num(real)}`; vs.className = d >= 0 ? "up" : "down";
     $("money").textContent = money(s.money);
     const net = (st.rev || 0) - (st.svc || 0) - (st.maintYear || 0) - (st.interest || 0);
     const ne = $("net"); ne.textContent = `${net >= 0 ? "+" : ""}${money(net)}/yr`; ne.className = net >= 0 ? "up" : "down";
     const w = st.weather;
-    if (w) $("weather").innerHTML = `<b>${w.rain.toFixed(1)}"</b> rain · <b>${Math.round(w.hi)}°</b>/${w.lo == null ? "–" : Math.round(w.lo) + "°"} <span title="${w.source === "era5" ? "ERA5 reanalysis, real daily record" : w.source === "nclimdiv" ? "NOAA county monthly record" : "No record this early: borrowed from a recorded year"}">${w.source === "era5" ? "●" : w.source === "nclimdiv" ? "◐" : "○"}</span>`;
+    if (w) $("weather").innerHTML = `<b>${w.rain.toFixed(1)}"</b> rain · <b>${Math.round(w.hi)}°</b>/${w.lo == null ? "–" : Math.round(w.lo) + "°"} <span title="${w.source === "era5" ? "ERA5 reanalysis, real daily record" : w.source === "nclimdiv" ? "NOAA county monthly record" : w.source === "projected" ? `Past the end of the record: the weather of ${w.from}, come round again` : "No record this early: borrowed from a recorded year"}">${w.source === "era5" ? "●" : w.source === "nclimdiv" ? "◐" : w.source === "projected" ? "↻" : "○"}</span>`;
     // demand meter: how much each use wants against the room it has
     const want = Math.max(0, c._want || 0);
     const lots = (st.roomR || 0) + (st.vacantR ?? st.vacant ?? 0) * 600, sh = st.shortage || 0, crowded = (st.crowded || 0) / Math.max(1, c.s.pop);
@@ -212,7 +212,7 @@ export class UI {
     let h = `<h2>Progress</h2><p class="lede">Each of these existed somewhere in the country from the year shown. Bring it here before the real ${esc(c.pack.name)} did and you pull ahead of history; wait, and you fall behind.</p>`;
     const g = c.growth();
     h += `<div class="item"><header><b>Growth this year</b><span>${(g.total * 100).toFixed(1)}%</span></header><table>
-      <tr><td>Real ${esc(c.pack.name)} at this date</td><td>${(g.gB * 100).toFixed(1)}%</td></tr>
+      <tr><td>${c.beyondRecord() ? "Projected" : "Real"} ${esc(c.pack.name)} at this date</td><td>${(g.gB * 100).toFixed(1)}%</td></tr>
       <tr><td>Ahead of / behind history</td><td>${fmtPct(g.drivers)}</td></tr><tr><td>Services & coverage</td><td>${fmtPct(g.svc)}</td></tr>
       <tr><td>Tax rate</td><td>${fmtPct(g.tax)}</td></tr><tr><td>Traffic</td><td>${fmtPct(g.cong)}</td></tr><tr><td>Flooding</td><td>${fmtPct(g.flood)}</td></tr>
       <tr><td>Pollution near homes</td><td>${fmtPct(g.env)}</td></tr>${s.zoning ? `<tr><td>Zoning (dearer housing)</td><td>${fmtPct(g.zoning)}</td></tr>` : ""}${g.mods ? `<tr><td>Events</td><td>${fmtPct(g.mods)}</td></tr>` : ""}</table>
@@ -227,7 +227,7 @@ export class UI {
         const has = c.has(t.id), wip = s.techWip[t.id], can = c.canAdopt(t), real = adopt[t.id];
         const when = has ? `Adopted ${c.pack.founded.year + Math.floor((c.pack.founded.month - 1 + s.techs[t.id]) / 12)}` : wip ? "Under way" : can.ok ? money(can.cost) : can.why + (can.cost ? ` · ${money(can.cost)}` : "");
         h += `<div class="item ${has ? "done" : can.ok ? "ready" : ""}"><header><b>${esc(t.name)}</b><span>invented ${t.year}</span></header><p>${esc(t.does)}</p>
-          <div>${real ? `<span class="tag ${!has && c.year >= real ? "lag" : ""}">real ${esc(c.pack.name)}: ${real}</span>` : t.policy ? `<span class="tag">real ${esc(c.pack.name)}: ${adopt[t.id + "_note"] || "never"}</span>` : ""}${t.policy ? `<span class="tag">a choice</span>` : ""}</div>
+          <div>${t.future ? `<span class="tag">imagined: no city has it yet</span>` : real ? `<span class="tag ${!has && c.year >= real ? "lag" : ""}">real ${esc(c.pack.name)}: ${real}</span>` : t.policy ? `<span class="tag">real ${esc(c.pack.name)}: ${adopt[t.id + "_note"] || "never"}</span>` : ""}${t.policy ? `<span class="tag">a choice</span>` : ""}</div>
           <footer><span class="why">${esc(when)}</span>${has || wip ? "" : `<button class="btn" data-act="adopt" data-id="${t.id}" ${can.ok ? "" : "disabled"}>Adopt</button>`}</footer></div>`;
       }
     }
@@ -264,9 +264,10 @@ export class UI {
   p_charts() {
     const c = this.city, s = c.s, hist = s.hist;
     const real = c.realPop(), d = real ? (s.pop / real - 1) * 100 : 0;
-    let h = `<h2>You against history</h2><p class="lede">${num(s.pop)} people in ${c.year}; the real ${esc(c.pack.name)} area had ${num(real)}. You are ${d >= 0 ? `${d.toFixed(0)}% ahead` : `${(-d).toFixed(0)}% behind`}.</p>`;
-    h += chart(hist.map((r) => [r[0], r[1]]), c.pack.benchmark.population.filter((p) => p[0] <= c.year + 1), c.pack.benchmark.population, true);
-    h += `<div class="legend"><i style="background:#40e0ff"></i>You<i style="background:#ffd75e"></i>Real, to date<i style="background:#3a4f73"></i>Real, still to come (log scale)</div>`;
+    let h = `<h2>You against history</h2><p class="lede">${num(s.pop)} people in ${c.year}; ${c.beyondRecord() ? `the real record ended in ${Math.floor(c.recordEnd)}, and the projection for the ${esc(c.pack.name)} area is ${num(real)}` : `the real ${esc(c.pack.name)} area had ${num(real)}`}. You are ${d >= 0 ? `${d.toFixed(0)}% ahead` : `${(-d).toFixed(0)}% behind`}.</p>`;
+    const benchAll = c.benchTo(c.year + 1);
+    h += chart(hist.map((r) => [r[0], r[1]]), benchAll.filter((p) => p[0] <= c.year + 1), benchAll, true);
+    h += `<div class="legend"><i style="background:#40e0ff"></i>You<i style="background:#ffd75e"></i>${c.beyondRecord() ? `Real to ${Math.floor(c.recordEnd)}, then projected` : "Real, to date"}<i style="background:#3a4f73"></i>Real, still to come (log scale)</div>`;
     const b = c.pack.benchmark;
     if (b.goal) h += `<h3>The mark to beat</h3><div class="item"><p>${esc(b.goal.text)}</p></div>`;
     h += `<h3>Economy</h3><table><tr><th></th><th>You</th><th>Real</th></tr><tr><td>Output (GDP)</td><td>${money(s.stat.gdp || 0)}</td><td>${money(s.stat.realGdp || 0)}</td></tr><tr><td>Jobs</td><td>${num(s.jobs)}</td><td>—</td></tr><tr><td>People turned away for want of a lot</td><td>${num(s.lost)}</td><td></td></tr></table>`;
