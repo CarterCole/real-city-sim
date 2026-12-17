@@ -279,8 +279,12 @@ enough to find the first of these:
   freeze rule is relative to the city's own record, so it still fires about as often as it
   should, but the headline quotes the reanalysis figure.
 
-- Storm tracks are Atlantic only (HURDAT2). A Pacific or inland city simply has none.
-- The weather and FIPS lookups cover the contiguous United States.
+- Storm tracks are HURDAT2: Atlantic from 1851 for every city, and the Northeast and Central
+  Pacific from 1949 for a city west of 100 degrees. Only a few Pacific storms ever pass within
+  150 miles of the mainland, so Los Angeles or Phoenix has almost none; Honolulu has a dozen.
+- The lookups cover the fifty states. Alaska's county weather starts in 1925 and Hawaii has
+  no county series at all (its record starts in 1940), so more of their early weather is
+  borrowed. Neither has been built into a full city yet: expect to find something.
 - Weather before 1895 is borrowed from recorded years, and the game says so.
 - `routes` holds only roads tagged as motorways with a ref. A parkway or boulevard that
   matters is a named street: a project can use it with `arterials=["Name"]`, but streets

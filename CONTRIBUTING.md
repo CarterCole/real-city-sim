@@ -5,10 +5,10 @@ weather are fetched, and its railroads, freeways, floods, decisions and business
 up, dated and linked to a source. Cities come in as pull requests. Houston is the worked
 example; Denver is a map with nothing researched yet, waiting for someone.
 
-Any city in the contiguous United States can be added. Read "Things that are still
+Any city in the fifty states can be added. Read "Things that are still
 Houston-shaped" at the end of [the add-city skill](.claude/skills/add-city/SKILL.md) first:
 it lists what the rules cannot replay yet (a city of 150,000 or more before electric
-streetcars, Pacific storms, a city on a great lake).
+streetcars, a city on a great lake).
 
 ## With Claude Code
 

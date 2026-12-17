@@ -45,7 +45,8 @@ if not re.fullmatch(r"[a-z][a-z0-9_]*", a.id): errs.append("id must be lower-cas
 if not re.fullmatch(r"\d{5}", a.county_fips): errs.append("--county-fips is 5 digits, e.g. 08031")
 if a.place_fips and not re.fullmatch(r"\d{7}", a.place_fips): errs.append("--place-fips is 7 digits, e.g. 0820000")
 if not re.fullmatch(r"\d{4}(-\d{1,2})?", a.founded): errs.append("--founded is YYYY or YYYY-MM")
-if not (24 < a.lat < 50 and -125 < a.lon < -66): errs.append("lat/lon is outside the contiguous United States (the weather and storm sources cover only that)")
+US_BOXES = {"the lower 48": (24, 50, -125, -66), "Alaska": (51, 72, -180, -129), "Hawaii": (18.5, 23, -161, -154)}
+if not any(s < a.lat < n and w < a.lon < e for s, n, w, e in US_BOXES.values()): errs.append("lat/lon is outside the fifty states (the county, census and price lookups are American)")
 out = ROOT / "tools" / "cities" / f"{a.id}.config.json"
 if out.exists(): errs.append(f"{out.relative_to(ROOT)} already exists")
 if errs:

@@ -18,7 +18,7 @@ Sources (all listed again inside the pack under "sources"):
   roads, rail
   weather    Open-Meteo Historical Weather API (ERA5, 1940 on)
              NOAA nClimDiv county series (1895 on)
-  storms     NOAA NHC HURDAT2 best tracks (1851 on)
+  storms     NOAA NHC HURDAT2 best tracks (Atlantic 1851 on; Northeast and Central Pacific 1949 on)
   prices     Federal Reserve Bank of Minneapolis CPI estimate (1800 on)
 """
 import argparse
@@ -403,39 +403,60 @@ NOAA_STATE = {  # FIPS state -> NOAA climate division state code
     "34": "28", "35": "29", "36": "30", "37": "31", "38": "32", "39": "33", "40": "34", "41": "35", "42": "36",
     "44": "37", "45": "38", "46": "39", "47": "40", "48": "41", "49": "42", "50": "43", "51": "44", "53": "45",
     "54": "46", "55": "47", "56": "48",
+    "02": "50",  # Alaska: borough series from 1925. Hawaii (15) has no county series: its record starts with ERA5 in 1940.
 }
 
 
+def _latest_hurdat(idx, basin):
+    """Newest best-track file for a basin in NHC's listing: 'atl' (hurdat2-1851-YYYY-date.txt) or 'nepac'."""
+    pat = r"hurdat2-1851-(\d{4})-(\d{6,8})[a-z]?\.txt" if basin == "atl" else r"hurdat2-nepac-1949-(\d{4})-(\d{6,8})[a-z]?\.txt"
+    best = None
+    for mt in re.finditer(pat, idx):
+        d = mt.group(2)  # mmddyy or mmddyyyy
+        key = (int(mt.group(1)), int(d[4:]) % 100, int(d[:2]), int(d[2:4]))
+        if not best or key > best[0]:
+            best = (key, mt.group(0))
+    return best[1] if best else None
+
+
 def build_storms(cfg, cache, first_year):
-    """Tropical cyclones whose best track passed within 150 statute miles."""
+    """Tropical cyclones whose best track passed within 150 statute miles.
+    Atlantic tracks for every city; the Northeast and Central Pacific file as well for a city
+    west of 100 degrees (Hawaii, and the remnants that reach California and Arizona)."""
     idx = cache.get("hurdat_index.html", "https://www.nhc.noaa.gov/data/hurdat/").decode("latin1")
-    files = sorted(set(re.findall(r"hurdat2-1851-(\d{4})-\d+\.txt", idx)))
-    names = sorted(set(re.findall(r"hurdat2-1851-\d{4}-\d+\.txt", idx)), key=lambda s: (s[13:17], s))
-    fname = names[-1]
-    raw = cache.get("hurdat2.txt", "https://www.nhc.noaa.gov/data/hurdat/" + fname).decode("latin1")
+    files = [(_latest_hurdat(idx, "atl"), "hurdat2.txt")]
+    if cfg["lon"] < -100:
+        files.append((_latest_hurdat(idx, "nepac"), "hurdat2_nepac.txt"))
     lat0, lon0 = cfg["lat"], cfg["lon"]
     kx = MILES_PER_DEG_LAT * math.cos(math.radians(lat0))
     storms = []
-    cur = None
-    for line in raw.splitlines() + ["END,,"]:
-        f = [s.strip() for s in line.split(",")]
-        if len(f) < 6:  # header row or sentinel
-            if cur and cur["best"]:
-                storms.append(cur)
-            cur = {"id": f[0], "name": f[1].title() if len(f) > 1 else "", "best": None, "peak_kt": 0} if f[0] != "END" else None
+    used = []
+    for fname, cached in files:
+        if not fname:
             continue
-        if cur is None:
-            continue
-        lat = float(f[4][:-1]) * (1 if f[4][-1] == "N" else -1)
-        lon = float(f[5][:-1]) * (-1 if f[5][-1] == "W" else 1)
-        wind = int(f[6]) if f[6].lstrip("-").isdigit() else 0
-        dist = math.hypot((lat - lat0) * MILES_PER_DEG_LAT, (lon - lon0) * kx)
-        if dist <= 150 and wind >= 34:
-            # strongest wind felt, discounting for distance from the centre
-            score = wind * max(0.25, 1 - dist / 170)
-            if not cur["best"] or score > cur["best"]["score"]:
-                cur["best"] = {"score": score, "date": f[0], "dist": dist, "wind": wind, "landfall": f[2] == "L"}
-        cur["peak_kt"] = max(cur["peak_kt"], wind)
+        used.append(fname)
+        raw = cache.get(cached, "https://www.nhc.noaa.gov/data/hurdat/" + fname).decode("latin1")
+        cur = None
+        for line in raw.splitlines() + ["END,,"]:
+            f = [s.strip() for s in line.split(",")]
+            if len(f) < 6:  # header row or sentinel
+                if cur and cur["best"]:
+                    storms.append(cur)
+                cur = {"id": f[0], "name": f[1].title() if len(f) > 1 else "", "best": None, "peak_kt": 0} if f[0] != "END" else None
+                continue
+            if cur is None:
+                continue
+            lat = float(f[4][:-1]) * (1 if f[4][-1] == "N" else -1)
+            lon = float(f[5][:-1]) * (-1 if f[5][-1] == "W" else 1)
+            wind = int(f[6]) if f[6].lstrip("-").isdigit() else 0
+            dlon = (lon - lon0 + 180) % 360 - 180  # tracks near the date line
+            dist = math.hypot((lat - lat0) * MILES_PER_DEG_LAT, dlon * kx)
+            if dist <= 150 and wind >= 34:
+                # strongest wind felt, discounting for distance from the centre
+                score = wind * max(0.25, 1 - dist / 170)
+                if not cur["best"] or score > cur["best"]["score"]:
+                    cur["best"] = {"score": score, "date": f[0], "dist": dist, "wind": wind, "landfall": f[2] == "L"}
+            cur["peak_kt"] = max(cur["peak_kt"], wind)
     out = []
     for s in storms:
         b = s["best"]
@@ -448,7 +469,8 @@ def build_storms(cfg, cache, first_year):
                     "month": int(b["date"][4:6]), "day": int(b["date"][6:8]),
                     "wind_kt": w, "category": cat, "miles_away": round(b["dist"]),
                     "felt_kt": round(b["score"])})
-    return out, fname
+    out.sort(key=lambda s: (s["year"], s["month"], s["day"]))
+    return out, ", ".join(used)
 
 
 def build_cpi(cache):
@@ -544,7 +566,7 @@ def main():
             {"what": "Water, freeway and rail alignments, place names", "name": "OpenStreetMap contributors, via the Overpass API", "url": "https://www.openstreetmap.org/copyright", "licence": "ODbL 1.0"},
             {"what": "Daily weather 1940 on, summed by month", "name": "Open-Meteo Historical Weather API (ECMWF ERA5 reanalysis)", "url": "https://open-meteo.com/en/docs/historical-weather-api", "licence": "CC BY 4.0"},
             {"what": "Monthly county rain and temperature, 1895-1939", "name": "NOAA NCEI nClimDiv county series", "url": "https://www.ncei.noaa.gov/pub/data/cirs/climdiv/", "licence": "Public domain (U.S. Government work)"},
-            {"what": "Tropical cyclone best tracks, 1851 on", "name": f"NOAA National Hurricane Center HURDAT2 ({hurdat_file})", "url": "https://www.nhc.noaa.gov/data/#hurdat", "licence": "Public domain (U.S. Government work)"},
+            {"what": "Tropical cyclone best tracks, Atlantic 1851 on" + (" and Pacific 1949 on" if "nepac" in hurdat_file else ""), "name": f"NOAA National Hurricane Center HURDAT2 ({hurdat_file})", "url": "https://www.nhc.noaa.gov/data/#hurdat", "licence": "Public domain (U.S. Government work)"},
             {"what": "Consumer prices, 1800 on", "name": "Federal Reserve Bank of Minneapolis, Consumer Price Index 1800-", "url": "https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1800-", "licence": "Public"},
         ],
     }

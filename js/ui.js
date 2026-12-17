@@ -303,7 +303,7 @@ export class UI {
     for (const sc of p.sources || []) h += `<div class="src"><b>${esc(sc.what)}</b><br>${esc(sc.name)} · ${esc(sc.licence || "")}<br><a href="${esc(sc.url)}" target="_blank" rel="noopener">${esc(sc.url)}</a></div>`;
     h += `<h3>Model inputs, not facts</h3><div class="src">${esc(c.usa.income_per_capita.note)}</div><div class="src">${esc(c.usa.bond_rate_pct.note)}</div><div class="src">${esc(c.usa.costs.note)}</div>`;
     if (p.benchmark.note) h += `<div class="src">${esc(p.benchmark.note)}</div>`;
-    h += `<h3>Add your city</h3><div class="src">Every city here is built from public records by the tools in the game's repository, and any city in the contiguous United States can be added.<br><a href="https://github.com/CarterCole/real-city-sim/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener">How to add a city</a></div>`;
+    h += `<h3>Add your city</h3><div class="src">Every city here is built from public records by the tools in the game's repository, and any city in the fifty states can be added.<br><a href="https://github.com/CarterCole/real-city-sim/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener">How to add a city</a></div>`;
     return h;
   }
 

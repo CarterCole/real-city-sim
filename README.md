@@ -181,8 +181,8 @@ A city is three layers, and each one plays on its own:
 
 1. **Map and climate.** `python3 tools/new_city.py <id> ...` writes the config (where,
    when, how big); `python3 tools/build_city.py <id>` fetches terrain, water, roads, rail,
-   weather, storms and prices. This needs no research and works anywhere in the contiguous
-   United States. The first fetch takes about 25 minutes; after that it is cached.
+   weather, storms and prices. This needs no research and works anywhere in the fifty
+   states. The first fetch takes about 25 minutes; after that it is cached.
 2. **Research.** Four files in `research/`, each with links for every figure: history and
    population, projects with costs, census demographics, businesses. Only the history file
    is required.
