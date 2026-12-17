@@ -79,6 +79,11 @@ the Projects panel and a census.
   and NOAA records, credited in the game's Almanac. Research may cite anything, but may only
   copy facts, not text.
 
+## Licence
+
+The project is under the [Apache License 2.0](LICENSE). A pull request is offered under the
+same licence, and a city's fetched data keeps the terms of its sources ([NOTICE](NOTICE)).
+
 ## Other changes
 
 Fixes to the simulation, the renderer or the tools are welcome too. Run

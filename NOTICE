@@ -1,0 +1,20 @@
+Real City Sim
+Copyright 2026 Carter Cole
+
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+The city packs in data/cities/ and the files they are built from are made from public
+records that keep their own terms:
+
+- Streams, lakes, roads, railways and place names: OpenStreetMap, (c) OpenStreetMap
+  contributors, Open Database License (ODbL) 1.0. https://www.openstreetmap.org/copyright
+- Elevation: Copernicus DEM GLO-90, via the Open-Meteo Elevation API, CC BY 4.0.
+- Weather from 1940: ECMWF ERA5 reanalysis, via the Open-Meteo Historical Weather API,
+  CC BY 4.0.
+- Weather 1895 to 1939, storm tracks, prices and census figures: NOAA, the Federal Reserve
+  Bank of Minneapolis, the US Census Bureau and the Bureau of Economic Analysis, US
+  government works in the public domain.
+
+Each pack lists its sources and their licences, and the game shows them in its Almanac.
+The research files in research/ cite a source for every figure; they record facts and copy
+no text. Business names and slogans belong to their owners and appear as historical facts.

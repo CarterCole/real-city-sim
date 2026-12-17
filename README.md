@@ -231,3 +231,10 @@ tools/serve.py          local server with caching off
 desktop/                the Electron shell and its Windows build
 research/               the researched history, with sources
 ```
+
+## Licence
+
+The code is under the [Apache License 2.0](LICENSE). The city packs are built from public
+records that keep their own terms, chiefly OpenStreetMap (ODbL) for the map and Open-Meteo
+(CC BY 4.0) for elevation and weather: [NOTICE](NOTICE) lists them, and so does the game's
+Almanac.
