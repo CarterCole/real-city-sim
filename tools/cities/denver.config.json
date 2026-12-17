@@ -1,0 +1,42 @@
+{
+  "id": "denver",
+  "name": "Denver",
+  "state": "Colorado",
+  "state_abbr": "CO",
+  "county": "Denver County",
+  "county_fips": "08031",
+  "place_fips": "0820000",
+  "cbsa": "19740",
+  "lat": 39.7526,
+  "lon": -105.0001,
+  "founded": {
+    "year": 1858,
+    "month": 11
+  },
+  "grid": {
+    "size": 128,
+    "tile_miles": 0.5
+  },
+  "timezone": "America/Denver",
+  "vegetation": {
+    "note": "Stylised tree cover before settlement.",
+    "forest_bearing_deg": 270.0,
+    "forest_share": 0.2
+  },
+  "terms": {
+    "stream": "Creek",
+    "streams": "creeks"
+  },
+  "curated": "denver.curated.json",
+  "water_exclude": [
+    "Cherry Creek Reservoir",
+    "Chatfield",
+    "Marston",
+    "Sloan",
+    "Standley",
+    "Aurora Reservoir",
+    "Barr Lake",
+    "Bear Creek Lake"
+  ],
+  "stream_min_tiles": 26
+}

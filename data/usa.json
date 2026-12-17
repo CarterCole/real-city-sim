@@ -1,0 +1,915 @@
+{
+ "format": 1,
+ "about": "National rules shared by every city pack: the technology tree with the year each thing first existed in the United States, who paid for what, and the price level. A city pack adds the year the city really adopted each technology.",
+ "pace": {
+  "note": "Wall-clock pacing. A game month is the simulation step.",
+  "modes": [
+   {
+    "id": "chronicle",
+    "name": "Chronicle",
+    "seconds_per_month": 900,
+    "blurb": "One game year every 3 real hours. Check in a few times a day."
+   },
+   {
+    "id": "season",
+    "name": "Season",
+    "seconds_per_month": 100,
+    "blurb": "One game year every 20 minutes."
+   },
+   {
+    "id": "sprint",
+    "name": "Sprint",
+    "seconds_per_month": 5,
+    "blurb": "One game year a minute. For a first look."
+   }
+  ],
+  "offline_cap_hours": 12,
+  "default": "chronicle"
+ },
+ "income_per_capita": {
+  "quality": "approximate",
+  "note": "Nominal U.S. GDP per person, dollars of the day. 1929 on follows BEA; earlier anchors are rounded from the Johnston & Williamson series (MeasuringWorth). Used only to scale local wages, taxes and labour costs; treat as a model input, not a sourced figure.",
+  "points": [
+   [
+    1830,
+    77
+   ],
+   [
+    1840,
+    92
+   ],
+   [
+    1850,
+    110
+   ],
+   [
+    1860,
+    141
+   ],
+   [
+    1870,
+    196
+   ],
+   [
+    1880,
+    216
+   ],
+   [
+    1890,
+    246
+   ],
+   [
+    1900,
+    275
+   ],
+   [
+    1910,
+    360
+   ],
+   [
+    1920,
+    830
+   ],
+   [
+    1929,
+    858
+   ],
+   [
+    1933,
+    453
+   ],
+   [
+    1940,
+    780
+   ],
+   [
+    1945,
+    1625
+   ],
+   [
+    1950,
+    1977
+   ],
+   [
+    1960,
+    3007
+   ],
+   [
+    1970,
+    5234
+   ],
+   [
+    1980,
+    12575
+   ],
+   [
+    1990,
+    23889
+   ],
+   [
+    2000,
+    36330
+   ],
+   [
+    2010,
+    48650
+   ],
+   [
+    2020,
+    63530
+   ],
+   [
+    2025,
+    88000
+   ]
+  ]
+ },
+ "bond_rate_pct": {
+  "quality": "approximate",
+  "note": "Typical long municipal borrowing rate. Model input.",
+  "points": [
+   [
+    1836,
+    8
+   ],
+   [
+    1870,
+    7
+   ],
+   [
+    1890,
+    4.5
+   ],
+   [
+    1900,
+    3.5
+   ],
+   [
+    1920,
+    4.8
+   ],
+   [
+    1930,
+    4.2
+   ],
+   [
+    1940,
+    2.5
+   ],
+   [
+    1950,
+    2
+   ],
+   [
+    1960,
+    3.5
+   ],
+   [
+    1970,
+    6.3
+   ],
+   [
+    1981,
+    11.5
+   ],
+   [
+    1990,
+    7.2
+   ],
+   [
+    2000,
+    5.7
+   ],
+   [
+    2010,
+    4.2
+   ],
+   [
+    2020,
+    2.4
+   ],
+   [
+    2024,
+    4
+   ]
+  ]
+ },
+ "eras": [
+  {
+   "id": "frontier",
+   "from": 1600,
+   "name": "Frontier town",
+   "style": 0
+  },
+  {
+   "id": "rail",
+   "from": 1865,
+   "name": "Railroad & gaslight",
+   "style": 1
+  },
+  {
+   "id": "streetcar",
+   "from": 1900,
+   "name": "Streetcar city",
+   "style": 2
+  },
+  {
+   "id": "motor",
+   "from": 1925,
+   "name": "Motor age",
+   "style": 3
+  },
+  {
+   "id": "freeway",
+   "from": 1950,
+   "name": "Freeway era",
+   "style": 4
+  },
+  {
+   "id": "edge",
+   "from": 1985,
+   "name": "Edge city",
+   "style": 5
+  },
+  {
+   "id": "now",
+   "from": 2010,
+   "name": "Today",
+   "style": 6
+  }
+ ],
+ "commute": {
+  "note": "People have tolerated about half an hour each way in every era (Marchetti's constant). The city's reach is that half hour times the speed of the day.",
+  "budget_minutes": 32,
+  "walk_mph": 3
+ },
+ "costs": {
+  "note": "Work is priced in multiples of national income per person in that year (labour is most of the cost), per half-mile tile. Named historical projects use their real recorded cost instead.",
+  "plat": 4,
+  "road": [
+   0,
+   2,
+   14,
+   30,
+   150,
+   500,
+   1100
+  ],
+  "rail": 90,
+  "transit": [
+   0,
+   28,
+   600
+  ],
+  "drain": [
+   0,
+   12,
+   60,
+   220
+  ],
+  "bridge_factor": 5,
+  "bulldoze": 4,
+  "maintenance_share": 0.012,
+  "project_default": 800
+ },
+ "funding": {
+  "note": "Share of a work the city and county themselves pay. Before federal aid the city and county carried most of a freeway; the 1956 Interstate program paid 90% of Interstate routes. Railroads were private with a local subsidy; toll roads are carried by revenue bonds. These shares are game design, informed by how such works were usually financed.",
+  "freeway_local_share": [
+   [
+    1900,
+    0.6
+   ],
+   [
+    1944,
+    0.5
+   ],
+   [
+    1956,
+    0.15
+   ],
+   [
+    1991,
+    0.2
+   ],
+   [
+    2025,
+    0.25
+   ]
+  ],
+  "rail_local_share": 0.003,
+  "highway_local_share": 0.04,
+  "project_share": {
+   "railroad": 0.006,
+   "tollway": 0.25,
+   "bridge": 0.2,
+   "port": 0.5,
+   "airport": 0.6,
+   "flood": 0.3,
+   "water": 1.0,
+   "institution": 0.25,
+   "industry": 0,
+   "landmark": 1.0,
+   "stadium": 0.7,
+   "transit": 0.5
+  }
+ },
+ "techs": [
+  {
+   "id": "roads2",
+   "name": "Graded & plank roads",
+   "year": 1836,
+   "cost": 40,
+   "boost": 0.002,
+   "needs": [],
+   "group": "Getting around",
+   "does": "Graded and plank roads replace the mud tracks. Wagons move in the wet season, and the real roads out of town can be improved.",
+   "unlock": {
+    "road": 2
+   }
+  },
+  {
+   "id": "railroad",
+   "name": "Railroad",
+   "year": 1830,
+   "cost": 300,
+   "boost": 0.012,
+   "needs": [],
+   "group": "Getting around",
+   "min_pop": 1500,
+   "does": "The city can charter and subsidise railroads. Each real line you fund (Projects) brings the trade of the country behind it.",
+   "unlock": {
+    "rail": 1
+   }
+  },
+  {
+   "id": "telegraph",
+   "name": "Telegraph",
+   "year": 1844,
+   "cost": 60,
+   "boost": 0.002,
+   "needs": [],
+   "group": "Power & wires",
+   "does": "Prices and orders arrive the same day. Merchants stop guessing."
+  },
+  {
+   "id": "gasworks",
+   "name": "Gas works",
+   "year": 1816,
+   "cost": 220,
+   "boost": 0.002,
+   "needs": [],
+   "group": "Power & wires",
+   "min_pop": 4000,
+   "does": "Gas street lamps downtown. Land values rise in the lit blocks.",
+   "qol": {
+    "safety": 3
+   }
+  },
+  {
+   "id": "horsecar",
+   "name": "Mule-drawn streetcars",
+   "year": 1832,
+   "cost": 120,
+   "boost": 0.003,
+   "needs": [
+    "roads2"
+   ],
+   "group": "Getting around",
+   "min_pop": 6000,
+   "does": "A private company lays streetcar tracks out along the main streets. People can live nearly twice as far from work.",
+   "unlock": {
+    "transit": 1
+   },
+   "speed": {
+    "transit": 5.5
+   }
+  },
+  {
+   "id": "waterworks",
+   "name": "Water works",
+   "year": 1801,
+   "cost": 400,
+   "boost": 0.004,
+   "needs": [],
+   "group": "Health",
+   "min_pop": 8000,
+   "does": "Piped water and fire hydrants. Fewer fires; cleaner water once it is drawn from wells or filtered.",
+   "qol": {
+    "health": 8,
+    "safety": 4
+   }
+  },
+  {
+   "id": "telephone",
+   "name": "Telephone exchange",
+   "year": 1877,
+   "cost": 90,
+   "boost": 0.002,
+   "needs": [
+    "telegraph"
+   ],
+   "group": "Power & wires",
+   "does": "Offices can be upstairs and across town."
+  },
+  {
+   "id": "sewers",
+   "name": "Sanitary sewers",
+   "year": 1855,
+   "cost": 500,
+   "boost": 0.004,
+   "needs": [
+    "waterworks"
+   ],
+   "group": "Health",
+   "does": "Carries waste out of the wells' reach. Cholera and typhoid retreat.",
+   "qol": {
+    "health": 10
+   }
+  },
+  {
+   "id": "electric_light",
+   "name": "Electric light & power",
+   "year": 1882,
+   "cost": 260,
+   "boost": 0.003,
+   "needs": [],
+   "group": "Power & wires",
+   "min_pop": 10000,
+   "does": "A central power station. Factories no longer need their own steam engine.",
+   "qol": {
+    "safety": 2
+   }
+  },
+  {
+   "id": "paving",
+   "name": "Paved streets",
+   "year": 1870,
+   "cost": 300,
+   "boost": 0.003,
+   "needs": [
+    "roads2"
+   ],
+   "group": "Getting around",
+   "does": "Brick, block and asphalt. The street crews pave the real arterial roads as the city reaches them.",
+   "unlock": {
+    "road": 3
+   }
+  },
+  {
+   "id": "electric_streetcar",
+   "name": "Electric streetcars",
+   "year": 1888,
+   "cost": 420,
+   "boost": 0.006,
+   "needs": [
+    "horsecar",
+    "electric_light"
+   ],
+   "group": "Getting around",
+   "does": "The streetcars run twice as fast and the lines reach further out. Streetcar suburbs become possible.",
+   "speed": {
+    "transit": 11
+   }
+  },
+  {
+   "id": "steel_frame",
+   "name": "Steel frame & elevators",
+   "year": 1885,
+   "cost": 150,
+   "boost": 0.003,
+   "needs": [
+    "electric_light"
+   ],
+   "group": "Building",
+   "min_pop": 30000,
+   "does": "Downtown can build tall.",
+   "density": 2.2
+  },
+  {
+   "id": "public_health",
+   "name": "Mosquito control",
+   "year": 1900,
+   "cost": 180,
+   "boost": 0.004,
+   "needs": [],
+   "group": "Health",
+   "does": "Walter Reed's commission proved in 1900 that mosquitoes carry yellow fever. Drain, screen, oil the cisterns: no more epidemics.",
+   "qol": {
+    "health": 10
+   },
+   "ends": [
+    "yellow_fever"
+   ]
+  },
+  {
+   "id": "automobile",
+   "name": "The automobile",
+   "year": 1908,
+   "cost": 200,
+   "boost": 0.006,
+   "needs": [
+    "paving"
+   ],
+   "group": "Getting around",
+   "does": "Cars make every paved road a commuter line: 20 mph where a mule car managed 6. It takes a generation for most families to own one.",
+   "speed": {
+    "road": [
+     0,
+     10,
+     15,
+     22,
+     36,
+     55,
+     58
+    ]
+   }
+  },
+  {
+   "id": "zoning",
+   "name": "Zoning",
+   "year": 1916,
+   "cost": 120,
+   "boost": 0,
+   "needs": [],
+   "group": "Law & plans",
+   "policy": true,
+   "min_pop": 25000,
+   "does": "The power to say what may be built where (New York 1916; upheld by the Supreme Court in 1926). Adopting it is a choice, not progress: housing costs more, and you decide what goes next to what."
+  },
+  {
+   "id": "ac_commercial",
+   "name": "Air-conditioned buildings",
+   "year": 1922,
+   "cost": 160,
+   "boost": 0.004,
+   "needs": [
+    "electric_light"
+   ],
+   "group": "Building",
+   "climate": "heat",
+   "does": "Cooled theatres, stores and offices. Worth more the hotter the summers: the boost scales with your real summer highs."
+  },
+  {
+   "id": "airport",
+   "name": "Municipal airport",
+   "year": 1925,
+   "cost": 700,
+   "boost": 0.004,
+   "needs": [
+    "automobile"
+   ],
+   "group": "Getting around",
+   "min_pop": 100000,
+   "does": "Air mail and passenger service."
+  },
+  {
+   "id": "highways",
+   "name": "Divided highways",
+   "year": 1925,
+   "cost": 300,
+   "boost": 0.003,
+   "needs": [
+    "automobile"
+   ],
+   "group": "Getting around",
+   "does": "A state highway department paves the real highways out of town, at the state's expense.",
+   "unlock": {
+    "road": 4
+   }
+  },
+  {
+   "id": "flood_control",
+   "name": "Flood control works",
+   "year": 1928,
+   "cost": 500,
+   "boost": 0.003,
+   "needs": [],
+   "group": "Health",
+   "does": "A flood control district with taxing power. Unlocks the reservoirs, channel works and detention basins.",
+   "unlock": {
+    "drain": 3
+   }
+  },
+  {
+   "id": "freeways",
+   "name": "Freeways",
+   "year": 1940,
+   "cost": 600,
+   "boost": 0.008,
+   "needs": [
+    "highways"
+   ],
+   "group": "Getting around",
+   "min_pop": 250000,
+   "does": "Limited-access roads: 55 mph and no cross traffic. Each real freeway becomes a project you can fund.",
+   "unlock": {
+    "road": 5
+   }
+  },
+  {
+   "id": "ac_home",
+   "name": "Home air conditioning",
+   "year": 1947,
+   "cost": 100,
+   "boost": 0.008,
+   "needs": [
+    "ac_commercial"
+   ],
+   "group": "Building",
+   "climate": "heat",
+   "does": "Window units, then central air. Hot cities become places people move to on purpose."
+  },
+  {
+   "id": "interstate",
+   "name": "Interstate program",
+   "year": 1956,
+   "cost": 150,
+   "boost": 0.004,
+   "needs": [
+    "freeways"
+   ],
+   "group": "Law & plans",
+   "does": "Washington pays 90% of Interstate routes. Your share of freeway building falls to 15%."
+  },
+  {
+   "id": "containers",
+   "name": "Container shipping",
+   "year": 1956,
+   "cost": 800,
+   "boost": 0.004,
+   "needs": [
+    "railroad"
+   ],
+   "group": "Getting around",
+   "needs_flag": "deepwater",
+   "does": "Cranes and boxes replace the longshoreman's hook. Needs a deepwater port."
+  },
+  {
+   "id": "jet_airport",
+   "name": "Jet-age airport",
+   "year": 1958,
+   "cost": 1500,
+   "boost": 0.005,
+   "needs": [
+    "airport"
+   ],
+   "group": "Getting around",
+   "min_pop": 600000,
+   "does": "Long runways and a terminal built for jets: nonstop to anywhere."
+  },
+  {
+   "id": "floodplain_rules",
+   "name": "Floodplain rules",
+   "year": 1968,
+   "cost": 80,
+   "boost": 0,
+   "needs": [
+    "flood_control"
+   ],
+   "group": "Law & plans",
+   "policy": true,
+   "does": "Join the National Flood Insurance Program (1968): new building in the mapped floodplain must be raised. Slower growth on low land, much less flood damage."
+  },
+  {
+   "id": "tollways",
+   "name": "Toll road authority",
+   "year": 1940,
+   "cost": 200,
+   "boost": 0.003,
+   "needs": [
+    "freeways"
+   ],
+   "group": "Law & plans",
+   "min_pop": 1500000,
+   "does": "A toll road authority. The real toll roads become projects, paid for mostly by their drivers."
+  },
+  {
+   "id": "light_rail",
+   "name": "Light rail",
+   "year": 1981,
+   "cost": 500,
+   "boost": 0.001,
+   "needs": [
+    "electric_streetcar"
+   ],
+   "group": "Getting around",
+   "min_pop": 1000000,
+   "does": "Modern rail transit on the real lines (Projects).",
+   "unlock": {
+    "transit": 2
+   },
+   "speed": {
+    "transit": 20
+   }
+  },
+  {
+   "id": "wide_freeways",
+   "name": "Managed-lane freeways",
+   "year": 1985,
+   "cost": 400,
+   "boost": 0.003,
+   "needs": [
+    "freeways"
+   ],
+   "group": "Getting around",
+   "min_pop": 2000000,
+   "does": "Freeways rebuilt at twice the width, with managed lanes. Traffic fills them again within a decade.",
+   "unlock": {
+    "road": 6
+   }
+  },
+  {
+   "id": "internet",
+   "name": "Broadband",
+   "year": 1995,
+   "cost": 200,
+   "boost": 0.003,
+   "needs": [
+    "telephone"
+   ],
+   "group": "Power & wires",
+   "does": "Fibre and data centres."
+  },
+  {
+   "id": "wind_codes",
+   "name": "Wind & freeze codes",
+   "year": 1994,
+   "cost": 120,
+   "boost": 0,
+   "needs": [],
+   "group": "Law & plans",
+   "policy": true,
+   "does": "Post-Hurricane Andrew building codes and a weatherised grid: storms and freezes do about half the damage. Building costs a little more."
+  }
+ ],
+ "services": {
+  "note": "Share of local personal income spent on each service at 100% funding.",
+  "items": [
+   {
+    "id": "safety",
+    "name": "Police & fire",
+    "share": 0.0082
+   },
+   {
+    "id": "health",
+    "name": "Health & sanitation",
+    "share": 0.0058
+   },
+   {
+    "id": "schools",
+    "name": "Schools & libraries",
+    "share": 0.0077
+   },
+   {
+    "id": "works",
+    "name": "Streets & drainage upkeep",
+    "share": 0.0038
+   }
+  ],
+  "tax_default": 0.03
+ },
+ "national_events": [
+  {
+   "year": 1837,
+   "month": 5,
+   "title": "Panic of 1837",
+   "text": "Banks suspend payment in New York. Credit dries up across the country for five years.",
+   "months": 48,
+   "revenue": -0.2
+  },
+  {
+   "year": 1861,
+   "month": 4,
+   "title": "Civil War",
+   "text": "The war begins at Fort Sumter.",
+   "months": 48,
+   "revenue": -0.3
+  },
+  {
+   "year": 1873,
+   "month": 9,
+   "title": "Panic of 1873",
+   "text": "Jay Cooke & Company fails; railroad building stops for years.",
+   "months": 60,
+   "revenue": -0.15
+  },
+  {
+   "year": 1893,
+   "month": 5,
+   "title": "Panic of 1893",
+   "text": "Railroads and banks fail in the worst depression the country has yet seen.",
+   "months": 48,
+   "revenue": -0.15
+  },
+  {
+   "year": 1917,
+   "month": 4,
+   "title": "The United States enters the Great War",
+   "text": "War orders, army camps and shipyards.",
+   "months": 20,
+   "revenue": 0.1
+  },
+  {
+   "year": 1929,
+   "month": 10,
+   "title": "Wall Street crashes",
+   "text": "The Great Depression begins. National income will fall by nearly half by 1933.",
+   "months": 72,
+   "revenue": -0.3
+  },
+  {
+   "year": 1941,
+   "month": 12,
+   "title": "Pearl Harbor",
+   "text": "War production begins: shipyards, refineries, steel, synthetic rubber.",
+   "months": 45,
+   "revenue": 0.15
+  },
+  {
+   "year": 1956,
+   "month": 6,
+   "title": "Federal-Aid Highway Act",
+   "text": "Congress funds 41,000 miles of Interstate highways, paying 90 cents of every dollar.",
+   "months": 0,
+   "revenue": 0
+  },
+  {
+   "year": 1973,
+   "month": 10,
+   "title": "Arab oil embargo",
+   "text": "Crude oil quadruples in price within months.",
+   "months": 0,
+   "revenue": 0
+  },
+  {
+   "year": 2008,
+   "month": 9,
+   "title": "Financial crisis",
+   "text": "Lehman Brothers fails. The deepest recession since the 1930s.",
+   "months": 30,
+   "revenue": -0.1
+  },
+  {
+   "year": 2020,
+   "month": 3,
+   "title": "COVID-19 pandemic",
+   "text": "Offices empty and travel stops.",
+   "months": 14,
+   "revenue": -0.1
+  }
+ ],
+ "national_events_note": "'revenue' is a temporary change in local tax income for 'months'. National booms and slumps are not applied to growth a second time: they are already inside each city's real population curve.",
+ "buildings": [
+  {
+   "id": "park",
+   "name": "Park",
+   "cost": 10,
+   "radius": 2,
+   "amenity": 0.35,
+   "year": 1800,
+   "sprite": "park",
+   "does": "Raises land value around it."
+  },
+  {
+   "id": "school",
+   "name": "School",
+   "cost": 25,
+   "radius": 5,
+   "service": "schools",
+   "amenity": 0.08,
+   "year": 1800,
+   "sprite": "school",
+   "does": "Families want to live within reach of one."
+  },
+  {
+   "id": "fire",
+   "name": "Fire & police station",
+   "cost": 20,
+   "radius": 6,
+   "service": "safety",
+   "year": 1800,
+   "sprite": "firehouse",
+   "does": "Covers about three miles around."
+  },
+  {
+   "id": "clinic",
+   "name": "Hospital",
+   "cost": 60,
+   "radius": 9,
+   "service": "health",
+   "year": 1850,
+   "sprite": "clinic",
+   "does": "Cuts losses in epidemics and covers a wide area."
+  },
+  {
+   "id": "detention",
+   "name": "Detention basin",
+   "cost": 60,
+   "radius": 2,
+   "year": 1930,
+   "needs": "flood_control",
+   "sprite": "reservoir",
+   "does": "Holds storm water: the blocks around it flood about 1.5 ft less."
+  }
+ ]
+}

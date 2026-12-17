@@ -1,0 +1,115 @@
+{
+ "start": {
+  "funds": 6000,
+  "pop": 20,
+  "text": "November 1858. A party of town promoters has staked a claim where Cherry Creek meets the South Platte, on the strength of a little gold found upstream. This city is a test: its map, weather and population curve are real, but its projects, decisions and businesses have not been researched yet."
+ },
+ "benchmark": {
+  "population": [
+   [
+    1858.87,
+    20
+   ],
+   [
+    1860,
+    4749
+   ],
+   [
+    1870,
+    4759
+   ],
+   [
+    1880,
+    35629
+   ],
+   [
+    1890,
+    106713
+   ],
+   [
+    1900,
+    133859
+   ],
+   [
+    1910,
+    213381
+   ],
+   [
+    1920,
+    256491
+   ],
+   [
+    1930,
+    287861
+   ],
+   [
+    1940,
+    322412
+   ],
+   [
+    1950,
+    415765
+   ],
+   [
+    1960,
+    493887
+   ],
+   [
+    1970,
+    514678
+   ],
+   [
+    1980,
+    492686
+   ],
+   [
+    1990,
+    467610
+   ],
+   [
+    2000,
+    554636
+   ],
+   [
+    2010,
+    600158
+   ],
+   [
+    2020,
+    715522
+   ],
+   [
+    2025,
+    740613
+   ]
+  ],
+  "income_index": [
+   [
+    1858,
+    1.0
+   ],
+   [
+    2025,
+    1.0
+   ]
+  ],
+  "note": "Yardstick population: the census count for the City and County of Denver, which is only the middle of this map. A test curve: no metro series has been researched yet.",
+  "goal": {
+   "text": "Real Denver's largest size on this map is 740,613 people in 2025. Match it and you have kept pace with history. Pass it and you have built a Denver that never was."
+  }
+ },
+ "real_adoption": {},
+ "flag_names": {},
+ "highway_routes": [],
+ "projects": [],
+ "events": [],
+ "weather_notes": {},
+ "extra_sources": [
+  {
+   "what": "Population by census",
+   "name": "U.S. Census Bureau decennial counts for the City and County of Denver, as tabulated on Wikipedia's Denver article",
+   "url": "https://en.wikipedia.org/wiki/Denver#Demographics",
+   "licence": "Public domain figures"
+  }
+ ]
+}

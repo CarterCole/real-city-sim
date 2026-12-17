@@ -1,0 +1,9 @@
+node_modules/
+dist/
+__pycache__/
+
+# downloads that tools/build_city.py fetches again (about 350 MB)
+tools/cache/
+
+.claude/settings.local.json
+.DS_Store

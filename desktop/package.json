@@ -1,0 +1,17 @@
+{
+  "name": "real-city-sim-desktop",
+  "productName": "Real City Sim",
+  "version": "0.1.0",
+  "description": "Real City Sim as a desktop app",
+  "private": true,
+  "main": "main.cjs",
+  "scripts": {
+    "start": "electron .",
+    "smoke": "electron smoke.cjs",
+    "build:win": "node build.mjs win32 x64"
+  },
+  "devDependencies": {
+    "@electron/packager": "^20.3.1",
+    "electron": "^45.8.0"
+  }
+}

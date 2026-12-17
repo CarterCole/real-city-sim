@@ -1,0 +1,5259 @@
+{
+ "meta": {
+  "city": "Houston, Texas",
+  "compiled": "2026-12-15",
+  "notes": [
+   "Every number carries a source URL in the same row or in the event's sources list. null means the figure could not be confirmed; the reason is in series_notes or real_numbers.other.",
+   "confidence: high = read directly from a primary or well-sourced page; medium = single secondary source, a search-result excerpt, or sources that disagree; low = date or figure is approximate.",
+   "Decision blocks describe the choice as history records it. Where a consequence note draws on general reporting rather than a fetched source, it says so.",
+   "Series rows are [year, value, source_url]. Extra keys beyond the requested shape: annexation_milestones, metro_real_gdp_chained_2017_usd, metro_employment_detail, port_us_rank, per_capita_income_vs_us, series_notes, and extra_events (12 minor verified events kept out of the main list to hold it at 130).",
+   "The Handbook of Texas site blocks automated access; its Houston entry was read from an archived copy and is cited at its canonical URL. Other Handbook entries were not read."
+  ]
+ },
+ "series": {
+  "city_population": [
+   [
+    1850,
+    2396,
+    "https://en.wikipedia.org/wiki/Houston#Demographics"
+   ],
+   [
+    1860,
+    4845,
+    "https://en.wikipedia.org/wiki/Houston#Demographics"
+   ],
+   [
+    1870,
+    9382,
+    "https://en.wikipedia.org/wiki/Houston#Demographics"
+   ],
+   [
+    1880,
+    16513,
+    "https://en.wikipedia.org/wiki/Houston#Demographics"
+   ],
+   [
+    1890,
+    27557,
+    "https://en.wikipedia.org/wiki/Houston#Demographics"
+   ],
+   [
+    1900,
+    44633,
+    "https://www2.census.gov/library/working-papers/1998/demographics/pop-twps0027/tab13.txt"
+   ],
+   [
+    1910,
+    78800,
+    "https://www2.census.gov/library/working-papers/1998/demographics/pop-twps0027/tab14.txt"
+   ],
+   [
+    1920,
+    138276,
+    "https://www2.census.gov/library/working-papers/1998/demographics/pop-twps0027/tab15.txt"
+   ],
+   [
+    1930,
+    292352,
+    "https://www2.census.gov/library/working-papers/1998/demographics/pop-twps0027/tab16.txt"
+   ],
+   [
+    1940,
+    384514,
+    "https://www2.census.gov/library/working-papers/1998/demographics/pop-twps0027/tab17.txt"
+   ],
+   [
+    1950,
+    596163,
+    "https://www2.census.gov/library/working-papers/1998/demographics/pop-twps0027/tab18.txt"
+   ],
+   [
+    1960,
+    938219,
+    "https://www2.census.gov/library/working-papers/1998/demographics/pop-twps0027/tab19.txt"
+   ],
+   [
+    1970,
+    1232802,
+    "https://www2.census.gov/library/working-papers/1998/demographics/pop-twps0027/tab20.txt"
+   ],
+   [
+    1980,
+    1595138,
+    "https://www2.census.gov/library/working-papers/1998/demographics/pop-twps0027/tab21.txt"
+   ],
+   [
+    1990,
+    1630553,
+    "https://www2.census.gov/library/working-papers/1998/demographics/pop-twps0027/tab22.txt"
+   ],
+   [
+    2000,
+    1953631,
+    "https://en.wikipedia.org/wiki/Houston#Demographics"
+   ],
+   [
+    2010,
+    2099451,
+    "https://en.wikipedia.org/wiki/Houston#Demographics"
+   ],
+   [
+    2020,
+    2304580,
+    "https://en.wikipedia.org/wiki/Houston#Demographics"
+   ],
+   [
+    2025,
+    2397315,
+    "https://www.census.gov/newsroom/press-releases/2026/vintage-2025-city-town-pop-estimates.html"
+   ]
+  ],
+  "county_population": [
+   [
+    1850,
+    4668,
+    "https://en.wikipedia.org/wiki/Harris_County,_Texas#Demographics"
+   ],
+   [
+    1860,
+    9070,
+    "https://en.wikipedia.org/wiki/Harris_County,_Texas#Demographics"
+   ],
+   [
+    1870,
+    17375,
+    "https://en.wikipedia.org/wiki/Harris_County,_Texas#Demographics"
+   ],
+   [
+    1880,
+    27985,
+    "https://en.wikipedia.org/wiki/Harris_County,_Texas#Demographics"
+   ],
+   [
+    1890,
+    37249,
+    "https://en.wikipedia.org/wiki/Harris_County,_Texas#Demographics"
+   ],
+   [
+    1900,
+    63786,
+    "https://en.wikipedia.org/wiki/Harris_County,_Texas#Demographics"
+   ],
+   [
+    1910,
+    115693,
+    "https://en.wikipedia.org/wiki/Harris_County,_Texas#Demographics"
+   ],
+   [
+    1920,
+    186667,
+    "https://en.wikipedia.org/wiki/Harris_County,_Texas#Demographics"
+   ],
+   [
+    1930,
+    359328,
+    "https://en.wikipedia.org/wiki/Harris_County,_Texas#Demographics"
+   ],
+   [
+    1940,
+    528961,
+    "https://en.wikipedia.org/wiki/Harris_County,_Texas#Demographics"
+   ],
+   [
+    1950,
+    806701,
+    "https://en.wikipedia.org/wiki/Harris_County,_Texas#Demographics"
+   ],
+   [
+    1960,
+    1243158,
+    "https://en.wikipedia.org/wiki/Harris_County,_Texas#Demographics"
+   ],
+   [
+    1970,
+    1741912,
+    "https://en.wikipedia.org/wiki/Harris_County,_Texas#Demographics"
+   ],
+   [
+    1980,
+    2409547,
+    "https://en.wikipedia.org/wiki/Harris_County,_Texas#Demographics"
+   ],
+   [
+    1990,
+    2818199,
+    "https://en.wikipedia.org/wiki/Harris_County,_Texas#Demographics"
+   ],
+   [
+    2000,
+    3400578,
+    "https://en.wikipedia.org/wiki/Harris_County,_Texas#Demographics"
+   ],
+   [
+    2010,
+    4092459,
+    "https://en.wikipedia.org/wiki/Harris_County,_Texas#Demographics"
+   ],
+   [
+    2020,
+    4731145,
+    "https://en.wikipedia.org/wiki/Harris_County,_Texas#Demographics"
+   ],
+   [
+    2025,
+    5045026,
+    "https://wpb.houston.org/app/uploads/2026/07/Houston-Facts-2026_Digital.pdf"
+   ]
+  ],
+  "metro_population": [
+   [
+    1850,
+    25318,
+    "https://wpb.houston.org/app/uploads/2026/07/Houston-Facts-2026_Digital.pdf"
+   ],
+   [
+    1860,
+    50900,
+    "https://wpb.houston.org/app/uploads/2026/07/Houston-Facts-2026_Digital.pdf"
+   ],
+   [
+    1870,
+    74793,
+    "https://wpb.houston.org/app/uploads/2026/07/Houston-Facts-2026_Digital.pdf"
+   ],
+   [
+    1880,
+    118239,
+    "https://wpb.houston.org/app/uploads/2026/07/Houston-Facts-2026_Digital.pdf"
+   ],
+   [
+    1890,
+    145160,
+    "https://wpb.houston.org/app/uploads/2026/07/Houston-Facts-2026_Digital.pdf"
+   ],
+   [
+    1900,
+    212715,
+    "https://wpb.houston.org/app/uploads/2026/07/Houston-Facts-2026_Digital.pdf"
+   ],
+   [
+    1910,
+    261617,
+    "https://wpb.houston.org/app/uploads/2026/07/Houston-Facts-2026_Digital.pdf"
+   ],
+   [
+    1920,
+    358528,
+    "https://wpb.houston.org/app/uploads/2026/07/Houston-Facts-2026_Digital.pdf"
+   ],
+   [
+    1930,
+    555252,
+    "https://wpb.houston.org/app/uploads/2026/07/Houston-Facts-2026_Digital.pdf"
+   ],
+   [
+    1940,
+    761993,
+    "https://wpb.houston.org/app/uploads/2026/07/Houston-Facts-2026_Digital.pdf"
+   ],
+   [
+    1950,
+    1090272,
+    "https://wpb.houston.org/app/uploads/2026/07/Houston-Facts-2026_Digital.pdf"
+   ],
+   [
+    1960,
+    1601067,
+    "https://wpb.houston.org/app/uploads/2026/07/Houston-Facts-2026_Digital.pdf"
+   ],
+   [
+    1970,
+    2201848,
+    "https://wpb.houston.org/app/uploads/2026/07/Houston-Facts-2026_Digital.pdf"
+   ],
+   [
+    1980,
+    3148988,
+    "https://wpb.houston.org/app/uploads/2026/07/Houston-Facts-2026_Digital.pdf"
+   ],
+   [
+    1990,
+    3767335,
+    "https://wpb.houston.org/app/uploads/2026/07/Houston-Facts-2026_Digital.pdf"
+   ],
+   [
+    2000,
+    4715407,
+    "https://wpb.houston.org/app/uploads/2026/07/Houston-Facts-2026_Digital.pdf"
+   ],
+   [
+    2010,
+    5946800,
+    "https://wpb.houston.org/app/uploads/2026/07/Houston-Facts-2026_Digital.pdf"
+   ],
+   [
+    2020,
+    7150227,
+    "https://wpb.houston.org/app/uploads/2026/07/Houston-Facts-2026_Digital.pdf"
+   ],
+   [
+    2021,
+    7248044,
+    "https://wpb.houston.org/app/uploads/2026/07/Houston-Facts-2026_Digital.pdf"
+   ],
+   [
+    2022,
+    7406285,
+    "https://wpb.houston.org/app/uploads/2026/07/Houston-Facts-2026_Digital.pdf"
+   ],
+   [
+    2023,
+    7587646,
+    "https://wpb.houston.org/app/uploads/2026/07/Houston-Facts-2026_Digital.pdf"
+   ],
+   [
+    2024,
+    7777907,
+    "https://wpb.houston.org/app/uploads/2026/07/Houston-Facts-2026_Digital.pdf"
+   ],
+   [
+    2025,
+    7904627,
+    "https://wpb.houston.org/app/uploads/2026/07/Houston-Facts-2026_Digital.pdf"
+   ]
+  ],
+  "city_land_area_sq_mi": [
+   [
+    1900,
+    9,
+    "https://preflight.houstontx.gov/planning/Annexation/docs_pdfs/HoustonAnnexationHistory.pdf"
+   ],
+   [
+    1910,
+    17.4,
+    "https://www2.census.gov/library/working-papers/1998/demographics/pop-twps0027/tab14.txt"
+   ],
+   [
+    1920,
+    36.5,
+    "https://www2.census.gov/library/working-papers/1998/demographics/pop-twps0027/tab15.txt"
+   ],
+   [
+    1930,
+    71.8,
+    "https://www2.census.gov/library/working-papers/1998/demographics/pop-twps0027/tab16.txt"
+   ],
+   [
+    1940,
+    72.8,
+    "https://www2.census.gov/library/working-papers/1998/demographics/pop-twps0027/tab17.txt"
+   ],
+   [
+    1950,
+    160.0,
+    "https://www2.census.gov/library/working-papers/1998/demographics/pop-twps0027/tab18.txt"
+   ],
+   [
+    1960,
+    328.1,
+    "https://www2.census.gov/library/working-papers/1998/demographics/pop-twps0027/tab19.txt"
+   ],
+   [
+    1970,
+    433.9,
+    "https://www2.census.gov/library/working-papers/1998/demographics/pop-twps0027/tab20.txt"
+   ],
+   [
+    1980,
+    556.4,
+    "https://www2.census.gov/library/working-papers/1998/demographics/pop-twps0027/tab21.txt"
+   ],
+   [
+    1990,
+    539.9,
+    "https://www2.census.gov/library/working-papers/1998/demographics/pop-twps0027/tab22.txt"
+   ],
+   [
+    2000,
+    579.4,
+    "https://en.wikipedia.org/wiki/Geography_of_Houston"
+   ],
+   [
+    2010,
+    599.59,
+    "https://en.wikipedia.org/wiki/Houston#Geography"
+   ],
+   [
+    2020,
+    640.44,
+    "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2021_Gazetteer/2021_gaz_place_48.txt"
+   ],
+   [
+    2026,
+    641,
+    "https://wpb.houston.org/app/uploads/2026/07/Houston-Facts-2026_Digital.pdf"
+   ]
+  ],
+  "annexation_milestones": [
+   {
+    "year": 1913,
+    "what": "First expansion beyond the central core: the city annexes a strip along the ship channel (2,500 feet on either side) to control navigation and wharfage. Houston Heights is also annexed in the 1910s.",
+    "source": "https://preflight.houstontx.gov/planning/Annexation/docs_pdfs/HoustonAnnexationHistory.pdf"
+   },
+   {
+    "year": 1948,
+    "what": "Dec. 31, 1948 annexation under Mayor Oscar Holcombe, done to avoid encirclement by incorporated suburbs. GHP says the area went from 74.4 to 216 sq mi; the Handbook of Texas says 73 sq mi (1940) to 160 sq mi (1950); the 1950 Census land area is 160.0 sq mi. The 216 figure is not reconciled with the Census figure (it may count water or territory later released).",
+    "source": "https://wpb.houston.org/app/uploads/2026/07/Houston-Facts-2026_Digital.pdf"
+   },
+   {
+    "year": 1956,
+    "what": "Largest single annexation: 108 sq mi, much of it city-owned land to be flooded for Lake Houston. City planning says Houston was about 350 sq mi by the end of the 1950s (1960 Census land area: 328.1).",
+    "source": "https://preflight.houstontx.gov/planning/Annexation/docs_pdfs/HoustonAnnexationHistory.pdf"
+   },
+   {
+    "year": 1960,
+    "what": "During a fight with neighboring towns the council threatened to annex all unclaimed land in Harris County; compromises ended the annexation war.",
+    "source": "https://www.tshaonline.org/handbook/entries/houston-tx"
+   },
+   {
+    "year": 1963,
+    "what": "Texas Municipal Annexation Act: creates extraterritorial jurisdiction (up to 5 miles for cities over 100,000), limits annexation to the ETJ and to 10 percent of city area per year (carry-over up to 30 percent), and restricts new incorporations inside the ETJ.",
+    "source": "https://hro.house.texas.gov/focus/annex.pdf"
+   },
+   {
+    "year": 1977,
+    "what": "Clear Lake City annexed (3,174 acres) over residents' objections; the resulting litigation led to district-based city council seats in 1979.",
+    "source": "https://en.wikipedia.org/wiki/Clear_Lake_City_(Greater_Houston)"
+   },
+   {
+    "year": 1996,
+    "what": "Kingwood formally annexed Dec. 11, 1996 (about 30 sq mi; the Texas House Research Organization gives over 55,000 residents, Wikipedia about 43,000 added including Jacintoport). City size reached 579 sq mi.",
+    "source": "https://hro.house.texas.gov/focus/annex.pdf"
+   },
+   {
+    "year": 1999,
+    "what": "Senate Bill 89 rewrites Texas annexation law: cities must adopt an annexation plan naming areas three years ahead, plus service-plan and negotiation requirements. Houston has done almost no general-purpose annexation since, relying on limited-purpose annexations (196 by 2012).",
+    "source": "https://lrl.texas.gov/scanned/hroBillAnalyses/76-0/SB89.PDF"
+   },
+   {
+    "year": 2017,
+    "what": "Senate Bill 6 (effective Dec. 1, 2017): cities in counties of 500,000 or more need landowner or voter approval to annex. House Bill 347 (2019) extended the consent requirement statewide.",
+    "source": "https://capitol.texas.gov/tlodocs/851/analysis/html/SB00006F.htm"
+   }
+  ],
+  "metro_gdp_usd": [
+   [
+    2001,
+    213736837000,
+    "https://fred.stlouisfed.org/data/NGMP26420.txt"
+   ],
+   [
+    2002,
+    213410019000,
+    "https://fred.stlouisfed.org/data/NGMP26420.txt"
+   ],
+   [
+    2003,
+    222790643000,
+    "https://fred.stlouisfed.org/data/NGMP26420.txt"
+   ],
+   [
+    2004,
+    250918295000,
+    "https://fred.stlouisfed.org/data/NGMP26420.txt"
+   ],
+   [
+    2005,
+    270713825000,
+    "https://fred.stlouisfed.org/data/NGMP26420.txt"
+   ],
+   [
+    2006,
+    303333173000,
+    "https://fred.stlouisfed.org/data/NGMP26420.txt"
+   ],
+   [
+    2007,
+    338013087000,
+    "https://fred.stlouisfed.org/data/NGMP26420.txt"
+   ],
+   [
+    2008,
+    339675382000,
+    "https://fred.stlouisfed.org/data/NGMP26420.txt"
+   ],
+   [
+    2009,
+    330630158000,
+    "https://fred.stlouisfed.org/data/NGMP26420.txt"
+   ],
+   [
+    2010,
+    356088066000,
+    "https://fred.stlouisfed.org/data/NGMP26420.txt"
+   ],
+   [
+    2011,
+    385807712000,
+    "https://fred.stlouisfed.org/data/NGMP26420.txt"
+   ],
+   [
+    2012,
+    409104519000,
+    "https://fred.stlouisfed.org/data/NGMP26420.txt"
+   ],
+   [
+    2013,
+    433448813000,
+    "https://fred.stlouisfed.org/data/NGMP26420.txt"
+   ],
+   [
+    2014,
+    447264991000,
+    "https://fred.stlouisfed.org/data/NGMP26420.txt"
+   ],
+   [
+    2015,
+    465245874000,
+    "https://fred.stlouisfed.org/data/NGMP26420.txt"
+   ],
+   [
+    2016,
+    454293836000,
+    "https://fred.stlouisfed.org/data/NGMP26420.txt"
+   ],
+   [
+    2017,
+    470676136000,
+    "https://fred.stlouisfed.org/data/NGMP26420.txt"
+   ],
+   [
+    2018,
+    507443675000,
+    "https://fred.stlouisfed.org/data/NGMP26420.txt"
+   ],
+   [
+    2019,
+    507654750000,
+    "https://fred.stlouisfed.org/data/NGMP26420.txt"
+   ],
+   [
+    2020,
+    494381176000,
+    "https://fred.stlouisfed.org/data/NGMP26420.txt"
+   ],
+   [
+    2021,
+    557324269000,
+    "https://fred.stlouisfed.org/data/NGMP26420.txt"
+   ],
+   [
+    2022,
+    645755349000,
+    "https://fred.stlouisfed.org/data/NGMP26420.txt"
+   ],
+   [
+    2023,
+    696999366000,
+    "https://fred.stlouisfed.org/data/NGMP26420.txt"
+   ],
+   [
+    2024,
+    758100000000,
+    "https://wpb.houston.org/app/uploads/2026/07/Houston-Facts-2026_Digital.pdf"
+   ]
+  ],
+  "metro_real_gdp_chained_2017_usd": [
+   [
+    2001,
+    300975482000,
+    "https://fred.stlouisfed.org/data/RGMP26420.txt"
+   ],
+   [
+    2002,
+    300134190000,
+    "https://fred.stlouisfed.org/data/RGMP26420.txt"
+   ],
+   [
+    2003,
+    301807820000,
+    "https://fred.stlouisfed.org/data/RGMP26420.txt"
+   ],
+   [
+    2004,
+    328635010000,
+    "https://fred.stlouisfed.org/data/RGMP26420.txt"
+   ],
+   [
+    2005,
+    334271481000,
+    "https://fred.stlouisfed.org/data/RGMP26420.txt"
+   ],
+   [
+    2006,
+    360553520000,
+    "https://fred.stlouisfed.org/data/RGMP26420.txt"
+   ],
+   [
+    2007,
+    390636083000,
+    "https://fred.stlouisfed.org/data/RGMP26420.txt"
+   ],
+   [
+    2008,
+    382270922000,
+    "https://fred.stlouisfed.org/data/RGMP26420.txt"
+   ],
+   [
+    2009,
+    379647310000,
+    "https://fred.stlouisfed.org/data/RGMP26420.txt"
+   ],
+   [
+    2010,
+    397507092000,
+    "https://fred.stlouisfed.org/data/RGMP26420.txt"
+   ],
+   [
+    2011,
+    408274294000,
+    "https://fred.stlouisfed.org/data/RGMP26420.txt"
+   ],
+   [
+    2012,
+    423174915000,
+    "https://fred.stlouisfed.org/data/RGMP26420.txt"
+   ],
+   [
+    2013,
+    444914522000,
+    "https://fred.stlouisfed.org/data/RGMP26420.txt"
+   ],
+   [
+    2014,
+    452627187000,
+    "https://fred.stlouisfed.org/data/RGMP26420.txt"
+   ],
+   [
+    2015,
+    477484630000,
+    "https://fred.stlouisfed.org/data/RGMP26420.txt"
+   ],
+   [
+    2016,
+    467360514000,
+    "https://fred.stlouisfed.org/data/RGMP26420.txt"
+   ],
+   [
+    2017,
+    470676136000,
+    "https://fred.stlouisfed.org/data/RGMP26420.txt"
+   ],
+   [
+    2018,
+    491166782000,
+    "https://fred.stlouisfed.org/data/RGMP26420.txt"
+   ],
+   [
+    2019,
+    486873172000,
+    "https://fred.stlouisfed.org/data/RGMP26420.txt"
+   ],
+   [
+    2020,
+    478037198000,
+    "https://fred.stlouisfed.org/data/RGMP26420.txt"
+   ],
+   [
+    2021,
+    501191617000,
+    "https://fred.stlouisfed.org/data/RGMP26420.txt"
+   ],
+   [
+    2022,
+    522617412000,
+    "https://fred.stlouisfed.org/data/RGMP26420.txt"
+   ],
+   [
+    2023,
+    550795536000,
+    "https://fred.stlouisfed.org/data/RGMP26420.txt"
+   ]
+  ],
+  "metro_employment": [
+   [
+    1970,
+    null,
+    ""
+   ],
+   [
+    1982,
+    1583400,
+    "https://wpb.houston.org/app/uploads/2026/07/Houston-Facts-2026_Digital.pdf"
+   ],
+   [
+    1987,
+    null,
+    "https://wpb.houston.org/app/uploads/2026/07/Houston-Facts-2026_Digital.pdf"
+   ],
+   [
+    1990,
+    1815500,
+    "https://fred.stlouisfed.org/data/HOUS448NA.txt"
+   ],
+   [
+    2000,
+    2311200,
+    "https://fred.stlouisfed.org/data/HOUS448NA.txt"
+   ],
+   [
+    2008,
+    2659400,
+    "https://fred.stlouisfed.org/data/HOUS448NA.txt"
+   ],
+   [
+    2014,
+    2996600,
+    "https://fred.stlouisfed.org/data/HOUS448NA.txt"
+   ],
+   [
+    2019,
+    3186300,
+    "https://fred.stlouisfed.org/data/HOUS448NA.txt"
+   ],
+   [
+    2020,
+    2832200,
+    "https://fred.stlouisfed.org/data/HOUS448NA.txt"
+   ],
+   [
+    2026,
+    3509100,
+    "https://fred.stlouisfed.org/data/HOUS448NA.txt"
+   ]
+  ],
+  "metro_employment_detail": [
+   {
+    "period": "1970",
+    "value": null,
+    "note": "Not found. BLS/FRED metro payroll series start in January 1990; no sourced 1970 figure was located.",
+    "source": ""
+   },
+   {
+    "period": "1982-03 (pre-bust peak)",
+    "value": 1583400,
+    "note": "GHP: 'Employment peaks at 1,583,400 in March before onset of recession.' Older data vintage and metro definition than the FRED series.",
+    "source": "https://wpb.houston.org/app/uploads/2026/07/Houston-Facts-2026_Digital.pdf"
+   },
+   {
+    "period": "1987-01 (trough)",
+    "value": null,
+    "note": "GHP gives the trough month (January 1987) and a net recession loss of 221,900 jobs but not the level. Peak minus loss implies about 1,361,500; that is arithmetic, not a published figure.",
+    "source": "https://wpb.houston.org/app/uploads/2026/07/Houston-Facts-2026_Digital.pdf"
+   },
+   {
+    "period": "1982-03 to 1987-01 jobs lost",
+    "value": -221900,
+    "note": "Net recession loss per GHP. Other outlets give 211,000 to 225,000+.",
+    "source": "https://wpb.houston.org/app/uploads/2026/07/Houston-Facts-2026_Digital.pdf"
+   },
+   {
+    "period": "1990-04",
+    "value": null,
+    "note": "GHP: recovery complete, April 1990 job count above the March 1982 level.",
+    "source": "https://wpb.houston.org/app/uploads/2026/07/Houston-Facts-2026_Digital.pdf"
+   },
+   {
+    "period": "1990-01",
+    "value": 1738000,
+    "note": "First observation of BLS series, seasonally adjusted.",
+    "source": "https://fred.stlouisfed.org/data/HOUS448NA.txt"
+   },
+   {
+    "period": "1990-12",
+    "value": 1815500,
+    "note": "SA",
+    "source": "https://fred.stlouisfed.org/data/HOUS448NA.txt"
+   },
+   {
+    "period": "2000-01",
+    "value": 2255200,
+    "note": "SA",
+    "source": "https://fred.stlouisfed.org/data/HOUS448NA.txt"
+   },
+   {
+    "period": "2000-12",
+    "value": 2311200,
+    "note": "SA",
+    "source": "https://fred.stlouisfed.org/data/HOUS448NA.txt"
+   },
+   {
+    "period": "2008-08 (pre-recession peak)",
+    "value": 2659400,
+    "note": "SA; highest 2008 month",
+    "source": "https://fred.stlouisfed.org/data/HOUS448NA.txt"
+   },
+   {
+    "period": "2009-12 (recession low)",
+    "value": 2538000,
+    "note": "SA; lowest month of 2009-2010",
+    "source": "https://fred.stlouisfed.org/data/HOUS448NA.txt"
+   },
+   {
+    "period": "2014-12 (shale-boom peak)",
+    "value": 2996600,
+    "note": "SA. Employment then stayed flat for two years (Dec 2015: 2,994,200; Dec 2016: 2,995,700).",
+    "source": "https://fred.stlouisfed.org/data/HOUS448NA.txt"
+   },
+   {
+    "period": "2019-12",
+    "value": 3186300,
+    "note": "SA",
+    "source": "https://fred.stlouisfed.org/data/HOUS448NA.txt"
+   },
+   {
+    "period": "2020-02 (pre-COVID peak)",
+    "value": 3199700,
+    "note": "SA",
+    "source": "https://fred.stlouisfed.org/data/HOUS448NA.txt"
+   },
+   {
+    "period": "2020-04 (COVID trough)",
+    "value": 2832200,
+    "note": "SA; 367,500 below February 2020",
+    "source": "https://fred.stlouisfed.org/data/HOUS448NA.txt"
+   },
+   {
+    "period": "2025-12",
+    "value": 3479900,
+    "note": "SA",
+    "source": "https://fred.stlouisfed.org/data/HOUS448NA.txt"
+   },
+   {
+    "period": "2026-10 (latest)",
+    "value": 3509100,
+    "note": "SA; latest observation in the file when read",
+    "source": "https://fred.stlouisfed.org/data/HOUS448NA.txt"
+   }
+  ],
+  "oil_price_usd_bbl": {
+   "download_url": "https://www.eia.gov/dnav/pet/hist_xls/F000000__3a.xls",
+   "format_note": "Legacy Excel .xls (not .xlsx). Sheet 'Data 1': three header rows, then column A = Excel date serial (mid-year; take the year) and column B = U.S. Crude Oil First Purchase Price in nominal dollars per barrel. Annual, 1900 through 2025 (release dated 12/1/2026). Series key F000000__3. Human-readable page: https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=F000000__3&f=A. The EIA file does not cover 1860-1899. For 1861-1899 the Energy Institute Statistical Review series is downloadable as CSV from Our World in Data (https://ourworldindata.org/grapher/crude-oil-prices.csv; columns Entity,Code,Year,value) but it is in current US$ per cubic metre: divide by 6.2898 for $/bbl (the 1900 value converts to $1.19, matching EIA). 1860 itself is not in either file.",
+   "annual_1900_2025_usd_bbl": [
+    [
+     1900,
+     1.19
+    ],
+    [
+     1901,
+     0.96
+    ],
+    [
+     1902,
+     0.8
+    ],
+    [
+     1903,
+     0.94
+    ],
+    [
+     1904,
+     0.86
+    ],
+    [
+     1905,
+     0.62
+    ],
+    [
+     1906,
+     0.73
+    ],
+    [
+     1907,
+     0.72
+    ],
+    [
+     1908,
+     0.72
+    ],
+    [
+     1909,
+     0.7
+    ],
+    [
+     1910,
+     0.61
+    ],
+    [
+     1911,
+     0.61
+    ],
+    [
+     1912,
+     0.74
+    ],
+    [
+     1913,
+     0.95
+    ],
+    [
+     1914,
+     0.81
+    ],
+    [
+     1915,
+     0.64
+    ],
+    [
+     1916,
+     1.1
+    ],
+    [
+     1917,
+     1.56
+    ],
+    [
+     1918,
+     1.98
+    ],
+    [
+     1919,
+     2.01
+    ],
+    [
+     1920,
+     3.07
+    ],
+    [
+     1921,
+     1.73
+    ],
+    [
+     1922,
+     1.61
+    ],
+    [
+     1923,
+     1.34
+    ],
+    [
+     1924,
+     1.43
+    ],
+    [
+     1925,
+     1.68
+    ],
+    [
+     1926,
+     1.88
+    ],
+    [
+     1927,
+     1.3
+    ],
+    [
+     1928,
+     1.17
+    ],
+    [
+     1929,
+     1.27
+    ],
+    [
+     1930,
+     1.19
+    ],
+    [
+     1931,
+     0.65
+    ],
+    [
+     1932,
+     0.87
+    ],
+    [
+     1933,
+     0.67
+    ],
+    [
+     1934,
+     1.0
+    ],
+    [
+     1935,
+     0.97
+    ],
+    [
+     1936,
+     1.09
+    ],
+    [
+     1937,
+     1.18
+    ],
+    [
+     1938,
+     1.13
+    ],
+    [
+     1939,
+     1.02
+    ],
+    [
+     1940,
+     1.02
+    ],
+    [
+     1941,
+     1.14
+    ],
+    [
+     1942,
+     1.19
+    ],
+    [
+     1943,
+     1.2
+    ],
+    [
+     1944,
+     1.21
+    ],
+    [
+     1945,
+     1.22
+    ],
+    [
+     1946,
+     1.41
+    ],
+    [
+     1947,
+     1.93
+    ],
+    [
+     1948,
+     2.6
+    ],
+    [
+     1949,
+     2.54
+    ],
+    [
+     1950,
+     2.51
+    ],
+    [
+     1951,
+     2.53
+    ],
+    [
+     1952,
+     2.53
+    ],
+    [
+     1953,
+     2.68
+    ],
+    [
+     1954,
+     2.78
+    ],
+    [
+     1955,
+     2.77
+    ],
+    [
+     1956,
+     2.79
+    ],
+    [
+     1957,
+     3.09
+    ],
+    [
+     1958,
+     3.01
+    ],
+    [
+     1959,
+     2.9
+    ],
+    [
+     1960,
+     2.88
+    ],
+    [
+     1961,
+     2.89
+    ],
+    [
+     1962,
+     2.9
+    ],
+    [
+     1963,
+     2.89
+    ],
+    [
+     1964,
+     2.88
+    ],
+    [
+     1965,
+     2.86
+    ],
+    [
+     1966,
+     2.88
+    ],
+    [
+     1967,
+     2.92
+    ],
+    [
+     1968,
+     2.94
+    ],
+    [
+     1969,
+     3.09
+    ],
+    [
+     1970,
+     3.18
+    ],
+    [
+     1971,
+     3.39
+    ],
+    [
+     1972,
+     3.39
+    ],
+    [
+     1973,
+     3.89
+    ],
+    [
+     1974,
+     6.87
+    ],
+    [
+     1975,
+     7.67
+    ],
+    [
+     1976,
+     8.19
+    ],
+    [
+     1977,
+     8.57
+    ],
+    [
+     1978,
+     9.0
+    ],
+    [
+     1979,
+     12.64
+    ],
+    [
+     1980,
+     21.59
+    ],
+    [
+     1981,
+     31.77
+    ],
+    [
+     1982,
+     28.52
+    ],
+    [
+     1983,
+     26.19
+    ],
+    [
+     1984,
+     25.88
+    ],
+    [
+     1985,
+     24.09
+    ],
+    [
+     1986,
+     12.51
+    ],
+    [
+     1987,
+     15.4
+    ],
+    [
+     1988,
+     12.58
+    ],
+    [
+     1989,
+     15.86
+    ],
+    [
+     1990,
+     20.03
+    ],
+    [
+     1991,
+     16.54
+    ],
+    [
+     1992,
+     15.99
+    ],
+    [
+     1993,
+     14.25
+    ],
+    [
+     1994,
+     13.19
+    ],
+    [
+     1995,
+     14.62
+    ],
+    [
+     1996,
+     18.46
+    ],
+    [
+     1997,
+     17.23
+    ],
+    [
+     1998,
+     10.87
+    ],
+    [
+     1999,
+     15.56
+    ],
+    [
+     2000,
+     26.72
+    ],
+    [
+     2001,
+     21.84
+    ],
+    [
+     2002,
+     22.51
+    ],
+    [
+     2003,
+     27.56
+    ],
+    [
+     2004,
+     36.77
+    ],
+    [
+     2005,
+     50.28
+    ],
+    [
+     2006,
+     59.69
+    ],
+    [
+     2007,
+     66.52
+    ],
+    [
+     2008,
+     94.04
+    ],
+    [
+     2009,
+     56.35
+    ],
+    [
+     2010,
+     74.71
+    ],
+    [
+     2011,
+     95.73
+    ],
+    [
+     2012,
+     94.52
+    ],
+    [
+     2013,
+     95.99
+    ],
+    [
+     2014,
+     87.39
+    ],
+    [
+     2015,
+     44.39
+    ],
+    [
+     2016,
+     38.29
+    ],
+    [
+     2017,
+     48.05
+    ],
+    [
+     2018,
+     61.4
+    ],
+    [
+     2019,
+     55.59
+    ],
+    [
+     2020,
+     36.86
+    ],
+    [
+     2021,
+     65.84
+    ],
+    [
+     2022,
+     93.97
+    ],
+    [
+     2023,
+     76.1
+    ],
+    [
+     2024,
+     74.52
+    ],
+    [
+     2025,
+     63.41
+    ]
+   ],
+   "key_points": [
+    [
+     1900,
+     1.19,
+     "https://www.eia.gov/dnav/pet/hist_xls/F000000__3a.xls"
+    ],
+    [
+     1901,
+     0.96,
+     "https://www.eia.gov/dnav/pet/hist_xls/F000000__3a.xls"
+    ],
+    [
+     1905,
+     0.62,
+     "https://www.eia.gov/dnav/pet/hist_xls/F000000__3a.xls"
+    ],
+    [
+     1920,
+     3.07,
+     "https://www.eia.gov/dnav/pet/hist_xls/F000000__3a.xls"
+    ],
+    [
+     1931,
+     0.65,
+     "https://www.eia.gov/dnav/pet/hist_xls/F000000__3a.xls"
+    ],
+    [
+     1947,
+     1.93,
+     "https://www.eia.gov/dnav/pet/hist_xls/F000000__3a.xls"
+    ],
+    [
+     1970,
+     3.18,
+     "https://www.eia.gov/dnav/pet/hist_xls/F000000__3a.xls"
+    ],
+    [
+     1973,
+     3.89,
+     "https://www.eia.gov/dnav/pet/hist_xls/F000000__3a.xls"
+    ],
+    [
+     1974,
+     6.87,
+     "https://www.eia.gov/dnav/pet/hist_xls/F000000__3a.xls"
+    ],
+    [
+     1979,
+     12.64,
+     "https://www.eia.gov/dnav/pet/hist_xls/F000000__3a.xls"
+    ],
+    [
+     1980,
+     21.59,
+     "https://www.eia.gov/dnav/pet/hist_xls/F000000__3a.xls"
+    ],
+    [
+     1981,
+     31.77,
+     "https://www.eia.gov/dnav/pet/hist_xls/F000000__3a.xls"
+    ],
+    [
+     1985,
+     24.09,
+     "https://www.eia.gov/dnav/pet/hist_xls/F000000__3a.xls"
+    ],
+    [
+     1986,
+     12.51,
+     "https://www.eia.gov/dnav/pet/hist_xls/F000000__3a.xls"
+    ],
+    [
+     1998,
+     10.87,
+     "https://www.eia.gov/dnav/pet/hist_xls/F000000__3a.xls"
+    ],
+    [
+     2000,
+     26.72,
+     "https://www.eia.gov/dnav/pet/hist_xls/F000000__3a.xls"
+    ],
+    [
+     2008,
+     94.04,
+     "https://www.eia.gov/dnav/pet/hist_xls/F000000__3a.xls"
+    ],
+    [
+     2009,
+     56.35,
+     "https://www.eia.gov/dnav/pet/hist_xls/F000000__3a.xls"
+    ],
+    [
+     2011,
+     95.73,
+     "https://www.eia.gov/dnav/pet/hist_xls/F000000__3a.xls"
+    ],
+    [
+     2013,
+     95.99,
+     "https://www.eia.gov/dnav/pet/hist_xls/F000000__3a.xls"
+    ],
+    [
+     2014,
+     87.39,
+     "https://www.eia.gov/dnav/pet/hist_xls/F000000__3a.xls"
+    ],
+    [
+     2015,
+     44.39,
+     "https://www.eia.gov/dnav/pet/hist_xls/F000000__3a.xls"
+    ],
+    [
+     2016,
+     38.29,
+     "https://www.eia.gov/dnav/pet/hist_xls/F000000__3a.xls"
+    ],
+    [
+     2020,
+     36.86,
+     "https://www.eia.gov/dnav/pet/hist_xls/F000000__3a.xls"
+    ],
+    [
+     2022,
+     93.97,
+     "https://www.eia.gov/dnav/pet/hist_xls/F000000__3a.xls"
+    ],
+    [
+     2025,
+     63.41,
+     "https://www.eia.gov/dnav/pet/hist_xls/F000000__3a.xls"
+    ]
+   ],
+   "pre_1900_usd_per_cubic_metre": [
+    [
+     1861,
+     3.0820022,
+     "https://ourworldindata.org/grapher/crude-oil-prices.csv"
+    ],
+    [
+     1864,
+     50.69579,
+     "https://ourworldindata.org/grapher/crude-oil-prices.csv"
+    ],
+    [
+     1870,
+     24.278627,
+     "https://ourworldindata.org/grapher/crude-oil-prices.csv"
+    ],
+    [
+     1880,
+     5.97531,
+     "https://ourworldindata.org/grapher/crude-oil-prices.csv"
+    ],
+    [
+     1890,
+     5.472126,
+     "https://ourworldindata.org/grapher/crude-oil-prices.csv"
+    ],
+    [
+     1899,
+     8.113842,
+     "https://ourworldindata.org/grapher/crude-oil-prices.csv"
+    ]
+   ],
+   "notes": "WTI futures for May 2020 delivery settled below zero (about -$37 per barrel) on April 20, 2020; the annual first-purchase average for 2020 was $36.86. GHP cites a monthly peak of $108 per barrel in June 2014."
+  },
+  "port_tonnage_short_tons": [
+   [
+    1919,
+    1247972,
+    "https://houstonhistorymagazine.org/wp-content/uploads/2015/03/Deep-water-Channel.pdf"
+   ],
+   [
+    1920,
+    null,
+    ""
+   ],
+   [
+    1930,
+    14538452,
+    "https://houstonhistorymagazine.org/wp-content/uploads/2015/03/Deep-water-Channel.pdf"
+   ],
+   [
+    1941,
+    null,
+    ""
+   ],
+   [
+    1944,
+    17000000,
+    "https://houstonhistorymagazine.org/wp-content/uploads/2015/03/Deep-water-Channel.pdf"
+   ],
+   [
+    1945,
+    23900000,
+    "https://houstonhistorymagazine.org/wp-content/uploads/2015/03/Deep-water-Channel.pdf"
+   ],
+   [
+    1946,
+    31800000,
+    "https://houstonhistorymagazine.org/wp-content/uploads/2015/03/Deep-water-Channel.pdf"
+   ],
+   [
+    1947,
+    34300000,
+    "https://houstonhistorymagazine.org/wp-content/uploads/2015/03/Deep-water-Channel.pdf"
+   ],
+   [
+    1948,
+    38900000,
+    "https://houstonhistorymagazine.org/wp-content/uploads/2015/03/Deep-water-Channel.pdf"
+   ],
+   [
+    1960,
+    null,
+    ""
+   ],
+   [
+    1979,
+    122383558,
+    "https://magazines.marinelink.com/Magazines/MaritimeReporter/198010/content/houston-million-foreign-206245"
+   ],
+   [
+    1980,
+    null,
+    ""
+   ],
+   [
+    2000,
+    191400000,
+    "https://www.bts.gov/archive/publications/national_transportation_statistics/2002/table_01_50"
+   ],
+   [
+    2005,
+    215000000,
+    "https://en.wikipedia.org/wiki/Port_of_Houston"
+   ],
+   [
+    2020,
+    null,
+    ""
+   ],
+   [
+    2023,
+    309500000,
+    "https://porthouston.com/?p=106"
+   ]
+  ],
+  "port_us_rank": [
+   {
+    "year": 1930,
+    "rank": "3rd in U.S. foreign exports; first U.S. cotton port",
+    "source": "https://houstonhistorymagazine.org/wp-content/uploads/2015/03/Deep-water-Channel.pdf"
+   },
+   {
+    "year": 1948,
+    "rank": "2nd in U.S. total tonnage for the first time",
+    "source": "https://houstonhistorymagazine.org/wp-content/uploads/2015/03/Deep-water-Channel.pdf"
+   },
+   {
+    "year": 1979,
+    "rank": "1st in U.S. foreign-trade tonnage for the first time (64,899,500 tons), passing New York-New Jersey",
+    "source": "https://magazines.marinelink.com/Magazines/MaritimeReporter/198010/content/houston-million-foreign-206245"
+   },
+   {
+    "year": 2000,
+    "rank": "2nd in U.S. total tonnage",
+    "source": "https://www.bts.gov/archive/publications/national_transportation_statistics/2002/table_01_50"
+   },
+   {
+    "year": 2023,
+    "rank": "1st in U.S. total waterborne tonnage (92 million tons ahead of the No. 2 port)",
+    "source": "https://porthouston.com/?p=106"
+   },
+   {
+    "year": 2024,
+    "rank": "1st in U.S. foreign waterborne tonnage (220.1 million short tons)",
+    "source": "https://porthouston.com/?p=106"
+   }
+  ],
+  "per_capita_income_vs_us": [
+   {
+    "year": 1969,
+    "houston_msa_pcpi": 3877,
+    "us_pcpi": 3948,
+    "ratio_pct": 98.2
+   },
+   {
+    "year": 1973,
+    "houston_msa_pcpi": 5371,
+    "us_pcpi": 5383,
+    "ratio_pct": 99.8
+   },
+   {
+    "year": 1981,
+    "houston_msa_pcpi": 13770,
+    "us_pcpi": 11318,
+    "ratio_pct": 121.7
+   },
+   {
+    "year": 1982,
+    "houston_msa_pcpi": 14426,
+    "us_pcpi": 12012,
+    "ratio_pct": 120.1
+   },
+   {
+    "year": 1986,
+    "houston_msa_pcpi": 15702,
+    "us_pcpi": 15503,
+    "ratio_pct": 101.3
+   },
+   {
+    "year": 1987,
+    "houston_msa_pcpi": 16055,
+    "us_pcpi": 16252,
+    "ratio_pct": 98.8
+   },
+   {
+    "year": 1988,
+    "houston_msa_pcpi": 17414,
+    "us_pcpi": 17465,
+    "ratio_pct": 99.7
+   },
+   {
+    "year": 2008,
+    "houston_msa_pcpi": 47913,
+    "us_pcpi": 40801,
+    "ratio_pct": 117.4
+   },
+   {
+    "year": 2012,
+    "houston_msa_pcpi": 52306,
+    "us_pcpi": 44222,
+    "ratio_pct": 118.3
+   },
+   {
+    "year": 2014,
+    "houston_msa_pcpi": 54704,
+    "us_pcpi": 46258,
+    "ratio_pct": 118.3
+   },
+   {
+    "year": 2016,
+    "houston_msa_pcpi": 50842,
+    "us_pcpi": 48944,
+    "ratio_pct": 103.9
+   },
+   {
+    "year": 2023,
+    "houston_msa_pcpi": 72453,
+    "us_pcpi": 70137,
+    "ratio_pct": 103.3
+   }
+  ],
+  "peaks": [
+   {
+    "what": "Metro nonfarm employment peak before the 1980s oil bust",
+    "year": 1982,
+    "value": "1,583,400 jobs in March 1982; trough January 1987 after a net loss of 221,900; March 1982 level regained April 1990",
+    "source": "https://wpb.houston.org/app/uploads/2026/07/Houston-Facts-2026_Digital.pdf"
+   },
+   {
+    "what": "Per-capita personal income relative to the U.S. (computed here as Houston MSA PCPI divided by U.S. PCPI, both BEA via FRED)",
+    "year": 1981,
+    "value": "121.7% of U.S. in 1981 ($13,770 vs $11,318); 120.1% in 1982; 98.8% in 1987. Later highs: 117.4% (2008), 118.3% (2012 and 2014); 103.9% in 2016; 103.3% in 2023. Ratios are arithmetic on two published series, old 9-county MSA definition.",
+    "source": "https://fred.stlouisfed.org/data/HOUS448PCPI.txt"
+   },
+   {
+    "what": "Per-capita income relative to the average U.S. metropolitan area (Dallas Fed)",
+    "year": 1982,
+    "value": "96% in 1969, 118% in 1982, 92% by 1988",
+    "source": "https://fraser.stlouisfed.org/files/docs/publications/frbdal_hb/frbdal_hb_199102.pdf"
+   },
+   {
+    "what": "Annual U.S. crude first purchase price, nominal, oil-boom peak",
+    "year": 1981,
+    "value": "$31.77/bbl in 1981, up from $3.89 in 1973; $12.51 in 1986",
+    "source": "https://www.eia.gov/dnav/pet/hist_xls/F000000__3a.xls"
+   },
+   {
+    "what": "Annual U.S. crude first purchase price, nominal, shale-era plateau",
+    "year": 2013,
+    "value": "$95.73 (2011), $94.52 (2012), $95.99 (2013), $87.39 (2014), $44.39 (2015), $38.29 (2016). The 2008 annual average was $94.04.",
+    "source": "https://www.eia.gov/dnav/pet/hist_xls/F000000__3a.xls"
+   },
+   {
+    "what": "Houston office vacancy rate peak",
+    "year": 1987,
+    "value": "31% in 1987, up from 11% in 1980; still above 20% at year-end 1994",
+    "source": "https://www.fdic.gov/resources/publications/history-eighties/volume-1/history-80s-volume-1-part2-09.pdf"
+   },
+   {
+    "what": "Metro employment peak of the shale boom",
+    "year": 2014,
+    "value": "2,996,600 in December 2014 (SA), up 458,600 from December 2009; flat through December 2016 (2,995,700)",
+    "source": "https://fred.stlouisfed.org/data/HOUS448NA.txt"
+   },
+   {
+    "what": "Real metro GDP local peak before the 2015-16 oil downturn (chained 2017 dollars)",
+    "year": 2015,
+    "value": "$477.5 billion in 2015; $467.4 billion in 2016; not exceeded until 2018 ($491.2 billion)",
+    "source": "https://fred.stlouisfed.org/data/RGMP26420.txt"
+   },
+   {
+    "what": "Real metro GDP pre-2008 peak (chained 2017 dollars)",
+    "year": 2007,
+    "value": "$390.6 billion in 2007; $379.6 billion in 2009; exceeded in 2010 ($397.5 billion)",
+    "source": "https://fred.stlouisfed.org/data/RGMP26420.txt"
+   },
+   {
+    "what": "Pre-COVID employment peak and trough",
+    "year": 2020,
+    "value": "3,199,700 in February 2020; 2,832,200 in April 2020 (SA)",
+    "source": "https://fred.stlouisfed.org/data/HOUS448NA.txt"
+   },
+   {
+    "what": "Largest one-year metro population gain cited",
+    "year": 2014,
+    "value": "156,371 people added between July 2013 and July 2014, the largest numeric gain of any U.S. metro that year",
+    "source": "https://en.wikipedia.org/wiki/Greater_Houston"
+   },
+   {
+    "what": "Peak real output or per-capita real GDP before 2001",
+    "year": null,
+    "value": null,
+    "source": "BEA metro GDP begins in 2001; no sourced real-output series for the 1981-82 peak was found. Use the employment and income-ratio entries above."
+   }
+  ],
+  "series_notes": {
+   "city_population": "Decennial census counts. 1900-1990 verified against Census Bureau working paper POP-twps0027 tables; other years from the Wikipedia census table (which cites Census PDFs). 2010 is the original count; the corrected count was 2,100,263. The Handbook of Texas / Texas Almanac lists 1,594,086 for 1980 and 1,637,859 for 1990 (later revisions). 2025 is the Census Vintage 2025 estimate for July 1, 2025.",
+   "county_population": "Decennial census counts from the Wikipedia table for Harris County (cites Census PDFs); 2025 is the Vintage 2025 estimate as reported by GHP.",
+   "metro_population": "GHP Houston Facts 2026 chart, which restates every year on the CURRENT 10-county MSA (Austin, Brazoria, Chambers, Fort Bend, Galveston, Harris, Liberty, Montgomery, San Jacinto, Waller). Values were read from the PDF text layer of a chart, so the year-to-value mapping should be spot-checked. 2020 is the April 2020 estimates base (7,150,227), 2021-2025 are July 1 estimates. Official census-era definitions differ: the first Houston metro area (1949-50) was Harris County alone, 806,701 in 1950 (Handbook of Texas). GHP also notes the metro passed 1,000,000 in 1955.",
+   "city_land_area_sq_mi": "1910-1990 are Census land areas from POP-twps0027; 1900 is the city planning department's approximation; 2000-2020 Census land area; 2026 is GHP's rounded figure. The planning department also quotes total-area figures that run higher (557 sq mi entering the 1980s, 579 after Kingwood, 662 at end of 2012, and 667 in its title). The Handbook of Texas gives 540 sq mi (1980) and 627 sq mi (2015). The dip from 1980 to 1990 reflects de-annexations and remeasurement. See annexation_milestones.",
+   "metro_gdp_usd": "2001-2023: BEA current-dollar GDP for the Houston-The Woodlands-Sugar Land MSA (9-county definition), FRED series NGMP26420, last BEA vintage December 2024, now discontinued. 2024: $758.1 billion as reported by GHP from BEA's newer release for the 10-county Houston-Pasadena-The Woodlands MSA; not strictly comparable with the earlier rows. No sourced pre-2001 regional output or bank-clearings series was found; left out rather than estimated.",
+   "metro_employment": "Simplified [year, jobs, source]. Months: 1982 = March peak (GHP, older data vintage); 1990, 2000, 2014, 2019 = December; 2008 = August peak; 2020 = April trough; 2026 = October, the latest month in the file. See metro_employment_detail for more points. 1970 and the 1987 trough level are null (not found; the 1982-87 net loss of 221,900 is in the detail table). FRED series HOUS448NA is BLS total nonfarm, seasonally adjusted, current MSA definition, starting January 1990; values were read through a text extraction of the FRED data file on two separate passes that agreed.",
+   "port_tonnage_short_tons": "Mixed sources and measures. 1919-1948 are 'tons' as printed in a Port of Houston Authority history article (unit not stated; treated as short tons). 1979 is total tonnage reported by Maritime Reporter (Oct 1980). 2000 is the BTS/USACE total for the port (the BTS page blocked direct fetching; the figure was read from a search-result excerpt of that page). 2005 from Wikipedia. 2023 is USACE total ship-channel tonnage as reported by Port Houston. No sourced figures found for 1920, 1941, 1960, 1980 or 2020: null."
+  }
+ },
+ "events": [
+  {
+   "id": "founding_allen_brothers",
+   "year": 1836,
+   "month": 8,
+   "title": "Allen brothers found Houston",
+   "category": "founding",
+   "summary": "New York land speculators Augustus C. and John K. Allen bought land on Buffalo Bayou in late August 1836 and on August 30 advertised lots in a 'Town of Houston', named for Sam Houston and promoted as the future commercial hub of Texas. They had bid on sites at Morgan's Point and Harrisburg before settling here. Gail Borden and his assistant Moses Lapham began surveying the townsite that October.",
+   "real_numbers": {
+    "deaths": null,
+    "damage_nominal_usd": null,
+    "rain_inches": null,
+    "homes_flooded": null,
+    "jobs_delta": null,
+    "other": "Sources disagree on the purchase. GHP: 'just over $1.40 per acre for 6,642 acres'. Wikipedia (A. C. Allen): about 6,600 acres for $5,000. Wikipedia (History of Houston): half a league, about 2,214 acres, bought Aug. 26, 1836 from Elizabeth Parrott for $5,000. A common reconciliation (Parrott half-league for $5,000 plus a further league) could not be confirmed here. City planning calls the first platted town '147 swampy acres'."
+   },
+   "decision": {
+    "question": "Where do you plant the town: at an established landing such as Harrisburg, or on cheap unproven land at the head of navigation on Buffalo Bayou?",
+    "historical_choice": "The Allens bid on Morgan's Point and Harrisburg, then bought land at the confluence of Buffalo and White Oak bayous and marketed it hard.",
+    "alternatives": [
+     "Buy into Harrisburg or Morgan's Point, closer to Galveston Bay",
+     "Stay out of town-building and trade from Galveston"
+    ],
+    "consequence_note": "The bayou site was shallow and snag-choked, and the city spent the next 80 years dredging its way to deep water, but the Allens' promotion won the capital and a head start."
+   },
+   "sources": [
+    "https://www.tshaonline.org/handbook/entries/houston-tx",
+    "https://wpb.houston.org/app/uploads/2026/07/Houston-Facts-2026_Digital.pdf",
+    "https://en.wikipedia.org/wiki/Augustus_Chapman_Allen",
+    "https://en.wikipedia.org/wiki/History_of_Houston"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "capital_of_republic",
+   "year": 1837,
+   "month": 5,
+   "title": "Capital of the Republic of Texas",
+   "category": "politics",
+   "summary": "The Allens persuaded the Texas Congress to make their unbuilt town the temporary capital, offering lots and buildings to the government. On January 1, 1837 Houston had twelve residents and one log cabin; four months later it had about 1,500 people and 100 houses, and Congress first met there on May 1, 1837.",
+   "real_numbers": {
+    "deaths": null,
+    "damage_nominal_usd": null,
+    "rain_inches": null,
+    "homes_flooded": null,
+    "jobs_delta": null,
+    "other": "12 residents and 1 log cabin on Jan. 1, 1837; about 1,500 people and 100 houses four months later. The steamboat Laura reached Houston in January 1837."
+   },
+   "decision": {
+    "question": "Do you give away land and put up a capitol building to lure the government to a town that barely exists?",
+    "historical_choice": "The promoters offered lots and buildings, and Congress named Houston the temporary capital in December 1836.",
+    "alternatives": [
+     "Keep the land for sale and grow on trade alone",
+     "Offer cash to Congress instead of buildings"
+    ],
+    "consequence_note": "The capital brought an instant boomtown, but the government left for Austin in 1839 and Houston had to live on cotton and commerce."
+   },
+   "sources": [
+    "https://www.tshaonline.org/handbook/entries/houston-tx",
+    "https://en.wikipedia.org/wiki/Timeline_of_Houston"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "incorporation_1837",
+   "year": 1837,
+   "month": 6,
+   "title": "City incorporated",
+   "category": "politics",
+   "summary": "The Texas Congress granted Houston a city charter on June 5, 1837, and James S. Holman became the first mayor. The same year Houston became the seat of Harrisburg County, renamed Harris County in 1839. Aldermen elected by wards ran the city through the nineteenth century.",
+   "real_numbers": {
+    "deaths": null,
+    "damage_nominal_usd": null,
+    "rain_inches": null,
+    "homes_flooded": null,
+    "jobs_delta": null,
+    "other": ""
+   },
+   "decision": null,
+   "sources": [
+    "https://www.tshaonline.org/handbook/entries/houston-tx"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "yellow_fever_1839",
+   "year": 1839,
+   "month": null,
+   "title": "First yellow fever epidemic",
+   "category": "epidemic",
+   "summary": "Yellow fever struck the young town in 1839 and killed roughly one resident in eight. The disease returned in 1844, 1847, 1848, 1854, 1858, 1859, 1862 and 1867 before coastal quarantines brought it under control.",
+   "real_numbers": {
+    "deaths": null,
+    "damage_nominal_usd": null,
+    "rain_inches": null,
+    "homes_flooded": null,
+    "jobs_delta": null,
+    "other": "About 12 percent of the population died in 1839 (Handbook of Texas); no absolute death count found."
+   },
+   "decision": null,
+   "sources": [
+    "https://www.tshaonline.org/handbook/entries/houston-tx",
+    "https://en.wikipedia.org/wiki/History_of_Houston"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "capital_moves_to_austin",
+   "year": 1839,
+   "month": null,
+   "title": "Government leaves for Austin",
+   "category": "politics",
+   "summary": "The Republic's government moved to Austin in 1839, ending Houston's first boom. The town, short of money and battered by fever, settled into the seasonal rhythm of the cotton trade. Sam Houston briefly returned the government to the city in 1842.",
+   "real_numbers": {
+    "deaths": null,
+    "damage_nominal_usd": null,
+    "rain_inches": null,
+    "homes_flooded": null,
+    "jobs_delta": null,
+    "other": "Wikipedia dates the move to Jan. 14, 1839 (the act) and the 1842 return to June 27 through Sept. 29, 1842."
+   },
+   "decision": null,
+   "sources": [
+    "https://www.tshaonline.org/handbook/entries/houston-tx",
+    "https://en.wikipedia.org/wiki/History_of_Houston"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "chamber_of_commerce_1840",
+   "year": 1840,
+   "month": 4,
+   "title": "Chamber of Commerce formed",
+   "category": "economy",
+   "summary": "On April 4, 1840, seven Houston businessmen organized a chamber of commerce. Merchants such as William Marsh Rice, Thomas Bagby, Charles Shearn, William Hutchins and Paul Bremond built the trade links that kept the town alive after the capital left.",
+   "real_numbers": {
+    "deaths": null,
+    "damage_nominal_usd": null,
+    "rain_inches": null,
+    "homes_flooded": null,
+    "jobs_delta": null,
+    "other": ""
+   },
+   "decision": null,
+   "sources": [
+    "https://wpb.houston.org/app/uploads/2026/07/Houston-Facts-2026_Digital.pdf",
+    "https://www.tshaonline.org/handbook/entries/houston-tx"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "census_1850",
+   "year": 1850,
+   "month": null,
+   "title": "First U.S. census: 2,396 people",
+   "category": "economy",
+   "summary": "The first federal census after Texas statehood counted 2,396 Houstonians and 4,668 people in Harris County. Galveston, with 4,117 residents, was the largest city in the state.",
+   "real_numbers": {
+    "deaths": null,
+    "damage_nominal_usd": null,
+    "rain_inches": null,
+    "homes_flooded": null,
+    "jobs_delta": null,
+    "other": "Houston 2,396; Harris County 4,668; Galveston 4,117."
+   },
+   "decision": null,
+   "sources": [
+    "https://wpb.houston.org/app/uploads/2026/07/Houston-Facts-2026_Digital.pdf",
+    "https://en.wikipedia.org/wiki/Houston#Demographics"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "first_railroad_1853",
+   "year": 1853,
+   "month": null,
+   "title": "First railroad in Texas",
+   "category": "transport",
+   "summary": "The Buffalo Bayou, Brazos and Colorado Railway, the first operating railroad in Texas, opened its first segment from Harrisburg in 1853. That same year, on January 1, Paul Bremond broke ground in Houston for what became the Houston and Texas Central. Telegraph lines arrived in 1853-54.",
+   "real_numbers": {
+    "deaths": null,
+    "damage_nominal_usd": null,
+    "rain_inches": null,
+    "homes_flooded": null,
+    "jobs_delta": null,
+    "other": ""
+   },
+   "decision": {
+    "question": "The first Texas railroad starts at rival Harrisburg. Do Houstonians build their own lines to capture the trade?",
+    "historical_choice": "Houston merchants built the Houston and Texas Central, and the seven-mile Houston Tap and Brazoria joined the Harrisburg road at Pierce Junction in 1856.",
+    "alternatives": [
+     "Rely on bayou steamers and ox wagons",
+     "Concede the rail terminus to Harrisburg"
+    ],
+    "consequence_note": "By 1861 five lines radiated 50 to 100 miles from Houston, making it the rail center of Southeast Texas."
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Buffalo_Bayou,_Brazos_and_Colorado_Railway",
+    "https://en.wikipedia.org/wiki/Houston_and_Texas_Central_Railway",
+    "https://www.tshaonline.org/handbook/entries/houston-tx"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "rail_hub_1861",
+   "year": 1861,
+   "month": null,
+   "title": "Rail hub of Southeast Texas; secession",
+   "category": "war",
+   "summary": "By 1861 Houston had five rail lines reaching 50 to 100 miles in every landward direction. That year Houston and Harris County voted to secede with the rest of Texas. The 1860 census had counted 4,845 residents, 1,069 of them enslaved.",
+   "real_numbers": {
+    "deaths": null,
+    "damage_nominal_usd": null,
+    "rain_inches": null,
+    "homes_flooded": null,
+    "jobs_delta": null,
+    "other": "1860 population 4,845, including 1,069 enslaved people (Wikipedia timeline)."
+   },
+   "decision": null,
+   "sources": [
+    "https://www.tshaonline.org/handbook/entries/houston-tx",
+    "https://wpb.houston.org/app/uploads/2026/07/Houston-Facts-2026_Digital.pdf",
+    "https://en.wikipedia.org/wiki/Timeline_of_Houston"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "battle_of_galveston_1863",
+   "year": 1863,
+   "month": 1,
+   "title": "Battle of Galveston launched from Houston",
+   "category": "war",
+   "summary": "Confederate General John B. Magruder retook Galveston from Union forces on January 1, 1863. Two cotton-armored river steamers, Bayou City and Neptune, sailed from Houston for the attack. The fighting never reached Houston itself.",
+   "real_numbers": {
+    "deaths": null,
+    "damage_nominal_usd": null,
+    "rain_inches": null,
+    "homes_flooded": null,
+    "jobs_delta": null,
+    "other": ""
+   },
+   "decision": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Battle_of_Galveston",
+    "https://wpb.houston.org/app/uploads/2026/07/Houston-Facts-2026_Digital.pdf"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "juneteenth_1865",
+   "year": 1865,
+   "month": 6,
+   "title": "Juneteenth",
+   "category": "civil_rights",
+   "summary": "On June 19, 1865, Union General Gordon Granger arrived in Galveston and ordered the enforcement of emancipation in Texas. Freed people in the Houston area marked the date from then on, and after the war the city's Black community built its own churches, schools and businesses under segregation.",
+   "real_numbers": {
+    "deaths": null,
+    "damage_nominal_usd": null,
+    "rain_inches": null,
+    "homes_flooded": null,
+    "jobs_delta": null,
+    "other": ""
+   },
+   "decision": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Juneteenth",
+    "https://wpb.houston.org/app/uploads/2026/07/Houston-Facts-2026_Digital.pdf",
+    "https://www.tshaonline.org/handbook/entries/houston-tx"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "first_national_bank_1866",
+   "year": 1866,
+   "month": null,
+   "title": "First National Bank founded",
+   "category": "economy",
+   "summary": "First National Bank, described as Houston's first bank, was organized in 1866 as the city rebuilt its trade after the war. Private merchant-bankers such as T. W. House had handled finance before then.",
+   "real_numbers": {
+    "deaths": null,
+    "damage_nominal_usd": null,
+    "rain_inches": null,
+    "homes_flooded": null,
+    "jobs_delta": null,
+    "other": "A JPMorgan Chase history page (seen only as a search excerpt) says First National started with $100,000 in capital as the city's first publicly chartered bank."
+   },
+   "decision": null,
+   "sources": [
+    "https://wpb.houston.org/app/uploads/2026/07/Houston-Facts-2026_Digital.pdf",
+    "https://www.click2houston.com/news/local/2020/05/25/timeline-houstons-firsts-from-the-momentous-to-the-mundane-and-everything-in-between/"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "yellow_fever_1867",
+   "year": 1867,
+   "month": 8,
+   "title": "Deadliest yellow fever epidemic",
+   "category": "epidemic",
+   "summary": "Yellow fever reached Houston in August 1867 and became the worst outbreak in the city's history. By the end of the season 492 of roughly 6,000 residents were recorded dead, with about 200 more deaths suspected; of 72 soldiers stationed in town, 71 fell ill and 25 died. It was the last major epidemic before coastal quarantines took hold.",
+   "real_numbers": {
+    "deaths": 492,
+    "damage_nominal_usd": null,
+    "rain_inches": null,
+    "homes_flooded": null,
+    "jobs_delta": null,
+    "other": "492 recorded deaths out of about 6,000 residents; about 200 more suspected. A separate online compilation lists about 1,900 Houston deaths (search excerpt), so treat 492 as the documented figure, not a ceiling."
+   },
+   "decision": {
+    "question": "Fever is moving up the coast. Do you close the town to ships and trains from Galveston, knowing it will choke trade at the start of the cotton season?",
+    "historical_choice": "Quarantine came too late in 1867; afterwards quarantine of the coastline became the standing defense.",
+    "alternatives": [
+     "Keep commerce open and trust to luck",
+     "Evacuate the town for the season"
+    ],
+    "consequence_note": "According to the Handbook of Texas, yellow fever struck periodically until it was controlled by quarantine of the coastline; 1867 is the last epidemic year it lists."
+   },
+   "sources": [
+    "https://easttexashistory.org/items/show/248",
+    "https://www.tshaonline.org/handbook/entries/houston-tx"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "port_designation_1870",
+   "year": 1870,
+   "month": null,
+   "title": "Congress designates Houston a port",
+   "category": "transport",
+   "summary": "In 1870 Congress made Houston a port of delivery and the first federal survey of a ship channel was run. The first appropriation for channel work, $10,000, followed in 1872. The census that year counted 9,382 residents.",
+   "real_numbers": {
+    "deaths": null,
+    "damage_nominal_usd": null,
+    "rain_inches": null,
+    "homes_flooded": null,
+    "jobs_delta": null,
+    "other": "First federal appropriation for the channel: $10,000 (1872)."
+   },
+   "decision": null,
+   "sources": [
+    "https://wpb.houston.org/app/uploads/2026/07/Houston-Facts-2026_Digital.pdf"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "htc_reaches_denison_1873",
+   "year": 1873,
+   "month": null,
+   "title": "Rails connect Houston to the nation",
+   "category": "transport",
+   "summary": "When the Houston and Texas Central reached Denison in 1873 it met lines from the north, tying Houston into the national rail network. Railroads let the city span the muddy coastal prairie that had defeated wagon roads.",
+   "real_numbers": {
+    "deaths": null,
+    "damage_nominal_usd": null,
+    "rain_inches": null,
+    "homes_flooded": null,
+    "jobs_delta": null,
+    "other": ""
+   },
+   "decision": null,
+   "sources": [
+    "https://www.tshaonline.org/handbook/entries/houston-tx",
+    "https://en.wikipedia.org/wiki/Houston_and_Texas_Central_Railway"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "cotton_exchange_1874",
+   "year": 1874,
+   "month": null,
+   "title": "Board of Trade and Cotton Exchange",
+   "category": "economy",
+   "summary": "Merchants organized the Houston Board of Trade and Cotton Exchange in 1874 to set standards and prices for the crop that drove the city's economy. Cotton and lumber remained Houston's staple trades until oil.",
+   "real_numbers": {
+    "deaths": null,
+    "damage_nominal_usd": null,
+    "rain_inches": null,
+    "homes_flooded": null,
+    "jobs_delta": null,
+    "other": ""
+   },
+   "decision": null,
+   "sources": [
+    "https://wpb.houston.org/app/uploads/2026/07/Houston-Facts-2026_Digital.pdf",
+    "https://www.tshaonline.org/handbook/entries/houston-tx"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "morgan_channel_1876",
+   "year": 1876,
+   "month": null,
+   "title": "Morgan cuts a 12-foot channel",
+   "category": "transport",
+   "summary": "After several local navigation companies struggled to deepen Buffalo Bayou, shipowner Charles Morgan took over the work and in 1876 opened a twelve-foot-deep waterway to Clinton, below Houston. The federal government assumed the project in 1881.",
+   "real_numbers": {
+    "deaths": null,
+    "damage_nominal_usd": null,
+    "rain_inches": null,
+    "homes_flooded": null,
+    "jobs_delta": null,
+    "other": "12-foot channel to Clinton; first grain elevator on the channel built 1875 (GHP)."
+   },
+   "decision": null,
+   "sources": [
+    "https://www.tshaonline.org/handbook/entries/houston-tx"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "first_telephone_exchange",
+   "year": 1880,
+   "month": null,
+   "title": "First telephone exchange",
+   "category": "industry",
+   "summary": "Houston's first telephone was installed in 1877 and a telephone exchange followed within about three years. Along with the telegraph, it helped the city work as a cotton and lumber market.",
+   "real_numbers": {
+    "deaths": null,
+    "damage_nominal_usd": null,
+    "rain_inches": null,
+    "homes_flooded": null,
+    "jobs_delta": null,
+    "other": "Dates conflict: GHP's timeline says the first exchange was created in 1880; a GHP telecom page (search excerpt) says Texas' second exchange opened in Houston in 1879 with 148 subscribers by 1883; the Handbook of Texas dates telephone service to 1878-95."
+   },
+   "decision": null,
+   "sources": [
+    "https://wpb.houston.org/app/uploads/2026/07/Houston-Facts-2026_Digital.pdf",
+    "https://www.click2houston.com/news/local/2020/05/25/timeline-houstons-firsts-from-the-momentous-to-the-mundane-and-everything-in-between/",
+    "https://houston.org/houston-data/telecommunications"
+   ],
+   "confidence": "low"
+  },
+  {
+   "id": "electric_light_1882",
+   "year": 1882,
+   "month": null,
+   "title": "Electric light arrives",
+   "category": "industry",
+   "summary": "Houston Electric Light Co. was organized in 1882 and the city saw its first arc light that year; GHP claims Houston and New York were the first cities to build electric power plants. Electric streetlights followed in 1884.",
+   "real_numbers": {
+    "deaths": null,
+    "damage_nominal_usd": null,
+    "rain_inches": null,
+    "homes_flooded": null,
+    "jobs_delta": null,
+    "other": "Company organized 1882 (GHP); electric streetlights 1884 (Handbook of Texas)."
+   },
+   "decision": null,
+   "sources": [
+    "https://wpb.houston.org/app/uploads/2026/07/Houston-Facts-2026_Digital.pdf",
+    "https://www.tshaonline.org/handbook/entries/houston-tx"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "electric_streetcars_1891",
+   "year": 1891,
+   "month": null,
+   "title": "Electric streetcars and Houston Heights",
+   "category": "transport",
+   "summary": "Houston became the first Texas city with electric streetcars in 1891. The same year investors led by Oscar Martin Carter launched Houston Heights, a streetcar suburb on higher ground northwest of town; Pasadena and Deer Park were platted in 1892.",
+   "real_numbers": {
+    "deaths": null,
+    "damage_nominal_usd": null,
+    "rain_inches": null,
+    "homes_flooded": null,
+    "jobs_delta": null,
+    "other": ""
+   },
+   "decision": null,
+   "sources": [
+    "https://wpb.houston.org/app/uploads/2026/07/Houston-Facts-2026_Digital.pdf",
+    "https://www.tshaonline.org/handbook/entries/houston-tx",
+    "https://en.wikipedia.org/wiki/Houston_Heights"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "galveston_hurricane_1900",
+   "year": 1900,
+   "month": 9,
+   "title": "Great Galveston hurricane",
+   "category": "disaster",
+   "summary": "On September 8, 1900 a hurricane drove a storm surge of more than 15 feet across Galveston, killing an estimated 6,000 to 12,000 people in the deadliest natural disaster in U.S. history. Harris County flooded widely. Investors alarmed by Galveston's exposure turned to Houston, fifty miles inland, which strengthened the case for a protected deepwater port there.",
+   "real_numbers": {
+    "deaths": 8000,
+    "damage_nominal_usd": null,
+    "rain_inches": null,
+    "homes_flooded": null,
+    "jobs_delta": null,
+    "other": "Deaths 6,000 to 12,000; 8,000 is the figure most cited in official reports. About 7,000 buildings destroyed in Galveston, including 3,636 homes. U.S. damage exceeded $34 million (Wikipedia); Harris County property damage $30 to $40 million (HCFCD timeline); GHP says over $30 million."
+   },
+   "decision": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/1900_Galveston_hurricane",
+    "https://www.hcfcd.org/portals/62/about/flooding-history/historytimeline-24x36-1.pdf",
+    "https://wpb.houston.org/app/uploads/2026/07/Houston-Facts-2026_Digital.pdf"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "spindletop_1901",
+   "year": 1901,
+   "month": 1,
+   "title": "Spindletop gusher",
+   "category": "oil",
+   "summary": "On January 10, 1901 the Lucas well at Spindletop, near Beaumont, blew in at about 100,000 barrels a day and started the Texas oil boom. The companies that became Texaco and Gulf were formed to exploit it, and Houston, with its railroads and banks, became the place the new industry did business.",
+   "real_numbers": {
+    "deaths": null,
+    "damage_nominal_usd": null,
+    "rain_inches": null,
+    "homes_flooded": null,
+    "jobs_delta": null,
+    "other": "About 100,000 barrels per day from a depth of 1,139 feet; Spindletop produced 17,420,949 barrels in 1902. U.S. crude averaged $0.96 per barrel in 1901 (EIA)."
+   },
+   "decision": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Spindletop",
+    "https://www.tshaonline.org/handbook/entries/houston-tx",
+    "https://wpb.houston.org/app/uploads/2026/07/Houston-Facts-2026_Digital.pdf"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "ship_channel_appropriation_1902",
+   "year": 1902,
+   "month": null,
+   "title": "Congress funds the ship channel; modern sewers",
+   "category": "transport",
+   "summary": "Congress appropriated $1 million for work on the Houston Ship Channel in 1902. As a condition of channel work the Army Corps of Engineers pushed the city to build a sewage-disposal system, finished the same year and rated among the best in the nation at the time.",
+   "real_numbers": {
+    "deaths": null,
+    "damage_nominal_usd": null,
+    "rain_inches": null,
+    "homes_flooded": null,
+    "jobs_delta": null,
+    "other": "$1 million federal appropriation (GHP)."
+   },
+   "decision": null,
+   "sources": [
+    "https://wpb.houston.org/app/uploads/2026/07/Houston-Facts-2026_Digital.pdf",
+    "https://www.tshaonline.org/handbook/entries/houston-tx"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "streetcar_segregation_1903",
+   "year": 1903,
+   "month": null,
+   "title": "Segregation written into law",
+   "category": "civil_rights",
+   "summary": "Legal segregation in Houston began with separate seating on streetcars in 1903 and spread to parks, depots, schools, restrooms and restaurants. Residential segregation was never in the legal code but was enforced by custom.",
+   "real_numbers": {
+    "deaths": null,
+    "damage_nominal_usd": null,
+    "rain_inches": null,
+    "homes_flooded": null,
+    "jobs_delta": null,
+    "other": ""
+   },
+   "decision": null,
+   "sources": [
+    "https://www.tshaonline.org/handbook/entries/houston-tx"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "humble_oilfield_1905",
+   "year": 1905,
+   "month": null,
+   "title": "Humble oil field booms",
+   "category": "oil",
+   "summary": "Oil was found at Humble, just north of Houston, in 1904, and by 1905 it was the largest producing field in Texas. Together with later strikes at Goose Creek, it put major production on Houston's doorstep.",
+   "real_numbers": {
+    "deaths": null,
+    "damage_nominal_usd": null,
+    "rain_inches": null,
+    "homes_flooded": null,
+    "jobs_delta": null,
+    "other": "GHP dates the Humble discovery to 1905 and Goose Creek to 1906; Wikipedia dates first oil at Humble to 1904."
+   },
+   "decision": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Humble,_Texas",
+    "https://wpb.houston.org/app/uploads/2026/07/Houston-Facts-2026_Digital.pdf"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "commission_government_1905",
+   "year": 1905,
+   "month": null,
+   "title": "Commission government adopted",
+   "category": "politics",
+   "summary": "In 1905 Houston replaced ward-elected aldermen with a modified commission form of government whose members were elected citywide. At-large elections concentrated power in the business community and remained until a federal ruling forced district seats in 1979.",
+   "real_numbers": {
+    "deaths": null,
+    "damage_nominal_usd": null,
+    "rain_inches": null,
+    "homes_flooded": null,
+    "jobs_delta": null,
+    "other": ""
+   },
+   "decision": {
+    "question": "Do you replace ward aldermen with a small commission elected citywide, on the model Galveston adopted after its hurricane?",
+    "historical_choice": "Houston adopted a modified commission form with at-large elections in 1905.",
+    "alternatives": [
+     "Keep ward-based aldermen",
+     "Hire a professional city manager (tried 1942-47)"
+    ],
+    "consequence_note": "Business-minded, at-large government lasted in various forms until 1979, when a Justice Department ruling produced nine district and five at-large council seats."
+   },
+   "sources": [
+    "https://www.tshaonline.org/handbook/entries/houston-tx"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "city_buys_waterworks_1906",
+   "year": 1906,
+   "month": null,
+   "title": "City takes over the waterworks",
+   "category": "environment",
+   "summary": "The city bought the private Houston Water Works Company in 1906 and rapidly expanded its field of artesian wells. Cheap groundwater served a fast-growing city for decades, at the eventual cost of sinking land.",
+   "real_numbers": {
+    "deaths": null,
+    "damage_nominal_usd": null,
+    "rain_inches": null,
+    "homes_flooded": null,
+    "jobs_delta": null,
+    "other": ""
+   },
+   "decision": {
+    "question": "Buy the private water company and drill more wells, or look for a surface supply?",
+    "historical_choice": "The city bought the company and expanded pumping from the aquifer.",
+    "alternatives": [
+     "Leave water to the private company",
+     "Build a river reservoir early"
+    ],
+    "consequence_note": "Continued pumping caused land subsidence that became obvious in southeastern Houston by the 1960s and forced a switch to reservoirs on the Trinity and San Jacinto rivers."
+   },
+   "sources": [
+    "https://www.tshaonline.org/handbook/entries/houston-tx"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "texas_company_moves_1908",
+   "year": 1908,
+   "month": null,
+   "title": "Texas Company moves its offices to Houston",
+   "category": "oil",
+   "summary": "The Texas Company, founded in Beaumont in 1902 after Spindletop, moved its general offices from Beaumont to Houston in 1908, an early sign that the oil business would be run from Houston. By 1929 forty oil companies had offices in the city, led by the Texas Company, Humble and Gulf.",
+   "real_numbers": {
+    "deaths": null,
+    "damage_nominal_usd": null,
+    "rain_inches": null,
+    "homes_flooded": null,
+    "jobs_delta": null,
+    "other": "The 1908 date comes from a search excerpt of a company history; the Handbook of Texas confirms forty oil companies with Houston offices by 1929. No sourced date was found for Gulf's move to Houston."
+   },
+   "decision": null,
+   "sources": [
+    "https://www.encyclopedia.com/books/politics-and-business-magazines/texaco-inc-1",
+    "https://www.tshaonline.org/handbook/entries/houston-tx",
+    "https://en.wikipedia.org/wiki/Texaco"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "houston_plan_ship_channel_bonds",
+   "year": 1911,
+   "month": 1,
+   "title": "The 'Houston Plan': locals match federal money",
+   "category": "transport",
+   "summary": "Houston's business leaders offered Congress something new: local taxpayers would pay half the cost of a deep channel. Congress accepted in 1910, and Harris County voters approved $1.25 million in bonds to dredge to 25 feet, matched by federal funds.",
+   "real_numbers": {
+    "deaths": null,
+    "damage_nominal_usd": null,
+    "rain_inches": null,
+    "homes_flooded": null,
+    "jobs_delta": null,
+    "other": "$1.25 million in county bonds, matched federally. Port Houston dates the bond campaign to 1911; Wikipedia says the vote was Jan. 10, 1910 and passed 16 to 1. Because Congress accepted the cost-sharing plan in 1910 (GHP), the bond election is placed in January 1911 here; treat the month and year as uncertain."
+   },
+   "decision": {
+    "question": "Will you tax yourselves $1.25 million to match federal dredging money for a deepwater channel?",
+    "historical_choice": "Voters approved the bonds by a lopsided margin, creating the navigation district.",
+    "alternatives": [
+     "Wait for Washington to pay the whole cost",
+     "Accept Galveston as the region's port"
+    ],
+    "consequence_note": "The channel opened in 1914 and the cost-sharing model became standard for federal waterway projects."
+   },
+   "sources": [
+    "https://porthouston.com/about-us/background-and-history/",
+    "https://wpb.houston.org/app/uploads/2026/07/Houston-Facts-2026_Digital.pdf",
+    "https://en.wikipedia.org/wiki/Houston_Ship_Channel"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "rice_institute_1912",
+   "year": 1912,
+   "month": 9,
+   "title": "Rice Institute opens",
+   "category": "culture",
+   "summary": "The Rice Institute, funded by the estate of merchant William Marsh Rice, began classes in September 1912. The Houston Symphony followed in 1913.",
+   "real_numbers": {
+    "deaths": null,
+    "damage_nominal_usd": null,
+    "rain_inches": null,
+    "homes_flooded": null,
+    "jobs_delta": null,
+    "other": ""
+   },
+   "decision": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Rice_University",
+    "https://www.tshaonline.org/handbook/entries/houston-tx",
+    "https://wpb.houston.org/app/uploads/2026/07/Houston-Facts-2026_Digital.pdf"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "ship_channel_strip_annexed_1913",
+   "year": 1913,
+   "month": null,
+   "title": "City annexes the ship channel corridor",
+   "category": "annexation",
+   "summary": "In its first expansion beyond the central core, Houston annexed a strip along the ship channel in 1913, taking in 2,500 feet on either side to control navigation and wharves. Houston Heights joined the city later in the decade.",
+   "real_numbers": {
+    "deaths": null,
+    "damage_nominal_usd": null,
+    "rain_inches": null,
+    "homes_flooded": null,
+    "jobs_delta": null,
+    "other": "Census land area: 17.4 sq mi in 1910, 36.5 sq mi in 1920."
+   },
+   "decision": null,
+   "sources": [
+    "https://preflight.houstontx.gov/planning/Annexation/docs_pdfs/HoustonAnnexationHistory.pdf"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "ship_channel_opens_1914",
+   "year": 1914,
+   "month": 11,
+   "title": "Houston Ship Channel opens",
+   "category": "transport",
+   "summary": "The 25-foot-deep Houston Ship Channel was completed in September 1914 and dedicated on November 10, when President Woodrow Wilson formally opened it. Refineries soon lined its banks, sheltered from Gulf storms. George Hermann gave the city 285 acres for a park the same year.",
+   "real_numbers": {
+    "deaths": null,
+    "damage_nominal_usd": null,
+    "rain_inches": null,
+    "homes_flooded": null,
+    "jobs_delta": null,
+    "other": "Depth 25 feet. In 1919 only 157 ships called, carrying 1,247,972 tons; by 1930 it was 2,108 ships and 14,538,452 tons."
+   },
+   "decision": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Houston_Ship_Channel",
+    "https://porthouston.com/about-us/background-and-history/",
+    "https://wpb.houston.org/app/uploads/2026/07/Houston-Facts-2026_Digital.pdf",
+    "https://www.tshaonline.org/handbook/entries/houston-tx"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "hurricane_1915",
+   "year": 1915,
+   "month": 8,
+   "title": "1915 hurricane tests the new port",
+   "category": "weather",
+   "summary": "A second great Galveston hurricane struck in August 1915. Galveston's new seawall held, but Buffalo Bayou and large parts of Houston flooded heavily.",
+   "real_numbers": {
+    "deaths": null,
+    "damage_nominal_usd": 56000000,
+    "rain_inches": null,
+    "homes_flooded": null,
+    "jobs_delta": null,
+    "other": "HCFCD timeline: 'Damage estimated at $56 million' (appears to be the storm total)."
+   },
+   "decision": null,
+   "sources": [
+    "https://www.hcfcd.org/portals/62/about/flooding-history/historytimeline-24x36-1.pdf"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "camp_logan_riot_1917",
+   "year": 1917,
+   "month": 8,
+   "title": "Camp Logan mutiny and riot",
+   "category": "civil_rights",
+   "summary": "On August 23, 1917, after Houston police assaulted Black soldiers, 156 men of the all-Black 24th Infantry stationed at Camp Logan marched on the city. Eleven civilians and five policemen were killed, along with four soldiers. Courts-martial convicted 110 men; 19 were hanged and 63 given life sentences.",
+   "real_numbers": {
+    "deaths": 21,
+    "damage_nominal_usd": null,
+    "rain_inches": null,
+    "homes_flooded": null,
+    "jobs_delta": null,
+    "other": "21 deaths on the night: 16 killed by the soldiers (11 civilians, 5 police), 4 soldiers by friendly fire and 1 soldier by suicide. A further 19 soldiers were executed after courts-martial. The Handbook of Texas summarizes the toll as nineteen dead. The camp site is now Memorial Park."
+   },
+   "decision": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Houston_riot_of_1917",
+    "https://www.tshaonline.org/handbook/entries/houston-tx",
+    "https://en.wikipedia.org/wiki/Camp_Logan"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "goose_creek_subsidence_1918",
+   "year": 1918,
+   "month": null,
+   "title": "Goose Creek: offshore wells and the first sinking land",
+   "category": "environment",
+   "summary": "The Goose Creek field on Galveston Bay, site of the first offshore wells in Texas, set off a boom that founded Baytown and brought its refinery. By 1918 the land above the field was visibly sinking, the first place where subsidence was tied to pumping fluids from below.",
+   "real_numbers": {
+    "deaths": null,
+    "damage_nominal_usd": null,
+    "rain_inches": null,
+    "homes_flooded": null,
+    "jobs_delta": null,
+    "other": "The Harris-Galveston Subsidence District dates the region's first recorded subsidence to 1918 near Baytown. The amount of early sinking was not confirmed here."
+   },
+   "decision": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Goose_Creek_Oil_Field",
+    "https://hgsubsidence.org/?p=2058"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "sinclair_refinery_1918",
+   "year": 1918,
+   "month": null,
+   "title": "First major refinery on the channel",
+   "category": "industry",
+   "summary": "Sinclair built the first major refinery on the Houston Ship Channel in 1918. Through the 1920s and 1930s refineries multiplied along the channel to take advantage of cheap water transport.",
+   "real_numbers": {
+    "deaths": null,
+    "damage_nominal_usd": null,
+    "rain_inches": null,
+    "homes_flooded": null,
+    "jobs_delta": null,
+    "other": ""
+   },
+   "decision": null,
+   "sources": [
+    "https://www.tshaonline.org/handbook/entries/houston-tx",
+    "https://wpb.houston.org/app/uploads/2026/07/Houston-Facts-2026_Digital.pdf"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "humble_oil_standard_1919",
+   "year": 1919,
+   "month": null,
+   "title": "Standard Oil buys into Humble",
+   "category": "oil",
+   "summary": "Humble Oil, founded by Houston-area oilmen including Ross Sterling, sold a half interest to Standard Oil of New Jersey in 1919. Humble kept its headquarters in Houston from 1921; Jersey Standard bought the rest in 1959 and rebranded the business as Exxon in 1973.",
+   "real_numbers": {
+    "deaths": null,
+    "damage_nominal_usd": null,
+    "rain_inches": null,
+    "homes_flooded": null,
+    "jobs_delta": null,
+    "other": "Humble Oil Co. chartered February 1911; 50 percent acquired by Standard Oil of New Jersey in 1919; headquarters in the Humble Building, Houston, from 1921."
+   },
+   "decision": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Humble_Oil",
+    "https://www.tshaonline.org/handbook/entries/houston-tx"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "first_air_conditioned_building_1923",
+   "year": 1923,
+   "month": null,
+   "title": "First air-conditioned building",
+   "category": "industry",
+   "summary": "The Second National Bank became Houston's first air-conditioned building in 1923. Cooling spread through hotels, theaters and offices and eventually made a city with 94-degree summers and heavy humidity livable year-round.",
+   "real_numbers": {
+    "deaths": null,
+    "damage_nominal_usd": null,
+    "rain_inches": null,
+    "homes_flooded": null,
+    "jobs_delta": null,
+    "other": "The Handbook of Texas calls Houston one of the most air-conditioned cities in the world."
+   },
+   "decision": null,
+   "sources": [
+    "https://wpb.houston.org/app/uploads/2026/07/Houston-Facts-2026_Digital.pdf",
+    "https://www.tshaonline.org/handbook/entries/houston-tx"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "democratic_convention_1928",
+   "year": 1928,
+   "month": 6,
+   "title": "Democratic National Convention",
+   "category": "politics",
+   "summary": "Banker and builder Jesse H. Jones brought the 1928 Democratic National Convention to Houston, held June 26-28 in Sam Houston Hall. It was a statement that the city had arrived; a municipal airport opened the same year.",
+   "real_numbers": {
+    "deaths": null,
+    "damage_nominal_usd": null,
+    "rain_inches": null,
+    "homes_flooded": null,
+    "jobs_delta": null,
+    "other": ""
+   },
+   "decision": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/1928_Democratic_National_Convention",
+    "https://www.tshaonline.org/handbook/entries/houston-tx",
+    "https://wpb.houston.org/app/uploads/2026/07/Houston-Facts-2026_Digital.pdf"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "zoning_plan_1929",
+   "year": 1929,
+   "month": null,
+   "title": "City plan recommends zoning; shelved",
+   "category": "zoning",
+   "summary": "In 1929 the City Planning Commission, working with the Kansas City planners Hare & Hare, recommended that Houston adopt a zoning ordinance. It found little support and the proposal was dropped.",
+   "real_numbers": {
+    "deaths": null,
+    "damage_nominal_usd": null,
+    "rain_inches": null,
+    "homes_flooded": null,
+    "jobs_delta": null,
+    "other": "GHP: the commission 'recommends that Houston adopt a zoning ordinance but finds scant support.' The Hare & Hare attribution comes from the task brief and general histories, not from a source fetched here."
+   },
+   "decision": {
+    "question": "Your planning commission recommends a zoning ordinance to separate homes, shops and industry. Do you adopt it?",
+    "historical_choice": "The recommendation found scant support and was shelved.",
+    "alternatives": [
+     "Adopt comprehensive zoning as most large U.S. cities were doing",
+     "Adopt zoning only for new subdivisions"
+    ],
+    "consequence_note": "Houston entered its growth decades with no zoning; private deed restrictions became the main tool for protecting residential neighborhoods."
+   },
+   "sources": [
+    "https://wpb.houston.org/app/uploads/2026/07/Houston-Facts-2026_Digital.pdf"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "floods_1929",
+   "year": 1929,
+   "month": 5,
+   "title": "Spring floods of 1929",
+   "category": "flood",
+   "summary": "A 14-hour Gulf storm in April 1929 dropped close to ten inches of rain and put every bayou out of its banks; a second storm in May flooded the area again while it was still recovering. Buffalo Bayou inundated downtown.",
+   "real_numbers": {
+    "deaths": null,
+    "damage_nominal_usd": 1400000,
+    "rain_inches": 10,
+    "homes_flooded": null,
+    "jobs_delta": null,
+    "other": "Estimated property damage $1.4 million; 'close to 10 inches' in April; San Jacinto River 30 feet above normal in May."
+   },
+   "decision": null,
+   "sources": [
+    "https://www.hcfcd.org/portals/62/about/flooding-history/historytimeline-24x36-1.pdf",
+    "https://www.heritagesociety.org/houston-floods",
+    "https://www.hcfcd.org/About/Harris-Countys-Flooding-History"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "largest_city_in_texas_1930",
+   "year": 1930,
+   "month": null,
+   "title": "Largest city in Texas",
+   "category": "economy",
+   "summary": "The 1930 census counted 292,352 Houstonians, more than double the 1920 figure, making Houston the most populous city in Texas. The port ranked third in the nation in foreign exports and led the country in cotton.",
+   "real_numbers": {
+    "deaths": null,
+    "damage_nominal_usd": null,
+    "rain_inches": null,
+    "homes_flooded": null,
+    "jobs_delta": null,
+    "other": "Population 292,352 (138,276 in 1920). Cotton exports grew from 275,879 bales in 1920 to 2,069,792 in 1930."
+   },
+   "decision": null,
+   "sources": [
+    "https://www.tshaonline.org/handbook/entries/houston-tx",
+    "https://wpb.houston.org/app/uploads/2026/07/Houston-Facts-2026_Digital.pdf",
+    "https://houstonhistorymagazine.org/wp-content/uploads/2015/03/Deep-water-Channel.pdf"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "jesse_jones_bank_rescue_1931",
+   "year": 1931,
+   "month": 10,
+   "title": "Jesse Jones saves the banks",
+   "category": "economy",
+   "summary": "With two Houston banks about to fail, Jesse Jones called the city's bankers and business leaders to his office in the Gulf Building on Sunday, October 25, 1931 and kept them there until they agreed to pool money for a rescue. Within days the weak banks were absorbed. No Houston bank failed during the Depression, part of why the city is remembered as getting through the 1930s more lightly than most.",
+   "real_numbers": {
+    "deaths": null,
+    "damage_nominal_usd": null,
+    "rain_inches": null,
+    "homes_flooded": null,
+    "jobs_delta": null,
+    "other": "Rescue funded by 12 local banks plus utilities and Anderson, Clayton & Co. (figures from search excerpts of the PBS and History News Network pages). The phrase 'the city the Depression forgot' was not found in a fetched source."
+   },
+   "decision": {
+    "question": "Two banks are about to fail and a run could take the rest down. Do the strong banks and big companies put up their own money to save competitors?",
+    "historical_choice": "Jones persuaded a dozen banks, the utilities and Anderson, Clayton & Co. to fund the rescue; Public National and Houston National were taken over rather than closed.",
+    "alternatives": [
+     "Let the weak banks fail and protect your own balance sheet",
+     "Wait for state or federal help"
+    ],
+    "consequence_note": "Houston came through the Depression without a bank failure, and Jones went on to run the federal Reconstruction Finance Corporation."
+   },
+   "sources": [
+    "https://www.pbs.org/jessejones/jesse_greatdepression_1.htm",
+    "https://www.historynewsnetwork.org/article/55770",
+    "https://en.wikipedia.org/wiki/History_of_Houston"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "first_fat_stock_show_1932",
+   "year": 1932,
+   "month": 4,
+   "title": "First Houston Fat Stock Show",
+   "category": "culture",
+   "summary": "The first Houston Fat Stock Show was held in late April 1932 at the Democratic Convention Hall. A rodeo, parade and carnival were added in 1938, and the event grew into the Houston Livestock Show and Rodeo.",
+   "real_numbers": {
+    "deaths": null,
+    "damage_nominal_usd": null,
+    "rain_inches": null,
+    "homes_flooded": null,
+    "jobs_delta": null,
+    "other": "1938 rodeo purse: $640.50. 2025 attendance record: 2,735,695."
+   },
+   "decision": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Houston_Livestock_Show_and_Rodeo",
+    "https://wpb.houston.org/app/uploads/2026/07/Houston-Facts-2026_Digital.pdf"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "great_flood_1935",
+   "year": 1935,
+   "month": 12,
+   "title": "The great flood of 1935",
+   "category": "flood",
+   "summary": "A storm on December 6-9, 1935 sent Buffalo Bayou 52 feet above normal. Seven people died, 25 blocks of the downtown business district and about 100 residential blocks went under water, and the port was crippled.",
+   "real_numbers": {
+    "deaths": 7,
+    "damage_nominal_usd": null,
+    "rain_inches": null,
+    "homes_flooded": null,
+    "jobs_delta": null,
+    "other": "7 deaths per the Heritage Society (Wikipedia's timeline says 8); 25 downtown blocks and 100 residential blocks flooded; Buffalo Bayou 52 feet above normal. No dollar figure found: HCFCD says only that losses 'more than doubled' the $1.4 million of 1929. Houston's official gauge recorded about 5.5 inches, with far more upstream (search excerpt of Monthly Weather Review)."
+   },
+   "decision": {
+    "question": "Two ruinous floods in six years. Do you create a countywide district with taxing power to control the bayous, and ask the Army Corps to build reservoirs?",
+    "historical_choice": "Civic leaders went to the Legislature, which created the Harris County Flood Control District on April 23, 1937.",
+    "alternatives": [
+     "Rebuild and leave drainage to individual landowners",
+     "Move the business district to higher ground"
+    ],
+    "consequence_note": "With the district as local partner, the Army Corps built Barker (1945) and Addicks (1948) reservoirs west of the city; major floods nonetheless returned in 2001, 2015, 2016 and 2017."
+   },
+   "sources": [
+    "https://www.heritagesociety.org/houston-floods",
+    "https://www.hcfcd.org/portals/62/about/flooding-history/historytimeline-24x36-1.pdf",
+    "https://www.hcfcd.org/About/Harris-Countys-Flooding-History"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "flood_control_district_1937",
+   "year": 1937,
+   "month": 4,
+   "title": "Harris County Flood Control District created",
+   "category": "flood",
+   "summary": "The 45th Texas Legislature created the Harris County Flood Control District on April 23, 1937, with the county commissioners as its board. It became the local partner of the Army Corps of Engineers for reservoirs and channel work.",
+   "real_numbers": {
+    "deaths": null,
+    "damage_nominal_usd": null,
+    "rain_inches": null,
+    "homes_flooded": null,
+    "jobs_delta": null,
+    "other": ""
+   },
+   "decision": null,
+   "sources": [
+    "https://www.hcfcd.org/About/Harris-Countys-Flooding-History",
+    "https://en.wikipedia.org/wiki/Harris_County_Flood_Control_District"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "last_streetcar_1940",
+   "year": 1940,
+   "month": 6,
+   "title": "Last streetcar",
+   "category": "transport",
+   "summary": "Houston ended streetcar service in June 1940, replacing rail with buses. A 1941 thoroughfare plan emphasized a loop system of highways. Rail transit did not return for 64 years.",
+   "real_numbers": {
+    "deaths": null,
+    "damage_nominal_usd": null,
+    "rain_inches": null,
+    "homes_flooded": null,
+    "jobs_delta": null,
+    "other": ""
+   },
+   "decision": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/METRORail",
+    "https://en.wikipedia.org/wiki/Timeline_of_Houston",
+    "https://wpb.houston.org/app/uploads/2026/07/Houston-Facts-2026_Digital.pdf"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "ww2_shipbuilding_petrochemicals",
+   "year": 1942,
+   "month": null,
+   "title": "War builds ships, steel and petrochemicals",
+   "category": "industry",
+   "summary": "World War II brought federal contracts for ships, aviation fuel, explosives and synthetic rubber. Todd's Houston Shipbuilding yard employed 20,000 people building Liberty ships by July 1942, Brown Shipbuilding turned out more than 300 warships, Sheffield Steel built the Southwest's first fully integrated steel mill beside the channel, and Hughes Tool ran the Dickson Gun Plant. The plants became the base of the postwar petrochemical complex.",
+   "real_numbers": {
+    "deaths": null,
+    "damage_nominal_usd": null,
+    "rain_inches": null,
+    "homes_flooded": null,
+    "jobs_delta": null,
+    "other": "20,000 workers at Houston Shipbuilding by July 1942; 300+ vessels from Brown; the Dickson Gun Plant (124 acres, built 1942) cost $29 million. Port tonnage fell during the war (17.0 million tons in 1944) and rebounded to 23.9 million in 1945."
+   },
+   "decision": null,
+   "sources": [
+    "https://www.tshaonline.org/handbook/entries/houston-tx",
+    "https://houstonhistorymagazine.org/wp-content/uploads/2015/03/Deep-water-Channel.pdf",
+    "https://en.wikipedia.org/wiki/Brown_Shipbuilding"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "smith_v_allwright_1944",
+   "year": 1944,
+   "month": null,
+   "title": "Houston case ends the white primary",
+   "category": "civil_rights",
+   "summary": "Lonnie Smith, a Black dentist from Houston's Fifth Ward, sued after being turned away from the Democratic primary in Harris County. In Smith v. Allwright (1944) the U.S. Supreme Court struck down the Texas white primary, reopening the ballot to Black voters across the South.",
+   "real_numbers": {
+    "deaths": null,
+    "damage_nominal_usd": null,
+    "rain_inches": null,
+    "homes_flooded": null,
+    "jobs_delta": null,
+    "other": ""
+   },
+   "decision": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Smith_v._Allwright"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "texas_medical_center_1945",
+   "year": 1945,
+   "month": null,
+   "title": "Texas Medical Center founded",
+   "category": "science",
+   "summary": "Trustees of the M. D. Anderson Foundation and city leaders arranged the sale of 134 acres of city land next to Hermann Hospital to the foundation, which recruited Baylor's medical school and a state dental school to build there. The Texas Medical Center was chartered in 1945 and grew into the largest medical complex in the world.",
+   "real_numbers": {
+    "deaths": null,
+    "damage_nominal_usd": null,
+    "rain_inches": null,
+    "homes_flooded": null,
+    "jobs_delta": null,
+    "other": "134 acres. GHP dates the founding to 1943; Wikipedia gives 1945 as the establishment date. Roughly 106,000 employees by 2011-2016."
+   },
+   "decision": {
+    "question": "A foundation wants 134 acres of city land beside the park for a medical district. Sell it?",
+    "historical_choice": "The city sold the tract to the M. D. Anderson Foundation, which gave sites to hospitals and schools.",
+    "alternatives": [
+     "Keep the land as parkland",
+     "Sell it for housing as the city grows south"
+    ],
+    "consequence_note": "The Texas Medical Center became the largest medical complex in the world, with more than 106,000 employees."
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/History_of_Houston",
+    "https://en.wikipedia.org/wiki/Texas_Medical_Center",
+    "https://wpb.houston.org/app/uploads/2026/07/Houston-Facts-2026_Digital.pdf"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "barker_addicks_reservoirs",
+   "year": 1945,
+   "month": null,
+   "title": "Barker and Addicks reservoirs",
+   "category": "flood",
+   "summary": "The Army Corps of Engineers completed Barker Reservoir in 1945 and Addicks in 1948 on the prairie west of the city to hold back Buffalo Bayou floodwater from downtown. They were built in open country that later filled with subdivisions.",
+   "real_numbers": {
+    "deaths": null,
+    "damage_nominal_usd": null,
+    "rain_inches": null,
+    "homes_flooded": null,
+    "jobs_delta": null,
+    "other": ""
+   },
+   "decision": null,
+   "sources": [
+    "https://www.tshaonline.org/handbook/entries/houston-tx",
+    "https://en.wikipedia.org/wiki/Addicks_Reservoir",
+    "https://www.heritagesociety.org/houston-floods"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "texas_city_disaster_1947",
+   "year": 1947,
+   "month": 4,
+   "title": "Texas City disaster",
+   "category": "disaster",
+   "summary": "On April 16, 1947 the freighter Grandcamp, loaded with ammonium nitrate, caught fire and exploded at the Texas City docks on Galveston Bay, setting off a second ship and nearby refineries and tank farms. At least 581 people died, including all but one of the town's volunteer firefighters, in the deadliest industrial accident in U.S. history.",
+   "real_numbers": {
+    "deaths": 581,
+    "damage_nominal_usd": null,
+    "rain_inches": null,
+    "homes_flooded": null,
+    "jobs_delta": null,
+    "other": "At least 581 dead (a Port of Houston history says about 600 killed and 3,000 injured, with property damage over $50 million); nearly 1,000 buildings levelled."
+   },
+   "decision": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Texas_City_disaster",
+    "https://houstonhistorymagazine.org/wp-content/uploads/2015/03/Deep-water-Channel.pdf"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "zoning_referendum_1948",
+   "year": 1948,
+   "month": null,
+   "title": "Voters reject zoning",
+   "category": "zoning",
+   "summary": "With suburbs spreading after the war, the city put a zoning ordinance to a straw vote in 1948. Opponents cast it as an attack on property rights and it lost by more than two to one.",
+   "real_numbers": {
+    "deaths": null,
+    "damage_nominal_usd": null,
+    "rain_inches": null,
+    "homes_flooded": null,
+    "jobs_delta": null,
+    "other": "About 69% against, 31% for (Houston Chronicle retrospective, seen as a search excerpt); raw vote counts were not found. Wikipedia's timeline misdates this vote to 1947."
+   },
+   "decision": {
+    "question": "Adopt a zoning ordinance to sort the booming postwar city into residential, commercial and industrial districts?",
+    "historical_choice": "Voters said no, about 69 percent to 31 percent.",
+    "alternatives": [
+     "Adopt citywide zoning",
+     "Zone only newly annexed territory"
+    ],
+    "consequence_note": "Land use stayed in private hands: developers wrote deed restrictions into subdivisions, and industry concentrated along the ship channel on its own."
+   },
+   "sources": [
+    "https://www.chron.com/local/history/economy-business/article/Character-builder-Houston-s-zoning-battles-8342526.php",
+    "https://www.pszjlaw.com/wp-content/uploads/2024/12/427_Kapur-ELR-land-use-regulation.pdf",
+    "https://en.wikipedia.org/wiki/History_of_Houston"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "gulf_freeway_1948",
+   "year": 1948,
+   "month": 10,
+   "title": "Gulf Freeway opens",
+   "category": "transport",
+   "summary": "The first section of the Gulf Freeway, the first freeway built in Texas, was dedicated on September 30, 1948 and opened the next day on the route to Galveston; it was finished to the causeway in 1952. It set the pattern for a city built around expressways, which reached more than 200 miles by 1990.",
+   "real_numbers": {
+    "deaths": null,
+    "damage_nominal_usd": null,
+    "rain_inches": null,
+    "homes_flooded": null,
+    "jobs_delta": null,
+    "other": ""
+   },
+   "decision": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Gulf_Freeway",
+    "https://www.tshaonline.org/handbook/entries/houston-tx",
+    "https://www.click2houston.com/news/local/2020/05/25/timeline-houstons-firsts-from-the-momentous-to-the-mundane-and-everything-in-between/"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "annexation_1948",
+   "year": 1948,
+   "month": 12,
+   "title": "Holcombe's great annexation",
+   "category": "annexation",
+   "summary": "On December 31, 1948 the city council under Mayor Oscar Holcombe annexed the older suburbs ringing Houston to keep the city from being boxed in by separate municipalities. The city roughly doubled in area, and the port that year reached second place in the nation by tonnage.",
+   "real_numbers": {
+    "deaths": null,
+    "damage_nominal_usd": null,
+    "rain_inches": null,
+    "homes_flooded": null,
+    "jobs_delta": null,
+    "other": "Area: GHP says 74.4 to 216 sq mi; the Handbook of Texas says 73 sq mi (1940) to 160 sq mi (1950); 1950 Census land area 160.0 sq mi. Port tonnage 38.9 million tons in 1948, cargo value over $1 billion for the first time."
+   },
+   "decision": {
+    "question": "Incorporated suburbs are starting to surround the city. Annex aggressively now, or let them go their own way?",
+    "historical_choice": "Houston annexed, more than doubling its land area.",
+    "alternatives": [
+     "Let suburbs incorporate and cooperate regionally",
+     "Annex only areas that ask to join"
+    ],
+    "consequence_note": "Houston kept its tax base and room to grow, avoiding the ring of independent suburbs that hemmed in cities like Dallas and St. Louis; it also took on the cost of serving a huge, thin territory."
+   },
+   "sources": [
+    "https://www.tshaonline.org/handbook/entries/houston-tx",
+    "https://wpb.houston.org/app/uploads/2026/07/Houston-Facts-2026_Digital.pdf",
+    "https://www2.census.gov/library/working-papers/1998/demographics/pop-twps0027/tab18.txt",
+    "https://houstonhistorymagazine.org/wp-content/uploads/2015/03/Deep-water-Channel.pdf"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "shamrock_hotel_1949",
+   "year": 1949,
+   "month": 3,
+   "title": "Shamrock Hotel opens",
+   "category": "culture",
+   "summary": "Wildcatter Glenn McCarthy opened the Shamrock Hotel on St. Patrick's Day 1949 with a party billed as Houston's biggest: 2,000 guests paid $42 each for dinner while a crowd estimated at 50,000 gathered outside. It became a symbol of oil-boom Houston.",
+   "real_numbers": {
+    "deaths": null,
+    "damage_nominal_usd": null,
+    "rain_inches": null,
+    "homes_flooded": null,
+    "jobs_delta": null,
+    "other": "Opening party cost an estimated $1 million; the hotel was demolished in 1987 for Medical Center expansion."
+   },
+   "decision": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Shamrock_Hotel"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "petrochemical_boom_1950",
+   "year": 1950,
+   "month": null,
+   "title": "Petrochemical complex takes shape",
+   "category": "industry",
+   "summary": "Oil and chemical companies took over the wartime plants along the ship channel and turned them to peacetime products. By 1950 the synthetic rubber industry alone had spent $250 million on new construction in the Houston area and industrial employment had jumped from 22,000 to 64,000.",
+   "real_numbers": {
+    "deaths": null,
+    "damage_nominal_usd": null,
+    "rain_inches": null,
+    "homes_flooded": null,
+    "jobs_delta": 42000,
+    "other": "Industrial employment 22,000 to 64,000 (period not precisely dated in the source). City population 596,163 in 1950; the first Houston metropolitan area (Harris County) had 806,701."
+   },
+   "decision": null,
+   "sources": [
+    "https://houstonhistorymagazine.org/wp-content/uploads/2015/03/Deep-water-Channel.pdf",
+    "https://www.tshaonline.org/handbook/entries/houston-tx"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "lake_houston_1953",
+   "year": 1953,
+   "month": null,
+   "title": "Lake Houston dam",
+   "category": "environment",
+   "summary": "The city dammed the San Jacinto River in 1953 to create Lake Houston, its first big surface-water supply. Shifting from wells to river water later became the main remedy for sinking land.",
+   "real_numbers": {
+    "deaths": null,
+    "damage_nominal_usd": null,
+    "rain_inches": null,
+    "homes_flooded": null,
+    "jobs_delta": null,
+    "other": ""
+   },
+   "decision": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lake_Houston",
+    "https://www.tshaonline.org/handbook/entries/houston-tx"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "kuht_first_public_tv_1953",
+   "year": 1953,
+   "month": 5,
+   "title": "First public television station in the U.S.",
+   "category": "culture",
+   "summary": "KUHT, operated by the University of Houston, signed on May 25, 1953 as the first educational, non-commercial television station in the country. Commercial TV had reached Houston in 1949 with KLEE-TV, later KPRC-TV.",
+   "real_numbers": {
+    "deaths": null,
+    "damage_nominal_usd": null,
+    "rain_inches": null,
+    "homes_flooded": null,
+    "jobs_delta": null,
+    "other": ""
+   },
+   "decision": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/KUHT",
+    "https://www.tshaonline.org/handbook/entries/houston-tx",
+    "https://wpb.houston.org/app/uploads/2026/07/Houston-Facts-2026_Digital.pdf"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "annexation_1956",
+   "year": 1956,
+   "month": null,
+   "title": "Largest single annexation: 108 square miles",
+   "category": "annexation",
+   "summary": "In 1956 the city carried out its largest single annexation, 108 square miles, much of it city-owned land to be flooded for Lake Houston. By the end of the decade Houston covered about 350 square miles and had nearly a million residents.",
+   "real_numbers": {
+    "deaths": null,
+    "damage_nominal_usd": null,
+    "rain_inches": null,
+    "homes_flooded": null,
+    "jobs_delta": null,
+    "other": "108 sq mi annexed in 1956. 1960 Census land area 328.1 sq mi; city planning says about 350 sq mi."
+   },
+   "decision": {
+    "question": "Keep annexing ahead of growth, doubling the city again?",
+    "historical_choice": "The council annexed 108 square miles in 1956 and in 1960 threatened to annex all unclaimed land in Harris County during a fight with neighboring towns.",
+    "alternatives": [
+     "Stop at the existing limits and densify",
+     "Negotiate fixed boundaries with neighboring towns first"
+    ],
+    "consequence_note": "Compromises ended the 'annexation war', and in 1963 the Legislature answered with the Municipal Annexation Act and extraterritorial jurisdiction."
+   },
+   "sources": [
+    "https://preflight.houstontx.gov/planning/Annexation/docs_pdfs/HoustonAnnexationHistory.pdf",
+    "https://www.tshaonline.org/handbook/entries/houston-tx",
+    "https://www2.census.gov/library/working-papers/1998/demographics/pop-twps0027/tab19.txt"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "oilers_and_afl_1960",
+   "year": 1960,
+   "month": null,
+   "title": "Houston Oilers and the AFL",
+   "category": "culture",
+   "summary": "Oilman Bud Adams made Houston a charter city of the American Football League in 1960. The Oilers won the league's first championship game on January 1, 1961 at Jeppesen Stadium and repeated the next season.",
+   "real_numbers": {
+    "deaths": null,
+    "damage_nominal_usd": null,
+    "rain_inches": null,
+    "homes_flooded": null,
+    "jobs_delta": null,
+    "other": ""
+   },
+   "decision": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Houston_Oilers",
+    "https://en.wikipedia.org/wiki/1960_American_Football_League_Championship_Game",
+    "https://www.tshaonline.org/handbook/entries/houston-tx"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "sit_ins_1960",
+   "year": 1960,
+   "month": 3,
+   "title": "Sit-ins and quiet desegregation",
+   "category": "civil_rights",
+   "summary": "On March 4, 1960 Texas Southern University students led by Eldrewey Stearns sat down at the lunch counter of Weingarten's supermarket on Almeda Road and were refused service, starting Houston's sit-in movement. After months of protests, business leaders agreed to integrate, and the city's lunch counters desegregated quietly on August 25, 1960. That fall the first twelve Black students entered formerly white Houston public schools.",
+   "real_numbers": {
+    "deaths": null,
+    "damage_nominal_usd": null,
+    "rain_inches": null,
+    "homes_flooded": null,
+    "jobs_delta": null,
+    "other": "13 students in the first sit-in per the Texas Historical Commission marker (a Chronicle blog says 17). Histories describe a negotiated press blackout around the August change; that detail was not confirmed in a fetched source."
+   },
+   "decision": {
+    "question": "Students are sitting in at downtown lunch counters. Do store owners hold out, or integrate quietly before the conflict turns violent and hurts business?",
+    "historical_choice": "Store owners and civic leaders negotiated a simultaneous, low-key desegregation of lunch counters in August 1960.",
+    "alternatives": [
+     "Close the lunch counters",
+     "Have protesters arrested and fight it out in court"
+    ],
+    "consequence_note": "Houston avoided the violent confrontations seen elsewhere in the South, though school desegregation dragged on into the 1970s under federal court orders."
+   },
+   "sources": [
+    "https://atlas.thc.texas.gov/Details/5507015713",
+    "https://en.wikipedia.org/wiki/Houston%27s_First_Sit-in_March_4,_1960",
+    "https://en.wikipedia.org/wiki/Houston_Independent_School_District"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "hurricane_carla_1961",
+   "year": 1961,
+   "month": 9,
+   "title": "Hurricane Carla",
+   "category": "weather",
+   "summary": "Carla, one of the most intense hurricanes to hit Texas, came ashore near Port O'Connor as a Category 4 storm on September 11, 1961 after roughly half a million people fled the coast, the largest U.S. evacuation to that time. Southern Harris County flooded heavily.",
+   "real_numbers": {
+    "deaths": 46,
+    "damage_nominal_usd": 442000000,
+    "rain_inches": null,
+    "homes_flooded": null,
+    "jobs_delta": null,
+    "other": "46 deaths and about $442 million across its whole path, 34 of the deaths in Texas (Wikipedia). HCFCD timeline: 34 lives, damages over $300 million."
+   },
+   "decision": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Hurricane_Carla",
+    "https://www.hcfcd.org/portals/62/about/flooding-history/historytimeline-24x36-1.pdf"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "nasa_manned_spacecraft_center_1961",
+   "year": 1961,
+   "month": 9,
+   "title": "NASA picks Houston",
+   "category": "science",
+   "summary": "On September 19, 1961 NASA announced that its new Manned Spacecraft Center would be built near Clear Lake, southeast of Houston, on 1,000 acres that Humble Oil donated through Rice University. The center opened in September 1963 and has run every American crewed mission since Gemini; it was renamed for Lyndon Johnson in 1973.",
+   "real_numbers": {
+    "deaths": null,
+    "damage_nominal_usd": null,
+    "rain_inches": null,
+    "homes_flooded": null,
+    "jobs_delta": null,
+    "other": "1,000 acres donated; facility grew to 1,620 acres; $60 million in the 1962 NASA appropriation for the new lab."
+   },
+   "decision": {
+    "question": "NASA is choosing a home for the Apollo program. Do Houston's institutions offer free land and university ties to win it?",
+    "historical_choice": "Humble Oil gave 1,000 acres to Rice, which offered it to NASA; the site won.",
+    "alternatives": [
+     "Offer no incentive and let another city compete on merit",
+     "Offer a site inside the city limits instead of distant ranchland"
+    ],
+    "consequence_note": "The space center anchored the Clear Lake area, whose later annexation set off one of Houston's fiercest boundary fights, and gave the city its 'Space City' identity."
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Johnson_Space_Center",
+    "https://www.tshaonline.org/handbook/entries/houston-tx"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "colt_45s_1962",
+   "year": 1962,
+   "month": null,
+   "title": "Major League Baseball arrives",
+   "category": "culture",
+   "summary": "The Houston Colt .45s began play in 1962 as a National League expansion team, in a temporary open-air park beside the site of a planned domed stadium. They became the Astros when the dome opened in 1965.",
+   "real_numbers": {
+    "deaths": null,
+    "damage_nominal_usd": null,
+    "rain_inches": null,
+    "homes_flooded": null,
+    "jobs_delta": null,
+    "other": ""
+   },
+   "decision": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Houston_Astros",
+    "https://www.tshaonline.org/handbook/entries/houston-tx"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "zoning_referendum_1962",
+   "year": 1962,
+   "month": null,
+   "title": "Zoning rejected again",
+   "category": "zoning",
+   "summary": "Houston voters turned down zoning a second time in 1962, by a narrower margin than in 1948.",
+   "real_numbers": {
+    "deaths": null,
+    "damage_nominal_usd": null,
+    "rain_inches": null,
+    "homes_flooded": null,
+    "jobs_delta": null,
+    "other": "About 57% against, 43% for (reported consistently by several secondary sources found via search; raw counts not found)."
+   },
+   "decision": {
+    "question": "Zoning is back on the ballot as the city nears a million people. Adopt it this time?",
+    "historical_choice": "Voters rejected it again, about 57 percent to 43 percent.",
+    "alternatives": [
+     "Adopt zoning",
+     "Adopt zoning for part of the city"
+    ],
+    "consequence_note": "Houston leaned harder on deed restrictions and, later, on development rules (lot sizes, setbacks, parking) that shape building without regulating use."
+   },
+   "sources": [
+    "https://www.pszjlaw.com/wp-content/uploads/2024/12/427_Kapur-ELR-land-use-regulation.pdf",
+    "https://en.wikipedia.org/wiki/History_of_Houston"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "municipal_annexation_act_1963",
+   "year": 1963,
+   "month": null,
+   "title": "Municipal Annexation Act and the ETJ",
+   "category": "annexation",
+   "summary": "The Texas Legislature's 1963 Municipal Annexation Act gave every city a ring of extraterritorial jurisdiction, five miles deep for cities over 100,000, where no new city could incorporate without consent and where only that city could annex. It also capped annexation at 10 percent of a city's area per year.",
+   "real_numbers": {
+    "deaths": null,
+    "damage_nominal_usd": null,
+    "rain_inches": null,
+    "homes_flooded": null,
+    "jobs_delta": null,
+    "other": "ETJ up to 5 miles for cities over 100,000; 10 percent annual cap with carry-over to a 30 percent maximum."
+   },
+   "decision": null,
+   "sources": [
+    "https://hro.house.texas.gov/focus/annex.pdf",
+    "https://en.wikipedia.org/wiki/Clear_Lake_City_(Greater_Houston)"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "astrodome_1965",
+   "year": 1965,
+   "month": 4,
+   "title": "The Astrodome opens",
+   "category": "culture",
+   "summary": "The Harris County Domed Stadium, soon known as the Astrodome and billed as the Eighth Wonder of the World, opened on April 9, 1965. Built for $35 million and owned by Harris County, it was the world's first multi-purpose domed sports stadium; when its grass died, the artificial surface installed in 1966 became known as AstroTurf.",
+   "real_numbers": {
+    "deaths": null,
+    "damage_nominal_usd": null,
+    "rain_inches": null,
+    "homes_flooded": null,
+    "jobs_delta": null,
+    "other": "Construction cost $35 million."
+   },
+   "decision": {
+    "question": "Summer heat, rain and mosquitoes make outdoor baseball miserable. Do you build an air-conditioned domed stadium, something nobody has done before?",
+    "historical_choice": "Promoter and former mayor Roy Hofheinz drove the project, and it was built as the Harris County Domed Stadium, owned by the county.",
+    "alternatives": [
+     "Build a conventional open-air ballpark",
+     "Decline to build and risk losing the new baseball franchise"
+    ],
+    "consequence_note": "The dome hosted the Astros, Oilers and the rodeo for decades and sheltered Katrina evacuees in 2005. How it was financed (county bond elections) is not covered by the sources fetched here."
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Astrodome",
+    "https://www.tshaonline.org/handbook/entries/houston-tx"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "first_artificial_heart_1969",
+   "year": 1969,
+   "month": null,
+   "title": "First total artificial heart implant",
+   "category": "science",
+   "summary": "Dr. Denton Cooley implanted the first total artificial heart in a human, Haskell Karp, in Houston in 1969; Karp lived for 65 hours. The device was designed by Domingo Liotta, and the episode came the year Cooley resigned from Baylor after a dispute with Michael DeBakey, opening a rivalry between Houston's two famous heart surgeons that lasted some forty years.",
+   "real_numbers": {
+    "deaths": null,
+    "damage_nominal_usd": null,
+    "rain_inches": null,
+    "homes_flooded": null,
+    "jobs_delta": null,
+    "other": "Patient lived 65 hours. The fetched article gives only the year (the operation is generally dated April 4, 1969)."
+   },
+   "decision": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Denton_Cooley",
+    "https://en.wikipedia.org/wiki/Michael_DeBakey",
+    "https://www.tshaonline.org/handbook/entries/houston-tx"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "iah_opens_1969",
+   "year": 1969,
+   "month": 6,
+   "title": "Houston Intercontinental Airport opens",
+   "category": "transport",
+   "summary": "Houston Intercontinental Airport opened on June 8, 1969 on land north of the city annexed for the purpose. It was renamed for George H. W. Bush in 1997.",
+   "real_numbers": {
+    "deaths": null,
+    "damage_nominal_usd": null,
+    "rain_inches": null,
+    "homes_flooded": null,
+    "jobs_delta": null,
+    "other": ""
+   },
+   "decision": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/George_Bush_Intercontinental_Airport",
+    "https://www.tshaonline.org/handbook/entries/houston-tx",
+    "https://preflight.houstontx.gov/planning/Annexation/docs_pdfs/HoustonAnnexationHistory.pdf"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "first_word_from_moon_1969",
+   "year": 1969,
+   "month": 7,
+   "title": "'Houston' is the first word from the Moon",
+   "category": "science",
+   "summary": "On July 20, 1969 Apollo 11's Neil Armstrong radioed Mission Control from the lunar surface: 'Houston, Tranquility Base here. The Eagle has landed.' The city's name was the first word spoken from the Moon.",
+   "real_numbers": {
+    "deaths": null,
+    "damage_nominal_usd": null,
+    "rain_inches": null,
+    "homes_flooded": null,
+    "jobs_delta": null,
+    "other": ""
+   },
+   "decision": null,
+   "sources": [
+    "https://wpb.houston.org/app/uploads/2026/07/Houston-Facts-2026_Digital.pdf",
+    "https://en.wikipedia.org/wiki/Apollo_11"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "galleria_1970",
+   "year": 1970,
+   "month": 11,
+   "title": "The Galleria opens",
+   "category": "economy",
+   "summary": "The developer Hines opened the Galleria on November 16, 1970, an enclosed mall built around an ice rink on the then-suburban West Loop. It became the core of Uptown, a second downtown that grew up without any zoning.",
+   "real_numbers": {
+    "deaths": null,
+    "damage_nominal_usd": null,
+    "rain_inches": null,
+    "homes_flooded": null,
+    "jobs_delta": null,
+    "other": ""
+   },
+   "decision": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/The_Galleria",
+    "https://www.tshaonline.org/handbook/entries/houston-tx"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "shell_moves_hq_1971",
+   "year": 1971,
+   "month": null,
+   "title": "Shell and 200 firms move to Houston",
+   "category": "economy",
+   "summary": "Shell Oil moved its U.S. headquarters from New York to Houston in 1971. More than 200 major companies relocated headquarters, subsidiaries or divisions to the city during the decade. The NBA's Rockets arrived from San Diego the same year.",
+   "real_numbers": {
+    "deaths": null,
+    "damage_nominal_usd": null,
+    "rain_inches": null,
+    "homes_flooded": null,
+    "jobs_delta": null,
+    "other": ""
+   },
+   "decision": null,
+   "sources": [
+    "https://wpb.houston.org/app/uploads/2026/07/Houston-Facts-2026_Digital.pdf",
+    "https://en.wikipedia.org/wiki/Houston_Rockets"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "harta_defeated_1973",
+   "year": 1973,
+   "month": null,
+   "title": "Voters reject a rapid transit authority",
+   "category": "transport",
+   "summary": "A 1973 referendum to create the Houston Area Rapid Transit Authority, which would have built rail lines and busways, was soundly defeated; contemporary reporting put the margin at almost three to one on a turnout of about 16 percent.",
+   "real_numbers": {
+    "deaths": null,
+    "damage_nominal_usd": null,
+    "rain_inches": null,
+    "homes_flooded": null,
+    "jobs_delta": null,
+    "other": "'Almost three to one' against and about 16% turnout are from a search excerpt of the Texas Observer (Nov. 1973)."
+   },
+   "decision": {
+    "question": "Create a regional transit authority with taxing power to build rail before the boom chokes the freeways?",
+    "historical_choice": "Voters said no.",
+    "alternatives": [
+     "Approve the authority and its rail plan",
+     "Fund express buses only"
+    ],
+    "consequence_note": "A scaled-back bus-focused agency, METRO, won approval five years later."
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/METRORail",
+    "https://www.texasobserver.org/explore/ustxtxb_obs_1973_11_02_50_00018-00000_000pdf8152/"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "oil_embargo_boom_1973",
+   "year": 1973,
+   "month": 10,
+   "title": "Oil embargo starts the great boom",
+   "category": "oil",
+   "summary": "The Arab oil embargo of October 1973 quadrupled world oil prices within months. For Houston, the capital of the U.S. oil industry, it began eight years of extraordinary growth: the average U.S. wellhead price went from $3.89 a barrel in 1973 to $31.77 in 1981.",
+   "real_numbers": {
+    "deaths": null,
+    "damage_nominal_usd": null,
+    "rain_inches": null,
+    "homes_flooded": null,
+    "jobs_delta": null,
+    "other": "U.S. first purchase price: $3.89 (1973), $6.87 (1974), $12.64 (1979), $21.59 (1980), $31.77 (1981)."
+   },
+   "decision": null,
+   "sources": [
+    "https://wpb.houston.org/app/uploads/2026/07/Houston-Facts-2026_Digital.pdf",
+    "https://www.eia.gov/dnav/pet/hist_xls/F000000__3a.xls"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "woodlands_and_mud_suburbs_1974",
+   "year": 1974,
+   "month": null,
+   "title": "The Woodlands opens; suburbs built by utility districts",
+   "category": "politics",
+   "summary": "George Mitchell's planned community The Woodlands opened in the pines north of Houston in 1974. Like most boom-era subdivisions outside the city limits, the suburbs of this period were financed through municipal utility districts: small special governments, authorized under Chapter 54 of the Texas Water Code, that sell bonds for water and sewer lines and repay them from taxes on the new homes. The districts let growth leap ahead of the city, which could annex them later inside its extraterritorial jurisdiction.",
+   "real_numbers": {
+    "deaths": null,
+    "damage_nominal_usd": null,
+    "rain_inches": null,
+    "homes_flooded": null,
+    "jobs_delta": null,
+    "other": "In 2016 Texas had about 949 MUDs, roughly 65% of them in unincorporated suburban Greater Houston (Wikipedia). The year the MUD statute was enacted (commonly given as 1971) could not be confirmed in a fetched source."
+   },
+   "decision": {
+    "question": "Let developers finance suburban water and sewer through their own utility districts in your ETJ, or require them to wait for city service?",
+    "historical_choice": "Houston consented to MUDs widely and annexed some of them once their debt was paid down.",
+    "alternatives": [
+     "Refuse consent and extend city utilities yourself",
+     "Require new development to incorporate as separate cities"
+    ],
+    "consequence_note": "The model produced cheap housing fast; after 1999 annexation law changed and most MUD territory stayed permanently outside the city, leaving a region governed by the city, the county and hundreds of districts."
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/The_Woodlands,_Texas",
+    "https://en.wikipedia.org/wiki/Municipal_utility_district",
+    "https://hro.house.texas.gov/focus/annex.pdf",
+    "https://news.rice.edu/2018/10/25/houston-areas-growth-is-unsustainable-without-government-reform-new-report-says/"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "subsidence_district_1975",
+   "year": 1975,
+   "month": null,
+   "title": "Harris-Galveston Subsidence District",
+   "category": "environment",
+   "summary": "Decades of pumping groundwater had sunk parts of the Houston area by as much as nine feet or more, and bayside neighborhoods such as Brownwood in Baytown were flooding on ordinary high tides. In 1975 the Legislature created the Harris-Galveston Coastal Subsidence District, which began regulating wells in 1976 and pushed the region onto surface water.",
+   "real_numbers": {
+    "deaths": null,
+    "damage_nominal_usd": null,
+    "rain_inches": null,
+    "homes_flooded": null,
+    "jobs_delta": null,
+    "other": "'Some areas sank over 9 feet' (subsidence district); regulation began 1976. Brownwood was seriously flooded in 1979 and its site is now the Baytown Nature Center (search excerpts). The claim that Hurricane Alicia finished Brownwood in 1983 could not be confirmed in a fetched source."
+   },
+   "decision": {
+    "question": "The ground is sinking because of the wells that made growth cheap. Restrict pumping and pay for river water instead?",
+    "historical_choice": "The Legislature created a district with power to permit and limit groundwater withdrawals, and the coastal area converted to surface water.",
+    "alternatives": [
+     "Keep pumping and build levees around sinking neighborhoods",
+     "Leave it to each city and industry"
+    ],
+    "consequence_note": "By the 1990s the coastal area met about 90 percent of demand from other sources and subsidence there largely stopped; it continues in the faster-growing north and west."
+   },
+   "sources": [
+    "https://hgsubsidence.org/?p=2058",
+    "https://www.tshaonline.org/handbook/entries/houston-tx",
+    "https://twri.tamu.edu/wp-content/uploads/2024/04/volume-11-may-june-1985.pdf"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "clear_lake_annexation_1977",
+   "year": 1977,
+   "month": null,
+   "title": "Clear Lake City annexed",
+   "category": "annexation",
+   "summary": "Houston annexed the part of Clear Lake City in its jurisdiction in 1977 over a grassroots campaign whose slogan was 'Free the Clear Lake 25,000'. Lawsuits over the annexation led to a federal mandate that replaced the all-at-large city council with nine district and five at-large seats in 1979.",
+   "real_numbers": {
+    "deaths": null,
+    "damage_nominal_usd": null,
+    "rain_inches": null,
+    "homes_flooded": null,
+    "jobs_delta": null,
+    "other": "3,174 acres annexed."
+   },
+   "decision": {
+    "question": "The NASA-area suburb does not want to join. Annex it anyway for the tax base?",
+    "historical_choice": "Houston annexed it unilaterally, as state law allowed.",
+    "alternatives": [
+     "Let Clear Lake City incorporate on its own",
+     "Annex only with a vote of residents"
+    ],
+    "consequence_note": "The city kept a prosperous tax base, and the legal fallout gave Houston district council seats; voters elected the first Mexican American council member in 1979."
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Clear_Lake_City_(Greater_Houston)",
+    "https://www.tshaonline.org/handbook/entries/houston-tx"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "metro_created_1978",
+   "year": 1978,
+   "month": null,
+   "title": "Voters create METRO",
+   "category": "transport",
+   "summary": "In 1978 Houston-area voters created the Metropolitan Transit Authority and approved a one-cent sales tax to fund it. METRO took over the city bus system in January 1979.",
+   "real_numbers": {
+    "deaths": null,
+    "damage_nominal_usd": null,
+    "rain_inches": null,
+    "homes_flooded": null,
+    "jobs_delta": null,
+    "other": "Month and vote percentage not found in the sources fetched."
+   },
+   "decision": {
+    "question": "Create a transit authority funded by a one-cent sales tax?",
+    "historical_choice": "Voters approved it.",
+    "alternatives": [
+     "Keep the city-run bus system on fares and general funds",
+     "Hold out for a rail plan"
+    ],
+    "consequence_note": "The sales tax gave Houston a well-funded bus agency and, eventually, the money for park-and-ride lanes and light rail; under a 1988 referendum a quarter of the sales tax was assigned to roads."
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Houston_Metro",
+    "https://wpb.houston.org/app/uploads/2026/07/Houston-Facts-2026_Digital.pdf"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "port_first_in_foreign_tonnage_1979",
+   "year": 1979,
+   "month": null,
+   "title": "Port becomes No. 1 in foreign trade",
+   "category": "industry",
+   "summary": "In 1979 the Port of Houston passed New York-New Jersey to lead the nation in foreign-trade tonnage for the first time, handling 64.9 million tons of foreign cargo and 122.4 million tons in all.",
+   "real_numbers": {
+    "deaths": null,
+    "damage_nominal_usd": null,
+    "rain_inches": null,
+    "homes_flooded": null,
+    "jobs_delta": null,
+    "other": "Foreign trade 64,899,500 tons; total 122,383,558 tons (1979)."
+   },
+   "decision": null,
+   "sources": [
+    "https://magazines.marinelink.com/Magazines/MaritimeReporter/198010/content/houston-million-foreign-206245"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "tropical_storm_claudette_1979",
+   "year": 1979,
+   "month": 7,
+   "title": "Tropical Storm Claudette: 43 inches in a day",
+   "category": "flood",
+   "summary": "Tropical Storm Claudette stalled south of Houston in July 1979 and dropped 43 inches of rain in 24 hours at Alvin, a United States record. Brownwood and other low-lying subdivisions were badly flooded.",
+   "real_numbers": {
+    "deaths": null,
+    "damage_nominal_usd": 700000000,
+    "rain_inches": 43,
+    "homes_flooded": null,
+    "jobs_delta": null,
+    "other": "43 inches in 24 hours at Alvin; total damages 'exceed $700 million'."
+   },
+   "decision": null,
+   "sources": [
+    "https://www.hcfcd.org/portals/62/about/flooding-history/historytimeline-24x36-1.pdf"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "whitmire_elected_1981",
+   "year": 1981,
+   "month": 11,
+   "title": "Kathy Whitmire elected; oil peaks",
+   "category": "politics",
+   "summary": "City controller Kathy Whitmire was elected Houston's first woman mayor in November 1981 and served five terms; in 1982 she appointed Lee Brown as the city's first Black police chief. The same year oil averaged $31.77 a barrel, its peak for the era, and Houston's per-capita income stood about 22 percent above the national figure.",
+   "real_numbers": {
+    "deaths": null,
+    "damage_nominal_usd": null,
+    "rain_inches": null,
+    "homes_flooded": null,
+    "jobs_delta": null,
+    "other": "Houston MSA per-capita personal income $13,770 vs U.S. $11,318 in 1981 (121.7%). During the boom the Houston Chamber of Commerce said more than 800 people a week were moving to town (search excerpt of a Texas Monthly article; undated, and other accounts give higher figures)."
+   },
+   "decision": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kathy_Whitmire",
+    "https://www.tshaonline.org/handbook/entries/houston-tx",
+    "https://www.eia.gov/dnav/pet/hist_xls/F000000__3a.xls",
+    "https://fred.stlouisfed.org/data/HOUS448PCPI.txt"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "employment_peak_1982",
+   "year": 1982,
+   "month": 3,
+   "title": "The boom tops out",
+   "category": "economy",
+   "summary": "Houston employment peaked at 1,583,400 jobs in March 1982, and the 75-story Texas Commerce Tower was completed downtown. Then the rig count and oil prices began to slide, and a recession that the rest of the country was leaving took hold in Houston.",
+   "real_numbers": {
+    "deaths": null,
+    "damage_nominal_usd": null,
+    "rain_inches": null,
+    "homes_flooded": null,
+    "jobs_delta": null,
+    "other": "1,583,400 jobs in March 1982 (GHP). Office vacancy was already rising: from 11% in 1980 toward 31% in 1987."
+   },
+   "decision": null,
+   "sources": [
+    "https://wpb.houston.org/app/uploads/2026/07/Houston-Facts-2026_Digital.pdf",
+    "https://en.wikipedia.org/wiki/Timeline_of_Houston",
+    "https://www.fdic.gov/resources/publications/history-eighties/volume-1/history-80s-volume-1-part2-09.pdf"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "office_overbuilding_1983",
+   "year": 1983,
+   "month": null,
+   "title": "155 office towers in twelve months",
+   "category": "economy",
+   "summary": "Developers completed 155 office buildings in Houston in a single year, 1983, even as vacancies climbed. Voters created the Harris County Toll Road Authority that year, and in 1984 Houston passed Philadelphia to become the nation's fourth-largest city.",
+   "real_numbers": {
+    "deaths": null,
+    "damage_nominal_usd": null,
+    "rain_inches": null,
+    "homes_flooded": null,
+    "jobs_delta": null,
+    "other": "155 office buildings completed in 12 months (GHP). Office space per office worker rose 65% in Houston between 1980 and 1987 (FDIC)."
+   },
+   "decision": null,
+   "sources": [
+    "https://wpb.houston.org/app/uploads/2026/07/Houston-Facts-2026_Digital.pdf",
+    "https://www.tshaonline.org/handbook/entries/houston-tx",
+    "https://www.fdic.gov/resources/publications/history-eighties/volume-1/history-80s-volume-1-part2-09.pdf"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "rail_referendum_1983",
+   "year": 1983,
+   "month": 6,
+   "title": "Voters kill a heavy-rail system",
+   "category": "transport",
+   "summary": "In June 1983 voters rejected a $2.35 billion METRO bond issue that would have bought about 400 buses and built an 18.5-mile heavy rail line with a downtown subway. Turnout was light.",
+   "real_numbers": {
+    "deaths": null,
+    "damage_nominal_usd": null,
+    "rain_inches": null,
+    "homes_flooded": null,
+    "jobs_delta": null,
+    "other": "$2.35 billion; 18.5 miles of heavy rail estimated at $1.436 billion; turnout 12.2% (search excerpt of the Christian Science Monitor). Vote percentage not found."
+   },
+   "decision": {
+    "question": "Borrow $2.35 billion for an 18.5-mile heavy rail line and 400 buses?",
+    "historical_choice": "Voters said no.",
+    "alternatives": [
+     "Approve the rail bonds",
+     "Approve a cheaper bus-and-busway package"
+    ],
+    "consequence_note": "METRO turned to transitways in freeway medians; a 1988 plan with rail was approved but undone after Bob Lanier won the mayor's office in 1991, and no rail line opened until 2004."
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/METRORail",
+    "https://csmonitor.com/1983/0613/061317.html"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "hurricane_alicia_1983",
+   "year": 1983,
+   "month": 8,
+   "title": "Hurricane Alicia",
+   "category": "weather",
+   "summary": "Alicia came ashore at Galveston on August 18, 1983 and passed just west of downtown Houston, the first major hurricane to hit the area since Carla. Gravel from rooftops shattered skyscraper windows downtown, thousands of homes were damaged and much of the region lost power.",
+   "real_numbers": {
+    "deaths": 21,
+    "damage_nominal_usd": 3000000000,
+    "rain_inches": 9.95,
+    "homes_flooded": null,
+    "jobs_delta": null,
+    "other": "21 deaths, 7,288 injuries and $3 billion in damage (then the costliest U.S. hurricane); peak rainfall 9.95 inches; 12-foot storm tide. HCFCD's timeline puts Galveston and Harris County damage near $1 billion, mostly from wind."
+   },
+   "decision": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Hurricane_Alicia",
+    "https://www.hcfcd.org/portals/62/about/flooding-history/historytimeline-24x36-1.pdf"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "oil_price_collapse_1986",
+   "year": 1986,
+   "month": null,
+   "title": "Oil price collapses",
+   "category": "oil",
+   "summary": "The average U.S. wellhead price fell from $24.09 a barrel in 1985 to $12.51 in 1986. Houston's unemployment rate jumped from 7.4 percent in January 1986 to 10.5 percent in September while the national rate was falling.",
+   "real_numbers": {
+    "deaths": null,
+    "damage_nominal_usd": null,
+    "rain_inches": null,
+    "homes_flooded": null,
+    "jobs_delta": null,
+    "other": "$24.09 (1985) to $12.51 (1986). One estimate cited by the FDIC: each $1 drop in crude cost Texas 25,000 jobs."
+   },
+   "decision": null,
+   "sources": [
+    "https://www.eia.gov/dnav/pet/hist_xls/F000000__3a.xls",
+    "https://www.fdic.gov/resources/publications/history-eighties/volume-1/history-80s-volume-1-part2-09.pdf"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "oil_bust_trough_1987",
+   "year": 1987,
+   "month": 1,
+   "title": "Bottom of the bust",
+   "category": "economy",
+   "summary": "By January 1987 the Houston area had lost a net 221,900 jobs since March 1982. Office vacancy hit 31 percent, one in six homes and apartments stood empty, and Harris County's tax rolls had shrunk by an estimated $8 billion. In the mid-1980s Houston lost population for the only time in its history.",
+   "real_numbers": {
+    "deaths": null,
+    "damage_nominal_usd": null,
+    "rain_inches": null,
+    "homes_flooded": null,
+    "jobs_delta": -221900,
+    "other": "Office vacancy 31% (1987) vs 11% (1980). Median home resale price fell 23%, from $79,900 (1983) to $61,800 (1988). Foreclosures for 1984-86 were projected to exceed 70,000; some subdivisions saw foreclosure rates above 60%. Per-capita income fell from 118% of the U.S. metro average (1982) to 92% (1988). No sourced year-by-year population loss figures were found."
+   },
+   "decision": {
+    "question": "The one-industry boom is over. Wait for oil to come back, or put civic money and effort into medicine, space, the port and other industries?",
+    "historical_choice": "The Chamber of Commerce, the Economic Development Council and the World Trade Association merged into the Greater Houston Partnership in 1989 to pursue a broader economy.",
+    "alternatives": [
+     "Cut spending and wait for the next oil boom",
+     "Raise taxes to maintain services through the slump"
+    ],
+    "consequence_note": "Jobs regained their 1982 level in April 1990. Later downturns in oil (1998, 2015-16) cost far fewer jobs; in 2015-16 total employment stayed flat."
+   },
+   "sources": [
+    "https://wpb.houston.org/app/uploads/2026/07/Houston-Facts-2026_Digital.pdf",
+    "https://www.fdic.gov/resources/publications/history-eighties/volume-1/history-80s-volume-1-part2-09.pdf",
+    "https://www.tshaonline.org/handbook/entries/houston-tx"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "texas_bank_failures_1988",
+   "year": 1988,
+   "month": null,
+   "title": "The banks go under",
+   "category": "economy",
+   "summary": "Energy and real-estate losses destroyed Texas banking. In 1988 alone 175 Texas banks failed, and the FDIC put about $970 million into Houston's First City Bancorporation in a rescue that ultimately failed. From 1980 through 1989, 425 Texas commercial banks failed, including nine of the state's ten largest bank holding companies.",
+   "real_numbers": {
+    "deaths": null,
+    "damage_nominal_usd": null,
+    "rain_inches": null,
+    "homes_flooded": null,
+    "jobs_delta": null,
+    "other": "175 Texas bank failures in 1988 (assets $47.3 billion, 25% of state banking assets); 134 in 1989; 425 in 1980-89. First City: about $970 million in FDIC open-bank assistance, April 1988. The $970 million figure is from a search excerpt of the GAO report."
+   },
+   "decision": null,
+   "sources": [
+    "https://www.fdic.gov/resources/publications/history-eighties/volume-1/history-80s-volume-1-part2-09.pdf",
+    "https://www.govinfo.gov/content/pkg/GAOREPORTS-GGD-95-37/pdf/GAOREPORTS-GGD-95-37.pdf"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "recovery_and_summit_1990",
+   "year": 1990,
+   "month": 4,
+   "title": "Recovery complete; world leaders visit",
+   "category": "economy",
+   "summary": "In April 1990 the job count finally passed its March 1982 peak. The same year Houston hosted the 16th G7 economic summit at Rice University. The 1990 census counted 1,630,553 people in the city, barely up from 1980.",
+   "real_numbers": {
+    "deaths": null,
+    "damage_nominal_usd": null,
+    "rain_inches": null,
+    "homes_flooded": null,
+    "jobs_delta": null,
+    "other": "City population 1,595,138 (1980) and 1,630,553 (1990)."
+   },
+   "decision": null,
+   "sources": [
+    "https://wpb.houston.org/app/uploads/2026/07/Houston-Facts-2026_Digital.pdf",
+    "https://en.wikipedia.org/wiki/16th_G7_summit",
+    "https://www2.census.gov/library/working-papers/1998/demographics/pop-twps0027/tab22.txt"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "ozone_nonattainment_1990",
+   "year": 1990,
+   "month": 11,
+   "title": "Classified 'severe' for smog",
+   "category": "environment",
+   "summary": "Under the 1990 Clean Air Act amendments the Houston-Galveston-Brazoria area was designated a severe ozone nonattainment area on November 15, 1990, the product of heavy traffic, heat and the largest petrochemical complex in the country. The area has been out of compliance with successive federal ozone standards ever since.",
+   "real_numbers": {
+    "deaths": null,
+    "damage_nominal_usd": null,
+    "rain_inches": null,
+    "homes_flooded": null,
+    "jobs_delta": null,
+    "other": "Severe-17 classification for the 1-hour standard. Reclassified severe for the 1997 8-hour standard (effective Oct. 31, 2008) and, on Oct. 7, 2022, severe for the 2008 standard, with a July 20, 2027 attainment date."
+   },
+   "decision": null,
+   "sources": [
+    "https://www.tceq.texas.gov/airquality/sip/hgb/hgb-ozone-history"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "term_limits_1991",
+   "year": 1991,
+   "month": null,
+   "title": "Term limits",
+   "category": "politics",
+   "summary": "In a 1991 referendum Houston voters limited the mayor, controller and council members to three two-year terms. In 2015 voters changed that to two four-year terms.",
+   "real_numbers": {
+    "deaths": null,
+    "damage_nominal_usd": null,
+    "rain_inches": null,
+    "homes_flooded": null,
+    "jobs_delta": null,
+    "other": ""
+   },
+   "decision": {
+    "question": "Limit city officials to six years in office?",
+    "historical_choice": "Voters approved three two-year terms.",
+    "alternatives": [
+     "Keep unlimited terms",
+     "Adopt longer terms with a limit"
+    ],
+    "consequence_note": "Mayors and council members turned over quickly until the 2015 change to two four-year terms."
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Politics_of_Houston",
+    "https://en.wikipedia.org/wiki/Timeline_of_Houston"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "zoning_referendum_1993",
+   "year": 1993,
+   "month": null,
+   "title": "Zoning loses a third time",
+   "category": "zoning",
+   "summary": "After the bust left neighborhoods worried about decline, the city council in 1991 ordered a zoning ordinance drafted. Put to voters in November 1993, it lost narrowly on a low turnout.",
+   "real_numbers": {
+    "deaths": null,
+    "damage_nominal_usd": null,
+    "rain_inches": null,
+    "homes_flooded": null,
+    "jobs_delta": null,
+    "other": "Margin reported as 52-48 (Dallas Fed), 51.9-48.1 (law review) or 53-47 (Reason), all from search excerpts. Raw counts not found."
+   },
+   "decision": {
+    "question": "Adopt Houston's first zoning ordinance?",
+    "historical_choice": "Voters rejected it, roughly 52 percent to 48 percent.",
+    "alternatives": [
+     "Adopt zoning",
+     "Adopt neighborhood-by-neighborhood zoning by petition"
+    ],
+    "consequence_note": "Houston remains the largest U.S. city without use zoning, relying on deed restrictions the city helps enforce plus rules on lot size, setbacks and parking; an ordinance that the American Planning Association's magazine dates to 2001 (other accounts say 1998-99) sharply cut minimum lot sizes inside Loop 610, allowing townhouse infill."
+   },
+   "sources": [
+    "https://fraser.stlouisfed.org/files/docs/publications/frbdal_hb/frbdal_hb_199311.pdf",
+    "https://reason.com/1994/02/01/politics-the-dead-zone/",
+    "https://wpb.houston.org/app/uploads/2026/07/Houston-Facts-2026_Digital.pdf",
+    "https://www.planning.org/planning/2020/jan/the-z-word/"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "rockets_championships_1994",
+   "year": 1994,
+   "month": 6,
+   "title": "Rockets win back-to-back titles",
+   "category": "culture",
+   "summary": "The Houston Rockets, led by Hakeem Olajuwon, won the NBA championship in 1994 and again in 1995, the city's first major-league titles since the Oilers' AFL crowns.",
+   "real_numbers": {
+    "deaths": null,
+    "damage_nominal_usd": null,
+    "rain_inches": null,
+    "homes_flooded": null,
+    "jobs_delta": null,
+    "other": ""
+   },
+   "decision": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Houston_Rockets",
+    "https://www.click2houston.com/news/local/2020/05/25/timeline-houstons-firsts-from-the-momentous-to-the-mundane-and-everything-in-between/"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "oilers_leave_1996",
+   "year": 1996,
+   "month": null,
+   "title": "The Oilers leave",
+   "category": "culture",
+   "summary": "After the city declined to build a new stadium, the Oilers played their last Houston season in 1996 and moved to Tennessee. The NFL returned with the expansion Texans in 2002.",
+   "real_numbers": {
+    "deaths": null,
+    "damage_nominal_usd": null,
+    "rain_inches": null,
+    "homes_flooded": null,
+    "jobs_delta": null,
+    "other": "The stadium-dispute framing is general knowledge; the fetched sources confirm only the dates (last season 1996, Texans founded 1999, first season 2002)."
+   },
+   "decision": {
+    "question": "The football team wants a new publicly funded stadium or it will leave. Pay?",
+    "historical_choice": "Houston refused; the team left.",
+    "alternatives": [
+     "Fund a new stadium",
+     "Renovate the Astrodome again"
+    ],
+    "consequence_note": "Houston opened three new venues within a few years anyway: a ballpark (2000), a football stadium (2002) and an arena (2003)."
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Houston_Oilers",
+    "https://www.tshaonline.org/handbook/entries/houston-tx",
+    "https://en.wikipedia.org/wiki/Houston_Texans"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "kingwood_annexation_1996",
+   "year": 1996,
+   "month": 12,
+   "title": "Kingwood annexed",
+   "category": "annexation",
+   "summary": "On December 11, 1996 Houston annexed Kingwood, an affluent planned community in the far northeast (population given as 43,000 to 55,000 depending on the source), over the furious opposition of its residents. Mayor Bob Lanier expected a net gain of about $4 million a year.",
+   "real_numbers": {
+    "deaths": null,
+    "damage_nominal_usd": null,
+    "rain_inches": null,
+    "homes_flooded": null,
+    "jobs_delta": null,
+    "other": "About 30 sq mi; population over 55,000 (Texas House Research Organization) or about 43,000 added with Jacintoport (Wikipedia). City area reached 579 sq mi."
+   },
+   "decision": {
+    "question": "Kingwood is prosperous, already built and inside your ETJ, and its residents do not want you. Annex it?",
+    "historical_choice": "The city annexed it without a vote of residents.",
+    "alternatives": [
+     "Leave Kingwood unincorporated",
+     "Offer a limited-purpose agreement that shares sales tax instead"
+    ],
+    "consequence_note": "The backlash drove the Legislature to rewrite annexation law in 1999; Houston has made almost no general-purpose annexations since and uses limited-purpose agreements with utility districts instead."
+   },
+   "sources": [
+    "https://hro.house.texas.gov/focus/annex.pdf",
+    "https://en.wikipedia.org/wiki/Kingwood,_Houston",
+    "https://preflight.houstontx.gov/planning/Annexation/docs_pdfs/HoustonAnnexationHistory.pdf"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "lee_brown_elected_1997",
+   "year": 1997,
+   "month": null,
+   "title": "First Black mayor",
+   "category": "politics",
+   "summary": "Lee P. Brown, a former Houston police chief, was elected the city's first African American mayor in 1997 and served three terms.",
+   "real_numbers": {
+    "deaths": null,
+    "damage_nominal_usd": null,
+    "rain_inches": null,
+    "homes_flooded": null,
+    "jobs_delta": null,
+    "other": ""
+   },
+   "decision": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lee_P._Brown",
+    "https://www.tshaonline.org/handbook/entries/houston-tx"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "annexation_reform_1999",
+   "year": 1999,
+   "month": null,
+   "title": "Legislature reins in annexation",
+   "category": "annexation",
+   "summary": "Prompted in large part by the Kingwood fight, the Legislature passed Senate Bill 89 in 1999, requiring cities to publish annexation plans three years ahead and to negotiate services. General-purpose annexation by Houston all but stopped.",
+   "real_numbers": {
+    "deaths": null,
+    "damage_nominal_usd": null,
+    "rain_inches": null,
+    "homes_flooded": null,
+    "jobs_delta": null,
+    "other": "Since 1999 Houston has done only two general-purpose annexations, both requested by owners, and 196 limited-purpose annexations by 2012 (city planning)."
+   },
+   "decision": null,
+   "sources": [
+    "https://lrl.texas.gov/scanned/hroBillAnalyses/76-0/SB89.PDF",
+    "https://preflight.houstontx.gov/planning/Annexation/docs_pdfs/HoustonAnnexationHistory.pdf",
+    "https://www.tshaonline.org/handbook/entries/houston-tx"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "smog_capital_1999",
+   "year": 1999,
+   "month": null,
+   "title": "Houston overtakes Los Angeles for smog",
+   "category": "environment",
+   "summary": "In 1999 Houston recorded more days over the federal ozone limit than Los Angeles, taking an unwanted title as the nation's smog capital and forcing tougher controls on ship channel industry and vehicles. Bad-ozone days have fallen substantially since.",
+   "real_numbers": {
+    "deaths": null,
+    "damage_nominal_usd": null,
+    "rain_inches": null,
+    "homes_flooded": null,
+    "jobs_delta": null,
+    "other": "Counts differ by source: 44 exceedance days vs 43 for Los Angeles in one report, 52 vs 41 in another (search excerpts)."
+   },
+   "decision": null,
+   "sources": [
+    "https://www.cbsnews.com/news/welcome-to-smog-city",
+    "https://www.houstonpress.com/news/three-peat-heat-6561287/",
+    "https://www.tceq.texas.gov/airquality/sip/hgb/hgb-ozone-history"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "enron_field_and_no_majority_2000",
+   "year": 2000,
+   "month": null,
+   "title": "A downtown ballpark; a city with no majority",
+   "category": "culture",
+   "summary": "The Astros moved from the Astrodome to a new retractable-roof ballpark downtown, then called Enron Field, in 2000. The census that year found that the Houston metro area no longer had any racial or ethnic majority.",
+   "real_numbers": {
+    "deaths": null,
+    "damage_nominal_usd": null,
+    "rain_inches": null,
+    "homes_flooded": null,
+    "jobs_delta": null,
+    "other": "City population 1,953,631 in 2000; metro 4,715,407 (current 10-county definition)."
+   },
+   "decision": null,
+   "sources": [
+    "https://wpb.houston.org/app/uploads/2026/07/Houston-Facts-2026_Digital.pdf",
+    "https://en.wikipedia.org/wiki/History_of_Houston"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "tropical_storm_allison_2001",
+   "year": 2001,
+   "month": 6,
+   "title": "Tropical Storm Allison",
+   "category": "flood",
+   "summary": "Allison came ashore on June 5, 2001, drifted away, then returned over Houston on the night of June 8-9 and dumped extreme rain on already soaked ground. Twenty-two people died in Harris County, about 73,000 homes and 95,000 vehicles flooded, downtown was inundated, and Texas Medical Center hospitals lost power when their basements flooded, destroying decades of research.",
+   "real_numbers": {
+    "deaths": 22,
+    "damage_nominal_usd": 5000000000,
+    "rain_inches": 38.6,
+    "homes_flooded": 73000,
+    "jobs_delta": null,
+    "other": "Harris County: 22 deaths, 73,000 residences and 95,000 vehicles damaged, over $5 billion (HCFCD; GHP says $4.9 billion). Peak six-day rainfall 38.6 inches at the Port of Houston (Wikipedia; GHP says 35.67); Hobby Airport 20.84 inches June 5-10. Whole storm: 50 deaths and $8.5 billion. Texas Medical Center damage: over $2 billion (Wikipedia); the medical school lost 90,000 research animals and 25 years of research data."
+   },
+   "decision": {
+    "question": "The Medical Center's power plants, labs and records were in basements that flooded. Rebuild as before, or spend heavily to move critical systems up and wall off the campus?",
+    "historical_choice": "Institutions raised electrical and research facilities above flood level and installed flood gates and doors; the county re-mapped floodplains and widened Brays and other bayous.",
+    "alternatives": [
+     "Restore the old layout quickly",
+     "Relocate vulnerable hospitals out of the Brays Bayou floodplain"
+    ],
+    "consequence_note": "The flood defenses are generally credited with keeping the Medical Center operating through Harvey in 2017 (general reporting, not separately sourced here)."
+   },
+   "sources": [
+    "https://www.hcfcd.org/About/Harris-Countys-Flooding-History",
+    "https://www.hcfcd.org/portals/62/about/flooding-history/historytimeline-24x36-1.pdf",
+    "https://en.wikipedia.org/wiki/Tropical_Storm_Allison",
+    "https://wpb.houston.org/app/uploads/2026/07/Houston-Facts-2026_Digital.pdf"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "enron_collapse_2001",
+   "year": 2001,
+   "month": 12,
+   "title": "Enron collapses",
+   "category": "economy",
+   "summary": "Enron, the Houston energy trader that had put its name on the new ballpark, filed for bankruptcy on December 2, 2001 after its accounting fraud came to light. With $63.4 billion in assets it was then the largest corporate bankruptcy in U.S. history; thousands of Houston employees lost jobs and retirement savings, and its auditor Arthur Andersen was destroyed.",
+   "real_numbers": {
+    "deaths": null,
+    "damage_nominal_usd": null,
+    "rain_inches": null,
+    "homes_flooded": null,
+    "jobs_delta": null,
+    "other": "$63.4 billion in assets. A sourced count of Houston jobs lost was not found."
+   },
+   "decision": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Enron_scandal",
+    "https://en.wikipedia.org/wiki/Enron"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "texans_2002",
+   "year": 2002,
+   "month": null,
+   "title": "NFL returns: the Texans",
+   "category": "culture",
+   "summary": "The expansion Houston Texans began play in 2002 in a new stadium (now NRG Stadium) next to the Astrodome, bringing the NFL back six years after the Oilers left.",
+   "real_numbers": {
+    "deaths": null,
+    "damage_nominal_usd": null,
+    "rain_inches": null,
+    "homes_flooded": null,
+    "jobs_delta": null,
+    "other": ""
+   },
+   "decision": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Houston_Texans",
+    "https://wpb.houston.org/app/uploads/2026/07/Houston-Facts-2026_Digital.pdf",
+    "https://www.tshaonline.org/handbook/entries/houston-tx"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "rail_referendum_2003",
+   "year": 2003,
+   "month": 11,
+   "title": "Voters narrowly approve light rail expansion",
+   "category": "transport",
+   "summary": "In November 2003 voters approved METRO Solutions, a regional plan to extend light rail and expand bus service, by 52 percent to 48 percent, twenty years after rejecting heavy rail.",
+   "real_numbers": {
+    "deaths": null,
+    "damage_nominal_usd": null,
+    "rain_inches": null,
+    "homes_flooded": null,
+    "jobs_delta": null,
+    "other": "52% to 48%. The 2013-2015 openings are from general knowledge."
+   },
+   "decision": {
+    "question": "Approve a plan to expand light rail beyond the starter line?",
+    "historical_choice": "Voters said yes, 52-48.",
+    "alternatives": [
+     "Reject rail and spend the money on roads and buses",
+     "Approve buses only"
+    ],
+    "consequence_note": "The first 7.5-mile line opened weeks later; three more lines opened in 2013-2015, far behind the original schedule."
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Houston_Metro",
+    "https://en.wikipedia.org/wiki/METRORail"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "metrorail_opens_2004",
+   "year": 2004,
+   "month": 1,
+   "title": "Light rail opens; Super Bowl XXXVIII",
+   "category": "transport",
+   "summary": "METRORail's 7.5-mile Main Street line opened on January 1, 2004, the city's first rail transit since 1940. A month later Houston hosted Super Bowl XXXVIII in its new football stadium.",
+   "real_numbers": {
+    "deaths": null,
+    "damage_nominal_usd": null,
+    "rain_inches": null,
+    "homes_flooded": null,
+    "jobs_delta": null,
+    "other": "7.5 miles."
+   },
+   "decision": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Timeline_of_Houston",
+    "https://wpb.houston.org/app/uploads/2026/07/Houston-Facts-2026_Digital.pdf",
+    "https://en.wikipedia.org/wiki/Super_Bowl_XXXVIII"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "katrina_evacuees_2005",
+   "year": 2005,
+   "month": 9,
+   "title": "Houston takes in Katrina evacuees",
+   "category": "disaster",
+   "summary": "After Hurricane Katrina flooded New Orleans, Houston opened the Astrodome and nearby halls to busloads of evacuees; about 27,000 people sheltered at the complex. Estimates of the total who came to the Houston area run as high as 250,000, and as many as 150,000 were still there a year later.",
+   "real_numbers": {
+    "deaths": null,
+    "damage_nominal_usd": null,
+    "rain_inches": null,
+    "homes_flooded": null,
+    "jobs_delta": null,
+    "other": "Estimates: 'more than 100,000' (GHP), about 200,000 resettled (Wikipedia), up to 250,000 with as many as 150,000 remaining a year later (Texas Tribune). About 27,000 sheltered at the Astrodome/Reliant complex."
+   },
+   "decision": {
+    "question": "Tens of thousands of people are stranded in New Orleans. Open the Astrodome and the city's services to them?",
+    "historical_choice": "Houston and Harris County opened the Astrodome complex within days and helped evacuees into apartments and schools.",
+    "alternatives": [
+     "Accept only a capped number",
+     "Decline and leave sheltering to Louisiana and FEMA"
+    ],
+    "consequence_note": "Many evacuees stayed for good, adding to the city's population; five years later the Texas Tribune found Houstonians still divided about the influx."
+   },
+   "sources": [
+    "https://www.texastribune.org/2010/08/30/five-years-houstonians-conflicted-about-katrina",
+    "https://pubmed.ncbi.nlm.nih.gov/17004527/",
+    "https://wpb.houston.org/app/uploads/2026/07/Houston-Facts-2026_Digital.pdf",
+    "https://en.wikipedia.org/wiki/History_of_Houston"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "hurricane_rita_evacuation_2005",
+   "year": 2005,
+   "month": 9,
+   "title": "The Rita evacuation",
+   "category": "disaster",
+   "summary": "Three weeks after Katrina, Category 5 Hurricane Rita aimed at the upper Texas coast and an estimated 2.5 to 3.7 million people tried to leave at once. Freeways locked up for a hundred miles in extreme heat; trips to Dallas took 24 to 36 hours. Rita turned east and spared Houston, but about 107 people died in the evacuation itself, including 23 nursing-home residents in a bus fire near Dallas.",
+   "real_numbers": {
+    "deaths": 107,
+    "damage_nominal_usd": null,
+    "rain_inches": null,
+    "homes_flooded": null,
+    "jobs_delta": null,
+    "other": "107 evacuation-related deaths reported by the Houston Chronicle (range 90-118), including 23 in a bus fire near Wilmer; 2.5 to 3.7 million evacuees."
+   },
+   "decision": {
+    "question": "A Category 5 storm is three days out. Urge everyone to leave, or only people in surge zones?",
+    "historical_choice": "Officials urged a broad evacuation and millions outside the surge zones left too.",
+    "alternatives": [
+     "Evacuate surge zones by zip code and tell everyone else to shelter in place",
+     "Order no evacuation"
+    ],
+    "consequence_note": "The evacuation killed far more people than the storm. Contraflow lanes had to be improvised while it was under way; the experience is widely cited as the reason later plans evacuate by surge zone and why no general evacuation was ordered for Harvey (general reporting, not separately sourced here)."
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Hurricane_Rita",
+    "https://en.wikipedia.org/wiki/History_of_Houston"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "hurricane_ike_2008",
+   "year": 2008,
+   "month": 9,
+   "title": "Hurricane Ike",
+   "category": "weather",
+   "summary": "Ike made landfall on Galveston Island at 2:10 a.m. on September 13, 2008 with a 12-to-15-foot surge across Harris County's bayfront; Bolivar Peninsula was devastated. Winds knocked out power to 2.2 million CenterPoint customers, some for weeks, and blew windows out of downtown towers.",
+   "real_numbers": {
+    "deaths": 11,
+    "damage_nominal_usd": 27000000000,
+    "rain_inches": null,
+    "homes_flooded": 3850,
+    "jobs_delta": null,
+    "other": "Harris County: 11 deaths, 2,400 injuries, 92,000 homes damaged, 2,550 homes flooded by surge and 1,300 by rain (HCFCD). U.S. damage about $27 billion (HCFCD; about $30 billion per Wikipedia). 2.2 million CenterPoint customers lost power, 75% restored by day 10. 1.2 to 1.5 million people evacuated."
+   },
+   "decision": {
+    "question": "Ike's surge came close to swamping the ship channel's refineries. Commit to a coastal barrier (the 'Ike Dike')?",
+    "historical_choice": "The idea was studied for more than a decade; Congress authorized the Coastal Texas Project in 2022 and has so far appropriated little construction money.",
+    "alternatives": [
+     "Rely on local levees and elevating buildings",
+     "Retreat from the most exposed shoreline"
+    ],
+    "consequence_note": "As of 2026 the barrier is unbuilt; GHP notes a $5 million federal appropriation in 2026. (The 2022 authorization is from general knowledge.)"
+   },
+   "sources": [
+    "https://www.hcfcd.org/About/Harris-Countys-Flooding-History/Hurricane-Ike-2008",
+    "https://www.hcfcd.org/portals/62/about/flooding-history/historytimeline-24x36-1.pdf",
+    "https://en.wikipedia.org/wiki/Hurricane_Ike",
+    "https://wpb.houston.org/app/uploads/2026/07/Houston-Facts-2026_Digital.pdf"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "annise_parker_elected_2009",
+   "year": 2009,
+   "month": null,
+   "title": "Annise Parker elected mayor",
+   "category": "politics",
+   "summary": "City controller Annise Parker was elected mayor in 2009, making Houston the first U.S. city of more than a million people to elect an openly gay mayor.",
+   "real_numbers": {
+    "deaths": null,
+    "damage_nominal_usd": null,
+    "rain_inches": null,
+    "homes_flooded": null,
+    "jobs_delta": null,
+    "other": ""
+   },
+   "decision": null,
+   "sources": [
+    "https://www.tshaonline.org/handbook/entries/houston-tx",
+    "https://en.wikipedia.org/wiki/Annise_Parker",
+    "https://en.wikipedia.org/wiki/Timeline_of_Houston"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "shale_boom_2010",
+   "year": 2011,
+   "month": 11,
+   "title": "Shale boom: first big metro to recover",
+   "category": "oil",
+   "summary": "Horizontal drilling and fracking set off a new oil boom run largely from Houston. By November 2011 the metro had regained its pre-recession job level, the first major metro to do so, and between December 2009 and December 2014 it added about 459,000 jobs as oil held near $95 a barrel.",
+   "real_numbers": {
+    "deaths": null,
+    "damage_nominal_usd": null,
+    "rain_inches": null,
+    "homes_flooded": null,
+    "jobs_delta": 458600,
+    "other": "Jobs: 2,538,000 (Dec 2009) to 2,996,600 (Dec 2014), seasonally adjusted. Oil: $95.73 (2011), $94.52 (2012), $95.99 (2013). The metro added 156,371 residents in the year to July 2014, the most of any U.S. metro."
+   },
+   "decision": null,
+   "sources": [
+    "https://wpb.houston.org/app/uploads/2026/07/Houston-Facts-2026_Digital.pdf",
+    "https://fred.stlouisfed.org/data/HOUS448NA.txt",
+    "https://www.eia.gov/dnav/pet/hist_xls/F000000__3a.xls"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "oil_bust_2014",
+   "year": 2014,
+   "month": 6,
+   "title": "Oil crashes again",
+   "category": "oil",
+   "summary": "Oil peaked at about $108 a barrel in June 2014 and then lost roughly three-quarters of its value over the next 18 months. Nearly 80,000 energy-related jobs disappeared, but total employment stayed flat rather than collapsing, helped by a $60 billion wave of chemical plant construction on the Gulf Coast.",
+   "real_numbers": {
+    "deaths": null,
+    "damage_nominal_usd": null,
+    "rain_inches": null,
+    "homes_flooded": null,
+    "jobs_delta": null,
+    "other": "Nearly 80,000 energy-related jobs lost (GHP). Total nonfarm jobs: 2,996,600 (Dec 2014), 2,994,200 (Dec 2015), 2,995,700 (Dec 2016). Annual oil price $87.39 (2014), $44.39 (2015), $38.29 (2016). Per-capita income fell from 118% of the U.S. level (2014) to 104% (2016)."
+   },
+   "decision": null,
+   "sources": [
+    "https://wpb.houston.org/app/uploads/2026/07/Houston-Facts-2026_Digital.pdf",
+    "https://fred.stlouisfed.org/data/HOUS448NA.txt",
+    "https://www.eia.gov/dnav/pet/hist_xls/F000000__3a.xls"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "memorial_day_flood_2015",
+   "year": 2015,
+   "month": 5,
+   "title": "Memorial Day flood",
+   "category": "flood",
+   "summary": "On the night of May 25-26, 2015 nearly 11 inches of rain fell in three hours over Brays Bayou in southwest Houston. Seven people died in Harris County and thousands of structures flooded, many in Meyerland.",
+   "real_numbers": {
+    "deaths": 7,
+    "damage_nominal_usd": null,
+    "rain_inches": 11,
+    "homes_flooded": 6000,
+    "jobs_delta": null,
+    "other": "'More than 6,000 structures' and seven fatalities (HCFCD timeline). A Click2Houston report of the district's findings (search excerpt) counted 3,015 homes and eight deaths, so homes_flooded here is a structures figure and an upper reading."
+   },
+   "decision": null,
+   "sources": [
+    "https://www.hcfcd.org/portals/62/about/flooding-history/historytimeline-24x36-1.pdf",
+    "https://en.wikipedia.org/wiki/2015_Texas–Oklahoma_flood_and_tornado_outbreak"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "hero_referendum_2015",
+   "year": 2015,
+   "month": 11,
+   "title": "Voters repeal the equal rights ordinance",
+   "category": "civil_rights",
+   "summary": "On November 3, 2015 Houston voters rejected the Houston Equal Rights Ordinance, a broad anti-discrimination law passed by the council, by 61 percent to 39 percent. On the same ballot they lengthened city terms of office to four years, with a two-term limit.",
+   "real_numbers": {
+    "deaths": null,
+    "damage_nominal_usd": null,
+    "rain_inches": null,
+    "homes_flooded": null,
+    "jobs_delta": null,
+    "other": "61% to 39%."
+   },
+   "decision": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/2015_Houston,_Texas_Proposition_1",
+    "https://en.wikipedia.org/wiki/Politics_of_Houston"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "tax_day_flood_2016",
+   "year": 2016,
+   "month": 4,
+   "title": "Tax Day flood",
+   "category": "flood",
+   "summary": "On April 17-18, 2016 storms dropped 12 to 16 inches in about twelve hours across northern and western Harris County, the second catastrophic flood in under a year. Addicks and Barker reservoirs reached record pool levels.",
+   "real_numbers": {
+    "deaths": 7,
+    "damage_nominal_usd": 2700000000,
+    "rain_inches": 16,
+    "homes_flooded": 9820,
+    "jobs_delta": null,
+    "other": "Harris County: seven fatalities, an estimated 9,820 structures flooded, 12-16 inches in 12 hours (HCFCD). $2.7 billion is Wikipedia's figure for the whole storm complex, which lists 8 deaths."
+   },
+   "decision": null,
+   "sources": [
+    "https://www.hcfcd.org/portals/62/about/flooding-history/historytimeline-24x36-1.pdf",
+    "https://en.wikipedia.org/wiki/April_2016_North_American_storm_complex"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "hurricane_harvey_2017",
+   "year": 2017,
+   "month": 8,
+   "title": "Hurricane Harvey",
+   "category": "flood",
+   "summary": "Harvey hit the Texas coast near Port Aransas as a Category 4 hurricane on August 25, 2017, then stalled. Over four days 26 to 47 inches of rain fell across Harris County, about a trillion gallons; 154,170 homes flooded there and 36 people died. Addicks and Barker reservoirs filled beyond anything in their history, flooding neighborhoods upstream and, when releases began, downstream.",
+   "real_numbers": {
+    "deaths": 36,
+    "damage_nominal_usd": 125000000000,
+    "rain_inches": 47,
+    "homes_flooded": 154170,
+    "jobs_delta": null,
+    "other": "Harris County (HCFCD final report as reported by Community Impact): 154,170 homes flooded, 36 deaths, 26-47 inches Aug. 25-29, over 300,000 vehicles flooded, only 36% of flooded homes insured. NWS Houston's earlier summary said nearly 136,000 structures. Storm-wide: $125 billion (NOAA), 68 direct deaths in Texas (107 total per Wikipedia), U.S. record 60.58 inches at Nederland; 56.00 inches at Friendswood and 54.00 near Bunker Hill Village in the Houston area."
+   },
+   "decision": {
+    "question": "A slow-moving hurricane will sit over the region for days. Order a mass evacuation, remembering Rita, or tell people to stay put?",
+    "historical_choice": "City and county leaders did not order a general evacuation.",
+    "alternatives": [
+     "Order a full evacuation of the city",
+     "Evacuate only neighborhoods that flooded in 2015 and 2016"
+    ],
+    "consequence_note": "There was no repeat of Rita's highway deaths, but tens of thousands had to be rescued from flooded homes. The decision is drawn from general reporting and is not separately sourced here."
+   },
+   "sources": [
+    "https://communityimpact.com/news/2018/06/08/hurricane-harvey-damage-report-harris-county",
+    "https://www.weather.gov/hgx/hurricaneharvey",
+    "https://en.wikipedia.org/wiki/Hurricane_Harvey",
+    "https://www.hcfcd.org/About/Harris-Countys-Flooding-History/Hurricane-Harvey"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "astros_world_series_2017",
+   "year": 2017,
+   "month": 11,
+   "title": "Astros win their first World Series",
+   "category": "culture",
+   "summary": "Two months after Harvey, the Astros beat the Los Angeles Dodgers in seven games, finishing on November 1, 2017, for the first World Series title in franchise history. They won again in 2022 against the Philadelphia Phillies.",
+   "real_numbers": {
+    "deaths": null,
+    "damage_nominal_usd": null,
+    "rain_inches": null,
+    "homes_flooded": null,
+    "jobs_delta": null,
+    "other": ""
+   },
+   "decision": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/2017_World_Series",
+    "https://wpb.houston.org/app/uploads/2026/07/Houston-Facts-2026_Digital.pdf"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "annexation_consent_2017",
+   "year": 2017,
+   "month": 12,
+   "title": "State ends annexation without consent",
+   "category": "annexation",
+   "summary": "Senate Bill 6, effective December 1, 2017, required cities in counties of 500,000 or more to win the approval of residents or landowners before annexing them. In 2019 House Bill 347 extended the rule statewide, closing the era of unilateral annexation that built Houston.",
+   "real_numbers": {
+    "deaths": null,
+    "damage_nominal_usd": null,
+    "rain_inches": null,
+    "homes_flooded": null,
+    "jobs_delta": null,
+    "other": ""
+   },
+   "decision": null,
+   "sources": [
+    "https://capitol.texas.gov/tlodocs/851/analysis/html/SB00006F.htm",
+    "https://capitol.texas.gov/tlodocs/86R/analysis/html/HB00347E.htm"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "flood_bond_2018",
+   "year": 2018,
+   "month": 8,
+   "title": "Voters approve $2.5 billion flood bond",
+   "category": "flood",
+   "summary": "On August 25, 2018, the first anniversary of Harvey's landfall, Harris County voters approved $2.5 billion in bonds for flood control projects with about 86 percent in favor.",
+   "real_numbers": {
+    "deaths": null,
+    "damage_nominal_usd": null,
+    "rain_inches": null,
+    "homes_flooded": null,
+    "jobs_delta": null,
+    "other": "129,944 votes (85.64%) for, 21,790 (14.36%) against; turnout 6.7% of registered voters (unofficial final count, from a search excerpt of Community Impact)."
+   },
+   "decision": {
+    "question": "Raise property taxes to fund $2.5 billion in channel widening, detention basins and buyouts?",
+    "historical_choice": "Voters approved it overwhelmingly.",
+    "alternatives": [
+     "Reject the bond and rely on federal recovery money",
+     "Pass a smaller bond limited to buyouts"
+    ],
+    "consequence_note": "The bond funded hundreds of projects, though rising costs and gaps in federal matching money left parts of the program short."
+   },
+   "sources": [
+    "https://www.hcfcd.org/About/Harris-Countys-Flooding-History/Hurricane-Harvey",
+    "https://communityimpact.com/houston/spring-klein/city-county/2018/08/25/harris-county-flood-bond-election-results"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "tropical_storm_imelda_2019",
+   "year": 2019,
+   "month": 9,
+   "title": "Tropical Storm Imelda",
+   "category": "flood",
+   "summary": "Imelda formed just off the coast on September 17, 2019 and two days later unloaded on the area between Houston and Beaumont, with more than 43 inches in the worst-hit spots. Parts of Harris County flooded again barely two years after Harvey.",
+   "real_numbers": {
+    "deaths": 5,
+    "damage_nominal_usd": 5000000000,
+    "rain_inches": 44.29,
+    "homes_flooded": null,
+    "jobs_delta": null,
+    "other": "Storm-wide: five deaths directly from flooding (two in Harris County, three in Jefferson County; Wikipedia's summary box lists 7 in all), over $5 billion in damage, maximum 44.29 inches near Fannett in Jefferson County. About 8,200 homes flooded across Harris, Jefferson, Liberty and Montgomery counties; a Harris County-only count was not confirmed, so homes_flooded is null."
+   },
+   "decision": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Tropical_Storm_Imelda_(2019)"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "metronext_bond_2019",
+   "year": 2019,
+   "month": 11,
+   "title": "METRONext transit bond passes",
+   "category": "transport",
+   "summary": "In November 2019 voters approved METRO's $3.5 billion METRONext bond with 68 percent support, for bus rapid transit, light rail extensions and better bus service.",
+   "real_numbers": {
+    "deaths": null,
+    "damage_nominal_usd": null,
+    "rain_inches": null,
+    "homes_flooded": null,
+    "jobs_delta": null,
+    "other": "$3.5 billion in bonds; approved by nearly two to one (68% in reports found via search)."
+   },
+   "decision": {
+    "question": "Authorize $3.5 billion in transit bonds without raising taxes?",
+    "historical_choice": "Voters approved it by about two to one.",
+    "alternatives": [
+     "Reject the bond",
+     "Fund highway widening instead"
+    ],
+    "consequence_note": "Delivery has been slow, and a later METRO board shelved major bus rapid transit elements of the plan (general reporting, not separately sourced here)."
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Houston_Metro"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "covid_oil_negative_2020",
+   "year": 2020,
+   "month": 4,
+   "title": "COVID-19 and negative oil",
+   "category": "economy",
+   "summary": "The pandemic shut much of the economy in March 2020. Houston lost about 367,000 jobs between February and April, and on April 20 the price of West Texas Intermediate crude for May delivery fell below zero, to about minus $37 a barrel, for the first time in history.",
+   "real_numbers": {
+    "deaths": null,
+    "damage_nominal_usd": null,
+    "rain_inches": null,
+    "homes_flooded": null,
+    "jobs_delta": -367500,
+    "other": "Jobs 3,199,700 (Feb 2020) to 2,832,200 (Apr 2020), seasonally adjusted; GHP says over 350,000 lost in March and April. GHP: nearly 85,000 infections and nearly 1,200 deaths in the first four months. On June 2, 2020 more than 60,000 people marched in Houston after the killing of Houston native George Floyd."
+   },
+   "decision": null,
+   "sources": [
+    "https://fred.stlouisfed.org/data/HOUS448NA.txt",
+    "https://wpb.houston.org/app/uploads/2026/07/Houston-Facts-2026_Digital.pdf",
+    "https://en.wikipedia.org/wiki/2020_Russia–Saudi_Arabia_oil_price_war"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "winter_storm_uri_2021",
+   "year": 2021,
+   "month": 2,
+   "title": "Winter Storm Uri and the grid failure",
+   "category": "weather",
+   "summary": "In mid-February 2021 Arctic air drove Houston's temperature to 13 degrees F on February 16 and the state power grid came close to collapse. More than 4.5 million Texas homes and businesses lost power, many for days; pipes burst across the city and Houston's 2.3 million residents were put under a boil-water notice.",
+   "real_numbers": {
+    "deaths": 246,
+    "damage_nominal_usd": 26500000000,
+    "rain_inches": null,
+    "homes_flooded": null,
+    "jobs_delta": null,
+    "other": "Statewide: at least 246 deaths (estimates run as high as 702) and at least $26.5 billion in damage per Wikipedia. Houston-area CenterPoint outages were reported at about 1.1 to 1.2 million customers (search excerpts). Houston low of 13 F on Feb. 16 (NWS); up to four inches of sleet and snow (GHP). The boil-water notice covered the city's 2.3 million residents and was lifted Feb. 21 (search excerpts)."
+   },
+   "decision": null,
+   "sources": [
+    "https://www.weather.gov/hgx/2021ValentineStorm",
+    "https://en.wikipedia.org/wiki/2021_Texas_power_crisis",
+    "https://www.texastribune.org/2021/02/15/rolling-blackouts-texas/"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "astroworld_2021",
+   "year": 2021,
+   "month": 11,
+   "title": "Astroworld festival crowd crush",
+   "category": "disaster",
+   "summary": "On November 5, 2021 a crowd surge during Travis Scott's performance at the Astroworld Festival in NRG Park killed ten people.",
+   "real_numbers": {
+    "deaths": 10,
+    "damage_nominal_usd": null,
+    "rain_inches": null,
+    "homes_flooded": null,
+    "jobs_delta": null,
+    "other": ""
+   },
+   "decision": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Astroworld_Festival_crowd_crush"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "corporate_relocations_2022",
+   "year": 2022,
+   "month": null,
+   "title": "ExxonMobil and Chevron move headquarters to Houston",
+   "category": "economy",
+   "summary": "ExxonMobil announced in 2022 that it would move its headquarters to its campus in Spring, north of Houston, the third Fortune 500 company to choose the Houston area in 14 months. Chevron moved its headquarters to Houston from San Ramon, California in 2025.",
+   "real_numbers": {
+    "deaths": null,
+    "damage_nominal_usd": null,
+    "rain_inches": null,
+    "homes_flooded": null,
+    "jobs_delta": null,
+    "other": ""
+   },
+   "decision": null,
+   "sources": [
+    "https://wpb.houston.org/app/uploads/2026/07/Houston-Facts-2026_Digital.pdf",
+    "https://en.wikipedia.org/wiki/ExxonMobil"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "hisd_takeover_2023",
+   "year": 2023,
+   "month": 6,
+   "title": "State takes over Houston ISD",
+   "category": "politics",
+   "summary": "On June 1, 2023 the Texas Education Agency replaced the elected board of the Houston Independent School District, the largest in Texas, with an appointed board of managers and installed Mike Miles as superintendent, citing years of failing ratings at one high school.",
+   "real_numbers": {
+    "deaths": null,
+    "damage_nominal_usd": null,
+    "rain_inches": null,
+    "homes_flooded": null,
+    "jobs_delta": null,
+    "other": "In December 2026 the Texas Tribune reported that the board would consider Miles's resignation (search excerpt; outcome not confirmed here)."
+   },
+   "decision": null,
+   "sources": [
+    "https://tea.texas.gov/about-tea/newsroom/texas-education-agency-names-new-houston-isd-superintendent-and-appoints-board-managers",
+    "https://www.texastribune.org/2023/06/01/tea-houston-isd-takeover-superintendent"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "derecho_2024",
+   "year": 2024,
+   "month": 5,
+   "title": "Houston derecho",
+   "category": "weather",
+   "summary": "On the evening of May 16, 2024 a derecho tore through the city with winds estimated at up to 100 mph downtown, blowing out skyscraper windows and toppling transmission towers. Eight people died and more than a million customers lost power.",
+   "real_numbers": {
+    "deaths": 8,
+    "damage_nominal_usd": 1200000000,
+    "rain_inches": null,
+    "homes_flooded": null,
+    "jobs_delta": null,
+    "other": "Death toll revised from seven to eight. Highest measured gust 78 mph; survey estimates of 100 mph downtown; four tornadoes; almost 555,000 customers still out a day later."
+   },
+   "decision": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/2024_Houston_derecho"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "hurricane_beryl_2024",
+   "year": 2024,
+   "month": 7,
+   "title": "Hurricane Beryl",
+   "category": "weather",
+   "summary": "Beryl made landfall near Matagorda as a Category 1 hurricane on July 8, 2024 and crossed directly over Houston. Falling trees cut power to about 2.26 million CenterPoint customers; restoration took more than a week in summer heat, and heat-related deaths followed.",
+   "real_numbers": {
+    "deaths": 44,
+    "damage_nominal_usd": null,
+    "rain_inches": null,
+    "homes_flooded": null,
+    "jobs_delta": null,
+    "other": "44 deaths in Texas per Wikipedia, which ties at least ten deaths to heat or failed medical equipment during the outages. Outages: 2.26 million CenterPoint customers (AP/PBS); GHP says 2.3 million households, 92% restored in seven days; about 2.7 million statewide."
+   },
+   "decision": {
+    "question": "Two wind storms in eight weeks left most of the city dark. Force the utility to harden the grid at ratepayers' expense?",
+    "historical_choice": "State regulators and lawmakers investigated CenterPoint, which pledged a multi-year resiliency program of stronger poles, tree trimming and automation.",
+    "alternatives": [
+     "Bury more lines regardless of cost",
+     "Subsidize home generators and neighborhood cooling centers instead"
+    ],
+    "consequence_note": "The response is still playing out; details here are from general reporting and are not separately sourced."
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Hurricane_Beryl",
+    "https://wpb.houston.org/app/uploads/2026/07/Houston-Facts-2026_Digital.pdf",
+    "https://www.pbs.org/newshour/nation/as-houston-swelters-power-company-faces-pressure-to-restore-service-three-days-after-beryl"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "gulf_coast_snow_2025",
+   "year": 2025,
+   "month": 1,
+   "title": "Winter Storm Enzo",
+   "category": "weather",
+   "summary": "On January 21, 2025 a rare Gulf Coast snowstorm dropped up to six inches of snow on the Houston area.",
+   "real_numbers": {
+    "deaths": null,
+    "damage_nominal_usd": null,
+    "rain_inches": null,
+    "homes_flooded": null,
+    "jobs_delta": null,
+    "other": "Up to 6 inches near La Porte."
+   },
+   "decision": null,
+   "sources": [
+    "https://wpb.houston.org/app/uploads/2026/07/Houston-Facts-2026_Digital.pdf",
+    "https://en.wikipedia.org/wiki/2025_Gulf_Coast_blizzard"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "metro_nears_eight_million_2025",
+   "year": 2025,
+   "month": 7,
+   "title": "Metro nears eight million",
+   "category": "economy",
+   "summary": "Census estimates for July 1, 2025 put the Houston metro area at 7,904,627 people after the largest numeric gain of any U.S. metro that year, with 5,045,026 in Harris County and 2,397,315 in the city. Since 2020 the county has gained from births and international migration while losing residents to the suburbs.",
+   "real_numbers": {
+    "deaths": null,
+    "damage_nominal_usd": null,
+    "rain_inches": null,
+    "homes_flooded": null,
+    "jobs_delta": null,
+    "other": "Metro +126,720 in the year to July 2025. Harris County 2020-2025: natural increase about 168,900, international migration +308,470, domestic migration -162,694."
+   },
+   "decision": null,
+   "sources": [
+    "https://wpb.houston.org/app/uploads/2026/07/Houston-Facts-2026_Digital.pdf",
+    "https://www.census.gov/newsroom/press-releases/2026/vintage-2025-city-town-pop-estimates.html"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "world_cup_2026",
+   "year": 2026,
+   "month": 6,
+   "title": "FIFA World Cup comes to Houston",
+   "category": "culture",
+   "summary": "Houston hosted seven matches of the 2026 FIFA World Cup at NRG Stadium.",
+   "real_numbers": {
+    "deaths": null,
+    "damage_nominal_usd": null,
+    "rain_inches": null,
+    "homes_flooded": null,
+    "jobs_delta": null,
+    "other": "Seven matches (GHP)."
+   },
+   "decision": null,
+   "sources": [
+    "https://wpb.houston.org/app/uploads/2026/07/Houston-Facts-2026_Digital.pdf",
+    "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup"
+   ],
+   "confidence": "high"
+  }
+ ],
+ "extra_events": [
+  {
+   "id": "mule_streetcars_1868",
+   "year": 1868,
+   "month": null,
+   "title": "Mule-drawn streetcars and gaslights",
+   "category": "transport",
+   "summary": "Houston's first street railway cars, pulled by mules, appeared in 1868, the same year gas street lighting was installed. The first ventures failed commercially; a lasting animal-powered system began in 1874 and was electrified in 1891.",
+   "real_numbers": {
+    "deaths": null,
+    "damage_nominal_usd": null,
+    "rain_inches": null,
+    "homes_flooded": null,
+    "jobs_delta": null,
+    "other": ""
+   },
+   "decision": null,
+   "sources": [
+    "https://wpb.houston.org/app/uploads/2026/07/Houston-Facts-2026_Digital.pdf",
+    "https://en.wikipedia.org/wiki/History_of_Houston"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "public_schools_1877",
+   "year": 1877,
+   "month": null,
+   "title": "Free public schools",
+   "category": "politics",
+   "summary": "Houston established a free public school system in 1877, segregated by race. It became the Houston Independent School District in 1924.",
+   "real_numbers": {
+    "deaths": null,
+    "damage_nominal_usd": null,
+    "rain_inches": null,
+    "homes_flooded": null,
+    "jobs_delta": null,
+    "other": ""
+   },
+   "decision": null,
+   "sources": [
+    "https://www.tshaonline.org/handbook/entries/houston-tx",
+    "https://wpb.houston.org/app/uploads/2026/07/Houston-Facts-2026_Digital.pdf"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "museum_and_parks_1924",
+   "year": 1924,
+   "month": null,
+   "title": "Museum of Fine Arts and Memorial Park",
+   "category": "culture",
+   "summary": "The Museum of Fine Arts, the first art museum in Texas, opened in 1924. The same year the city acquired the land that became Memorial Park on the former site of Camp Logan, and the developers of River Oaks were laying out the city's most exclusive subdivision.",
+   "real_numbers": {
+    "deaths": null,
+    "damage_nominal_usd": null,
+    "rain_inches": null,
+    "homes_flooded": null,
+    "jobs_delta": null,
+    "other": ""
+   },
+   "decision": null,
+   "sources": [
+    "https://wpb.houston.org/app/uploads/2026/07/Houston-Facts-2026_Digital.pdf",
+    "https://www.tshaonline.org/handbook/entries/houston-tx"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "metro_million_1955",
+   "year": 1955,
+   "month": null,
+   "title": "Metro population passes one million",
+   "category": "economy",
+   "summary": "The Houston metropolitan area reached one million residents in 1955. The Houston Grand Opera and Houston Ballet were founded that year.",
+   "real_numbers": {
+    "deaths": null,
+    "damage_nominal_usd": null,
+    "rain_inches": null,
+    "homes_flooded": null,
+    "jobs_delta": null,
+    "other": ""
+   },
+   "decision": null,
+   "sources": [
+    "https://wpb.houston.org/app/uploads/2026/07/Houston-Facts-2026_Digital.pdf"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "game_of_the_century_1968",
+   "year": 1968,
+   "month": 1,
+   "title": "Game of the Century",
+   "category": "culture",
+   "summary": "On January 20, 1968 the University of Houston beat UCLA in a college basketball game staged in the Astrodome, the first regular-season NCAA game televised nationally in prime time.",
+   "real_numbers": {
+    "deaths": null,
+    "damage_nominal_usd": null,
+    "rain_inches": null,
+    "homes_flooded": null,
+    "jobs_delta": null,
+    "other": ""
+   },
+   "decision": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Game_of_the_Century_(college_basketball)"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "flood_june_1973",
+   "year": 1973,
+   "month": 6,
+   "title": "June 1973 flood",
+   "category": "flood",
+   "summary": "A storm in June 1973 dropped 10 to 15 inches on Harris County and sent Sims and Greens bayous out of their banks.",
+   "real_numbers": {
+    "deaths": 10,
+    "damage_nominal_usd": 50000000,
+    "rain_inches": 15,
+    "homes_flooded": null,
+    "jobs_delta": null,
+    "other": "10 to 15 inches; damages 'exceed $50 million'."
+   },
+   "decision": null,
+   "sources": [
+    "https://www.hcfcd.org/portals/62/about/flooding-history/historytimeline-24x36-1.pdf"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "battle_of_the_sexes_1973",
+   "year": 1973,
+   "month": 9,
+   "title": "Battle of the Sexes",
+   "category": "culture",
+   "summary": "On September 20, 1973 Billie Jean King beat Bobby Riggs in straight sets at the Astrodome in a match watched around the world.",
+   "real_numbers": {
+    "deaths": null,
+    "damage_nominal_usd": null,
+    "rain_inches": null,
+    "homes_flooded": null,
+    "jobs_delta": null,
+    "other": ""
+   },
+   "decision": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Battle_of_the_Sexes_(tennis)"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "super_bowl_viii_1974",
+   "year": 1974,
+   "month": 1,
+   "title": "First Super Bowl in Houston",
+   "category": "culture",
+   "summary": "Super Bowl VIII was played at Rice Stadium on January 13, 1974.",
+   "real_numbers": {
+    "deaths": null,
+    "damage_nominal_usd": null,
+    "rain_inches": null,
+    "homes_flooded": null,
+    "jobs_delta": null,
+    "other": ""
+   },
+   "decision": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Super_Bowl_VIII"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "national_womens_conference_1977",
+   "year": 1977,
+   "month": 11,
+   "title": "National Women's Conference",
+   "category": "politics",
+   "summary": "The federally funded National Women's Conference met at the Sam Houston Coliseum in November 1977, opening with a torch carried by relay from Seneca Falls, New York.",
+   "real_numbers": {
+    "deaths": null,
+    "damage_nominal_usd": null,
+    "rain_inches": null,
+    "homes_flooded": null,
+    "jobs_delta": null,
+    "other": ""
+   },
+   "decision": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/1977_National_Women%27s_Conference"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "republican_convention_1992",
+   "year": 1992,
+   "month": 8,
+   "title": "Republican National Convention",
+   "category": "politics",
+   "summary": "The Republican National Convention met in the Astrodome on August 17-20, 1992 and renominated Houston resident George H. W. Bush.",
+   "real_numbers": {
+    "deaths": null,
+    "damage_nominal_usd": null,
+    "rain_inches": null,
+    "homes_flooded": null,
+    "jobs_delta": null,
+    "other": ""
+   },
+   "decision": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/1992_Republican_National_Convention",
+    "https://www.tshaonline.org/handbook/entries/houston-tx"
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "flood_october_1994",
+   "year": 1994,
+   "month": 10,
+   "title": "October 1994 flood",
+   "category": "flood",
+   "summary": "A stalled storm in October 1994 put most bayous and the San Jacinto River out of their banks, flooding about twice as many structures as a 1992 storm that had flooded more than 1,500.",
+   "real_numbers": {
+    "deaths": null,
+    "damage_nominal_usd": null,
+    "rain_inches": null,
+    "homes_flooded": null,
+    "jobs_delta": null,
+    "other": "Wikipedia's timeline (unsourced there) cites over 30 inches of rain in places and 22 deaths in Texas; not confirmed here."
+   },
+   "decision": null,
+   "sources": [
+    "https://www.hcfcd.org/portals/62/about/flooding-history/historytimeline-24x36-1.pdf",
+    "https://en.wikipedia.org/wiki/Timeline_of_Houston"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "super_bowl_li_2017",
+   "year": 2017,
+   "month": 2,
+   "title": "Super Bowl LI",
+   "category": "culture",
+   "summary": "Houston hosted Super Bowl LI in February 2017, its third Super Bowl.",
+   "real_numbers": {
+    "deaths": null,
+    "damage_nominal_usd": null,
+    "rain_inches": null,
+    "homes_flooded": null,
+    "jobs_delta": null,
+    "other": ""
+   },
+   "decision": null,
+   "sources": [
+    "https://wpb.houston.org/app/uploads/2026/07/Houston-Facts-2026_Digital.pdf",
+    "https://en.wikipedia.org/wiki/Super_Bowl_LI"
+   ],
+   "confidence": "high"
+  }
+ ]
+}

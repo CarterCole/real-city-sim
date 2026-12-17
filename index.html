@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Real City Sim</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<canvas id="map"></canvas>
+
+<header id="top">
+  <div class="brand"><b id="cityName">…</b><span id="era"></span></div>
+  <div class="chip date" title="Game date. The bar fills as the month passes."><b id="date">—</b><i id="monthBar"><i></i></i></div>
+  <div class="chip" id="weather" title="Real recorded weather for this month"></div>
+  <button class="chip stat" id="popChip" data-panel="charts" title="Population: yours against the real city on this date"><span>People</span><b id="pop">0</b><em id="popVs"></em></button>
+  <button class="chip stat" id="moneyChip" data-panel="budget" title="Treasury (negative is bonded debt) and yearly balance"><span>Treasury</span><b id="money">$0</b><em id="net"></em></button>
+  <div class="chip rci" id="demand" title="Demand: homes, commerce, industry. Tall bars want more land."><span>Demand</span><div><i id="dR"></i><i id="dC"></i><i id="dI"></i></div><small>R C I</small></div>
+  <div class="spacer"></div>
+  <div class="chip pace"><button id="pause" title="Pause (space)">❚❚</button><select id="pace" title="How fast time passes"></select></div>
+</header>
+
+<nav id="tools">
+  <button data-tool="inspect" class="on" title="Look (1)">◎<span>Look</span></button>
+  <button data-tool="plat" title="Open land for building (2)">▦<span>Open land</span></button>
+  <button data-tool="zone" title="Zoning and deed restrictions (3)">▤<span>Zone</span></button>
+  <button data-tool="build" title="Place a public building (4)">⌂<span>Build</span></button>
+  <button data-tool="bulldoze" title="Clear or buy out (5)">✕<span>Clear</span></button>
+  <hr>
+  <button data-panel="projects" title="Real infrastructure, on its real alignment">⛏<span>Projects</span></button>
+  <button data-panel="tech" title="Technology by year invented">⚙<span>Progress</span></button>
+  <button data-panel="budget" title="Taxes, services, debt">$<span>Budget</span></button>
+  <button data-panel="news" title="The newspaper">✉<span>News</span><b id="newsBadge" hidden></b></button>
+  <button data-panel="charts" title="You against real history">∿<span>History</span></button>
+  <button data-panel="almanac" title="Where every number comes from">★<span>Almanac</span></button>
+</nav>
+
+<div id="sub"></div>
+<div id="lens"><label>Lens <select id="overlay">
+  <option value="none">None</option><option value="zones">Land use</option><option value="flood">Flood risk</option><option value="commute">Minutes to work</option>
+  <option value="value">Land value</option><option value="pollution">Pollution</option><option value="services">Service cover</option><option value="density">Density</option>
+</select></label></div>
+
+<aside id="panel" hidden><button id="panelClose" title="Close (Esc)">✕</button><div id="panelBody"></div></aside>
+<div id="tip" hidden></div>
+<div id="quote" hidden></div>
+<div id="ticker"></div>
+<div id="toasts"></div>
+<div id="modal" hidden><div class="card" id="modalCard"></div></div>
+
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
