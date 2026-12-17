@@ -16,11 +16,17 @@ process.env.RCS_HIDDEN = "1";
 app.setPath("userData", profile);
 if (app.dock) app.dock.hide();
 
+let done = false;
 const finish = (result) => {
+  if (done) return;
+  done = true;
   console.log(JSON.stringify(result));
-  fs.rmSync(profile, { recursive: true, force: true });
+  // Windows will not delete a profile the app still has open: leave it for the temp cleaner.
+  try { fs.rmSync(profile, { recursive: true, force: true }); } catch { /* still in use */ }
   app.exit(result.ok ? 0 : 1);
 };
+// An error in the main process would otherwise open a dialog and wait for someone to click it.
+process.on("uncaughtException", (e) => finish({ ok: false, error: String(e && e.stack || e) }));
 setTimeout(() => finish({ ok: false, error: "timed out after 60 s" }), 60000);
 
 app.on("browser-window-created", (_e, win) => {

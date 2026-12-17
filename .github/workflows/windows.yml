@@ -22,6 +22,7 @@ jobs:
       - name: Install
         run: npm --prefix desktop ci
       - name: Start the app with no window and play a century
+        timeout-minutes: 5
         run: npm --prefix desktop run smoke
       - name: Build the zip
         run: npm --prefix desktop run build:win
