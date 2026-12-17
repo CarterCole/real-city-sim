@@ -14,6 +14,8 @@ and you fall behind it.
 The first city is Houston, Texas. The city format is generic, so any US city can be added
 (see [Adding a city](#adding-a-city)).
 
+Play it at **https://city.cartercole.net**.
+
 ## Run it
 
 ```bash
@@ -34,8 +36,34 @@ npm run build:win
 
 writes `dist/RealCitySim-<version>-win-x64.zip`: unzip it anywhere and run
 `Real City Sim.exe`. The build is not code-signed, so Windows SmartScreen asks once
-("More info", then "Run anyway"). `npm --prefix desktop run smoke` boots the app with no
+("More info", then "Run anyway"). The command runs on Windows, macOS and Linux; the
+"Windows build" workflow runs it on a Windows machine, starts the app there, and attaches
+the zip to a release when a `v*` tag is pushed. `npm --prefix desktop run smoke` boots the app with no
 window and a throwaway profile, plays a century and writes a screenshot.
+
+## The public site
+
+`python3 tools/stage_site.py` stages the site in `dist/site`: the same files, plus a favicon,
+link preview tags and a page counter ([carterlitics](https://github.com/CarterCole/carterlitics),
+in its anonymous mode: no cookie, no visitor id, no banner). The files in this repository
+carry none of that, so the local server, the desktop app and a fork send nothing anywhere.
+
+The counter gets page views, script errors and these events from `js/track.js`. Each carries
+the city and the game year, and nothing about the player:
+
+| Event | When | Also carries |
+|---|---|---|
+| `game_start`, `game_resume` | a city is founded, or a save is reopened | pace |
+| `game_reset` | "Start over" | population |
+| `away` | time passed while the page was closed | months, whether the 12-hour cap was hit |
+| `census` | each game decade | your population, the real one, the gap, the council in charge |
+| `project_start`, `tech_adopt` | a project is funded, a technology adopted | its id |
+| `decision`, `decision_later` | a decision is answered or put off | its id, the option, whether the real city took it |
+| `land` | land is opened, zoned, built on or cleared | the tool, how many tiles, the building or zone |
+| `budget` | the tax rate, a service budget or the council is changed | which one and its new value |
+| `tool`, `panel`, `lens`, `pace`, `pause` | those controls | which one |
+| `save_export` | "Save to a file" | |
+| `outbound` | a source link in the Almanac is followed | the host and path |
 
 ## What you control, and what history controls
 
@@ -169,6 +197,9 @@ with `?city=<id>`.
 The whole procedure, with the research briefs and a field reference for the design file,
 is written up as a skill for Claude Code in `.claude/skills/add-city/`.
 
+Cities come in as pull requests: [CONTRIBUTING.md](CONTRIBUTING.md) says what goes in one.
+`node tools/check_all.mjs` runs what a pull request is checked with.
+
 Denver (`?city=denver`) is a test of the first layer only: its real map, weather and census
 curve, with no research behind it yet. Its 1880s boom is the reason blocks can crowd.
 
@@ -185,6 +216,7 @@ js/sim/city.js          the simulation: land, growth, money, floods, projects, e
 js/sim/council.js       the council that acts while you are away
 js/render/              sprites drawn in code, and the isometric map view
 js/ui.js                panels, tools, pop-ups
+js/track.js             what the public site counts
 data/usa.json           national rules
 data/cities/            built city packs
 tools/build_city.py     fetches and builds a pack
@@ -193,6 +225,8 @@ tools/curate.py         joins a city's research and design files into its curate
 tools/cities/           per city: config, design file, curated layer
 tools/check_city.mjs    checks a built pack against the map and the rules
 tools/sim_check.mjs     plays the history headless and reports
+tools/check_all.mjs     checks every city the way a pull request is checked
+tools/stage_site.py     stages the public site, with its page counter
 tools/serve.py          local server with caching off
 desktop/                the Electron shell and its Windows build
 research/               the researched history, with sources

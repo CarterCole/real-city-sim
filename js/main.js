@@ -5,6 +5,7 @@ import { councilStep } from "./sim/council.js";
 import { View } from "./render/view.js";
 import { UI } from "./ui.js";
 import { money } from "./sim/util.js";
+import { trackIn } from "./track.js";
 
 const qs = new URLSearchParams(location.search);
 const CITY = qs.get("city") || "houston";
@@ -41,6 +42,8 @@ function start(saved, opts = {}) {
   view = new View(canvas, city);
   ui = new UI(city, view, { save, reset, setPaused: (p) => { paused = p; city.s.paused = p; }, isPaused: () => paused, secondsPerMonth, step });
   bindMap(canvas);
+  trackIn(city, saved ? "game_resume" : "game_start", { pace: city.s.pace });
+  city.on((type, r) => { if (type === "census") trackIn(city, "census", { pop: r.pop, real: r.real, vs_real_pct: r.real ? Math.round((r.pop / r.real - 1) * 100) : 0, council: city.s.council, non_interaction: true }); });
   window.game = { city, view, ui, step, tickN: (n) => { for (let i = 0; i < n; i++) step(); ui.refresh(true); }, save, reset };
   // catch up on time that passed while the page was closed
   paused = !!city.s.paused; // a game left paused stays paused, and no time passes while it is closed
@@ -53,13 +56,14 @@ function start(saved, opts = {}) {
       const y0 = city.year, p0 = city.s.pop;
       for (let i = 0; i < months; i++) step();
       ui.away(months, y0, p0, away >= cap);
+      trackIn(city, "away", { months, capped: away >= cap, non_interaction: true });
     }
   }
   ui.refresh(true);
   requestAnimationFrame(frame);
 }
 
-function reset() { localStorage.removeItem(SAVE_KEY); location.href = location.pathname + location.search; }
+function reset() { trackIn(city, "game_reset", { pop: Math.round(city.s.pop) }); localStorage.removeItem(SAVE_KEY); location.href = location.pathname + location.search; }
 
 function frame(now) {
   const dt = Math.min(1, (now - last) / 1000); last = now;
@@ -108,7 +112,7 @@ function bindMap(cv) {
   const up = (ev) => {
     if (painting) {
       const tool = ui.tool, r = city.apply(tool.id, painting.tiles, tool.level);
-      if (!r.ok) ui.toast(r.why, true); else { view.invalidate(city.dirtyTiles); city.dirtyTiles.clear(); city._yearly(true); city.recomputeAccess(); ui.refresh(true); save(); }
+      if (!r.ok) ui.toast(r.why, true); else { trackIn(city, "land", { tool: tool.id, tiles: r.count, ...(tool.id === "build" ? { what: city.usa.buildings[tool.level].id } : tool.id === "zone" ? { level: tool.level } : {}) }); view.invalidate(city.dirtyTiles); city.dirtyTiles.clear(); city._yearly(true); city.recomputeAccess(); ui.refresh(true); save(); }
       painting = null; view.brush = null; view.dirty = true; ui.quote();
     } else if (drag && drag.moved < 5) { const i = view.pick(ev.clientX, ev.clientY); if (i >= 0) ui.inspect(i); }
     drag = null;

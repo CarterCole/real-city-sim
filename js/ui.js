@@ -2,6 +2,7 @@
 
 import { USE, ZONE } from "./sim/city.js";
 import { money, num, MONTHS, clamp } from "./sim/util.js";
+import { trackIn } from "./track.js";
 
 const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
@@ -17,14 +18,16 @@ export class UI {
     const pace = $("pace");
     pace.innerHTML = city.usa.pace.modes.map((m) => `<option value="${m.id}">${m.name}</option>`).join("");
     pace.value = city.s.pace;
-    pace.onchange = () => { city.s.pace = pace.value; host.save(); this.toast(city.usa.pace.modes.find((m) => m.id === pace.value).blurb); };
+    pace.onchange = () => { city.s.pace = pace.value; host.save(); trackIn(city, "pace", { pace: pace.value }); this.toast(city.usa.pace.modes.find((m) => m.id === pace.value).blurb); };
     $("pause").onclick = () => this.togglePause();
-    $("overlay").onchange = (e) => { view.overlay = e.target.value; view.dirty = true; };
-    document.querySelectorAll("[data-tool]").forEach((b) => (b.onclick = () => this.pickTool(b.dataset.tool)));
-    document.querySelectorAll("[data-panel]").forEach((b) => (b.onclick = () => this.open(b.dataset.panel)));
+    $("overlay").onchange = (e) => { view.overlay = e.target.value; view.dirty = true; trackIn(city, "lens", { lens: e.target.value }); };
+    document.querySelectorAll("[data-tool]").forEach((b) => (b.onclick = () => { trackIn(city, "tool", { tool: b.dataset.tool }); this.pickTool(b.dataset.tool); }));
+    document.querySelectorAll("[data-panel]").forEach((b) => (b.onclick = () => { trackIn(city, "panel", { panel: b.dataset.panel }); this.open(b.dataset.panel); }));
     $("panelClose").onclick = () => this.open(null);
     $("panelBody").addEventListener("click", (e) => this.click(e));
     $("panelBody").addEventListener("input", (e) => this.input(e));
+    // sliders report where they were left, not every step on the way
+    $("panelBody").addEventListener("change", (e) => { const el = e.target, k = el.dataset.in; if (k) trackIn(city, "budget", { what: k, ...(el.dataset.id ? { id: el.dataset.id } : {}), value: el.value }); });
     $("panelBody").addEventListener("mouseover", (e) => { const el = e.target.closest("[data-ghost]"); if (el) this.ghost(el.dataset.ghost); });
     $("panelBody").addEventListener("mouseleave", () => this.ghost(null));
     $("modalCard").addEventListener("click", (e) => this.modalClick(e));
@@ -67,7 +70,7 @@ export class UI {
   }
 
   clock(frac) { $("monthBar").firstElementChild.style.width = `${Math.round(clamp(frac, 0, 1) * 100)}%`; }
-  togglePause() { this.host.setPaused(!this.host.isPaused()); $("pause").textContent = this.host.isPaused() ? "▶" : "❚❚"; }
+  togglePause() { this.host.setPaused(!this.host.isPaused()); trackIn(this.city, "pause", { on: this.host.isPaused() }); $("pause").textContent = this.host.isPaused() ? "▶" : "❚❚"; }
   blocking() { return !$("modal").hidden; }
   escape() { if (!$("modal").hidden && this.modalDismiss) this.closeModal(); else if (this.panel) this.open(null); else this.pickTool("inspect"); }
 
@@ -294,6 +297,7 @@ export class UI {
     for (const sc of p.sources || []) h += `<div class="src"><b>${esc(sc.what)}</b><br>${esc(sc.name)} · ${esc(sc.licence || "")}<br><a href="${esc(sc.url)}" target="_blank" rel="noopener">${esc(sc.url)}</a></div>`;
     h += `<h3>Model inputs, not facts</h3><div class="src">${esc(c.usa.income_per_capita.note)}</div><div class="src">${esc(c.usa.bond_rate_pct.note)}</div><div class="src">${esc(c.usa.costs.note)}</div>`;
     if (p.benchmark.note) h += `<div class="src">${esc(p.benchmark.note)}</div>`;
+    h += `<h3>Add your city</h3><div class="src">Every city here is built from public records by the tools in the game's repository, and any city in the contiguous United States can be added.<br><a href="https://github.com/CarterCole/real-city-sim/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener">How to add a city</a></div>`;
     return h;
   }
 
@@ -304,9 +308,9 @@ export class UI {
     if (act === "start") r = c.start(id);
     if (act === "adopt") r = c.adopt(id);
     if (act === "reset") { if (confirm("Abandon this city and found a new one?")) this.host.reset(); return; }
-    if (act === "export") { const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([JSON.stringify(c.toJSON())], { type: "application/json" })); a.download = `${c.pack.id}-${c.year}.json`; a.click(); return; }
+    if (act === "export") { trackIn(c, "save_export"); const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([JSON.stringify(c.toJSON())], { type: "application/json" })); a.download = `${c.pack.id}-${c.year}.json`; a.click(); return; }
     if (r && !r.ok) this.toast(r.why, true);
-    if (r?.ok) { this.view.invalidate(c.dirtyTiles); c.dirtyTiles.clear(); this.host.save(); if (act === "adopt" && id === "zoning") this.pickTool(this.tool.id); }
+    if (r?.ok) { trackIn(c, act === "start" ? "project_start" : "tech_adopt", { id }); this.view.invalidate(c.dirtyTiles); c.dirtyTiles.clear(); this.host.save(); if (act === "adopt" && id === "zoning") this.pickTool(this.tool.id); }
     this.refresh(true);
   }
 
@@ -331,8 +335,8 @@ export class UI {
   modalClick(e) {
     const b = e.target.closest("[data-m]"); if (!b) return;
     if (b.dataset.m === "close") this.closeModal();
-    if (b.dataset.m === "later") this.closeModal();
-    if (b.dataset.m === "opt") { this.city.decide(b.dataset.id, Number(b.dataset.k)); this.host.save(); this.view.invalidate(); this.closeModal(); this.refresh(true); }
+    if (b.dataset.m === "later") { trackIn(this.city, "decision_later"); this.closeModal(); }
+    if (b.dataset.m === "opt") { const d = this.city.pack.events.find((e) => e.id === b.dataset.id)?.decision; trackIn(this.city, "decision", { id: b.dataset.id, option: Number(b.dataset.k), alt: !!d?.options[Number(b.dataset.k)]?.alt }); this.city.decide(b.dataset.id, Number(b.dataset.k)); this.host.save(); this.view.invalidate(); this.closeModal(); this.refresh(true); }
   }
 
   decision(id) {

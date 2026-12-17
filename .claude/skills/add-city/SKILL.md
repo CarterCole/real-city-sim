@@ -234,6 +234,28 @@ are approximate, how close the history replay comes, and what you did not check.
 names and slogans are used as historical facts; the game draws its own signs and never
 copies a logo. Nothing is committed unless they ask.
 
+## 9. Send it in (when they ask)
+
+Cities reach the game as pull requests to the repository the user cloned or forked;
+`CONTRIBUTING.md` is the contributor's side of this. When the user asks for one:
+
+```bash
+node tools/check_all.mjs <id>
+```
+
+It must pass: this is what the pull request is checked with. Then, on a branch named for the
+city, commit the city's own files and nothing else: `tools/cities/<id>.config.json`,
+`tools/cities/<id>.design.py`, `tools/cities/<id>.curated.json`, `research/<id>_*.json`,
+`data/cities/<id>.json` and the `README.md` lines. `tools/cache/` is ignored by git; leave it
+that way. A change to `data/usa.json` or the engine goes in its own pull request, with the
+other cities' replays quoted.
+
+Open the pull request with `gh pr create` (from a fork, `gh` offers to push the branch there)
+and fill in `.github/pull_request_template.md` from what you told the user in step 8: what
+could not be confirmed, what is approximate, the roads not taken, and the city's lines from
+`check_all.mjs`. Show the user the title and body before it is posted; it is public and it
+is in their name.
+
 ## Things that are still Houston-shaped
 
 The format is generic, but the rules have replayed exactly one city. Denver was run as far

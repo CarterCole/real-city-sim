@@ -2,8 +2,8 @@
 //
 //   node build.mjs [platform] [arch]      default: win32 x64
 //
-// Writes dist/RealCitySim-<version>-<platform>-<arch>.zip at the project root. A Windows
-// build made on a Mac or Linux machine is not code-signed.
+// Writes dist/RealCitySim-<version>-<platform>-<arch>.zip at the project root. Runs on
+// Windows, macOS and Linux. Nothing here code-signs the build.
 
 import { packager } from "@electron/packager";
 import { execFileSync } from "node:child_process";
@@ -41,5 +41,7 @@ fs.rmSync(folder, { recursive: true, force: true });
 fs.renameSync(appDir, folder);
 const zip = path.join(root, "dist", `RealCitySim-${pkg.version}-${short}-${arch}.zip`);
 fs.rmSync(zip, { force: true });
-execFileSync("zip", ["-qry", zip, path.basename(folder)], { cwd: path.dirname(folder) });
+// Windows has no zip command, but its tar writes a zip when the name ends in .zip.
+if (process.platform === "win32") execFileSync("tar", ["-a", "-c", "-f", zip, path.basename(folder)], { cwd: path.dirname(folder) });
+else execFileSync("zip", ["-qry", zip, path.basename(folder)], { cwd: path.dirname(folder) });
 console.log(`${zip}  ${(fs.statSync(zip).size / 1e6).toFixed(0)} MB`);

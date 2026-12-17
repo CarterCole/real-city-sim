@@ -6,6 +6,8 @@
     "start": "python3 tools/serve.py 8765",
     "check": "node tools/sim_check.mjs",
     "pack": "python3 tools/curate.py houston && python3 tools/build_city.py houston --offline && node tools/check_city.mjs houston",
-    "build:win": "npm --prefix desktop install && npm --prefix desktop run build:win"
+    "build:win": "npm --prefix desktop install && npm --prefix desktop run build:win",
+    "stage": "python3 tools/stage_site.py",
+    "check:all": "node tools/check_all.mjs"
   }
 }
