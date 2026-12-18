@@ -25,6 +25,7 @@ design file. Its names, all optional:
   SKIP_IF         {event id: technology or flag}  decision not offered once the player has it
   EXTRA_EVENTS    whole events written for the game (alternate history)
   REAL_ADOPTION   {technology id: year the real city got it}
+  HOME_DENSITY    optional [[year, multiplier], ...]: how much more densely this city's blocks fill than the game's ordinary block
   FLAG_NAMES      {flag: "Needs ..."} wording for locked projects
   HIGHWAY_ROUTES  OpenStreetMap refs of the radial highways the state paves
   BUSINESS_FLAGS  {business category: flag it waits for}
@@ -237,7 +238,7 @@ def main():
         start=start,
         benchmark=dict(population=bench, income_index=income_index,
                        note=B.get("note", f"Yardstick population: the census counts for {cfg.get('county', name)}."), goal=dict(text=goal)),
-        real_adoption=G.get("REAL_ADOPTION", {}), flag_names=G.get("FLAG_NAMES", {}), highway_routes=G.get("HIGHWAY_ROUTES", []),
+        real_adoption=G.get("REAL_ADOPTION", {}), flag_names=G.get("FLAG_NAMES", {}), highway_routes=G.get("HIGHWAY_ROUTES", []), home_density=G.get("HOME_DENSITY"),
         projects=out_projects, events=events, weather_notes=notes, extra_sources=sources,
     )
 

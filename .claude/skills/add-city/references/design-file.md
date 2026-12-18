@@ -140,6 +140,10 @@ researched decision with no entry here appears as a plain event.
 
 ## The rest
 
+- `HOME_DENSITY = [[1950, 1.0], [1980, 1.8]]` (optional): a multiplier on how many people a
+  residential block holds, by year. Leave it out unless the replay stops growing because the map
+  is full (`short` near 1 and `lag` 0 after about 1960 in `sim_check.mjs`): a metro far denser than
+  Houston, such as Los Angeles, needs it. Single-family-only blocks are not affected.
 - `REAL_ADOPTION = dict(railroad=1870, ...)`: the year the real city got each technology in
   `data/usa.json`. Drives ahead-of/behind for technologies and tells the history council
   when to adopt. Leave out what the city never did; `zoning_note="..."` style keys add a

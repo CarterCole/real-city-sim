@@ -58,6 +58,7 @@ export function councilStep(city, mode) {
     const pick = cand.slice(0, Math.min(k, 40));
     if (pick.length) city.apply("plat", pick, s.zoning ? ZONE.R : 0);
   }
+  if (s.zoning) zoneForWork(city);
   // A school, a station and a hospital where the most people are without one.
   if (city.month === 2 && s.pop >= 6000) {
     city.usa.buildings.forEach((b, k) => {
@@ -77,5 +78,27 @@ export function councilStep(city, mode) {
       }
       if (best >= 0 && city.apply("build", [best], k).ok) city._yearly(true);
     });
+  }
+}
+
+// A zoned city builds shops and works only on land zoned for them, so the council keeps a few good empty lots of each.
+function zoneForWork(city) {
+  const auto = city.has("automobile"), want = 6;
+  const uses = [[ZONE.C, (i) => city.scoreC(i, auto)], [ZONE.I, (i) => city.scoreI(i, auto)]];
+  const ready = { [ZONE.C]: 0, [ZONE.I]: 0 }, spare = [];
+  for (let i = 0; i < city.n2; i++) {
+    if (!city.plat[i] || city.use[i] !== USE.EMPTY || city.wip[i]) continue;
+    const z = city.zone[i];
+    if (z === ZONE.C || z === ZONE.I) { if (uses[z === ZONE.C ? 0 : 1][1](i) > 0.02) ready[z]++; }
+    else if (z !== ZONE.R_LOW) spare.push(i);
+  }
+  const taken = new Set();
+  for (const [z, score] of uses) {
+    if (ready[z] >= want) continue;
+    const pick = spare.filter((i) => !taken.has(i)).map((i) => [score(i), i]).filter((c) => c[0] > 0.02)
+      .sort((a, b) => b[0] - a[0]).slice(0, want - ready[z]).map((c) => c[1]);
+    if (!pick.length) continue;
+    for (const i of pick) taken.add(i);
+    city.apply("zone", pick, z);
   }
 }

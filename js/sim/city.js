@@ -355,7 +355,7 @@ export class City {
     if (this.zone[i] === ZONE.R_LOW) cap = Math.min(cap, 950);
     if (this.transit[i]) cap *= 1.25;
     if (this.road[i] >= 5) cap *= 0.85;
-    if (this._homeMult === undefined || this._homeMultT !== this.s.t) { let m = 1; for (const t of this.usa.techs) if (t.home_density && this.has(t.id)) m *= t.home_density; this._homeMult = m; this._homeMultT = this.s.t; }
+    if (this._homeMult === undefined || this._homeMultT !== this.s.t) { let m = 1; for (const t of this.usa.techs) if (t.home_density && this.has(t.id)) m *= t.home_density; if (this.pack.home_density) m *= lerpSeries(this.pack.home_density, this.year); this._homeMult = m; this._homeMultT = this.s.t; }
     if (this.zone[i] !== ZONE.R_LOW) cap *= this._homeMult;
     return cap;
   }
