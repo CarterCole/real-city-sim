@@ -10,6 +10,8 @@
 | Real streets and lines by hand | `js/sim/city.js` `realSet`; `js/ui.js` `lineTool`, `guide`; `js/render/view.js` `_guide` | tools 6 to 8 | in the browser: gold lines appear, a drag builds only along them, rail off the line says so; "Crews wait for you" stops new paving |
 | Power, water, sewage | `js/sim/utilities.js`; `utilities` in `data/usa.json`; `utilityTool` in `js/ui.js` | tool 9; Lens, Power and water | council set to do nothing after 1900: shortages in the tool panel and the news; a plant on a gold site and lines along streets fix them; `verify.mjs history` unchanged |
 | Budget window, ordinances, advisers, newspaper | `js/sim/civics.js`; `budgetWindow`, `adviserList`, `p_news` in `js/ui.js` | Budget and News panels; the window each January | council set to do nothing: the window opens, ticking a box changes the figures without spending a month; `verify.mjs history` unchanged |
+| Demand meter and panel | `js/ui.js` `demand()`, `p_demand`; the counts come from `_land` in `js/sim/city.js` | click the R C I meter in the top bar | in the browser: `game.tickN(72)`, open the panel; with nothing opened by a railroad the Industry card says there is no land that suits, in red |
+| Tour of the screen | `js/ui.js` `tourSteps`, `tour`, `tourGo` | starts after the start screen the first time (`localStorage` key `rcs.tour`); the ? in the top bar after that | remove `rcs.tour`, load `?new=1` with no `pace`, pick a pace: ten steps, arrows step, Esc leaves, no month passes while it is up |
 | Land, zoning, buildings | `js/sim/city.js` `apply()` | tools 2 to 5 | in the browser: open land, place a park, adopt Zoning, zone |
 | Pace, save, time away | `js/main.js` | pace menu; reload | `?away=7200` at Season pace advances 72 months |
 
@@ -21,5 +23,7 @@ Gotchas
 - The historian council borrows against a limit of 1.5 years of revenue. Raising service
   costs or project shares can bankrupt it in the 1850s: rerun `verify.mjs history` after
   touching `data/usa.json`.
+- `?pace=` skips the start screen and so never starts the tour by itself: the desktop smoke test and
+  scripted runs rely on that.
 - Changing the founding-years rush (`s.t < 48` in `_economy`) moves the whole curve,
   because nothing later makes up a lost early decade.

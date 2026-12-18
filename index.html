@@ -15,8 +15,9 @@
   <div class="chip" id="weather" title="Real recorded weather for this month"></div>
   <button class="chip stat" id="popChip" data-panel="charts" title="Population: yours against the real city on this date"><span>People</span><b id="pop">0</b><em id="popVs"></em></button>
   <button class="chip stat" id="moneyChip" data-panel="budget" title="Treasury (negative is bonded debt) and yearly balance"><span>Treasury</span><b id="money">$0</b><em id="net"></em></button>
-  <div class="chip rci" id="demand" title="Demand: homes, commerce, industry. Tall bars want more land."><span>Demand</span><div><i id="dR"></i><i id="dC"></i><i id="dI"></i></div><small>R C I</small></div>
+  <button class="chip rci" id="demand" data-panel="demand" title="Demand: homes, commerce, industry. Tall bars want more land."><span>Demand</span><b class="bars"><i id="dR"></i><i id="dC"></i><i id="dI"></i></b><small>R C I</small></button>
   <div class="spacer"></div>
+  <button class="chip" id="help" title="A tour of the screen">?</button>
   <div class="chip pace"><button id="pause" title="Pause (space)">❚❚</button><select id="pace" title="How fast time passes"></select></div>
 </header>
 
@@ -50,6 +51,7 @@
 <div id="quote" hidden></div>
 <div id="ticker"></div>
 <div id="toasts"></div>
+<div id="coach" hidden><div id="coachRing"></div><div class="card" id="coachCard" role="dialog" aria-label="A tour of the screen"></div></div>
 <div id="modal" hidden><div class="card" id="modalCard"></div></div>
 
 <script type="module" src="js/main.js"></script>

@@ -7,7 +7,8 @@
 import { existsSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 
 const dir = new URL("../data/cities/", import.meta.url), file = new URL("index.json", dir);
-const entries = readdirSync(dir).filter((f) => f.endsWith(".json") && f !== "index.json").map((f) => {
+const entries = readdirSync(dir).filter((f) => /^[a-z0-9]+\.json$/.test(f) && f !== "index.json") // <id>.towers.json and the like are not packs
+.map((f) => {
   const p = JSON.parse(readFileSync(new URL(f, dir)));
   return { id: p.id, name: p.name, state: p.state, founded: p.founded.year, projects: (p.projects || []).length, decisions: (p.events || []).filter((e) => e.decision).length };
 }).sort((a, b) => (b.projects > 0) - (a.projects > 0) || a.name.localeCompare(b.name));

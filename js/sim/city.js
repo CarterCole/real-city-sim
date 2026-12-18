@@ -483,7 +483,7 @@ export class City {
     const special = s.stat.specialJobs || 0;
     const iShare = lerpSeries([[1830, 0.42], [1900, 0.42], [1950, 0.34], [1980, 0.24], [2020, 0.15]], yr);
     const wantI = Math.max(0, (jobTarget - special) * iShare), wantC = Math.max(0, (jobTarget - special) * (1 - iShare));
-    let curR = 0, curC = 0, curI = 0, roomR = 0, roomC = 0, roomI = 0, wR = 0, wC = 0, wI = 0, lossW = 0, vacant = 0, vacantR = 0, over = 0, crowdSum = 0;
+    let curR = 0, curC = 0, curI = 0, roomR = 0, roomC = 0, roomI = 0, wR = 0, wC = 0, wI = 0, lossW = 0, vacant = 0, vacantR = 0, vacantC = 0, vacantI = 0, over = 0, crowdSum = 0;
     const bestR = [], bestC = [], bestI = [];
     const keep = (arr, score, i, k) => {
       if (arr.length < k) arr.push([score, i]);
@@ -514,8 +514,8 @@ export class City {
         const z = zone[i];
         if (s.zoning && z === ZONE.ANY) continue; // a zoned city builds nothing on unzoned land
         if (z === ZONE.ANY || z === ZONE.R || z === ZONE.R_LOW) { const sr = this.scoreR(i); keep(bestR, sr, i, 14); if (sr > 0.02) vacantR++; }
-        if (z === ZONE.ANY || z === ZONE.C) keep(bestC, this.scoreC(i, auto), i, 4);
-        if (z === ZONE.ANY || z === ZONE.I) { const si = this.scoreI(i, auto); if (si > 0) keep(bestI, si, i, 4); }
+        if (z === ZONE.ANY || z === ZONE.C) { const sc = this.scoreC(i, auto); keep(bestC, sc, i, 4); if (sc > 0.02) vacantC++; }
+        if (z === ZONE.ANY || z === ZONE.I) { const si = this.scoreI(i, auto); if (si > 0) keep(bestI, si, i, 4); if (si > 0.02) vacantI++; }
       }
     }
     // open new land for each use when the room in existing tiles runs short
@@ -609,7 +609,7 @@ export class City {
       }
     }
     s.pop = P; s.jobs = J + special;
-    s.stat.roomR = roomR; s.stat.wantC = wantC; s.stat.wantI = wantI; s.stat.vacant = vacant; s.stat.vacantR = vacantR; s.stat.crowded = over; s.stat.curC = curC; s.stat.curI = curI; s.stat.roomC = roomC; s.stat.roomI = roomI;
+    s.stat.roomR = roomR; s.stat.wantC = wantC; s.stat.wantI = wantI; s.stat.vacant = vacant; s.stat.vacantR = vacantR; s.stat.vacantC = vacantC; s.stat.vacantI = vacantI; s.stat.crowded = over; s.stat.curC = curC; s.stat.curI = curI; s.stat.roomC = roomC; s.stat.roomI = roomI;
     // say so once when the town starts doubling up, and once when it eases
     const crowdShare = over / Math.max(1, P);
     if (crowdShare > 0.1 && !s.crowdTold) {

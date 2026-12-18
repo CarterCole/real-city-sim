@@ -1,0 +1,2027 @@
+{
+ "_meta": {
+  "city": "San Francisco, California",
+  "place_fips": "0667000",
+  "county": "San Francisco County (coterminous with the city since 1856)",
+  "county_fips": "06075",
+  "cbsa": "41860",
+  "compiled": "2026-12-18",
+  "format": "Simple series are arrays of [year, value, source_url, note] (the first two elements are the [year, value] pair). value is null where the figure could not be confirmed; the note says what was found instead. Years are census years unless the note says ACS: 2010 and 2020 rows from ACS are 5-year period estimates (2006-2010, 2016-2020), 2024 = ACS 2020-2024, 2025 = ACS 2025 1-year. Income rows are labelled with the census year but refer to the previous calendar year. Geography is the City and County of San Francisco, one area; the 1852 rows are the state census (the 1850 federal returns were lost in a fire). Values described as 'computed' are simple arithmetic on two sourced counts; nothing is estimated or interpolated. 'page image' / 'read by eye' = transcribed from a scan with no usable text layer. Sources of the form data.census.gov/api/access/data/table are the keyless JSON service behind data.census.gov. 'MTC compilation' is a regional-agency reprint of census tables and is treated as secondary. Series beyond the thirteen in the brief (asian_detail, male_pct, households_with_children_pct, median_family_income_usd) are extras the importer ignores. migration_waves were researched by two sub-agents; 'I' in their numbers and not_confirmed fields is the researcher."
+ },
+ "series": {
+  "race_ethnicity": [
+   {
+    "year": 1852,
+    "geo": "city",
+    "total": 34776,
+    "white": null,
+    "nh_white": null,
+    "black": 444,
+    "hispanic": null,
+    "asian": null,
+    "aian": 12,
+    "other": null,
+    "enslaved": 0,
+    "free_colored": 444,
+    "source": "https://www2.census.gov/library/working-papers/2005/demo/pop-twps0076/catab.xls",
+    "note": "California state census of 1852, as reported in Working Paper 76: the 1850 federal returns for San Francisco were destroyed by fire, so the 1852 state count stands in for them. White is null because the reported 'White' figure (34,320, 98.7%) appears to include the Chinese, who had no column of their own; no 1852 count of Chinese in the city exists. All 444 Black residents were free. The county table printed with the Seventh Census (https://www2.census.gov/library/publications/decennial/1850/1850a/1850-census-report-california.pdf, p. 982) gives San Francisco County 36,154 people: 30,625 male, i.e. about 84.7% male (computed), with 323 Black and 141 'mulatto' residents (464 together, against 444 for the city in Working Paper 76). The game's importer skips this row because white is null."
+   },
+   {
+    "year": 1860,
+    "geo": "city",
+    "total": 56802,
+    "white": 52866,
+    "nh_white": null,
+    "black": 1176,
+    "hispanic": null,
+    "asian": 2719,
+    "aian": 41,
+    "other": null,
+    "enslaved": 0,
+    "free_colored": 1176,
+    "source": "https://www2.census.gov/library/working-papers/2005/demo/pop-twps0076/catab.xls",
+    "note": "Census Working Paper 76 (Gibson and Jung 2005), California table, San Francisco city. 'asian' = the paper's 'Asian and Pacific Islander' column, which in these years is Chinese and Japanese (and from 1910 a few Filipinos, Koreans and Indians); 'aian' = American Indian, Eskimo and Aleut; white and black include people of Hispanic origin. No slaves were returned; all 1,176 Black residents are 'free colored' (503 Black, 673 'mulatto'). The 2,719 'Asiatic' residents were 2,313 male and 406 female, and at this date were Chinese. Sex: white 31,910 male and 20,956 female; adding the male columns gives about 35,031 males of 56,802, i.e. 61.7% male (computed; the Indian male cell is hard to read, 22 or 23). Cross-checked on the page image of the 1860 census, California Table 2, printed p. 28: https://www2.census.gov/library/publications/decennial/1860/population/1860a-06.pdf"
+   },
+   {
+    "year": 1870,
+    "geo": "city",
+    "total": 149473,
+    "white": 136059,
+    "nh_white": null,
+    "black": 1330,
+    "hispanic": null,
+    "asian": 12030,
+    "aian": 54,
+    "other": null,
+    "source": "https://www2.census.gov/library/working-papers/2005/demo/pop-twps0076/catab.xls",
+    "note": "Census Working Paper 76 (Gibson and Jung 2005), California table, San Francisco city. 'asian' = the paper's 'Asian and Pacific Islander' column, which in these years is Chinese and Japanese (and from 1910 a few Filipinos, Koreans and Indians); 'aian' = American Indian, Eskimo and Aleut; white and black include people of Hispanic origin. Sex: 86,182 male and 63,291 female, i.e. 57.7% male (computed), from the 1870 census Table XXV, printed p. 641, read from the page image: https://www2.census.gov/library/publications/decennial/1870/population/1870a-58.pdf"
+   },
+   {
+    "year": 1880,
+    "geo": "city",
+    "total": 233959,
+    "white": 210496,
+    "nh_white": null,
+    "black": 1628,
+    "hispanic": null,
+    "asian": 21790,
+    "aian": 45,
+    "other": null,
+    "source": "https://www2.census.gov/library/working-papers/2005/demo/pop-twps0076/catab.xls",
+    "note": "Census Working Paper 76 (Gibson and Jung 2005), California table, San Francisco city. 'asian' = the paper's 'Asian and Pacific Islander' column, which in these years is Chinese and Japanese (and from 1910 a few Filipinos, Koreans and Indians); 'aian' = American Indian, Eskimo and Aleut; white and black include people of Hispanic origin. Sex: 132,608 male and 101,351 female, i.e. 56.7% male (computed), from the 1880 census Table XXIII, printed p. 649, read from the page image: https://www2.census.gov/library/publications/decennial/1880/vol-01-population/1880_v1-16.pdf"
+   },
+   {
+    "year": 1890,
+    "geo": "city",
+    "total": 298997,
+    "white": 270696,
+    "nh_white": null,
+    "black": 1847,
+    "hispanic": null,
+    "asian": 26423,
+    "aian": 31,
+    "other": null,
+    "source": "https://www2.census.gov/library/working-papers/2005/demo/pop-twps0076/catab.xls",
+    "note": "Census Working Paper 76 (Gibson and Jung 2005), California table, San Francisco city. 'asian' = the paper's 'Asian and Pacific Islander' column, which in these years is Chinese and Japanese (and from 1910 a few Filipinos, Koreans and Indians); 'aian' = American Indian, Eskimo and Aleut; white and black include people of Hispanic origin. The 1890 Asian count is the nineteenth-century peak; the fall to 15,735 in 1900 follows the 1882 exclusion act and its renewals."
+   },
+   {
+    "year": 1900,
+    "geo": "city",
+    "total": 342782,
+    "white": 325378,
+    "nh_white": null,
+    "black": 1654,
+    "hispanic": null,
+    "asian": 15735,
+    "aian": 15,
+    "other": null,
+    "source": "https://www2.census.gov/library/working-papers/2005/demo/pop-twps0076/catab.xls",
+    "note": "Census Working Paper 76 (Gibson and Jung 2005), California table, San Francisco city. 'asian' = the paper's 'Asian and Pacific Islander' column, which in these years is Chinese and Japanese (and from 1910 a few Filipinos, Koreans and Indians); 'aian' = American Indian, Eskimo and Aleut; white and black include people of Hispanic origin. "
+   },
+   {
+    "year": 1910,
+    "geo": "city",
+    "total": 416912,
+    "white": 400014,
+    "nh_white": null,
+    "black": 1642,
+    "hispanic": null,
+    "asian": 15210,
+    "aian": 46,
+    "other": null,
+    "source": "https://www2.census.gov/library/working-papers/2005/demo/pop-twps0076/catab.xls",
+    "note": "Census Working Paper 76 (Gibson and Jung 2005), California table, San Francisco city. 'asian' = the paper's 'Asian and Pacific Islander' column, which in these years is Chinese and Japanese (and from 1910 a few Filipinos, Koreans and Indians); 'aian' = American Indian, Eskimo and Aleut; white and black include people of Hispanic origin. "
+   },
+   {
+    "year": 1920,
+    "geo": "city",
+    "total": 506676,
+    "white": 490022,
+    "nh_white": null,
+    "black": 2414,
+    "hispanic": null,
+    "asian": 14195,
+    "aian": 45,
+    "other": null,
+    "source": "https://www2.census.gov/library/working-papers/2005/demo/pop-twps0076/catab.xls",
+    "note": "Census Working Paper 76 (Gibson and Jung 2005), California table, San Francisco city. 'asian' = the paper's 'Asian and Pacific Islander' column, which in these years is Chinese and Japanese (and from 1910 a few Filipinos, Koreans and Indians); 'aian' = American Indian, Eskimo and Aleut; white and black include people of Hispanic origin. "
+   },
+   {
+    "year": 1930,
+    "geo": "city",
+    "total": 634394,
+    "white": 602891,
+    "nh_white": null,
+    "black": 3803,
+    "hispanic": null,
+    "asian": 27549,
+    "aian": 151,
+    "other": null,
+    "source": "https://www2.census.gov/library/working-papers/2005/demo/pop-twps0076/catab.xls",
+    "note": "Census Working Paper 76 (Gibson and Jung 2005), California table, San Francisco city. 'asian' = the paper's 'Asian and Pacific Islander' column, which in these years is Chinese and Japanese (and from 1910 a few Filipinos, Koreans and Indians); 'aian' = American Indian, Eskimo and Aleut; white and black include people of Hispanic origin. The 1930 census counted 'Mexican' as a separate race: 7,922 in San Francisco; the paper's alternate row shows white 594,969 with those 7,922 as another race. The row used here follows the later convention (Mexicans counted as white). Not a Hispanic-origin count, so hispanic stays null."
+   },
+   {
+    "year": 1940,
+    "geo": "city",
+    "total": 634536,
+    "white": 602701,
+    "nh_white": null,
+    "black": 4846,
+    "hispanic": null,
+    "asian": 26765,
+    "aian": 224,
+    "other": null,
+    "source": "https://www2.census.gov/library/working-papers/2005/demo/pop-twps0076/catab.xls",
+    "note": "Census Working Paper 76 (Gibson and Jung 2005), California table, San Francisco city. 'asian' = the paper's 'Asian and Pacific Islander' column, which in these years is Chinese and Japanese (and from 1910 a few Filipinos, Koreans and Indians); 'aian' = American Indian, Eskimo and Aleut; white and black include people of Hispanic origin. Hispanic and non-Hispanic white are left null to match the rule that they start in 1970, but the paper does give a 1940 estimate from a 5% sample (white population of Spanish mother tongue): 15,922 (2.51%), leaving 586,799 non-Hispanic white (92.48%). Within 'asian', the Army's 1943 Final Report reprints the census count of 5,280 Japanese (see the 'japanese' wave)."
+   },
+   {
+    "year": 1950,
+    "geo": "city",
+    "total": 775357,
+    "white": 693888,
+    "nh_white": null,
+    "black": 43502,
+    "hispanic": null,
+    "asian": 30392,
+    "aian": 331,
+    "other": 7244,
+    "source": "https://www2.census.gov/library/working-papers/2005/demo/pop-twps0076/catab.xls",
+    "note": "Census Working Paper 76 (Gibson and Jung 2005), California table, San Francisco city. 'asian' = the paper's 'Asian and Pacific Islander' column, which in these years is Chinese and Japanese (and from 1910 a few Filipinos, Koreans and Indians); 'aian' = American Indian, Eskimo and Aleut; white and black include people of Hispanic origin. Detail from the MTC compilation (https://files.mtc.ca.gov/library/pub/48117_County_SanFranciscoCity.pdf): Chinese 24,813; Japanese 5,579; white persons of Spanish surname 31,433 (4.1%), which is not a Hispanic-origin count; native white 573,495, foreign-born white 120,393."
+   },
+   {
+    "year": 1960,
+    "geo": "city",
+    "total": 740316,
+    "white": 604403,
+    "nh_white": null,
+    "black": 74383,
+    "hispanic": null,
+    "asian": 58236,
+    "aian": 1068,
+    "other": 2226,
+    "source": "https://www2.census.gov/library/working-papers/2005/demo/pop-twps0076/catab.xls",
+    "note": "Census Working Paper 76 (Gibson and Jung 2005), California table, San Francisco city. 'asian' = the paper's 'Asian and Pacific Islander' column, which in these years is Chinese and Japanese (and from 1910 a few Filipinos, Koreans and Indians); 'aian' = American Indian, Eskimo and Aleut; white and black include people of Hispanic origin. Detail from the MTC compilation (https://files.mtc.ca.gov/library/pub/48117_County_SanFranciscoCity.pdf): Chinese 36,445; Japanese 9,464; Filipino 12,327; white persons of Spanish surname 51,602 (7.0%), which is not a Hispanic-origin count. First census in which the city's total fell."
+   },
+   {
+    "year": 1970,
+    "geo": "city",
+    "total": 715674,
+    "white": 511186,
+    "nh_white": 432271,
+    "black": 96078,
+    "hispanic": 82797,
+    "asian": 95095,
+    "aian": 2900,
+    "other": 10415,
+    "source": "https://www2.census.gov/library/working-papers/2005/demo/pop-twps0076/catab.xls",
+    "note": "Census Working Paper 76 (Gibson and Jung 2005), California table, San Francisco city. 'asian' = the paper's 'Asian and Pacific Islander' column, which in these years is Chinese and Japanese (and from 1910 a few Filipinos, Koreans and Indians); 'aian' = American Indian, Eskimo and Aleut; white and black include people of Hispanic origin. Race is the 100% count. Hispanic and non-Hispanic white are from the 15% sample (Spanish origin or descent): 82,797 (11.57%) and 432,271 (60.40%). The 5% sample gives a different pair: 69,633 (9.73%) and 446,397. First census with a Hispanic-origin figure. 96,078 is the highest Black count the city has recorded. Detail from the MTC compilation (https://files.mtc.ca.gov/library/pub/48117_County_SanFranciscoCity.pdf): Chinese 58,696; Japanese 11,705; Filipino 24,694."
+   },
+   {
+    "year": 1980,
+    "geo": "city",
+    "total": 678974,
+    "white": 395081,
+    "nh_white": 355161,
+    "black": 86414,
+    "hispanic": 83373,
+    "asian": 147426,
+    "aian": 3548,
+    "other": 46505,
+    "source": "https://www2.census.gov/library/working-papers/2005/demo/pop-twps0076/catab.xls",
+    "note": "Census Working Paper 76 (Gibson and Jung 2005), California table, San Francisco city. 'asian' = the paper's 'Asian and Pacific Islander' column, which in these years is Chinese and Japanese (and from 1910 a few Filipinos, Koreans and Indians); 'aian' = American Indian, Eskimo and Aleut; white and black include people of Hispanic origin. 100% count: Hispanic 12.28%, non-Hispanic white 52.31%. The sample tabulation in the same paper differs slightly (white 402,131; black 86,190; Asian and Pacific Islander 149,269; Hispanic 84,194). 'Other race' jumps because many Hispanics chose it. Detail from the MTC compilation (https://files.mtc.ca.gov/library/pub/48117_County_SanFranciscoCity.pdf): Chinese 82,244; Filipino 38,690; Japanese 12,461; Vietnamese 5,078; Korean 3,442."
+   },
+   {
+    "year": 1990,
+    "geo": "city",
+    "total": 723959,
+    "white": 387783,
+    "nh_white": 337118,
+    "black": 79039,
+    "hispanic": 100717,
+    "asian": 210876,
+    "aian": 3456,
+    "other": 42805,
+    "source": "https://www2.census.gov/library/working-papers/2005/demo/pop-twps0076/catab.xls",
+    "note": "Census Working Paper 76 (Gibson and Jung 2005), California table, San Francisco city. 'asian' = the paper's 'Asian and Pacific Islander' column, which in these years is Chinese and Japanese (and from 1910 a few Filipinos, Koreans and Indians); 'aian' = American Indian, Eskimo and Aleut; white and black include people of Hispanic origin. Hispanic 13.91%, non-Hispanic white 46.57%: the first census in which non-Hispanic whites were under half the city. Detail from the MTC compilation (https://files.mtc.ca.gov/library/pub/48117_County_SanFranciscoCity.pdf): Chinese 130,753; Filipino 40,977; Japanese 11,591; Vietnamese 8,952."
+   },
+   {
+    "year": 2000,
+    "geo": "city",
+    "total": 776733,
+    "white": 385728,
+    "nh_white": 338909,
+    "black": 60515,
+    "hispanic": 109504,
+    "asian": 239565,
+    "aian": 3458,
+    "other": 50368,
+    "nhpi": 3844,
+    "two_or_more": 33255,
+    "nh_black": 58791,
+    "nh_asian": 238173,
+    "source": "https://data.census.gov/api/access/data/table?id=DECENNIALSF12000.P004&g=1600000US0667000",
+    "note": "Census 2000 SF1 tables P003 (race alone) and P004 (Hispanic by race). Race columns are 'alone'; from 2000 people could pick more than one race, so not strictly comparable with 1990 and earlier. Race-alone table: https://data.census.gov/api/access/data/table?id=DECENNIALSF12000.P003&g=1600000US0667000"
+   },
+   {
+    "year": 2010,
+    "geo": "city",
+    "total": 805235,
+    "white": 390387,
+    "nh_white": 337451,
+    "black": 48870,
+    "hispanic": 121774,
+    "asian": 267915,
+    "aian": 4024,
+    "other": 53021,
+    "nhpi": 3359,
+    "two_or_more": 37659,
+    "nh_black": 46781,
+    "nh_asian": 265700,
+    "source": "https://data.census.gov/api/access/data/table?id=DECENNIALSF12010.P5&g=1600000US0667000",
+    "note": "2010 Census SF1 tables P3 (race alone) and P5 (Hispanic by race). Hispanic is the total less the 683,461 not Hispanic. Race table: https://data.census.gov/api/access/data/table?id=DECENNIALSF12010.P3&g=1600000US0667000"
+   },
+   {
+    "year": 2020,
+    "geo": "city",
+    "total": 873965,
+    "white": 361382,
+    "nh_white": 341306,
+    "black": 46725,
+    "hispanic": 136761,
+    "asian": 296505,
+    "aian": 6475,
+    "other": 73169,
+    "nhpi": 3476,
+    "two_or_more": 86233,
+    "nh_black": 45071,
+    "nh_asian": 294220,
+    "source": "https://data.census.gov/api/access/data/table?id=DECENNIALPL2020.P2&g=1600000US0667000",
+    "note": "2020 Census redistricting file tables P1 (race) and P2 (Hispanic by race). The 2020 race question and coding changed, which moved many people from 'white alone' to 'two or more'; compare 2010 with 2020 using hispanic / nh_white / nh_black / nh_asian, not the race-alone columns. Race table: https://data.census.gov/api/access/data/table?id=DECENNIALPL2020.P1&g=1600000US0667000"
+   },
+   {
+    "year": 2024,
+    "geo": "city",
+    "total": 830235,
+    "white": 324342,
+    "nh_white": 305647,
+    "black": 41333,
+    "hispanic": 134659,
+    "asian": 292167,
+    "aian": 6059,
+    "other": null,
+    "nh_black": 38925,
+    "nh_asian": 290030,
+    "source": "https://data.census.gov/api/access/data/table?id=ACSDP5Y2024.DP05&g=1600000US0667000",
+    "note": "ACS 2020-2024 5-year estimate (latest 5-year); a sample estimate with margins of error, race columns 'alone'. The ACS 2024 1-year estimate differs: total 827,526; white 316,802; black 41,300; Asian 293,229; Hispanic 138,892; non-Hispanic white 300,136 (https://data.census.gov/api/access/data/table?id=ACSDP1Y2024.DP05&g=1600000US0667000)."
+   },
+   {
+    "year": 2025,
+    "geo": "city",
+    "total": 826079,
+    "white": 306604,
+    "nh_white": 288868,
+    "black": 39345,
+    "hispanic": 142522,
+    "asian": 297989,
+    "aian": 6198,
+    "other": null,
+    "nh_black": 38804,
+    "nh_asian": 294157,
+    "source": "https://data.census.gov/api/access/data/table?id=ACSDP1Y2025.DP05&g=1600000US0667000",
+    "note": "ACS 2025 1-year estimate (latest 1-year); a sample estimate with margins of error, race columns 'alone'. Asian residents (36.1%) now outnumber non-Hispanic whites (35.0%) in this estimate (shares computed)."
+   }
+  ],
+  "asian_detail": [
+   {
+    "year": 1860,
+    "chinese": 2719,
+    "japanese": null,
+    "filipino": null,
+    "source": "https://www2.census.gov/library/publications/decennial/1860/population/1860a-06.pdf",
+    "note": "'Asiatic' column of the 1860 census (2,313 male, 406 female); in 1860 these were Chinese."
+   },
+   {
+    "year": 1870,
+    "chinese": null,
+    "japanese": null,
+    "filipino": null,
+    "source": "https://www2.census.gov/library/working-papers/2005/demo/pop-twps0076/catab.xls",
+    "note": "Not split in the sources opened. Asian and Pacific Islander total 12,030; the census counted 8 Japan-born residents (see the 'japanese' wave), so nearly all were Chinese."
+   },
+   {
+    "year": 1880,
+    "chinese": null,
+    "japanese": null,
+    "filipino": null,
+    "source": "https://www2.census.gov/library/working-papers/2005/demo/pop-twps0076/catab.xls",
+    "note": "Not split in the sources opened. Asian and Pacific Islander total 21,790; 65 Japan-born."
+   },
+   {
+    "year": 1890,
+    "chinese": null,
+    "japanese": null,
+    "filipino": null,
+    "source": "https://www2.census.gov/library/working-papers/2005/demo/pop-twps0076/catab.xls",
+    "note": "Not split in the sources opened. Asian and Pacific Islander total 26,423; 621 Japan-born. A figure of 590 Japanese for 1890 was seen only in a search extract of a Wikipedia article."
+   },
+   {
+    "year": 1900,
+    "chinese": null,
+    "japanese": null,
+    "filipino": null,
+    "source": "https://www2.census.gov/library/working-papers/2005/demo/pop-twps0076/catab.xls",
+    "note": "Not split in the sources opened. Asian and Pacific Islander total 15,735; 1,852 Japan-born. A figure of 1,781 Japanese was seen only in a search extract of a Wikipedia article."
+   },
+   {
+    "year": 1910,
+    "chinese": null,
+    "japanese": null,
+    "filipino": null,
+    "source": "https://www2.census.gov/library/working-papers/2005/demo/pop-twps0076/catab.xls",
+    "note": "Not split in the sources opened. Asian and Pacific Islander total 15,210; about 4,700 Japanese per the Japantown Historic Context Statement (see the 'japanese' wave)."
+   },
+   {
+    "year": 1920,
+    "chinese": null,
+    "japanese": 5358,
+    "filipino": null,
+    "source": "https://www2.census.gov/library/working-papers/2005/demo/pop-twps0076/catab.xls",
+    "note": "Japanese count is the census figure as reprinted in the Army's 1943 Final Report (see the 'japanese' wave for its URL). Asian and Pacific Islander total 14,195. Chinese not confirmed separately."
+   },
+   {
+    "year": 1930,
+    "chinese": null,
+    "japanese": 6250,
+    "filipino": null,
+    "source": "https://www2.census.gov/library/working-papers/2005/demo/pop-twps0076/catab.xls",
+    "note": "Japanese count as reprinted in the Army's 1943 Final Report. Asian and Pacific Islander total 27,549. Chinese and Filipino counts not confirmed separately."
+   },
+   {
+    "year": 1940,
+    "chinese": null,
+    "japanese": 5280,
+    "filipino": 3483,
+    "source": "https://www2.census.gov/library/working-papers/2005/demo/pop-twps0076/catab.xls",
+    "note": "Japanese from the Army's 1943 Final Report; Filipino from the Census Bureau's 'Nonwhite Population by Race', read from a page image by a research sub-agent (see the 'filipinos' wave). Asian and Pacific Islander total 26,765. Chinese not confirmed separately."
+   },
+   {
+    "year": 1950,
+    "chinese": 24813,
+    "japanese": 5579,
+    "filipino": null,
+    "source": "https://files.mtc.ca.gov/library/pub/48117_County_SanFranciscoCity.pdf",
+    "note": "MTC compilation, secondary."
+   },
+   {
+    "year": 1960,
+    "chinese": 36445,
+    "japanese": 9464,
+    "filipino": 12327,
+    "source": "https://files.mtc.ca.gov/library/pub/48117_County_SanFranciscoCity.pdf",
+    "note": "MTC compilation, secondary."
+   },
+   {
+    "year": 1970,
+    "chinese": 58696,
+    "japanese": 11705,
+    "filipino": 24694,
+    "source": "https://files.mtc.ca.gov/library/pub/48117_County_SanFranciscoCity.pdf",
+    "note": "MTC compilation, secondary."
+   },
+   {
+    "year": 1980,
+    "chinese": 82244,
+    "japanese": 12461,
+    "filipino": 38690,
+    "source": "https://files.mtc.ca.gov/library/pub/48117_County_SanFranciscoCity.pdf",
+    "note": "MTC compilation, secondary. Vietnamese 5,078; Korean 3,442."
+   },
+   {
+    "year": 1990,
+    "chinese": 130753,
+    "japanese": 11591,
+    "filipino": 40977,
+    "source": "https://files.mtc.ca.gov/library/pub/48117_County_SanFranciscoCity.pdf",
+    "note": "MTC compilation, secondary. Vietnamese 8,952."
+   }
+  ],
+  "foreign_born_pct": [
+   [
+    1852,
+    53.4,
+    "https://www2.census.gov/library/working-papers/1999/demo/pop-twps0029/table22.xlsx",
+    "San Francisco COUNTY, California state census of 1852, from a footnote to Working Paper 29 Table 22: 19,303 foreign-born of 36,154 (native 16,851). The 1850 federal returns were lost."
+   ],
+   [
+    1860,
+    50.1,
+    "https://www2.census.gov/library/working-papers/1999/demo/pop-twps0029/table22.xlsx",
+    "Census Working Paper 29 (Gibson and Lennon 1999), Table 22, San Francisco city. 28,454 foreign-born of 56,802."
+   ],
+   [
+    1870,
+    49.3,
+    "https://www2.census.gov/library/working-papers/1999/demo/pop-twps0029/table22.xlsx",
+    "Census Working Paper 29 (Gibson and Lennon 1999), Table 22, San Francisco city. 73,719 foreign-born of 149,473."
+   ],
+   [
+    1880,
+    44.6,
+    "https://www2.census.gov/library/working-papers/1999/demo/pop-twps0029/table22.xlsx",
+    "Census Working Paper 29 (Gibson and Lennon 1999), Table 22, San Francisco city. 104,244 foreign-born of 233,959."
+   ],
+   [
+    1890,
+    42.4,
+    "https://www2.census.gov/library/working-papers/1999/demo/pop-twps0029/table22.xlsx",
+    "Census Working Paper 29 (Gibson and Lennon 1999), Table 22, San Francisco city. 126,811 foreign-born of 298,997."
+   ],
+   [
+    1900,
+    34.1,
+    "https://www2.census.gov/library/working-papers/1999/demo/pop-twps0029/table22.xlsx",
+    "Census Working Paper 29 (Gibson and Lennon 1999), Table 22, San Francisco city. 116,885 foreign-born of 342,782."
+   ],
+   [
+    1910,
+    34.1,
+    "https://www2.census.gov/library/working-papers/1999/demo/pop-twps0029/table22.xlsx",
+    "Census Working Paper 29 (Gibson and Lennon 1999), Table 22, San Francisco city. 142,298 foreign-born of 416,912."
+   ],
+   [
+    1920,
+    29.4,
+    "https://www2.census.gov/library/working-papers/1999/demo/pop-twps0029/table22.xlsx",
+    "Census Working Paper 29 (Gibson and Lennon 1999), Table 22, San Francisco city. 149,195 foreign-born of 506,676."
+   ],
+   [
+    1930,
+    27.1,
+    "https://www2.census.gov/library/working-papers/1999/demo/pop-twps0029/table22.xlsx",
+    "Census Working Paper 29 (Gibson and Lennon 1999), Table 22, San Francisco city. 171,641 foreign-born of 634,394."
+   ],
+   [
+    1940,
+    22.1,
+    "https://www2.census.gov/library/working-papers/1999/demo/pop-twps0029/table22.xlsx",
+    "Census Working Paper 29 (Gibson and Lennon 1999), Table 22, San Francisco city. 140,023 foreign-born of 634,536."
+   ],
+   [
+    1950,
+    17.7,
+    "https://www2.census.gov/library/working-papers/1999/demo/pop-twps0029/table22.xlsx",
+    "Census Working Paper 29 (Gibson and Lennon 1999), Table 22, San Francisco city. 137,010 foreign-born of 775,075 (sample base). The low point."
+   ],
+   [
+    1960,
+    19.3,
+    "https://www2.census.gov/library/working-papers/1999/demo/pop-twps0029/table22.xlsx",
+    "Census Working Paper 29 (Gibson and Lennon 1999), Table 22, San Francisco city. 142,531 foreign-born."
+   ],
+   [
+    1970,
+    21.6,
+    "https://www2.census.gov/library/working-papers/1999/demo/pop-twps0029/table22.xlsx",
+    "Census Working Paper 29 (Gibson and Lennon 1999), Table 22, San Francisco city. 154,507 foreign-born."
+   ],
+   [
+    1980,
+    28.3,
+    "https://www2.census.gov/library/working-papers/1999/demo/pop-twps0029/table22.xlsx",
+    "Census Working Paper 29 (Gibson and Lennon 1999), Table 22, San Francisco city. 192,204 foreign-born."
+   ],
+   [
+    1990,
+    34.0,
+    "https://www2.census.gov/library/working-papers/1999/demo/pop-twps0029/table22.xlsx",
+    "Census Working Paper 29 (Gibson and Lennon 1999), Table 22, San Francisco city. 246,034 foreign-born."
+   ],
+   [
+    2000,
+    36.8,
+    "https://data.census.gov/api/access/data/table?id=DECENNIALDPSF32000.DP2&g=1600000US0667000",
+    "Census 2000 SF3 profile DP2: 285,541 foreign-born."
+   ],
+   [
+    2010,
+    35.6,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2010.DP02&g=1600000US0667000",
+    "ACS 2006-2010 5-year estimate: 281,062 foreign-born."
+   ],
+   [
+    2020,
+    34.2,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2020.DP02&g=1600000US0667000",
+    "ACS 2016-2020 5-year estimate: 299,510 foreign-born."
+   ],
+   [
+    2024,
+    34.0,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2024.DP02&g=1600000US0667000",
+    "ACS 2020-2024 5-year estimate (latest 5-year): 282,674 foreign-born. ACS 2024 1-year: 283,085 (34.2%)."
+   ],
+   [
+    2025,
+    35.2,
+    "https://data.census.gov/api/access/data/table?id=ACSDP1Y2025.DP02&g=1600000US0667000",
+    "ACS 2025 1-year estimate (latest 1-year): 290,984 foreign-born."
+   ]
+  ],
+  "male_pct": [
+   [
+    1852,
+    84.7,
+    "https://www2.census.gov/library/publications/decennial/1850/1850a/1850-census-report-california.pdf",
+    "San Francisco COUNTY, state census of 1852, table printed with the Seventh Census, p. 982: 30,625 male of 36,154 (computed from the male columns: white 30,156, Black 270, 'mulatto' 103, 'domesticated Indians' 96)."
+   ],
+   [
+    1860,
+    61.7,
+    "https://www2.census.gov/library/publications/decennial/1860/population/1860a-06.pdf",
+    "Computed from the 1860 census, California Table 2 (page image): about 35,031 male of 56,802. The Indian male cell reads 22 or 23, which does not change the rounded share."
+   ],
+   [
+    1870,
+    57.7,
+    "https://www2.census.gov/library/publications/decennial/1870/population/1870a-58.pdf",
+    "1870 census Table XXV, printed p. 641 (page image): 86,182 male, 63,291 female. Share computed."
+   ],
+   [
+    1880,
+    56.7,
+    "https://www2.census.gov/library/publications/decennial/1880/vol-01-population/1880_v1-16.pdf",
+    "1880 census Table XXIII, printed p. 649 (page image): 132,608 male, 101,351 female. Share computed."
+   ],
+   [
+    1940,
+    50.8,
+    "https://files.mtc.ca.gov/library/pub/48117_County_SanFranciscoCity.pdf",
+    "322,441 male. MTC compilation, secondary."
+   ],
+   [
+    1950,
+    50.3,
+    "https://files.mtc.ca.gov/library/pub/48117_County_SanFranciscoCity.pdf",
+    "389,866 male. MTC compilation, secondary."
+   ],
+   [
+    1960,
+    49.1,
+    "https://files.mtc.ca.gov/library/pub/48117_County_SanFranciscoCity.pdf",
+    "363,424 male. MTC compilation, secondary."
+   ],
+   [
+    1970,
+    48.3,
+    "https://files.mtc.ca.gov/library/pub/48117_County_SanFranciscoCity.pdf",
+    "345,680 male. MTC compilation, secondary."
+   ],
+   [
+    1980,
+    49.8,
+    "https://files.mtc.ca.gov/library/pub/48117_County_SanFranciscoCity.pdf",
+    "337,932 male. The County and City Data Book 1983 gives 99.1 males per 100 females, which agrees."
+   ],
+   [
+    1990,
+    50.0,
+    "https://files.mtc.ca.gov/library/pub/48117_County_SanFranciscoCity.pdf",
+    "362,170 male. MTC compilation, secondary."
+   ],
+   [
+    2000,
+    50.8,
+    "https://files.mtc.ca.gov/library/pub/48117_County_SanFranciscoCity.pdf",
+    "394,828 male. MTC compilation of Census 2000."
+   ],
+   [
+    2010,
+    50.7,
+    "https://files.mtc.ca.gov/library/pub/48117_County_SanFranciscoCity.pdf",
+    "408,462 male. MTC compilation of 2010 Census DP-1."
+   ],
+   [
+    2020,
+    51.0,
+    "https://data.census.gov/api/access/data/table?id=DECENNIALDP2020.DP1&g=1600000US0667000",
+    "446,144 male of 873,965 (2020 DP1). Share computed."
+   ]
+  ],
+  "median_age": [
+   [
+    1940,
+    null,
+    "https://files.mtc.ca.gov/library/pub/48117_County_SanFranciscoCity.pdf",
+    "No median found: the MTC compilation gives only age groups for 1940. Earlier censuses were not searched for a median."
+   ],
+   [
+    1950,
+    36.2,
+    "https://archive.org/details/aah3435.1952.001.umich.edu/page/n475/mode/1up",
+    "County and City Data Book 1952, Table 4, item 212, read from the page image; the MTC compilation gives the same."
+   ],
+   [
+    1960,
+    37.3,
+    "https://files.mtc.ca.gov/library/pub/48117_County_SanFranciscoCity.pdf",
+    "MTC/ABAG 'Bay Area Census' compilation for San Francisco (a regional-agency reprint of census tables, not the census volume itself). I found five errors in its 1970-1990 pages when checking against the census volumes, so figures that rest on it alone are flagged as secondary. Confirmed by the 1960 column of the 1970 census Table 24 (https://www2.census.gov/library/publications/decennial/1970/population-volume-1/1970a_ca1-02.pdf). The oldest the city was until 2010."
+   ],
+   [
+    1970,
+    34.2,
+    "https://www2.census.gov/library/publications/decennial/1970/population-volume-1/1970a_ca1-02.pdf",
+    "1970 Census of Population, California, PC(1)-B6, Table 24, printed p. 6-155 (page 82 of the PDF), read from the page image. Male 32.9, female 35.8."
+   ],
+   [
+    1980,
+    34.1,
+    "https://archive.org/details/countycitydatabo00unit/page/n737/mode/1up",
+    "County and City Data Book 1983, Table C (Area and Population), read from the page image. The MTC compilation prints 35.4 for 1980; the data book is the Census Bureau's own publication and is preferred."
+   ],
+   [
+    1990,
+    35.7,
+    "https://www2.census.gov/library/publications/decennial/1990/cp-1/cp-1-6-1.pdf",
+    "1990 Census, General Population Characteristics, California (CP-1-6), text layer. The MTC compilation prints 36.0; the census volume is preferred."
+   ],
+   [
+    2000,
+    36.5,
+    "https://data.census.gov/api/access/data/table?id=DECENNIALSF12000.P013&g=1600000US0667000",
+    "Census 2000 SF1 table P013."
+   ],
+   [
+    2010,
+    38.5,
+    "https://data.census.gov/api/access/data/table?id=DECENNIALSF12010.P13&g=1600000US0667000",
+    "2010 Census SF1 table P13. ACS 2006-2010 gives 38.3."
+   ],
+   [
+    2020,
+    38.2,
+    "https://data.census.gov/api/access/data/table?id=DECENNIALDHC2020.P13&g=1600000US0667000",
+    "2020 Census DHC table P13. ACS 2016-2020 gives 38.3."
+   ],
+   [
+    2024,
+    40.0,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2024.DP05&g=1600000US0667000",
+    "ACS 2020-2024 5-year estimate (latest 5-year). ACS 2024 1-year: 40.5."
+   ],
+   [
+    2025,
+    40.0,
+    "https://data.census.gov/api/access/data/table?id=ACSDP1Y2025.DP05&g=1600000US0667000",
+    "ACS 2025 1-year estimate (latest 1-year)."
+   ]
+  ],
+  "household_size": [
+   [
+    1940,
+    3.08,
+    "https://files.mtc.ca.gov/library/pub/48117_County_SanFranciscoCity.pdf",
+    "MTC/ABAG 'Bay Area Census' compilation for San Francisco (a regional-agency reprint of census tables, not the census volume itself). I found five errors in its 1970-1990 pages when checking against the census volumes, so figures that rest on it alone are flagged as secondary. 1940 figure is 'population per occupied dwelling unit' (206,011 occupied units), not strictly persons per household. Secondary."
+   ],
+   [
+    1950,
+    2.7,
+    "https://files.mtc.ca.gov/library/pub/48117_County_SanFranciscoCity.pdf",
+    "MTC/ABAG 'Bay Area Census' compilation for San Francisco (a regional-agency reprint of census tables, not the census volume itself). I found five errors in its 1970-1990 pages when checking against the census volumes, so figures that rest on it alone are flagged as secondary. 698,176 people in 259,055 households. Secondary. The County and City Data Book 1952 gives only a median (2.3 persons per occupied dwelling unit)."
+   ],
+   [
+    1960,
+    2.44,
+    "https://files.mtc.ca.gov/library/pub/48117_County_SanFranciscoCity.pdf",
+    "MTC/ABAG 'Bay Area Census' compilation for San Francisco (a regional-agency reprint of census tables, not the census volume itself). I found five errors in its 1970-1990 pages when checking against the census volumes, so figures that rest on it alone are flagged as secondary. 713,321 people in 291,975 households. Secondary. Families with own children under 18: 79,615 of 182,027 families (43.7%)."
+   ],
+   [
+    1970,
+    2.34,
+    "https://files.mtc.ca.gov/library/pub/48117_County_SanFranciscoCity.pdf",
+    "MTC/ABAG 'Bay Area Census' compilation for San Francisco (a regional-agency reprint of census tables, not the census volume itself). I found five errors in its 1970-1990 pages when checking against the census volumes, so figures that rest on it alone are flagged as secondary. 295,174 households, which matches occupied units in the 1970 Census of Housing Table 1 (https://www2.census.gov/library/publications/decennial/1970/housing-volume-1/33261611v1p6ch01.pdf). Households with own children under 18: 69,670 (23.6%)."
+   ],
+   [
+    1980,
+    2.19,
+    "https://archive.org/details/countycitydatabo00unit/page/n738/mode/1up",
+    "County and City Data Book 1983, Table C, read from the page image: 298,956 households. The MTC compilation's sample figure is 2.18. Households with own children under 18: 57,288 (19.1%) (MTC compilation)."
+   ],
+   [
+    1990,
+    2.29,
+    "https://www2.census.gov/library/publications/decennial/1990/cp-1/cp-1-6-1.pdf",
+    "1990 Census CP-1-6, text layer: 305,584 households. Family households with own children under 18 were 18.1% of households (100% count); the MTC compilation's sample figure is 56,831 (18.6%)."
+   ],
+   [
+    2000,
+    2.3,
+    "https://data.census.gov/api/access/data/table?id=DECENNIALSF12000.P017&g=1600000US0667000",
+    "Census 2000 SF1 table P017. Families with children under 18: 54,707 of 329,700 households, 16.6% (count from the MTC compilation; share computed)."
+   ],
+   [
+    2010,
+    2.26,
+    "https://data.census.gov/api/access/data/table?id=DECENNIALSF12010.P17&g=1600000US0667000",
+    "2010 Census SF1 table P17. Families with children under 18: 55,212 of 345,811 households, 16.0% (MTC compilation). ACS 2006-2010: 18.7% of households had someone under 18."
+   ],
+   [
+    2020,
+    2.28,
+    "https://data.census.gov/api/access/data/table?id=DECENNIALDHC2020.P17&g=1600000US0667000",
+    "Computed: 846,073 people in households (2020 DHC table P17) divided by 371,851 occupied units = 2.275. Households with anyone under 18: 69,027 (18.6%); married couples with own children 43,319 (11.6%) (2020 DP1: https://data.census.gov/api/access/data/table?id=DECENNIALDP2020.DP1&g=1600000US0667000). ACS 2016-2020 gives 2.36."
+   ],
+   [
+    2024,
+    2.21,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2024.DP02&g=1600000US0667000",
+    "ACS 2020-2024 5-year estimate (latest 5-year). 18.2% of households had someone under 18. ACS 2024 1-year: 2.14 and 16.4%."
+   ],
+   [
+    2025,
+    2.1,
+    "https://data.census.gov/api/access/data/table?id=ACSDP1Y2025.DP02&g=1600000US0667000",
+    "ACS 2025 1-year estimate (latest 1-year). 59,947 of 379,012 households (15.8%) had someone under 18."
+   ]
+  ],
+  "households_with_children_pct": [
+   [
+    1960,
+    43.7,
+    "https://files.mtc.ca.gov/library/pub/48117_County_SanFranciscoCity.pdf",
+    "Share of FAMILIES (not households) with own children under 18: 79,615 of 182,027. Not comparable with later rows. MTC compilation, secondary."
+   ],
+   [
+    1970,
+    23.6,
+    "https://files.mtc.ca.gov/library/pub/48117_County_SanFranciscoCity.pdf",
+    "Households with own children under 18: 69,670 of 295,174. MTC compilation, secondary."
+   ],
+   [
+    1980,
+    19.1,
+    "https://files.mtc.ca.gov/library/pub/48117_County_SanFranciscoCity.pdf",
+    "Households with own children under 18: 57,288. MTC compilation (sample), secondary."
+   ],
+   [
+    1990,
+    18.1,
+    "https://www2.census.gov/library/publications/decennial/1990/cp-1/cp-1-6-1.pdf",
+    "Family households with own children under 18 as a share of all households, 100% count, 1990 Census CP-1-6. The MTC compilation's sample figure is 18.6% (56,831)."
+   ],
+   [
+    2000,
+    16.6,
+    "https://files.mtc.ca.gov/library/pub/48117_County_SanFranciscoCity.pdf",
+    "Families with children under 18: 54,707 (MTC compilation) of 329,700 households (SF1); share computed. The compilation prints 16.0%, which does not match its own count."
+   ],
+   [
+    2010,
+    16.0,
+    "https://files.mtc.ca.gov/library/pub/48117_County_SanFranciscoCity.pdf",
+    "Families with children under 18: 55,212 of 345,811 households. MTC compilation of 2010 Census DP-1."
+   ],
+   [
+    2020,
+    18.6,
+    "https://data.census.gov/api/access/data/table?id=DECENNIALDP2020.DP1&g=1600000US0667000",
+    "Households with one or more people under 18: 69,027 of 371,851. A wider definition than 'own children' in earlier rows."
+   ],
+   [
+    2024,
+    18.2,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2024.DP02&g=1600000US0667000",
+    "ACS 2020-2024 5-year: households with one or more people under 18."
+   ],
+   [
+    2025,
+    15.8,
+    "https://data.census.gov/api/access/data/table?id=ACSDP1Y2025.DP02&g=1600000US0667000",
+    "ACS 2025 1-year: 59,947 of 379,012 households with one or more people under 18."
+   ]
+  ],
+  "median_household_income_usd": [
+   [
+    1950,
+    null,
+    "https://archive.org/details/aah3435.1952.001.umich.edu/page/n476/mode/1up",
+    "The 1950 census published no household median. Median FAMILY income in 1949 was $3,923 (County and City Data Book 1952, Table 4, page image; the MTC compilation agrees)."
+   ],
+   [
+    1960,
+    null,
+    "https://files.mtc.ca.gov/library/pub/48117_County_SanFranciscoCity.pdf",
+    "No household median published. Median FAMILY income in 1959 was $6,717 (MTC compilation, secondary)."
+   ],
+   [
+    1970,
+    null,
+    "https://www2.census.gov/library/publications/decennial/1970/population-volume-1/1970a_ca1-05.pdf",
+    "No household median found. Median FAMILY income in 1969 was $10,503 (1970 Census PC(1)-C6, Table 44, page 21 of the PDF). The MTC compilation labels the same $10,503 'families and unrelated individuals', which is wrong."
+   ],
+   [
+    1980,
+    15866,
+    "https://archive.org/details/countycitydatabo00unit/page/n742/mode/1up",
+    "Income in 1979. County and City Data Book 1983, Table C, read from the page image. Family median $20,911; per capita $9,265."
+   ],
+   [
+    1990,
+    33414,
+    "https://www2.census.gov/library/publications/decennial/1990/cph-5/cph-5-6.pdf",
+    "Income in 1989. 1990 Census CPH-5-6, text layer. Family median $40,561; per capita $19,695 (the MTC compilation's 'per capita 27,093' is really the nonfamily-household median)."
+   ],
+   [
+    2000,
+    55221,
+    "https://data.census.gov/api/access/data/table?id=DECENNIALDPSF32000.DP3&g=1600000US0667000",
+    "Income in 1999. Census 2000 SF3 profile DP3. Family median $63,545; per capita $34,556."
+   ],
+   [
+    2010,
+    71304,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2010.DP03&g=1600000US0667000",
+    "ACS 2006-2010 5-year estimate, 2010 dollars."
+   ],
+   [
+    2020,
+    119136,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2020.DP03&g=1600000US0667000",
+    "ACS 2016-2020 5-year estimate, 2020 dollars."
+   ],
+   [
+    2024,
+    140970,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2024.DP03&g=1600000US0667000",
+    "ACS 2020-2024 5-year estimate (latest 5-year), 2024 dollars. ACS 2024 1-year: $139,801."
+   ],
+   [
+    2025,
+    141519,
+    "https://data.census.gov/api/access/data/table?id=ACSDP1Y2025.DP03&g=1600000US0667000",
+    "ACS 2025 1-year estimate (latest 1-year)."
+   ]
+  ],
+  "median_family_income_usd": [
+   [
+    1950,
+    3923,
+    "https://archive.org/details/aah3435.1952.001.umich.edu/page/n476/mode/1up",
+    "Income in 1949. County and City Data Book 1952, Table 4 (page image). 16.2% of families under $2,000; 33.0% at $5,000 or more."
+   ],
+   [
+    1960,
+    6717,
+    "https://files.mtc.ca.gov/library/pub/48117_County_SanFranciscoCity.pdf",
+    "Income in 1959. MTC compilation, secondary."
+   ],
+   [
+    1970,
+    10503,
+    "https://www2.census.gov/library/publications/decennial/1970/population-volume-1/1970a_ca1-05.pdf",
+    "Income in 1969. 1970 Census PC(1)-C6, Table 44 (page image)."
+   ],
+   [
+    1980,
+    20911,
+    "https://archive.org/details/countycitydatabo00unit/page/n742/mode/1up",
+    "Income in 1979. County and City Data Book 1983 (page image)."
+   ],
+   [
+    1990,
+    40561,
+    "https://www2.census.gov/library/publications/decennial/1990/cph-5/cph-5-6.pdf",
+    "Income in 1989. 1990 Census CPH-5-6."
+   ],
+   [
+    2000,
+    63545,
+    "https://data.census.gov/api/access/data/table?id=DECENNIALDPSF32000.DP3&g=1600000US0667000",
+    "Income in 1999. Census 2000 SF3 DP3."
+   ]
+  ],
+  "poverty_pct": [
+   [
+    1960,
+    null,
+    "",
+    "The poverty measure did not exist at the 1960 census; nothing searched."
+   ],
+   [
+    1970,
+    14.0,
+    "https://www2.census.gov/library/publications/decennial/1970/population-volume-1/1970a_ca1-07.pdf",
+    "Income in 1969. 1970 Census PC(1)-C6, Table 90, page 63 of the PDF, read from the page image: 97,617 persons below the poverty level of 697,952. Families: 16,326 (9.9%). The MTC compilation gives the same 14.0%."
+   ],
+   [
+    1980,
+    13.7,
+    "https://archive.org/details/countycitydatabo00unit/page/n743/mode/1up",
+    "Income in 1979. County and City Data Book 1983, Table C (page image): 91.2 thousand persons. Families 10.3%."
+   ],
+   [
+    1990,
+    12.7,
+    "https://www2.census.gov/library/publications/decennial/1990/cph-5/cph-5-6.pdf",
+    "Income in 1989. 1990 Census CPH-5-6: 90,019 persons of 710,982 for whom status was determined. The MTC compilation prints 12.4%; the census volume is preferred."
+   ],
+   [
+    2000,
+    11.3,
+    "https://data.census.gov/api/access/data/table?id=DECENNIALDPSF32000.DP3&g=1600000US0667000",
+    "Income in 1999. Census 2000 SF3 DP3: 86,585 persons. Families 7.8%."
+   ],
+   [
+    2010,
+    11.9,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2010.DP03&g=1600000US0667000",
+    "ACS 2006-2010 5-year estimate. Families 7.2%."
+   ],
+   [
+    2020,
+    10.1,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2020.DP03&g=1600000US0667000",
+    "ACS 2016-2020 5-year estimate. Families 5.5%."
+   ],
+   [
+    2024,
+    11.2,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2024.DP03&g=1600000US0667000",
+    "ACS 2020-2024 5-year estimate (latest 5-year). Families 6.1%. ACS 2024 1-year: 11.3%."
+   ],
+   [
+    2025,
+    11.8,
+    "https://data.census.gov/api/access/data/table?id=ACSDP1Y2025.DP03&g=1600000US0667000",
+    "ACS 2025 1-year estimate (latest 1-year). Families 6.1%."
+   ]
+  ],
+  "bachelors_pct": [
+   [
+    1940,
+    6.5,
+    "https://files.mtc.ca.gov/library/pub/48117_County_SanFranciscoCity.pdf",
+    "MTC/ABAG 'Bay Area Census' compilation for San Francisco (a regional-agency reprint of census tables, not the census volume itself). I found five errors in its 1970-1990 pages when checking against the census volumes, so figures that rest on it alone are flagged as secondary. Persons 25 and over with 4 or more years of college: 29,542 of 452,854. Secondary."
+   ],
+   [
+    1950,
+    8.2,
+    "https://files.mtc.ca.gov/library/pub/48117_County_SanFranciscoCity.pdf",
+    "MTC/ABAG 'Bay Area Census' compilation for San Francisco (a regional-agency reprint of census tables, not the census volume itself). I found five errors in its 1970-1990 pages when checking against the census volumes, so figures that rest on it alone are flagged as secondary. 44,350 of 538,380 persons 25 and over. Secondary. The County and City Data Book 1952 gives median school years 11.7 and 48.6% high-school graduates or more."
+   ],
+   [
+    1960,
+    11.1,
+    "https://files.mtc.ca.gov/library/pub/48117_County_SanFranciscoCity.pdf",
+    "MTC/ABAG 'Bay Area Census' compilation for San Francisco (a regional-agency reprint of census tables, not the census volume itself). I found five errors in its 1970-1990 pages when checking against the census volumes, so figures that rest on it alone are flagged as secondary. 54,346 of 491,732 persons 25 and over. Secondary."
+   ],
+   [
+    1970,
+    16.7,
+    "https://www2.census.gov/library/publications/decennial/1970/population-volume-1/1970a_ca1-06.pdf",
+    "1970 Census PC(1)-C6, Table 83, printed p. 6-475 (page 31 of the PDF), read from the page image: 458,831 persons 25 and over; 61.8% high-school graduates; median 12.4 school years."
+   ],
+   [
+    1980,
+    28.2,
+    "https://archive.org/details/countycitydatabo00unit/page/n740/mode/1up",
+    "County and City Data Book 1983, Table C (page image): 16 or more years of school; 479,341 persons 25 and over; 74.0% with 12 or more years."
+   ],
+   [
+    1990,
+    35.0,
+    "https://www2.census.gov/library/publications/decennial/1990/cph-5/cph-5-6.pdf",
+    "1990 Census CPH-5-6: bachelor's degree or higher; 536,015 persons 25 and over; 78.0% high-school graduates."
+   ],
+   [
+    2000,
+    45.0,
+    "https://data.census.gov/api/access/data/table?id=DECENNIALDPSF32000.DP2&g=1600000US0667000",
+    "Census 2000 SF3 DP2."
+   ],
+   [
+    2010,
+    51.2,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2010.DP02&g=1600000US0667000",
+    "ACS 2006-2010 5-year estimate."
+   ],
+   [
+    2020,
+    58.8,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2020.DP02&g=1600000US0667000",
+    "ACS 2016-2020 5-year estimate."
+   ],
+   [
+    2024,
+    60.3,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2024.DP02&g=1600000US0667000",
+    "ACS 2020-2024 5-year estimate (latest 5-year). ACS 2024 1-year: 60.9."
+   ],
+   [
+    2025,
+    60.9,
+    "https://data.census.gov/api/access/data/table?id=ACSDP1Y2025.DP02&g=1600000US0667000",
+    "ACS 2025 1-year estimate (latest 1-year)."
+   ]
+  ],
+  "housing_units": [
+   [
+    1940,
+    222176,
+    "https://archive.org/details/aah3435.1952.001.umich.edu/page/n478/mode/1up",
+    "County and City Data Book 1952, Table 4 ('total dwelling units, 1940'), page image; the MTC compilation agrees and gives 206,011 occupied."
+   ],
+   [
+    1950,
+    265726,
+    "https://archive.org/details/aah3435.1952.001.umich.edu/page/n478/mode/1up",
+    "County and City Data Book 1952, Table 4, page image: 257,734 occupied; 27.3% in one-unit detached structures; 14.1% built 1940 or later; 1.5% vacant and available."
+   ],
+   [
+    1960,
+    310559,
+    "https://files.mtc.ca.gov/library/pub/48117_County_SanFranciscoCity.pdf",
+    "MTC/ABAG 'Bay Area Census' compilation for San Francisco (a regional-agency reprint of census tables, not the census volume itself). I found five errors in its 1970-1990 pages when checking against the census volumes, so figures that rest on it alone are flagged as secondary. 291,975 occupied. Secondary."
+   ],
+   [
+    1970,
+    310402,
+    "https://www2.census.gov/library/publications/decennial/1970/housing-volume-1/33261611v1p6ch01.pdf",
+    "1970 Census of Housing HC(1)-A6, Table 1, printed p. 6-9 (page 9 of the PDF), read from the page image: 310,364 year-round units; 295,174 occupied. Almost no net growth in the 1960s."
+   ],
+   [
+    1980,
+    316608,
+    "https://archive.org/details/countycitydatabo00unit/page/n739/mode/1up",
+    "County and City Data Book 1983, Table C (page image): 316,351 year-round units; up 2.0% on 1970; 298,956 occupied."
+   ],
+   [
+    1990,
+    328471,
+    "https://www2.census.gov/library/publications/decennial/1990/ch-1/ch-1-6.pdf",
+    "1990 Census of Housing CH-1-6: 305,584 occupied."
+   ],
+   [
+    2000,
+    346527,
+    "https://data.census.gov/api/access/data/table?id=DECENNIALSF12000.H001&g=1600000US0667000",
+    "Census 2000 SF1 table H001: 329,700 occupied."
+   ],
+   [
+    2010,
+    376942,
+    "https://data.census.gov/api/access/data/table?id=DECENNIALSF12010.H1&g=1600000US0667000",
+    "2010 Census SF1 table H1: 345,811 occupied."
+   ],
+   [
+    2020,
+    406628,
+    "https://data.census.gov/api/access/data/table?id=DECENNIALPL2020.H1&g=1600000US0667000",
+    "2020 Census redistricting file table H1: 371,851 occupied."
+   ],
+   [
+    2024,
+    414602,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2024.DP04&g=1600000US0667000",
+    "ACS 2020-2024 5-year estimate (latest 5-year). ACS 2024 1-year: 420,054."
+   ],
+   [
+    2025,
+    421340,
+    "https://data.census.gov/api/access/data/table?id=ACSDP1Y2025.DP04&g=1600000US0667000",
+    "ACS 2025 1-year estimate (latest 1-year)."
+   ]
+  ],
+  "homeownership_pct": [
+   [
+    1940,
+    31.3,
+    "https://files.mtc.ca.gov/library/pub/48117_County_SanFranciscoCity.pdf",
+    "MTC/ABAG 'Bay Area Census' compilation for San Francisco (a regional-agency reprint of census tables, not the census volume itself). I found five errors in its 1970-1990 pages when checking against the census volumes, so figures that rest on it alone are flagged as secondary. 64,398 owner-occupied of 206,011 occupied dwelling units. Secondary."
+   ],
+   [
+    1950,
+    36.7,
+    "https://archive.org/details/aah3435.1952.001.umich.edu/page/n478/mode/1up",
+    "County and City Data Book 1952, Table 4 (page image). The MTC compilation gives 94,594 owner-occupied of 257,734."
+   ],
+   [
+    1960,
+    35.0,
+    "https://files.mtc.ca.gov/library/pub/48117_County_SanFranciscoCity.pdf",
+    "MTC/ABAG 'Bay Area Census' compilation for San Francisco (a regional-agency reprint of census tables, not the census volume itself). I found five errors in its 1970-1990 pages when checking against the census volumes, so figures that rest on it alone are flagged as secondary. 102,182 owner-occupied of 291,975. Secondary."
+   ],
+   [
+    1970,
+    32.9,
+    "https://www2.census.gov/library/publications/decennial/1970/housing-volume-1/33261611v1p6ch01.pdf",
+    "1970 Census of Housing HC(1)-A6, Table 1 (page image)."
+   ],
+   [
+    1980,
+    33.7,
+    "https://archive.org/details/countycitydatabo00unit/page/n740/mode/1up",
+    "County and City Data Book 1983, Table C (page image)."
+   ],
+   [
+    1990,
+    34.5,
+    "https://www2.census.gov/library/publications/decennial/1990/ch-1/ch-1-6.pdf",
+    "1990 Census of Housing CH-1-6."
+   ],
+   [
+    2000,
+    35.0,
+    "https://data.census.gov/api/access/data/table?id=DECENNIALSF12000.H004&g=1600000US0667000",
+    "Computed: 115,391 owner-occupied of 329,700 occupied units (Census 2000 SF1 table H004)."
+   ],
+   [
+    2010,
+    35.8,
+    "https://data.census.gov/api/access/data/table?id=DECENNIALSF12010.H4&g=1600000US0667000",
+    "Computed: 123,646 owner-occupied (91,011 with a mortgage, 32,635 free and clear) of 345,811 (2010 SF1 table H4). ACS 2006-2010 gives 37.5."
+   ],
+   [
+    2020,
+    34.1,
+    "https://data.census.gov/api/access/data/table?id=DECENNIALDHC2020.H4&g=1600000US0667000",
+    "Computed: 126,924 owner-occupied (88,368 with a mortgage, 38,556 free and clear) of 371,851 (2020 DHC table H4). ACS 2016-2020 gives 38.0, well above the count."
+   ],
+   [
+    2024,
+    38.2,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2024.DP04&g=1600000US0667000",
+    "ACS 2020-2024 5-year estimate (latest 5-year). ACS estimates of this share run above the decennial counts. ACS 2024 1-year: 36.7."
+   ],
+   [
+    2025,
+    35.2,
+    "https://data.census.gov/api/access/data/table?id=ACSDP1Y2025.DP04&g=1600000US0667000",
+    "ACS 2025 1-year estimate (latest 1-year)."
+   ]
+  ],
+  "median_home_value_usd": [
+   [
+    1940,
+    4967,
+    "https://files.mtc.ca.gov/library/pub/48117_County_SanFranciscoCity.pdf",
+    "MTC/ABAG 'Bay Area Census' compilation for San Francisco (a regional-agency reprint of census tables, not the census volume itself). I found five errors in its 1970-1990 pages when checking against the census volumes, so figures that rest on it alone are flagged as secondary. Median value of all owner-occupied units. Secondary."
+   ],
+   [
+    1950,
+    11927,
+    "https://archive.org/details/aah3435.1952.001.umich.edu/page/n478/mode/1up",
+    "County and City Data Book 1952, Table 4 (page image): median value of owner-occupied one-dwelling-unit structures."
+   ],
+   [
+    1960,
+    17300,
+    "https://files.mtc.ca.gov/library/pub/48117_County_SanFranciscoCity.pdf",
+    "MTC/ABAG 'Bay Area Census' compilation for San Francisco (a regional-agency reprint of census tables, not the census volume itself). I found five errors in its 1970-1990 pages when checking against the census volumes, so figures that rest on it alone are flagged as secondary. Secondary."
+   ],
+   [
+    1970,
+    28100,
+    "https://www2.census.gov/library/publications/decennial/1970/housing-volume-1/33261611v1p6ch01.pdf",
+    "1970 Census of Housing HC(1)-A6, Table 1 (page image): specified owner-occupied units."
+   ],
+   [
+    1980,
+    104600,
+    "https://archive.org/details/countycitydatabo00unit/page/n740/mode/1up",
+    "County and City Data Book 1983, Table C (page image). Nearly four times the 1970 figure."
+   ],
+   [
+    1990,
+    298900,
+    "https://www2.census.gov/library/publications/decennial/1990/ch-1/ch-1-6.pdf",
+    "1990 Census of Housing CH-1-6: specified owner-occupied units."
+   ],
+   [
+    2000,
+    396400,
+    "https://data.census.gov/api/access/data/table?id=DECENNIALDPSF32000.DP4&g=1600000US0667000",
+    "Census 2000 SF3 DP4: specified owner-occupied units."
+   ],
+   [
+    2010,
+    785200,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2010.DP04&g=1600000US0667000",
+    "ACS 2006-2010 5-year estimate."
+   ],
+   [
+    2020,
+    1152300,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2020.DP04&g=1600000US0667000",
+    "ACS 2016-2020 5-year estimate."
+   ],
+   [
+    2024,
+    1394500,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2024.DP04&g=1600000US0667000",
+    "ACS 2020-2024 5-year estimate (latest 5-year). ACS 2024 1-year: $1,314,700."
+   ],
+   [
+    2025,
+    1316400,
+    "https://data.census.gov/api/access/data/table?id=ACSDP1Y2025.DP04&g=1600000US0667000",
+    "ACS 2025 1-year estimate (latest 1-year)."
+   ]
+  ],
+  "median_gross_rent_usd": [
+   [
+    1940,
+    32.2,
+    "https://files.mtc.ca.gov/library/pub/48117_County_SanFranciscoCity.pdf",
+    "MTC/ABAG 'Bay Area Census' compilation for San Francisco (a regional-agency reprint of census tables, not the census volume itself). I found five errors in its 1970-1990 pages when checking against the census volumes, so figures that rest on it alone are flagged as secondary. Median gross monthly rent, $32.20. Secondary."
+   ],
+   [
+    1950,
+    41.52,
+    "https://archive.org/details/aah3435.1952.001.umich.edu/page/n478/mode/1up",
+    "County and City Data Book 1952, Table 4 (page image): median gross monthly rent of renter-occupied nonfarm units; median contract rent $40.23. The MTC compilation rounds to 41."
+   ],
+   [
+    1960,
+    73,
+    "https://files.mtc.ca.gov/library/pub/48117_County_SanFranciscoCity.pdf",
+    "MTC/ABAG 'Bay Area Census' compilation for San Francisco (a regional-agency reprint of census tables, not the census volume itself). I found five errors in its 1970-1990 pages when checking against the census volumes, so figures that rest on it alone are flagged as secondary. Secondary."
+   ],
+   [
+    1970,
+    null,
+    "https://www2.census.gov/library/publications/decennial/1970/housing-volume-1/33261611v1p6ch01.pdf",
+    "Median GROSS rent not found (it is in the HC(1)-B6 volume, not opened). Found instead: median CONTRACT rent $128 (1970 Census of Housing HC(1)-A6, Table 1) and MEAN gross rent $138 for renter households (1970 Census PC(1)-C6, Table 90, https://www2.census.gov/library/publications/decennial/1970/population-volume-1/1970a_ca1-07.pdf)."
+   ],
+   [
+    1980,
+    285,
+    "https://archive.org/details/countycitydatabo00unit/page/n740/mode/1up",
+    "County and City Data Book 1983, Table C (page image)."
+   ],
+   [
+    1990,
+    653,
+    "https://www2.census.gov/library/publications/decennial/1990/cph-5/cph-5-6.pdf",
+    "1990 Census CPH-5-6. Median contract rent $613 (CH-1-6)."
+   ],
+   [
+    2000,
+    928,
+    "https://data.census.gov/api/access/data/table?id=DECENNIALDPSF32000.DP4&g=1600000US0667000",
+    "Census 2000 SF3 DP4."
+   ],
+   [
+    2010,
+    1328,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2010.DP04&g=1600000US0667000",
+    "ACS 2006-2010 5-year estimate."
+   ],
+   [
+    2020,
+    2010,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2020.DP04&g=1600000US0667000",
+    "ACS 2016-2020 5-year estimate."
+   ],
+   [
+    2024,
+    2476,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2024.DP04&g=1600000US0667000",
+    "ACS 2020-2024 5-year estimate (latest 5-year). ACS 2024 1-year: $2,448."
+   ],
+   [
+    2025,
+    2508,
+    "https://data.census.gov/api/access/data/table?id=ACSDP1Y2025.DP04&g=1600000US0667000",
+    "ACS 2025 1-year estimate (latest 1-year)."
+   ]
+  ],
+  "mean_commute_minutes": [
+   [
+    1960,
+    null,
+    "https://files.mtc.ca.gov/library/pub/48117_County_SanFranciscoCity.pdf",
+    "Travel time was not asked until 1980. Mode in 1960 (MTC compilation): private automobile or car pool 39.3%, bus or streetcar 36.7%, walked 10.8%."
+   ],
+   [
+    1970,
+    null,
+    "https://files.mtc.ca.gov/library/pub/48117_County_SanFranciscoCity.pdf",
+    "Travel time was not asked until 1980. No 1970 means-of-transport figures were found in the sources opened (the MTC compilation's 1970 page has none)."
+   ],
+   [
+    1980,
+    25.9,
+    "https://files.mtc.ca.gov/library/pub/48117_County_SanFranciscoCity.pdf",
+    "LOWER CONFIDENCE: from the MTC compilation only; not found in the County and City Data Book 1983, and that compilation has errors elsewhere in its 1980 and 1990 pages. Mode in 1980 (MTC compilation): private vehicle 46.3%, public transport 38.5% (the data book agrees on this one), walked only 10.9%."
+   ],
+   [
+    1990,
+    26.9,
+    "https://files.mtc.ca.gov/library/pub/48117_County_SanFranciscoCity.pdf",
+    "LOWER CONFIDENCE: from the MTC compilation only; not checked against a census volume. Mode in 1990 (CPH-5-6 and compilation agree): car, truck or van 50.0% (drove alone 38.5%, carpooled 11.5%), public transport 33.5%."
+   ],
+   [
+    2000,
+    30.7,
+    "https://data.census.gov/api/access/data/table?id=DECENNIALDPSF32000.DP3&g=1600000US0667000",
+    "Census 2000 SF3 DP3. 28.6% of households had no vehicle (DP4)."
+   ],
+   [
+    2010,
+    29.4,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2010.DP03&g=1600000US0667000",
+    "ACS 2006-2010 5-year estimate. 29.7% of households had no vehicle."
+   ],
+   [
+    2020,
+    33.3,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2020.DP03&g=1600000US0667000",
+    "ACS 2016-2020 5-year estimate (mostly pre-pandemic years). 30.8% of households had no vehicle."
+   ],
+   [
+    2024,
+    30.4,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2024.DP03&g=1600000US0667000",
+    "ACS 2020-2024 5-year estimate (latest 5-year). 30.2% of households had no vehicle. ACS 2024 1-year: 32.2."
+   ],
+   [
+    2025,
+    33.0,
+    "https://data.census.gov/api/access/data/table?id=ACSDP1Y2025.DP03&g=1600000US0667000",
+    "ACS 2025 1-year estimate (latest 1-year). 32.3% of households had no vehicle."
+   ]
+  ],
+  "vehicles_registered": [
+   [
+    1940,
+    null,
+    "",
+    "No county registration figure found for any year before 1950 (searched for 1920, 1930 and 1940 without result)."
+   ],
+   [
+    1950,
+    279706,
+    "https://libraryarchives.metro.net/DPGTL/data/dmv1950_2005.pdf",
+    "San Francisco County (the same area as the city). California DMV count of fee-paid registrations at year end: autos, trucks, trailers and motorcycles together. Autos 237,574. Scanned DMV table, page 56 of the PDF, read from the page image; the row sums to the total."
+   ],
+   [
+    1960,
+    330416,
+    "https://libraryarchives.metro.net/DPGTL/data/dmv1950_2005.pdf",
+    "San Francisco County (the same area as the city). California DMV count of fee-paid registrations at year end: autos, trucks, trailers and motorcycles together. Autos 264,723; trucks 44,918; trailers 17,685; motorcycles 3,090. Page 46 of the PDF (page image); sums check."
+   ],
+   [
+    1970,
+    368959,
+    "https://libraryarchives.metro.net/DPGTL/data/dmv1950_2005.pdf",
+    "San Francisco County (the same area as the city). California DMV count of fee-paid registrations at year end: autos, trucks, trailers and motorcycles together. Autos 288,056. Page 36 of the PDF (page image); sums check."
+   ],
+   [
+    1980,
+    392595,
+    "https://libraryarchives.metro.net/DPGTL/data/dmv1950_2005.pdf",
+    "San Francisco County (the same area as the city). California DMV count of fee-paid registrations at year end: autos, trucks, trailers and motorcycles together. Autos 289,816; trucks 57,308; trailers 34,441; motorcycles 11,030. Page 26 of the PDF (page image)."
+   ],
+   [
+    1990,
+    447932,
+    "https://libraryarchives.metro.net/DPGTL/data/dmv1950_2005.pdf",
+    "San Francisco County (the same area as the city). California DMV count of fee-paid registrations at year end: autos, trucks, trailers and motorcycles together. Autos 328,036; trucks 72,638; trailers 29,213; motorcycles 18,045. Page 16 of the PDF (page image); sums check."
+   ],
+   [
+    2000,
+    469603,
+    "https://libraryarchives.metro.net/DPGTL/data/dmv1950_2005.pdf",
+    "San Francisco County (the same area as the city). California DMV count of fee-paid registrations at year end: autos, trucks, trailers and motorcycles together. Autos 371,786; trucks 63,556; trailers 17,724; motorcycles 16,537. Page 6 of the PDF (text layer); sums check."
+   ],
+   [
+    2005,
+    465022,
+    "https://libraryarchives.metro.net/DPGTL/data/dmv1950_2005.pdf",
+    "San Francisco County (the same area as the city). California DMV count of fee-paid registrations at year end: autos, trucks, trailers and motorcycles together. Autos 373,115; trucks 62,129; trailers 12,207; motorcycles 17,571. Page 1 of the PDF."
+   ],
+   [
+    2010,
+    null,
+    "",
+    "Not found: the scanned historical file stops at 2005 and the DMV site's reports found start in 2019."
+   ],
+   [
+    2019,
+    492336,
+    "https://www.dmv.ca.gov/portal/uploads/2020/06/2019-Estimated-Vehicles-Registered-by-County-1.pdf",
+    "San Francisco County (the same area as the city). California DMV count of fee-paid registrations at year end: autos, trucks, trailers and motorcycles together. Autos 407,934; trucks 54,224; trailers 8,632; motorcycles 21,546. The highest total found."
+   ],
+   [
+    2020,
+    473553,
+    "https://www.dmv.ca.gov/portal/uploads/2021/02/estimated_fee_paid_by_county_report.pdf",
+    "San Francisco County (the same area as the city). California DMV count of fee-paid registrations at year end: autos, trucks, trailers and motorcycles together. Autos 393,968; trucks 50,867; trailers 9,162; motorcycles 19,556."
+   ],
+   [
+    2024,
+    null,
+    "",
+    "A figure of 454,047 (autos 386,865) was seen only in a search-engine extract of a DMV report that I did not open, so it is not recorded as a value."
+   ],
+   [
+    2025,
+    458579,
+    "https://www.dmv.ca.gov/portal/file/estimated-fee-paid-vehicle-registration-by-county-report-pdf/",
+    "San Francisco County (the same area as the city). California DMV count of fee-paid registrations at year end: autos, trucks, trailers and motorcycles together. Report for 1 January to 31 December 2025. Autos 392,152; trucks 43,943; trailers 6,612; motorcycles 15,872."
+   ]
+  ]
+ },
+ "migration_waves": [
+  {
+   "id": "ohlone_mission_dolores",
+   "years": "pre-1776 to 1834",
+   "title": "The Yelamu Ohlone and Mission Dolores",
+   "summary": "Before the Spanish came, the northern tip of the peninsula belonged to the Yelamu, a small independent local tribe of San Francisco Bay Costanoan (Ramaytush Ohlone) speakers who moved seasonally among four village clusters. Mission San Francisco de Asis (Mission Dolores) and the Presidio were planted on their land in 1776; the first three Yelamu youths were baptized on 24 June 1777 and the headman Guimas in 1784, and by 1787 the whole tribe had been absorbed. As local people died, the mission drew in successive outside groups - other Peninsula Costanoans, East Bay Costanoans, Bay Miwok, Coast Miwok, then Patwin and Wappo - so its roll stayed near or above a thousand for two decades while the original peoples shrank to a remnant. A measles epidemic in spring 1806 cut the population sharply, and transfers to the new northern missions (San Rafael 1817, San Francisco Solano 1823) emptied it. When secularization began in 1834 only about 200 Indian people were still tied to Mission Dolores, and very few descended from the peninsula's own tribes.",
+   "numbers": "Pre-contact: Yelamu 'about 200 people' (Milliken, Shoup & Ortiz 2009, ch. 1); the same report's Table 4 reconstruction from mission registers gives an adjusted pre-mission population of 137 for the 'North Peninsula' (Yelamu) zone, 2.61 persons per square mile, from 68 baptized adults. Mission Indian population at year end (same report, citing its Appendix F Table 1): 1777 - 32 (27 of them Yelamu); 1778 - 73 (62 Yelamu); 1783 - 221; 1793 - 711. Table 5 (database total / missionaries' annual report total): 1790 - 525 / 525; 1795 - 856 / 872; 1800 - 644 / 635; 1805 - 1,137 / 1,139; 1807 (after the 1806 measles) - 827 / 828; 1810 - 1,062 / 1,057; 1815 - 1,126 / 1,113; 1817 - 1,048 / 1,060; 1822 - 968 / 958; 1824 - 249 / 265; 1834 - 202 / 136. Peak: the population passed 1,200 in only four years (1811, 1812, 1813 and 1821); about 1,228 at the start of 1822; 1,106 at end 1821 (up from 884 in 1820); 208 at end 1823 after transfers to Sonoma. Tribal converts baptized at Mission Dolores through 1845 (Table 8): 4,957 in all, of whom 1,772 SF Bay Costanoan/Karkin, 1,696 Coast Miwok, 747 Patwin, 479 Bay Miwok, 240 Wappo. Yelamu survivors: 80 alive at end 1793 (11.3% of the mission); 41 at end 1800 (another passage says 46); 32 at start of 1806, ten of whom died that year; equivalent of 11 people (1%) at end 1817; the last Yelamu adult who had seen the mission founded was buried in July 1814. 1834: the report's overview says the mission Indian community numbered 190, only 37 of them descendants of the original Peninsula groups (Table 5 gives 202 in Milliken's database and 136 in the annual report). 1841: 78 Indians on the mission roll, scattered over the peninsula. 1842 census of the north end of the peninsula: 127 people 'of Spanish blood', 23 English and North Americans, 46 Indians and Hawaiians (not counting those attached to the mission).",
+   "sources": [
+    "https://home.nps.gov/goga/learn/historyculture/upload/Ohlone-All-Chapters.pdf"
+   ],
+   "not_confirmed": "Total deaths/burials at Mission Dolores over the mission period (figures of 5,000+ are often repeated) - not found in the chapters of the NPS report that I searched; the yearly series is in its Appendix F Table 1, which I did not open. Death toll of the 1806 measles epidemic at Mission Dolores specifically: the report only implies it (1,137 at end 1805 to 827 at end 1807); no single figure seen. Pre-contact population: the report itself gives two numbers ('about 200' in the overview text, 137 in the register-based reconstruction table); Wikipedia's '160 to 300' range was not traced to a page I opened. Internal inconsistency in the report: Yelamu at end of 1800 is given as 46 in chapter 4 and 41 in chapter 5. The 1834 population is 190 (overview), 202 (Milliken database) or 136 (annual report) depending on the count used."
+  },
+  {
+   "id": "californios_yerba_buena",
+   "years": "1835-1848",
+   "title": "Californios, traders and the village of Yerba Buena",
+   "summary": "Yerba Buena began as a landing place on the cove east of the mission: the English-born harbor master William A. Richardson put up the first dwelling in 1835 and the Ohio trader Jacob P. Leese arrived in May 1836 and built beside him. For a decade it stayed a hide-and-tallow trading hamlet dominated by the Hudson's Bay Company's agents, with the Spanish-speaking Californio families mostly out at the Mission and Presidio rather than on the cove. The American seizure in July 1846 and, three weeks later, the landing of Samuel Brannan's shipload of Latter-day Saints from the ship Brooklyn turned it into a largely Yankee town almost overnight. The first census, taken in late June 1847 and printed in the California Star, found a young, male, mostly US-born population with small Indian, Hawaiian and Black minorities working as servants, porters and boatmen; only about three dozen residents were of Spanish or Mexican descent. Renamed San Francisco in January 1847, the town had roughly doubled again by the eve of the gold discovery.",
+   "numbers": "1835: first dwelling built by Capt. W. A. Richardson; May 1836: Jacob P. Leese arrives (Annals of San Francisco, 1855). 1842 census of the north end of the peninsula (Bancroft, quoted in the NPS Ohlone report): 127 people 'of Spanish blood', 23 English and North Americans, 46 Indians and Hawaiians. 1844: 'about a dozen houses', permanent population not over 50 (Annals). Mid-summer 1846: 'upwards of two hundred' people and nearly 50 buildings (Annals). 31 July 1846: ship Brooklyn lands; the Annals says 236 passengers embarked at New York, mostly Mormons, of whom 60+ adult women and about 40 children; BYU Religious Studies Center says the long-repeated figure is 234 passengers (70 men, 63 women, 101 children) but that the true number is unknown and rosters name closer to 300; ten passengers died on the voyage. January 1847: population 'little more than three hundred' (Annals). Late June 1847 census (Annals, from the California Star; excludes the New York Volunteers garrison): total 459 = 321 male + 138 female; whites 375 (247 m, 128 f), Indians 34 (26 m, 8 f), Sandwich Islanders 40 (39 m, 1 f), Negroes 10 (9 m, 1 f). Birthplaces of the 375 whites: United States 228, California 38 (8 of them children of immigrants, so 32 of Spanish/Mexican descent counting the 2 below), other Mexican departments 2, Germany 27, England 22, Ireland 14, Scotland 14, Switzerland 6, Canada 5, at sea 4, France 3, Chile 2, and one each from Denmark, Malta, New Holland, New Zealand, Peru, Poland, Russia, Sandwich Islands, Sweden and West Indies. Literacy of whites: 273 read and write, 13 read only, 89 neither. Buildings: 79 on 1 April 1847, with 78 more put up in the following five months (Annals). March 1848 school trustees' canvass: 575 male and 177 female adults and 60 school-age children = 812, about 850 with infants; 200 buildings (Annals). End of April 1848: 'about a thousand' (Annals).",
+   "sources": [
+    "https://archive.org/download/annalsofsanfran00soul/annalsofsanfran00soul_djvu.txt",
+    "https://foundsf.org/Early_Social_Statistics_on_San_Francisco",
+    "https://foundsf.org/POPULATION_1848",
+    "https://rsc.byu.edu/california-saints/saga-brooklyn-1845-46",
+    "https://home.nps.gov/goga/learn/historyculture/upload/Ohlone-All-Chapters.pdf"
+   ],
+   "not_confirmed": "That Edward Gilbert (lieutenant, Stevenson's regiment) took the 1847 census and that it ran in the California Star of 28 August 1847: seen only in search-result snippets (norcalmediamuseum.org, sfgenealogy 1880 directory), not on a page I opened; the Annals itself says only that the figures come 'from the columns of these early papers' and dates the count to the latter part of June 1847. Brooklyn passenger total: 236 (Annals), 234 (traditional, per BYU), 238 (commonly quoted; seen only in search snippets) - BYU's statement that the true number is unknown is the best-sourced position. 1848 school census: the Annals gives two versions - 575 male adults in the chronological chapter but 473 males in its schools chapter (which also says 'something over eight hundred including Indians'). Claim that the Brooklyn 'doubled' the population is consistent with the Annals' 'upwards of two hundred' in mid-1846 but is not a counted figure. No separate count of Californios in Yerba Buena for 1844 or 1846 was found."
+  },
+  {
+   "id": "gold_rush_arrivals",
+   "years": "1849-1852",
+   "title": "The gold rush: the world rushes in",
+   "summary": "News of gold emptied the town in mid-1848 and then refilled it many times over. Nearly all sea-borne migrants to California landed at San Francisco: first from the Pacific ports of Chile, Peru and Mexico, then, from mid-1849, tens of thousands of Americans from the Atlantic states by Cape Horn or Panama, joined by Chinese, Australians, French, Germans, Irish and British. Most went straight on to the mines, but enough stayed, came back or passed through that a tent-and-shanty city of twenty-odd thousand stood on the cove by the end of 1849. It was a society of young men: women and children were a small fraction of the arrivals and of the residents. The federal census returns of 1850 for San Francisco were lost, so the first usable count is the California state census of late 1852, which contemporaries thought an undercount.",
+   "numbers": "Population estimates in the Annals of San Francisco (1855): about 1,000 at end of April 1848; 2,000 at the start of 1849; about 3,000 two months later; nearly 5,000 in July 1849; 'at least twenty, and probably nearer twenty-five thousand' at the close of 1849; 42,000 (the authors' estimate for the city alone) at end of 1852; nearly 50,000 at the close of 1853. Sea arrivals landed at San Francisco in 1849 (Annals): nearly 10,000 in January-June, of whom only about 200 were female; about 4,000 a month in July-December, about 500 female in all; 'nearly forty thousand' for the year, plus 3,000-4,000 seamen who deserted their ships; about 30,000 more reached California overland. 1850: 656 sea-going vessels arrived (598 American, 58 foreign). 1852: 66,988 arrivals by sea and 23,196 departures, the arrivals including 'upwards of twenty thousand Chinese'. California state census of 1852, San Francisco County (table appended to the US Seventh Census volume, p. 982): total 36,154; whites 30,156 male and 5,375 female; Black 270 male and 53 female; mulatto 103 male and 38 female; 'Indians domesticated' 96 male and 63 female; foreign residents (a subset of the above) 16,537 male and 2,766 female = 19,303; US citizens over 21: 11,848. That makes 30,625 males in 36,154, i.e. about 85% male (my arithmetic from the table). San Francisco City in the same census: 34,776. The California state report's own figure for the county was 36,151, and the Annals quotes 36,151. Annals estimate of the city's make-up at the end of 1853 (an estimate, not a count): 'Americans' including British and Irish-born 32,000, Germans 5,500, French 5,000, Hispano-Americans 3,000, Chinese 3,000, other whites and Negroes 1,500; about 8,000 females and 3,000 children in the 50,000.",
+   "sources": [
+    "https://archive.org/download/annalsofsanfran00soul/annalsofsanfran00soul_djvu.txt",
+    "https://www2.census.gov/library/publications/decennial/1850/1850a/1850-census-report-california.pdf",
+    "https://foundsf.org/Early_Social_Statistics_on_San_Francisco"
+   ],
+   "not_confirmed": "The 'harbor master's count' of about 40,000 arrivals through the Golden Gate in 1849: the Annals gives 'nearly forty thousand' without naming the harbor master as the source, and I did not open a document that attributes the figure to him. The 1852 state census table has no Chinese column for San Francisco County (Chinese are footnoted only for Nevada, Placer, Sacramento and Yuba counties), so no 1852 count of Chinese in the city was found. County total differs by three between the federal reprint (36,154) and the state report/Annals (36,151). A search snippet attributed to census.gov Working Paper 29 gives 16,851 native and 19,303 foreign-born (53.4%) for the county in 1852; the 19,303 matches the table I read, but I did not open that working-paper table itself. Separate counts of Irish-born or German-born in the city before 1860 were not found; the 1853 nationality split is the Annals authors' estimate."
+  },
+  {
+   "id": "gold_rush_latin_french_australian",
+   "years": "1848-1853",
+   "title": "Chilecito, Sydney-Town and the Keskydees",
+   "summary": "The first foreigners to reach the gold-rush port came from the Pacific rim. Chileans, Peruvians and Sonorans sailed up in late 1848 and early 1849 and pitched a tent quarter known as Little Chile (Chilecito) at the foot of Telegraph Hill; on Sunday 15 July 1849 a nativist gang of ex-soldiers calling themselves the Hounds or Regulators sacked it, which provoked the town's first citizen police action and a mass trial. Australians began arriving in April 1849; the ex-convict minority among them gave the waterfront blocks around Pacific and Montgomery streets the name Sydney-Town and were blamed for the arson and robbery that brought on the 1851 Vigilance Committee. The French, the largest continental European group after the Germans, were nicknamed Keskydees by Americans; their numbers were swollen in 1852-53 by the Lottery of the Golden Ingots, a French government scheme that used lottery proceeds to ship thousands of unwanted Parisians to California. Germans came steadily in family groups and were regarded by the Annals' authors as the most settled of the foreign colonies.",
+   "numbers": "Hounds: attack on the foreigners' tents on Sunday 15 July 1849; about twenty put on trial, nine convicted (Annals of San Francisco). Australians: first arrivals April 1849; about 11,000 had arrived by mid-1851, 7,500 of them from Sydney (Richards & Blackburn, Pacific Historical Review 1973, as reported by Gary Kamiya, SF Chronicle); in late 1849-early 1850 more than 21% of emigrants from Hobart and Launceston were ex-convicts against 12% of those from Sydney (Monaghan 1966, via the same article). French lottery (Kamiya, SF Chronicle, drawing on Rohrbough's 'Rush to Gold' and Chinard): nearly 7 million one-franc tickets sold; drawing 16 November 1851; plan to send 5,000 emigrants; 17 ships left Le Havre between October 1851 and January 1853 carrying 4,016 passengers, of whom 3,293 reached San Francisco; the consul was handling up to 200 arrivals a month; at least 112 later joined Raousset-Boulbon's Sonora expedition. Annals estimates for the end of 1853 (estimates, not counts): French 5,000 and Germans 5,500 in San Francisco (28,000 French and 30,000 Germans in California), Hispano-Americans 3,000 in the city (20,000 in the state).",
+   "sources": [
+    "https://archive.org/download/annalsofsanfran00soul/annalsofsanfran00soul_djvu.txt",
+    "https://www.sfchronicle.com/bayarea/article/Lottery-enabled-France-to-get-rid-of-thousands-6485993.php",
+    "https://www.sfchronicle.com/bayarea/article/When-derelicts-from-Down-Under-overran-San-13092716.php",
+    "https://en.wikipedia.org/wiki/Chileans_in_the_California_gold_rush"
+   ],
+   "not_confirmed": "Chilean numbers are Wikipedia-only (its cited sources, Branchi 1955 and others, were not opened): 1,500 Chileans arriving in San Francisco in 1848, about 6,000 Chilean passports issued for California, estimates of up to 7,000 Chileans in California against 619 in the 1850 census, and a claim that Chilecito in spring 1849 housed 15 white women and nearly 300 'Chilena' women. A web search summary gave 'about 3,000' passports rather than 6,000 - unresolved. The Annals does not use the word Chileans in its account of the 15 July 1849 attack (it says 'chiefly foreigners'); the identification with Little Chile comes from later histories. The Australian arrival figures (11,000 / 7,500) are second-hand: I read them in the Chronicle column, not in Richards & Blackburn; a popular site gives the same numbers as departures from Australia rather than arrivals in San Francisco. No count of Sydney-Town residents was found. The nickname 'Keskydees' was not found in the sources I opened (it is in Bancroft and later histories). The trial outcome for the Hounds differs: Annals says nine convicted; a web summary of another account says five leaders convicted."
+  },
+  {
+   "id": "chinese_immigration",
+   "years": "1849-1943",
+   "title": "Chinese immigration, exclusion and Angel Island",
+   "summary": "Men from Guangdong began landing at San Francisco in 1849 and came in their first great wave in 1852; the city was the port of entry and return for almost all Chinese in the American West, and the quarter around Sacramento and Dupont streets became their permanent base. Arrivals rose and fell with demand for labor - mining in the 1850s, railroad building in the late 1860s, manufacturing in the 1870s - and were always partly offset by men going home. The depression of the 1870s turned white workers against them: a sandlot rally on 23 July 1877 became three nights of attacks on Chinese laundries, and Denis Kearney's Workingmen's Party made 'The Chinese must go' state politics. The 1882 Exclusion Act barred laborers (a last rush of arrivals beat the deadline), was renewed in 1892 and made permanent in 1902, and the Chinese population aged and shrank. The 1906 fire destroyed the city's birth records, letting residents claim US birth and bring in 'paper sons'; from 1910 to 1940 such claims were tested, with long detentions, at the Angel Island Immigration Station. Exclusion was repealed in 1943, leaving a token annual quota.",
+   "numbers": "Chinese arrivals at San Francisco, Custom House figures (Coolidge, 'Chinese Immigration', 1909, appendix p. 498): 1848 - 3; 1849 - 325; 1850 - 450; 1851 - 2,716; 1852 - 20,026; 1853 - 4,270; 1854 - 16,084; 1855 - 3,329; 1856 - 4,807; 1857 - 5,924; 1858 - 5,427; 1859 - 3,175; 1860 - 7,343; 1861 - 8,434; 1862 - 8,188; 1863 - 6,435; 1864 - 2,696; 1865 - 3,097; 1866 - 2,242; 1867 - 4,794; 1868 - 11,085; 1869 - 14,994; 1870 - 10,869; 1871 - 5,542; 1872 - 9,773; 1873 - 17,075; 1874 - 16,085; 1875 - 18,021. Chinese arrivals in the whole US per the Commissioner-General of Immigration (same table; Custom House series stops in 1875): 1876 - 22,781; 1877 - 10,594; 1878 - 8,992; 1879 - 9,604; 1880 - 5,802; 1881 - 11,890; 1882 - 39,579. Departures from San Francisco (same table): 1852 - 1,768; 1853 - 4,421; 1854 - 2,339; 1860 - 2,088; 1870 - 4,232; 1876 - 8,525; 1880 - 7,496; 1882 - 10,366. Net gain: 18,258 in 1852 (largest before 1882) and 29,213 in 1882. Coolidge's computed Chinese on the Pacific Coast: 25,116 in 1852, 46,897 in 1860, 71,083 in 1870, 104,991 in 1880, 132,300 in 1882. Contemporary views (Annals of San Francisco): 'upwards of ten thousand' Chinese had landed by April 1852, over 20,000 in 1852 as a whole, about 27,000 in the state at one point that year; Annals estimate of 3,000 Chinese living in the city at end of 1853. US Chinese population by census (Coolidge): 34,933 in 1860; 63,199 in 1870; 105,465 in 1880; 107,488 in 1890; 89,963 in 1900. 1877 riot (FoundSF): began the evening of 23 July 1877; by the next day over 20 Chinese laundries destroyed; a 4,000-member 'Pick-Handle Brigade' formed within two days. Law (National Archives): Exclusion Act signed 6 May 1882, suspending labor immigration for ten years; extended ten years by the Geary Act of 1892; made permanent in 1902; repealed in 1943, leaving a quota of 105 a year. Angel Island (AIISF): station opened 21 January 1910, administration building burned August 1940 and the station closed that October; 550,469 arrivals and 665,430 departures were processed through the port of San Francisco in 1910-1940 (the basis of the 'one million' figure); roughly 100,000 Chinese and 85,000 Japanese were detained on the island (AIISF's approximations), Chinese being about a third of all detainees and typically held three weeks to three months. Census counts for the city, added when this file was compiled (Census Working Paper 76, 'Asian and Pacific Islander', which before 1900 is almost entirely Chinese): 2,719 in 1860; 12,030 in 1870; 21,790 in 1880; 26,423 in 1890; 15,735 in 1900; 15,210 in 1910; 14,195 in 1920; then Chinese alone 24,813 in 1950 and 36,445 in 1960 (MTC compilation).",
+   "sources": [
+    "https://archive.org/details/cu31924021182757/page/498",
+    "https://archive.org/download/cu31924021182757/cu31924021182757_djvu.txt",
+    "https://archive.org/download/annalsofsanfran00soul/annalsofsanfran00soul_djvu.txt",
+    "https://foundsf.org/The_Workingmen%E2%80%99s_Party_%26_The_Denis_Kearney_Agitation",
+    "https://www.archives.gov/milestone-documents/chinese-exclusion-act",
+    "https://www.aiisf.org/history",
+    "https://www.aiisf.org/vault/bythenumbers",
+    "https://www2.census.gov/library/working-papers/2005/demo/pop-twps0076/catab.xls",
+    "https://files.mtc.ca.gov/library/pub/48117_County_SanFranciscoCity.pdf"
+   ],
+   "not_confirmed": "Deaths in the July 1877 riot (four) and property loss (over $100,000): seen only in Wikipedia search snippets, not on a page I opened. The often-quoted '175,000 Chinese processed at Angel Island' (history.com and others) conflicts with AIISF's own current estimate of about 100,000 Chinese detained; AIISF is the better-sourced figure but is itself labelled approximate and counts detainees, not all Chinese arrivals. Number of 'paper sons' admitted: no figure found. Chinese share of San Francisco's population by decade was not researched here (census counts already held by the requester). Coolidge notes that from 1876 to 1883 the arrival figures include transit passengers and non-immigrants, and that the 1876-1882 departures column covers all races from San Francisco, so the late-1870s net figures are approximations. The Annals' 1852 figure ('upwards of twenty thousand') and the Custom House 20,026 agree; a search snippet claiming 'nearly seventy thousand' Chinese in 1852 is a misreading of total sea arrivals (66,988)."
+  },
+  {
+   "id": "african_americans_1850s_victoria_exodus",
+   "years": "1849-1860",
+   "title": "The gold-rush Black community and the 1858 exodus to Victoria",
+   "summary": "A small free Black community formed in gold-rush San Francisco, with shopkeepers such as Mifflin Gibbs and Peter Lester, who ran a shoe store on Clay Street. California was a free state on paper, but Black residents could not vote, testify in court or attend the public schools, and Gibbs and Lester were among those who protested, refusing to pay the poll tax. The breaking point came in 1858: the Archy Lee fugitive-slave case, which ended with Lee declared free on 14 April, coincided with a bill in the legislature to bar free Black people from entering the state. An invitation from Governor James Douglas of Vancouver Island, who wanted settlers to hold the colony against American annexation, arrived at that moment, and a pioneer party sailed on the steamer Commodore, landing at Victoria on 25 April 1858. Hundreds followed, settling in Victoria, Saanich and Salt Spring Island; Gibbs was elected to the Victoria city council in 1866.",
+   "numbers": "June 1847 town census: 10 'Negroes' (9 male, 1 female) in a population of 459 (Annals of San Francisco). 1852 state census, San Francisco County: 323 Black (270 male, 53 female) and 141 'mulatto' (103 male, 38 female) residents in a total of 36,154. Mid-1850s: about 1,000 Black San Franciscans (California Migration Museum). 1858: a first party of 35 landed at Victoria on 25 April 1858 (Legislative Assembly of British Columbia); 'more than 800' Black Americans had left San Francisco for Canada by the end of 1858, with assets put at $300,000 (California Migration Museum); the BC Legislature's history page says only 'several hundred'. For later comparison, the 1940 census counted 4,846 Black residents in the city. Census counts added when this file was compiled: 1,176 'free colored' residents in 1860 (503 Black, 673 'mulatto'; 1860 census, California Table 2) and 1,330 Black residents in 1870 (Census Working Paper 76).",
+   "sources": [
+    "https://www.calmigration.org/learn-chapter/sailing-for-freedom",
+    "https://www.leg.bc.ca/node/304",
+    "https://www2.census.gov/library/publications/decennial/1850/1850a/1850-census-report-california.pdf",
+    "https://archive.org/download/annalsofsanfran00soul/annalsofsanfran00soul_djvu.txt",
+    "https://www2.census.gov/library/publications/decennial/1940/population-nonwhite/population-nonwhite.pdf",
+    "https://www2.census.gov/library/publications/decennial/1860/population/1860a-06.pdf",
+    "https://www2.census.gov/library/working-papers/2005/demo/pop-twps0076/catab.xls"
+   ],
+   "not_confirmed": "The size of the exodus is disputed: 'more than 800' (California Migration Museum, a popular source with no citation) against 'several hundred' (BC Legislature; also academic articles seen only in search snippets). 800 would be most of the community of about 1,000, which itself is an unsourced round figure; the lower wording is the safer one. The 1860 and 1870 census counts were added afterwards from the census itself (see numbers). Whether the Commodore party numbered 35 or 65 (both appear in the literature) was not resolved; only 35 was seen on an opened page."
+  },
+  {
+   "id": "jews_1850s",
+   "years": "1849-1880",
+   "title": "Jewish merchants of the gold rush",
+   "summary": "Jews arrived with the gold rush, from the German lands, Posen, Poland, England and France, many after a first stay in the eastern United States, and most went into trade rather than mining: dry goods, clothing, wholesaling and clerking in San Francisco and in branch stores up in the mining towns. Services were held for the High Holidays of 1849, and after a dispute over the choice of ritual slaughterer the community founded two congregations in 1851, Sherith Israel (English, Polish and Posen Jews and Sephardim) and Emanu-El (French, Germans and American-born Sephardim). Institutions followed quickly: a B'nai B'rith lodge in 1855, the first rabbi in 1854, a weekly paper in 1857 and an orphan asylum in 1870. As the mining camps declined in the 1870s Jewish families concentrated in San Francisco, where firms such as Levi Strauss supplied the whole Far West and a merchant elite became prominent in philanthropy and city politics.",
+   "numbers": "End of the 1870s: an estimated 18,580 Jews in California, the majority in San Francisco, where Jews were 7 to 8 per cent of the population (Jewish Virtual Library, from the Encyclopaedia Judaica). Ophir Lodge No. 21 of B'nai B'rith chartered 13 August 1855; Rabbi Julius Eckman arrived 1854 and began The Weekly Gleaner in 1857; Pacific Hebrew Orphan Asylum founded 1870; Adolph Sutro mayor 1895-97. Bavarian-born residents of San Francisco of all faiths in the 1880 census: 1,327; Prussian-born (not specified): 7,263; Polish-born: 646 (Compendium of the Tenth Census).",
+   "sources": [
+    "https://www.jewishvirtuallibrary.org/california-jewish-history",
+    "https://archive.org/details/compendiumoftent01unitrich/page/548",
+    "https://archive.org/details/compendiumoftent01unitrich/page/551"
+   ],
+   "not_confirmed": "The census never recorded religion, so there is no count of Jews in the city for any year; the 18,580 and '7 to 8 per cent' are the encyclopedia's estimate (the original 1870s survey was not opened). Jewish population figures for the 1850s and 1860s were not found. The specifically Bavarian origin of the early merchants, and the Bavaria-versus-Posen rivalry, appear in a Chronicle column seen only as a search snippet; the page I opened says only Germans, French, Poles, Posen Jews, English and Sephardim. That San Francisco had the second largest Jewish community in the country by 1880 was seen only in a search snippet."
+  },
+  {
+   "id": "irish",
+   "years": "1849-1930",
+   "title": "The Irish, the city's largest foreign-born group to 1890",
+   "summary": "Irish immigrants, many of them survivors of the famine years, were in San Francisco from the gold rush onward and were the largest foreign-born group at every census from 1860 to 1890. They never formed a single ghetto: a FoundSF essay places them in 1880 mainly in the wards south of Market Street, packed in with other immigrants, and in the newer Mission and Western Addition, and another describes an Irish Hill of boarding houses beside the rolling mills on the east side of Potrero Hill in the 1870s and 1880s. The same essay says people of Irish birth or descent made up about a third of the city in 1880, which fits the 1910 census finding that the Irish were still the largest element of the foreign white stock even after the Irish-born had been overtaken by Germans and Italians. The Irish-born population peaked at about 30,700 in 1880 and 1890 and was lower at every later census.",
+   "numbers": "Irish-born residents of San Francisco, as printed in the federal census: 1860: 9,363 of a total population of 56,802 (total foreign-born 28,454, printed as 50.09 per cent of the city). 1870: 25,864 of 149,473 (total foreign-born 73,719). 1880: 30,721 of 233,959 (total foreign-born 104,244). 1890: 30,718 (total foreign-born 126,811). 1900: 15,963 (total foreign-born 116,885); the 1910 volume's comparison column gives 15,961 foreign-born whites born in Ireland for 1900. 1910: 23,151 foreign-born whites born in Ireland, 17.7 per cent of the 130,874 foreign-born whites; 66,784 people of Irish birth or parentage (23.5 per cent of the foreign white stock of 284,655). 1920: 18,257 foreign-born whites born in Ireland, of 140,200 foreign-born whites. 1930: 13,902 born in the Irish Free State plus 2,696 born in Northern Ireland, of 153,386 foreign-born whites. My arithmetic from those printed figures and the census city totals (298,997 in 1890, 342,782 in 1900, 416,912 in 1910): the Irish-born were 16.5 per cent of the whole city in 1860, 17.3 per cent in 1870, 13.1 per cent in 1880, 10.3 per cent in 1890, 4.7 per cent in 1900 and 5.6 per cent in 1910. FoundSF (Irish essay) states that the Irish 'constituted one third' of the population in 1880, which can only mean birth plus descent. Earliest counts: 14 Irish-born among the 375 whites in the June 1847 census of the town (Annals of San Francisco). English-born for comparison: 2,412 (1860), 5,172 (1870, 5,166 white and 6 colored), 7,462 (1880), 9,828 (1890), 8,956 (1900), 9,815 (1910), 10,107 (1920), 10,774 (1930).",
+   "sources": [
+    "https://www2.census.gov/library/publications/decennial/1860/population/1860a-02.pdf",
+    "https://www2.census.gov/library/publications/decennial/1870/population/1870a-36.pdf",
+    "https://www2.census.gov/library/publications/decennial/1880/vol-01-population/1880_v1-14.pdf",
+    "https://archive.org/details/compendiumoftent01unitrich/page/549",
+    "https://www2.census.gov/library/publications/decennial/1890/volume-1/1890a_v1-16.pdf",
+    "https://www2.census.gov/library/publications/decennial/1900/volume-1/volume-1-p13.pdf",
+    "https://www2.census.gov/library/publications/decennial/1910/volume-2/volume-2-p3.pdf",
+    "https://www2.census.gov/library/publications/decennial/1920/volume-3/41084484v3ch02.pdf",
+    "https://www2.census.gov/library/publications/decennial/1930/population-volume-3/10612963v3p1ch03.pdf",
+    "https://archive.org/download/annalsofsanfran00soul/annalsofsanfran00soul_djvu.txt",
+    "https://foundsf.org/Irish_1851",
+    "https://www.foundsf.org/index.php?title=The_Immigrants"
+   ],
+   "not_confirmed": "The drop from 30,718 Irish-born in 1890 to 15,963 in 1900 and the rise back to 23,151 in 1910 look odd, but all three are as printed (the 1910 volume repeats the 1900 figure as 15,961 whites); I found no source explaining the swing and did not test whether the 1900 table is in error, so treat 1900 with caution. The 'one third in 1880' is FoundSF's statement, not a census figure; the 1880 census did not publish parentage by city in the tables I read. A ward-by-ward count of Irish residents (South of Market, Mission) was not found; the ward list for 1880 comes from the FoundSF essay without numbers. No count of Irish-born before 1860 exists apart from the 1847 town census. All census figures were read from scanned tables by eye."
+  },
+  {
+   "id": "germans",
+   "years": "1847-1930",
+   "title": "Germans, the second great European group",
+   "summary": "Germans were present from the start: the 1847 census of the village already listed 27 German-born residents, more than any other foreign group, and the Annals of San Francisco guessed at 5,500 Germans in the city by the end of 1853. From 1860 to 1890 the German-born were the second largest immigrant group after the Irish, and in the 1900 and 1910 tables the largest, with people from Prussia, Hanover, Bavaria and Baden the most numerous in 1880. They built a dense organisational life early (the Turnverein gymnastic society was holding a three-day May festival by 1856) and German Jews were among the founders of Congregation Emanu-El in 1851. Counting the American-born children, the 1910 census put people of German birth or parentage at about a fifth of the city's foreign white stock.",
+   "numbers": "German-born residents of San Francisco, as printed in the federal census: 1860: 6,346 born in the German States, of a total population of 56,802. 1870: 13,602 born in Germany, of 149,473. 1880: 19,928 born in the German Empire, of 233,959; the state-of-birth detail printed for 1880 includes Prussia (not specified) 7,263, Germany (not specified) 5,930, Hanover 1,880, Bavaria 1,327, Baden 920, Hessen 697, Wuerttemberg 640, Hamburg 557, Saxony 443. 1890: 26,422, of 126,811 foreign-born. 1900: 35,194, of 116,885 foreign-born (the 1910 volume's comparison column gives 35,303 for 1900, which equals 35,194 plus the 109 listed under German Poland). 1910: 24,137 foreign-born whites born in Germany, 18.4 per cent of 130,874 foreign-born whites; 59,401 people of German birth or parentage, 20.9 per cent of the foreign white stock. 1920: 18,513 of 140,200 foreign-born whites. 1930: 18,608 of 153,386 foreign-born whites. My arithmetic from those figures and the census city totals: the German-born were 11.2 per cent of the whole city in 1860, 9.1 per cent in 1870, 8.5 per cent in 1880, 8.8 per cent in 1890, 10.3 per cent in 1900 and 5.8 per cent in 1910. Earlier: 27 German-born among 375 whites in the June 1847 town census; an estimated 5,500 Germans in the city at the end of 1853 (Annals of San Francisco; an estimate, not a count). Related groups: Switzerland 775 (1870), 1,145 (1880), 1,696 (1890), 2,085 (1900), 2,587 (1910), 2,806 (1920), 3,120 (1930); Austria 1,263 (1890), 4,641 (1910), 3,694 (1920).",
+   "sources": [
+    "https://www2.census.gov/library/publications/decennial/1860/population/1860a-02.pdf",
+    "https://www2.census.gov/library/publications/decennial/1870/population/1870a-36.pdf",
+    "https://archive.org/details/compendiumoftent01unitrich/page/548",
+    "https://archive.org/details/compendiumoftent01unitrich/page/549",
+    "https://www2.census.gov/library/publications/decennial/1890/volume-1/1890a_v1-16.pdf",
+    "https://www2.census.gov/library/publications/decennial/1900/volume-1/volume-1-p13.pdf",
+    "https://www2.census.gov/library/publications/decennial/1910/volume-2/volume-2-p3.pdf",
+    "https://www2.census.gov/library/publications/decennial/1920/volume-3/41084484v3ch02.pdf",
+    "https://www2.census.gov/library/publications/decennial/1930/population-volume-3/10612963v3p1ch03.pdf",
+    "https://archive.org/download/annalsofsanfran00soul/annalsofsanfran00soul_djvu.txt",
+    "https://sfmuseum.org/hist10/turnverein.html",
+    "https://www.jewishvirtuallibrary.org/california-jewish-history"
+   ],
+   "not_confirmed": "The rise to 35,194 German-born in 1900 followed by 24,137 in 1910 mirrors the odd Irish dip in 1900; both are as printed and unexplained. No source I opened maps German neighbourhoods or gives ward counts, and claims about German breweries and the German Hospital were seen only in search snippets, so they are left out. A search snippet (San Francisco Historical Society journal) called Germans the largest non-English-speaking group in the later nineteenth century; the page itself returned 404. All census figures were read from scanned tables by eye."
+  },
+  {
+   "id": "italians",
+   "years": "1850s-1930",
+   "title": "Italians and North Beach",
+   "summary": "A small Italian colony grew up in the Latin Quarter at the foot of Telegraph Hill alongside French, Spanish, Mexican and Portuguese neighbours, then spread up the hill and across North Beach until the district around Columbus Avenue (Montgomery Avenue until 1910) and Broadway was the city's Little Italy. The community's economy rested on food: by 1900 the fishermen were largely Sicilian, the truck farmers and farm labourers mostly Ligurian, the commission merchants Genoese and the street peddlers Lucchesi from Tuscany, and the fishing fleet moved in 1900 from the Filbert Street wharf to the present Fisherman's Wharf. Smaller Italian settlements formed in the Outer Mission near the vegetable farms and on Potrero Hill. In 1904 the produce merchant A. P. Giannini opened the Bank of Italy for small North Beach savers and tradesmen; he carried its cash out ahead of the 1906 fire, reopened within days to lend for rebuilding, and by the late 1920s it had become the core of the Bank of America. The Italian-born population more than doubled between 1900 and 1910 and by 1920 was the largest foreign-born group in the city.",
+   "numbers": "Italian-born residents of San Francisco, as printed in the federal census: 1870: 1,622. 1880: 2,491. 1890: 5,212. 1900: 7,508. 1910: 16,918 foreign-born whites born in Italy (12.9 per cent of 130,874 foreign-born whites); 29,081 people of Italian birth or parentage (10.2 per cent of the foreign white stock). 1920: 23,924 (of 140,200 foreign-born whites). 1930: 27,311 (of 153,386 foreign-born whites). My arithmetic: 0.6 per cent of the city in 1870, 1.1 per cent in 1880, 1.7 per cent in 1890, 2.2 per cent in 1900 and 4.1 per cent in 1910. For comparison in 1920: Italy 23,924, Germany 18,513, Ireland 18,257. North Beach (Issel and Cherny, on FoundSF, from census data): by 1910, 30 per cent of residents of the area north of Broadway and east of Jones Street had been born in Italy, two-thirds of the population there was male, and dwellings averaged eight people each. Occupations in 1900 (same source): Italians were 51 per cent of the city's fishermen and oystermen, 90 per cent of bootblacks, 34 per cent of agricultural labourers and 28 per cent of hucksters and peddlers. Bank of Italy: founded 1904; cash reserves of $80,000 carried out in two wagons in April 1906; Mission District branch 1907; third largest bank in the United States by 1927.",
+   "sources": [
+    "https://www2.census.gov/library/publications/decennial/1870/population/1870a-36.pdf",
+    "https://archive.org/details/compendiumoftent01unitrich/page/550",
+    "https://www2.census.gov/library/publications/decennial/1890/volume-1/1890a_v1-16.pdf",
+    "https://www2.census.gov/library/publications/decennial/1900/volume-1/volume-1-p13.pdf",
+    "https://www2.census.gov/library/publications/decennial/1910/volume-2/volume-2-p3.pdf",
+    "https://www2.census.gov/library/publications/decennial/1920/volume-3/41084484v3ch02.pdf",
+    "https://www2.census.gov/library/publications/decennial/1930/population-volume-3/10612963v3p1ch03.pdf",
+    "https://foundsf.org/1885_SE_View_from_Russian_Hill"
+   ],
+   "not_confirmed": "1860: the census city table has no separate Italy column (Italians fall under 'other countries', 6,777), so no count before 1870. The 1880 figure of 2,491 was illegible in the census.gov scan and was confirmed on the Compendium of the Tenth Census page image. The share of Ligurians versus Sicilians is described but not counted in any source I opened. The FoundSF essay says the Giannini banks merged into the Bank of America 'two years' after 1927; other dates (1928, 1930) were not checked. A search snippet said Genoese started the fishing trade and Sicilians later took it over; consistent with the essay but not separately verified."
+  },
+  {
+   "id": "japanese",
+   "years": "1890s-1950",
+   "title": "Japanese: from the school crisis to Japantown, removal in 1942 and return",
+   "summary": "Japanese immigrants, mostly single men at first, clustered before 1906 in Chinatown and in a second pocket south of Market around Jessie and Stevenson streets. The fire destroyed both, and most of the community rebuilt in the Western Addition, where the present Japantown took shape, with a smaller enclave in South Park that faded after the 1924 immigration act and the 1933 move of the Japanese shipping lines. On 11 October 1906 the school board ordered Japanese pupils into the segregated school for Chinese children; Japan protested, President Roosevelt intervened, and the order was withdrawn in exchange for the Gentlemen's Agreement of 1907-08, under which Japan stopped labourers emigrating but wives could still come, which turned a bachelor colony into a community of families. In April and May 1942 the Army removed every person of Japanese ancestry from the city in four movements, the first to Santa Anita and the rest to the Tanforan racetrack in San Bruno, and from there most went to the Topaz camp in Utah. Wartime workers, many of them Black migrants from the South, moved into the emptied district. After the exclusion was lifted in December 1944 the former residents came back to a crowded neighbourhood, and the community regained roughly its pre-war size within about two years.",
+   "numbers": "Japanese-born residents of San Francisco in the census country-of-birth tables: 8 in 1870, 65 in 1880, 621 in 1890, 1,852 in 1900. Japanese in the city (census counts as reprinted in the Army's 1943 Final Report, Table 63): 5,358 in 1920, 6,250 in 1930, 5,280 in 1940. About 4,700 Japanese lived in the city at the 1910 census, most of them in the Japantown core, which then had more than 50 Japanese-owned businesses; by 1940 the Japantown area held over 5,000 Japanese and more than 200 Japanese-owned businesses (Japantown Historic Context Statement, 2009). 1906: the Japanese Relief Association estimated over 10,000 Japanese made destitute by the fire (Relief Survey); 93 Japanese pupils were covered by the school order of 11 October 1906 (EBSCO research starter). 1942: first removal from San Francisco in the first week of April, to Santa Anita; further removals on 25-26 April and 6-7 May to Tanforan; the last group, 274 people, left the Raphael Weill School for Tanforan on 20 May 1942, leaving about six people in hospitals (San Francisco Chronicle, 21 May 1942). Tanforan: occupied 28 April to 13 October 1942, maximum population 7,816 on 25 July, average 6,501 over 169 days, drawn from the San Francisco Bay Area and transferred mainly to Central Utah (Topaz) (Final Report, 1943). The eight-county Bay Area held 14,362 Japanese before removal (Final Report). Return: the exclusion was rescinded by Proclamation 21 of 18 December 1944; approximately 2,500 Japanese had resettled in San Francisco in the first months of 1946, nearly half the pre-war population, and almost two-thirds were back by October 1946 (Historic Context Statement, citing a 2007 Stanford thesis).",
+   "sources": [
+    "https://archives.sfplanning.org/documents/1696-Japantown_Context_Statement_REVISED_5-11.pdf",
+    "https://sfmuseum.org/hist8/evac19.html",
+    "https://archive.org/download/japaneseevacuati00dewi/japaneseevacuati00dewi_djvu.txt",
+    "https://npshistory.com/publications/incarceration/personal-justice-denied/chap5.htm",
+    "https://history.state.gov/milestones/1899-1913/japanese-relations",
+    "https://www.ebsco.com/research-starters/history/japan-protests-segregation-japanese-california-schools",
+    "https://archive.org/download/sanfranciscoreli00ocon/sanfranciscoreli00ocon_djvu.txt",
+    "https://www2.census.gov/library/publications/decennial/1890/volume-1/1890a_v1-16.pdf",
+    "https://www2.census.gov/library/publications/decennial/1900/volume-1/volume-1-p13.pdf"
+   ],
+   "not_confirmed": "No source I opened gives the number of people removed from San Francisco itself in 1942, by exclusion order or in total; the only anchors are the 1940 census count of 5,280, the Chronicle's statement that hundreds had already left voluntarily in January and February, and the last group of 274. The Chronicle dates the first Tanforan movements to 25-26 April while the Army report says Tanforan was occupied from 28 April; not reconciled. The exclusion-order numbers for the city (often given as Nos. 5, 20, 41 and 81) were not seen in any source I opened. The Densho Encyclopedia refused automated fetches, so its articles were not used. The date the school board rescinded its order (13 March 1907 in search snippets) and the share of the 93 pupils who were US-born were not seen on a page I opened. The Relief Survey's 'over 10,000' Japanese made destitute is far above the 1900 and 1910 census figures and probably covers a wider area or is an overestimate. How many of the pre-war residents never returned is not stated; 'back to its pre-war size within two years' is the context statement's wording, without a count."
+  },
+  {
+   "id": "russians_molokans_potrero_hill",
+   "years": "1900-1930",
+   "title": "Russian Molokans and other settlers on Potrero Hill",
+   "summary": "Potrero Hill filled up with working-class immigrant pockets tied to the shipyards and iron works below it: Scots from the Clyde on 'Scotch Hill' from 1865, Irish around the Pacific Rolling Mills on 'Irish Hill' in the 1870s and 1880s, and a large Slovenian settlement after the 1906 fire. The most distinctive were Russian religious dissenters, the Molokans and related 'Jumper' congregations, peasant families who left the Russian Empire around 1900-1908 rather than be forced into the Orthodox church. Some stayed in Los Angeles; those who came to San Francisco built homes on the top of the hill around Carolina, Rhode Island and De Haro streets, found work at the Union Iron Works, kept their own steam baths and plain meeting houses, and built the Molokan church at 841 Carolina Street about 1930. Orthodox Russians, by contrast, settled in the Fillmore district.",
+   "numbers": "Approximately two hundred Molokan families emigrated in the movement described (FoundSF, 'The Immigrants'; the essay does not say how many of them settled in San Francisco rather than Los Angeles). Russian-born residents of San Francisco in the federal census (all faiths and nationalities of the empire): 281 in 1870, 540 in 1880, 1,064 in 1890, 1,511 in 1900, 4,640 in 1910, 5,752 in 1920, 7,455 in 1930. Scots-born: 659 in 1860, 1,687 in 1870, 2,243 in 1880, 3,181 in 1890, 3,000 in 1900, 3,668 in 1910, 3,569 in 1920, 4,418 in 1930. Jugo-Slavia-born 1,320 in 1920 and Yugoslavia-born 2,208 in 1930.",
+   "sources": [
+    "https://www.foundsf.org/index.php?title=The_Immigrants",
+    "https://www2.census.gov/library/publications/decennial/1870/population/1870a-36.pdf",
+    "https://archive.org/details/compendiumoftent01unitrich/page/549",
+    "https://archive.org/details/compendiumoftent01unitrich/page/551",
+    "https://www2.census.gov/library/publications/decennial/1890/volume-1/1890a_v1-16.pdf",
+    "https://www2.census.gov/library/publications/decennial/1900/volume-1/volume-1-p13.pdf",
+    "https://www2.census.gov/library/publications/decennial/1910/volume-2/volume-2-p3.pdf",
+    "https://www2.census.gov/library/publications/decennial/1920/volume-3/41084484v3ch02.pdf",
+    "https://www2.census.gov/library/publications/decennial/1930/population-volume-3/10612963v3p1ch03.pdf"
+   ],
+   "not_confirmed": "No count of Molokans on Potrero Hill was found; the 'two hundred families' is for the emigrant group as a whole and comes from an undated neighbourhood history republished by FoundSF. Arrival details seen only in search snippets and not opened: a first group in 1904, about 40 Molokans landing from Honolulu on 7 August 1906 after a failed Hawaii plantation scheme. The Russian-born census figures include Russian Jews, Poles, Finns and Germans from the empire and so overstate ethnic Russians; the jump between 1900 and 1910 cannot be attributed to Molokans alone. The 1920 Jugo-Slavia figure could be read as 1,320 or 1,820 in the scan; 1,320 is the reading from the higher-resolution crop."
+  },
+  {
+   "id": "earthquake_1906_refugees",
+   "years": "1906-1910",
+   "title": "1906 earthquake and fire: the refugees and the East Bay",
+   "summary": "The earthquake of 18 April 1906 and the three days of fire that followed burned out the core of the city and left roughly half its people without homes. Railroads and ferries carried people out free for the first eight days, most of them only as far as the towns around the bay, and Oakland, Berkeley and Alameda took in the largest share. Those who stayed in the city lived first in parks and Army tent camps, then, from late 1906, in small wooden cottages built by the relief corporation in the public squares; tenants bought the cottages by instalments and hauled them to their own lots, and the last camp closed in mid-1908. Many refugees went back within weeks (the camps grew slightly in late May and June 1906 as people returned from Oakland), but a large number settled across the bay for good. The 1910 census shows it: Oakland more than doubled and Berkeley tripled in the decade while San Francisco grew by about a fifth, and the Census Bureau itself remarked that the city's growth would probably have been much larger without the disaster.",
+   "numbers": "Homeless: 225,000 of a population of about 400,000 (USGS); about 200,000 of an estimated population of 450,000 (San Francisco Relief Survey, 1913, which adds that more were made homeless by lost income and damaged houses); 250,000 remaining homeless after an estimated 75,000 had left the city (NPS). Buildings destroyed: 28,188 (Relief Survey); 28,000 (USGS). Leaving the city: the Southern Pacific carried 300,684 free passengers out of San Francisco between 18 and 26 April 1906: 226,000 to suburban points around the bay, 67,000 to other points in California and 7,684 to other states (Relief Survey Table 12; these are passengers carried, not necessarily different people). A 1906 account reprinted by FoundSF puts all refugees at about 300,000, with at least 75,000 going to Oakland, Berkeley, Alameda, Benicia and nearby towns. A May 1906 labor-paper report from Oakland estimated that 270,000 people were cared for there in the first days, by a city of under 100,000, and said Oakland still held more than double its usual population two weeks later. Camps: the Army housed 20,000 refugees in tent camps, 16,000 of them at the Presidio, and ran 21 of the city's 26 official camps (NPS); on 1 June 1906 about 40,000 people were living in tents, shacks and barracks (General Greely's census 40,000; Southern Pacific 42,000; Relief Survey 39,000, of whom 34,000 in tents). Cottages: 5,610 built between 10 September 1906 and 19 March 1907, 4,068 of three rooms and 1,542 of two rooms, plus 19 two-storey tenement houses sheltering about 650 people (Relief Survey); NPS gives 5,300 cottages, a peak of 16,448 residents, rent of $2 a month toward a $50 price, and the last camp closing in June 1908. Census, 1900 to 1910: San Francisco 342,782 to 416,912 (up 74,130, 21.6 per cent; 14.6 per cent in 1890-1900); Oakland 66,960 to 150,174 (up 83,214, 124.3 per cent); Berkeley 13,214 to 40,434 (up 27,220, 206.0 per cent). The Japanese Relief Association put Japanese made destitute by the fire at over 10,000 (Relief Survey).",
+   "sources": [
+    "https://earthquake.usgs.gov/earthquakes/events/1906calif/18april/casualties.php",
+    "https://www.nps.gov/prsf/learn/historyculture/1906-earthquake-relief-efforts-living-accommodations.htm",
+    "https://archive.org/details/sanfranciscoreli00ocon/page/58",
+    "https://archive.org/download/sanfranciscoreli00ocon/sanfranciscoreli00ocon_djvu.txt",
+    "https://www.foundsf.org/index.php?title=Refugee_Camps_1906:_The_First_Month",
+    "https://sfmuseum.org/1906.2/oakland.html",
+    "https://www2.census.gov/library/publications/decennial/1910/volume-2/volume-2-p3.pdf"
+   ],
+   "not_confirmed": "No source I opened counts how many refugees stayed in the East Bay permanently; the census growth is the only hard evidence, and part of Oakland's 1910 figure comes from territory annexed in 1909 (the census footnotes the annexation but does not give the population added), so 83,214 overstates the refugee effect. Cottage count conflicts: 5,610 in the 1913 Relief Survey (the body that built them, better sourced) against 5,300 on the NPS page. Homeless estimates conflict (200,000, 225,000, 250,000) and so do the population bases (400,000 USGS, 450,000 Relief Survey); none is a count. The 270,000 cared for in Oakland is a contemporary union newspaper estimate and exceeds the railroad's 226,000 for all bay suburbs; local-wiki figures of 100,000 to 150,000 refugees in Oakland were seen only in search results and not traced to a source. Alameda city's 1900 and 1910 populations were not read. The figure of 11 cottage camps appeared only in a search snippet (the archive page refused the fetch)."
+  },
+  {
+   "id": "filipinos",
+   "years": "1910s-1977",
+   "title": "Filipinos: Manilatown, the manongs and the International Hotel",
+   "summary": "Filipinos, US nationals after 1898, came to California in numbers only in the 1920s, mostly young single men (the manong generation) who worked the fields, the Alaska canneries and city hotels and restaurants. In San Francisco they gathered on Kearny Street between Pine and Pacific at the edge of Chinatown, a strip of residential hotels, pool halls, barbershops and lunch counters that became Manilatown and served as a base between seasonal jobs; men who married tended to move to South Park and the Fillmore-Japantown area. The Tydings-McDuffie Act of 1934 reclassified Filipinos as aliens and cut immigration to a token quota, freezing the community as an ageing bachelor society until war service, war brides and, above all, the 1965 immigration act brought a second and much larger wave that settled South of Market and in suburbs such as Daly City. By then the financial district was eating into Kearny Street; the last block of Manilatown, the International Hotel, became a nine-year eviction fight that ended when police cleared the building before dawn on 4 August 1977.",
+   "numbers": "California: about 2,700 Filipino residents in 1920 and 30,500 by 1930 (SoMa Filipino Heritage context statement, 2013); the US sex ratio among Filipinos in 1930 was nearly fifteen men to one woman (Japantown context statement). San Francisco: 3,483 Filipinos at the 1940 census (Bureau of the Census, Nonwhite Population by Race, Table 2, read from the page image); approximately 12,300 in 1960, 24,694 in 1970 and about 30,000 by 1976 (SoMa context statement). Manilatown: described as ten blocks serving a Filipino community of around 10,000 people (SoMa context statement, quoting a community centre history). Quota: 50 persons a year under the 1934 Tydings-McDuffie Act, raised to 100 after the war; the 1965 act allowed 20,000 a year from each Asian country; about 665,000 Filipinos entered the United States between 1965 and 1984 (SoMa context statement; the 50 quota also on immigrationhistory.org). International Hotel: built 1907 at 848 Kearny Street; eviction notices from autumn 1968; on 4 August 1977 at about 4 a.m. more than 300 police and sheriff's deputies moved against about 3,000 demonstrators (FoundSF, James Sobredo); the building was demolished in 1981 and a new I-Hotel with 105 senior apartments was completed on the site in 2004 (SoMa context statement).",
+   "sources": [
+    "https://default.sfplanning.org/Preservation/central_soma_hrs/SOMA_Filipino_Heritage_HCS_Final_Report-031313.pdf",
+    "https://archives.sfplanning.org/documents/1696-Japantown_Context_Statement_REVISED_5-11.pdf",
+    "https://www.foundsf.org/index.php?title=I-Hotel_Eviction_Summary",
+    "https://www.foundsf.org/index.php?title=The_Battle_for_the_International_Hotel",
+    "https://www2.census.gov/library/publications/decennial/1940/population-nonwhite/population-nonwhite.pdf",
+    "https://immigrationhistory.org/item/tydings-mcduffie-act/"
+   ],
+   "not_confirmed": "The 1930 census count of Filipinos in San Francisco was not found (the 1930 California city tables I read list Indians, Chinese, Japanese and Mexicans but not Filipinos). The 'around 10,000' for Manilatown is a community estimate with no date or count behind it; larger figures seen elsewhere (tens of thousands of seasonal residents) were not on any page I opened. The SoMa context statement dates the I-Hotel police standoff to August 1978, which conflicts with 4 August 1977 on FoundSF and in every other account seen; 1977 is the better supported date. Search snippets gave 1979 as well as 1981 for the demolition, and 2005 rather than 2004 for the new building opening; only 1981 and 2004 were seen on an opened page. The number of tenants removed on the night (about 50 in snippets) and Daly City's Filipino population were not confirmed on an opened page."
+  },
+  {
+   "id": "other_pre1940_groups",
+   "years": "1850-1940",
+   "title": "Smaller pre-1940 groups: French, Mexicans and Latin Americans, Scandinavians, Greeks, Portuguese, Spanish",
+   "summary": "Besides the Irish, Germans, Chinese and Italians, the census country-of-birth tables trace a set of smaller communities. The French were one of the largest foreign groups of the gold-rush city (the Annals guessed 5,000 in 1853) and stayed at four to seven thousand from 1880 to 1930. Mexicans and other Latin Americans were part of the Latin Quarter at the foot of Telegraph Hill from the 1850s, a district they shared with French, Italians, Spaniards and Portuguese; the Mexican-born stayed near 1,400 from 1880 to 1900 and then more than doubled between 1910 and 1920, and the 1930 census, the only one to count 'Mexicans' as a separate race, found nearly 8,000 in the city. Scandinavians grew steadily from the 1870s and Swedes alone passed 7,000 by 1930. Greeks were almost absent before 1900 and arrived in a rush in the following decade, as did a Spanish-born community. Portuguese, including Azoreans, were present in small numbers throughout.",
+   "numbers": "Foreign-born residents of San Francisco by country of birth, federal census (1910-1930 figures are foreign-born whites). France: 2,203 (1860), 3,547 (1870), 4,160 (1880), 4,663 (1890), 4,870 (1900), 6,244 (1910), 6,908 (1920), 6,461 (1930). Mexico: 1,220 (1870), 1,438 (1880), 1,452 (1890), 1,459 (1900), 1,763 (1910), 3,793 (1920); 1,554 Mexican-born classed as white in 1930, when 7,922 people in the city were counted under the separate 'Mexican' race heading. South America: 418 (1870), 456 (1880), 356 (1890), 370 (1900), 871 (1920); Central America 143 (1890), 944 (1920); Central and South America together 3,210 (1930). Spain: 188 (1880), 220 (1890), 235 (1900), 1,170 (1910), 2,500 (1920), 2,478 (1930). Sweden: 780 (1870), 1,737 (1880), 3,594 (1890), 5,248 (1900), 6,969 (1910), 6,468 (1920), 7,152 (1930). Norway: 390 (1870), 751 (1880), 1,396 (1890), 2,172 (1900), 3,769 (1910), 3,121 (1920), 4,087 (1930). Denmark: 593 (1870), 1,032 (1880), 1,785 (1890), 2,171 (1900), 3,118 (1910), 3,389 (1920), 3,777 (1930). Finland: 1,846 (1910), 1,810 (1920), 2,008 (1930). Greece: 27 (1870), 64 (1880), 113 (1890), 199 (1900), 2,274 (1910), 3,204 (1920), 3,833 (1930). Portugal: 199 (1870), 345 (1880), 448 (1890), 580 (1900), 570 (1910), 816 (1920), 831 (1930), plus 136 born in the Atlantic islands in 1910, 178 in 1920 and 147 in the Azores in 1930. Sandwich Islands (Hawaii): 40 Sandwich Islanders in the 1847 town census; 51 (1870), 119 (1880), 173 (1890). Australia: 1,097 (1880), 923 (1890), 1,006 (1900), 1,347 (1910), 1,633 (1920), 1,551 (1930). Canada: 694 from British America (1860); 5,687 from Canada other than French and 474 French Canadians (1910). American Indians in the city: 151 in 1930 and 224 in 1940.",
+   "sources": [
+    "https://www2.census.gov/library/publications/decennial/1860/population/1860a-02.pdf",
+    "https://www2.census.gov/library/publications/decennial/1870/population/1870a-36.pdf",
+    "https://archive.org/details/compendiumoftent01unitrich/page/550",
+    "https://archive.org/details/compendiumoftent01unitrich/page/551",
+    "https://www2.census.gov/library/publications/decennial/1890/volume-1/1890a_v1-16.pdf",
+    "https://www2.census.gov/library/publications/decennial/1900/volume-1/volume-1-p13.pdf",
+    "https://www2.census.gov/library/publications/decennial/1910/volume-2/volume-2-p3.pdf",
+    "https://www2.census.gov/library/publications/decennial/1920/volume-3/41084484v3ch02.pdf",
+    "https://www2.census.gov/library/publications/decennial/1930/population-volume-3/10612963v3p1ch03.pdf",
+    "https://www2.census.gov/library/publications/decennial/1940/population-nonwhite/population-nonwhite.pdf",
+    "https://foundsf.org/1885_SE_View_from_Russian_Hill",
+    "https://archive.org/download/annalsofsanfran00soul/annalsofsanfran00soul_djvu.txt"
+   ],
+   "not_confirmed": "Basques: the census has no Basque category (they are inside the France and Spain figures) and no count or dated account of the Basque hotels of Broadway was found on a page I opened. Greek and Scandinavian neighbourhoods (often placed South of Market and on the waterfront) and the Mexican colony around Our Lady of Guadalupe church are not described in any source I opened, so the entry gives numbers only for them. The 1870 figures add the few persons the census listed as 'colored' to the white totals (for example France 3,543 plus 4; Mexico 1,217 plus 3; Portugal 195 plus 4; Sandwich Islands 48 plus 3). The Sandwich Islands 1880 figure reads 110 in the census.gov scan and 119 in the clearer Compendium page; 119 is used. The 1900 Finland figure was cut off in my crop and is omitted. Mexican-born figures for 1930 are not comparable with earlier years because most Mexican-born residents were moved out of the 'white' tables that year. All figures were read from scanned tables by eye."
+  },
+  {
+   "id": "wartime_black_migration",
+   "years": "1941-1950",
+   "title": "Wartime Black migration to the shipyards",
+   "summary": "War work pulled tens of thousands of Black Southerners to the Bay Area, mostly from Texas, Louisiana, Mississippi, Arkansas and Oklahoma, recruited by labor agents and by word of mouth. In San Francisco the newcomers worked at the Hunters Point Naval Shipyard and other yards, and found rooms in the Fillmore / Western Addition, where the forced removal of Japanese Americans in 1942 had emptied whole blocks; the district became known as the 'Harlem of the West'. The Navy also built dormitory-style war housing on the hill at Hunters Point, converted to family units in 1944 when the Housing Authority took it over; white families left after the war and Black families stayed. Across the bay the same wave remade Oakland and Richmond (Kaiser's four Richmond yards). Segregated public housing, restrictive covenants and union exclusion met the migrants, and many were laid off first when the yards wound down.",
+   "numbers": "San Francisco Black population: 4,846 (1940 census) -> about 32,000 (1945; FoundSF essay gives 'approximately 32,000', a 665.8% rise; SF Chronicle gives 32,000; PBS/KQED Fillmore timeline says 'some 30,000' by 1945) -> 43,502 (1950 census, 6% of the city). Hunters Point Naval Shipyard: 17,000-18,500 jobs in the peak war years (FoundSF). Hunters Point census tract 43% Black in 1950, 65% in 1960 (FoundSF). Oakland Black population 8,462 (1940) -> 21,770 (1945, SF Chronicle) -> 47,562 (1950 census, 12% of 384,575). Richmond Black population 270 (1940) -> 5,673 (1945, SF Chronicle) -> 13,374 (1950 census, 13% of 99,545); Richmond total population under 24,000 (1940) to nearly 100,000 by 1943 (NPS) / 93,738 in 1943 (Chronicle); Richmond's four Kaiser yards built 747 ships (NPS). Five wartime SF public housing projects = 1,605 units, only Westside Courts (1943) open to Black tenants (FoundSF). Bay Area (congested production area) Black population up 227% 1940-1944 (Milbank Quarterly, 1945/47, citing Census Bureau). Average age of migrants 23 (FoundSF).",
+   "sources": [
+    "https://www.foundsf.org/A_Day's_Work:_Hunters_Point_Shipyard_Workers,_1940-1945",
+    "https://foundsf.org/WWII_In-migration_&_Rising_Bigotry",
+    "https://preview-prod.w.sfchronicle.com/chronicle_vault/article/When-WWII-brought-blacks-to-the-East-Bay-whites-13417228.php",
+    "https://www.nps.gov/rori/learn/historyculture/richmond-california.htm",
+    "https://census.bayareametro.gov/historical-data/1950/oakland",
+    "https://census.bayareametro.gov/historical-data/1950/richmond",
+    "https://scalar.usc.edu/works/dislocation/ph-timeline-2---1940s-and-50s",
+    "https://www.pbs.org/kqed/fillmore/learning/story.html",
+    "https://www.pbs.org/kqed/fillmore/learning/time.html",
+    "https://www.milbank.org/wp-content/uploads/mq/volume-25/issue-03/25-3-Special-Problems-of-Negro-Migration-During-the-War.pdf"
+   ],
+   "not_confirmed": "The exact 1945 special-census count (Negro 32,001, total resident population 827,400, 1 August 1945) appears in the 1945 and 1948 San Francisco city directories' statistical pages (library.sfgenealogy.org/directory/san-francisco-county-directory/1945/1945_11.pdf) but that site returned HTTP 403 and I saw the figure only in a search-result snippet, not on the page; the Census Bureau's own special-census release was not found. Treat 32,001 as probable but unopened; the opened sources say 'approximately 32,000'. A conflicting, earlier and lower figure exists: the Milbank Quarterly article is reported (search summary) to give 23,000 for San Francisco in 1945 from a March 1945 Census release - I did not see that line myself in the PDF text. The 1940 Oakland (8,462) and Richmond (270) counts were seen only in the Chronicle article, not on a census page (the bayareametro 1940 city pages 404). FoundSF's other page says 'the 40,000 or so' Black workers who came during the war - looser than the census. No sourced employment figures were found for Marinship (Sausalito) or Moore Dry Dock (Oakland), nor a sourced count of Hunters Point war-housing units."
+  },
+  {
+   "id": "gay_lesbian_migration",
+   "years": "1941-1980",
+   "title": "Gay and lesbian migration and the Castro",
+   "summary": "San Francisco was the main Pacific port of embarkation in World War II, and service members passing through found the city's bars and each other; many who were discharged for homosexuality, or who simply remembered the city as tolerant, settled here after the war. Maritime work offered a foothold: the Marine Cooks and Stewards Union would hire men the Navy had thrown out. In the 1960s and especially the 1970s a much larger migration of young gay men and lesbians arrived from across the country. They bought and rented the Victorian houses of Eureka Valley, an Irish working-class district emptied by postwar suburbanization, and turned it into the Castro. The new voting bloc elected Harvey Milk to the Board of Supervisors in November 1977, the first openly gay person to win public office in California; he was assassinated a year later.",
+   "numbers": "Marine Cooks and Stewards Union membership grew from 4,500 to over 15,000 during World War II (SF Planning LGBTQ Historic Context Statement, 2016). US military discharges for homosexuality: 40,000-50,000 men and women between 1950 and 1980, nationwide (same source). First Castro Street Fair, 1975: 5,000 participants (same source). Harvey Milk elected November 1977 (same source). Estimates of the gay population: 'by 1980 it was estimated that 17 percent of the city's population, 115,000 people, were homosexual' (KQED 'The Castro' resource guide, no estimator named); 'some estimate ... as many as 100,000 gay men and lesbians' out of about 750,000 (Chris Carlsson, FoundSF, written 1995, no estimator named). KQED also reports an estimate that lesbians and gay men were 20 to 25 percent of the city's voters by the late 1990s.",
+   "sources": [
+    "https://default.sfplanning.org/Preservation/lgbt_HCS/FinalLGBTQ_HCS_March2016.pdf",
+    "https://www.kqed.org/w/hood/castro/resourceguide/programhighlights.html",
+    "https://foundsf.org/The_Castro:_The_Rise_of_a_Gay_Community"
+   ],
+   "not_confirmed": "Who made the c. 1977-1980 estimates could not be confirmed. The 115,000 / 17% figure is usually traced to Manuel Castells' 'The City and the Grassroots' (1983), built on a political consultant's voter analysis, but I could not open the book and the KQED page names no source. A Wikipedia list page (seen only in a search summary) says the gay male population rose from about 30,000 to about 100,000 during the 1970s, citing Bailey's 'Gay Politics, Urban Politics'; a 1976 TV report (ABC7 retrospective, search summary only) claimed 150,000 of half a million adults. Randy Shilts's migration counts in 'The Mayor of Castro Street' were not opened. All of these are contemporary guesses, not counts; the census did not ask. No figure for the number of wartime discharges processed through San Francisco was found. San Francisco's role as the main Pacific port of embarkation and Milk's assassination in November 1978 are general knowledge rather than figures read from the opened sources."
+  },
+  {
+   "id": "western_addition_redevelopment",
+   "years": "1948-1973 (agency left 2009)",
+   "title": "Redevelopment and displacement in the Western Addition (A-1, A-2)",
+   "summary": "The Fillmore was declared blighted in 1948 and cleared in two federal urban-renewal projects run by the San Francisco Redevelopment Agency. A-1 (plan approved 1954-56, finished 1973) cleared the blocks around Geary and Fillmore, widened Geary into an expressway and built the Japan Center; A-2 (begun 1964 under Justin Herman) widened the project to about 60 square blocks. The work shut the Black business and nightclub district and scattered residents, many to Bayview-Hunters Point and out of the city. Community resistance (WACO's lawsuit, the ILWU's St. Francis Square co-op) changed relocation law and won more subsidized housing in A-2, but thousands of promised replacement homes were never built. The agency's presence in the neighborhood ended in January 2009.",
+   "numbers": "A-1: 108 acres; pre-project population 6,112, planned post-project population 3,724; relocation of 1,350 households and 358 businesses (Office of Community Investment and Infrastructure, successor to the Redevelopment Agency). Whole project (A-1 + A-2), 'according to city officials': 883 businesses closed, 4,729 households forced out, roughly 2,500 Victorian houses demolished, about $50 million spent (SF Chronicle, 21 July 2008). Journalists' people-counts: about 4,000 people displaced by A-1 by the mid-1960s and 10,000-13,000 by A-2 (SF Public Press). Replacement housing never rebuilt citywide after redevelopment (Western Addition, Fillmore, Japantown, SoMa): about 5,800 units; certificates of preference issued to displaced residents and descendants since the 1960s: 6,957, fewer than 1,500 used as of Aug 2023 (KQED, citing MOHCD/OCII). A-1 produced 2,009 new housing units, 33% federally subsidized (OCII).",
+   "sources": [
+    "https://sfocii.org/node/123",
+    "https://preview-prod.w.sfchronicle.com/bayarea/article/sad-chapter-in-western-addition-history-ending-3203302.php",
+    "https://www.sfpublicpress.org/fillmore-revisited-how-redevelopment-tore-through-the-western-addition/",
+    "https://www.kqed.org/news/11961026/thousands-sf-homes-destroyed-decades-ago-rebuilt-under-new-bill",
+    "https://foundsf.org/The_ILWU_and_Western_Addition_Redevelopment_A-2"
+   ],
+   "not_confirmed": "No primary Redevelopment Agency document was opened for the A-2 relocation count; the 883 / 4,729 / 2,500 figures rest on the Chronicle's 'according to city officials' (FoundSF repeats the Chronicle box; one FoundSF passage attributes the 2,500 Victorians to A-1 alone, which conflicts with the Chronicle's whole-project framing). Widely repeated totals of '20,000 to 30,000 residents displaced' were seen only in search summaries and secondary sites, not in a document I opened, so they are not used. The A-1/A-2 split of the 4,729 households (4,729 - 1,350 = 3,379 for A-2 would be my arithmetic, not a sourced figure) is not confirmed."
+  },
+  {
+   "id": "mission_latino",
+   "years": "1950-2020",
+   "title": "Mexicans and Central Americans in the Mission, and the decline since 2000",
+   "summary": "The Mission, an Irish and German working-class district, became the city's Latino barrio after World War II as Mexican and Central American families moved in; San Francisco had old shipping and coffee-trade ties to Central America, so Salvadorans and Nicaraguans were unusually prominent here compared with other California cities. The civil wars of the late 1970s and 1980s in Nicaragua, El Salvador and Guatemala brought a larger refugee wave, many of them undocumented and shut out of the 1986 amnesty because they arrived after 1 January 1982; a Census Bureau ethnography found them badly undercounted in 1990. Twenty-fourth Street was the main street of this community. Latinos were about half the neighborhood's residents in 1990 and 2000, then fell steadily as rents and evictions rose in the dot-com and tech booms, even while the Latino population of the city as a whole grew.",
+   "numbers": "Budget and Legislative Analyst, 27 Oct 2015 (nine Mission census tracts): Hispanic/Latino residents 25,180 in 2000 (nearly 60% of 42,266) -> 18,372 in 2009-2013 (about 48% of 38,287), a loss of 6,808 or 27%; non-Latino residents 17,086 -> 19,915; citywide Latino population 109,504 -> 124,167 (14% -> 15%) over the same period; projected Mission Latino share 31% by 2025 if trends continued. SF Planning Department, MAP2020 status report (ACS, larger neighborhood boundary): Mission Latino population 30,145 (50%) in 2000; 26,810 (46%) 2005; 23,475 (41%) 2010; 22,707 (39%) 2015; 20,962 (36%) 2019. SF Planning ACS 2012-2016 profile: Mission 58,640 residents, 39% Latino. Mission Local on the 2020 census: Hispanics were half of the Mission in the 1990 and 2000 censuses; about 3,400 fewer Hispanic residents in 2020 than in 2010, a 14.4% drop. 1980 census, cited in a 1992 Census Bureau ethnographic paper: San Francisco's Latinos were 39% Mexican-origin, 6% Puerto Rican, 2% Cuban and 53% 'Other Spanish origin' (largely Central American); in the Mission study area 39.3% of owners and 48.0% of renters were Latino; a 1980 directory showed Spanish surnames for 74% of household heads on Alabama Street between 21st and 23rd; the 1990 census missed 19.4% of people on the study block. Mission evictions reported to the Rent Board: 254 notices in 2000 (96 owner move-in, 17 Ellis Act); 237 in 2013 (78 Ellis Act); over 1,600 notices 2011-2020.",
+   "sources": [
+    "https://sfbos.org/sites/default/files/FileCenter/Documents/54068-BLA.MissionDisplacement.102715.Final.pdf",
+    "https://default.sfplanning.org/Citywide/Mission2020/MAP2020_Status_Report_2020.pdf",
+    "https://default.sfplanning.org/publications_reports/SF_NGBD_SocioEconomic_Profiles/2012-2016_ACS_Profile_Neighborhoods_Final.pdf",
+    "https://missionlocal.org/?p=463635",
+    "https://www.census.gov/content/dam/Census/library/working-papers/1992/adrm/ev92-18.pdf"
+   ],
+   "not_confirmed": "The Mission's Latino share at its peak is not pinned down: the two official series disagree for 2000 (60% of 42,266 in the Analyst's nine tracts; 50% of a larger area in Planning's ACS table) because the boundaries differ, and I found no opened source giving the 1970 or 1980 share (a MEDA analysis seen only in a search summary gives 40.5% for 1980 and 34.7% for 2020 on yet another boundary). The Analyst's report prints the 2009-2013 Latino count as 18,372 in its summary and 18,732 in its body; 18,372 is the one consistent with its stated loss of 6,808. No flow numbers for Salvadoran, Nicaraguan or Guatemalan arrivals were found. The Census Bureau paper repeats a 1985 estimate (Godfrey) that 'over 100,000 Salvadorans' lived in San Francisco - not credible against census totals for all Latinos in the city (109,504 in 2000), though undercount was real; do not use it as a count. The UC Berkeley Urban Displacement Project's Mission case study returned HTTP 403 and was not read. The pre-1950 background (shipping and coffee-trade links) is general knowledge, not from an opened source. The description of the pre-war Mission as Irish and German is likewise general knowledge."
+  },
+  {
+   "id": "beats_north_beach",
+   "years": "1953-1960",
+   "title": "The Beats in North Beach",
+   "summary": "A small but loud literary migration: poets and hangers-on from New York and elsewhere gathered around North Beach's cheap rooms, bars and coffee houses. Lawrence Ferlinghetti and Peter D. Martin opened City Lights at Columbus and Broadway in 1953 and began publishing the Pocket Poets Series in 1955. Allen Ginsberg first read 'Howl' in public at the Six Gallery, a converted space on Fillmore Street, in October 1955; City Lights published it in 1956. Customs and then city police tried to suppress the book in 1957, and Ferlinghetti's acquittal that October made the city's reputation for tolerance and drew more of the curious. This was a cultural wave, not a demographic one: no source gives a head-count.",
+   "numbers": "City Lights founded 1953; City Lights Publishers / Pocket Poets Series launched 1955 (City Lights). Six Gallery reading: 7 October 1955, at 3119 Fillmore Street near Union (SF Chronicle, 2000, reproduced by Penn). 'Howl and Other Poems' published November 1956; 520 copies of a second printing seized by the San Francisco Collector of Customs in March 1957; bookstore manager Shigeyoshi Murao arrested 3 June 1957, Ferlinghetti surrendered 6 June 1957; Judge Clayton Horn ruled the book not obscene on 3 October 1957 (ABA Journal; History.com).",
+   "sources": [
+    "https://citylights.com/our-story/a-short-history-of-city-lights/",
+    "https://www.writing.upenn.edu/~afilreis/88v/howlanniversary.html",
+    "https://www.abajournal.com/magazine/article/june-6-1957-book-dealer-charged-for-publishing-howl",
+    "https://www.history.com/this-day-in-history/october-3/howl-obscenity-trial"
+   ],
+   "not_confirmed": "No estimate of how many 'beatniks' lived in or moved to North Beach was found in any source I opened; none is offered. One search result (a University of Virginia page, not opened) gives a different date for the Six Gallery reading (22 November 1955); the 7 October 1955 date is the one in the Chronicle piece I read. The size of the Six Gallery audience was not confirmed."
+  },
+  {
+   "id": "pacific_islanders_southeast",
+   "years": "1950s-present",
+   "title": "Samoans and other Pacific Islanders in the southeast",
+   "summary": "A small Pacific Islander community, reportedly mostly Samoan and Tongan, lives in Bayview-Hunters Point and Visitacion Valley; secondary accounts tie its origin to military service and shipyard work after World War II. These are the only two neighborhoods in the Planning Department's profiles where Pacific Islanders reach even 2% of residents (apart from tiny McLaren Park and Treasure Island). The history here is thinly sourced and should be treated as a lead, not a finding.",
+   "numbers": "Native Hawaiian / Pacific Islander share, ACS 2012-2016 (SF Planning neighborhood profiles): Bayview Hunters Point 2% of 37,600; Visitacion Valley 2% of 18,570; McLaren Park 13% of 850; Treasure Island 2% of 3,090; rounds to 0% citywide. FoundSF notes Polynesians among the groups diversifying Bayview-Hunters Point by 1990.",
+   "sources": [
+    "https://default.sfplanning.org/publications_reports/SF_NGBD_SocioEconomic_Profiles/2012-2016_ACS_Profile_Neighborhoods_Final.pdf",
+    "https://www.foundsf.org/A_Day's_Work:_Hunters_Point_Shipyard_Workers,_1940-1945"
+   ],
+   "not_confirmed": "Almost everything in the summary beyond the two percentages is from search summaries of pages I could not open (Axios returned 403) or of Wikipedia: the military and shipyard origin of the migration, the 2022 cultural district, a claim of 6,773 Pacific Islanders in Visitacion Valley (which cannot be squared with 2% of 18,570), about 1,800-2,300 Samoans citywide in 2015-18, 2,311 in 2000, and an implausible '30 to 50 thousand' Pacific Islanders in the 1970s-80s. Use none of those numbers without a source. Other post-1940 groups in the brief - Irish arrivals in the Sunset in the 1980s, Koreans, Indian tech workers, and the Russians who came via Harbin and Shanghai around 1949 - were not researched for lack of time; nothing is claimed about them."
+  },
+  {
+   "id": "summer_of_love_haight",
+   "years": "1965-1968 (peak summer 1967)",
+   "title": "The Summer of Love arrivals in the Haight-Ashbury",
+   "summary": "The Haight-Ashbury's small bohemian community drew national press after the Human Be-In in Golden Gate Park in January 1967, and that publicity set off a summer influx of teenagers and young adults, many of them runaways. City officials treated it as an invasion: the parks department barred sleeping in Golden Gate Park and Police Chief Thomas Cahill promised enforcement. The neighborhood could not house or feed the arrivals; free clinics and free food were improvised, and by autumn the district was overcrowded, drug-ridden and full of tourists. Most of the arrivals were transient, so this wave changed the city's image far more than its census.",
+   "numbers": "Commonly cited: 'somewhere between 75,000 and 100,000' young people into about 25 blocks of the Haight-Ashbury in 1967 (JSTOR Daily, 2021, unattributed); 'as many as 100,000' (Wikipedia infobox: '~100,000 (estimated)'). Origin of the number: it began as a forecast made before the summer by Haight insiders and repeated by the press - in archival footage in the PBS American Experience film, Haight merchant Ron Thelin calls 'a hundred thousand' a 'minimum estimate' of what was coming and another resident says the Haight 'can't handle a hundred thousand'; a TV reporter says the city 'has been warned of a hippie invasion'. Human Be-In, January 1967: about 20,000 people (participant's recollection, PBS) versus 'as many as 100,000' (SF Chronicle, 2017). First acid-rock dance at Longshoremen's Hall, October 1965: about 1,000 people (SF Chronicle).",
+   "sources": [
+    "https://daily.jstor.org/the-summer-of-love-wasnt-all-peace-and-hippies",
+    "https://www.pbs.org/wgbh/americanexperience/films/summer-of-love/",
+    "https://preview-prod.w.sfchronicle.com/entertainment/article/Paradise-that-never-was-lives-on-in-legend-10987611.php",
+    "https://en.wikipedia.org/wiki/Summer_of_Love"
+   ],
+   "not_confirmed": "How solid is 75,000-100,000? Not solid. Nobody counted; I found no survey, police tally or census-type source behind it, only a pre-summer prediction that later writers repeat as if it were a result. Treat it as an order-of-magnitude figure for visitors passing through over the season, not residents at one time (a speaker in the PBS film talks of '50,000 people' living in the Haight, also unsourced). Search summaries mention other ranges (60,000; 100,000-200,000) that I did not open. The two Human Be-In figures (20,000 vs 100,000) conflict; 20,000-30,000 is the figure usually given, and the Chronicle's 100,000 looks like an outlier."
+  },
+  {
+   "id": "asian_arrivals_after_1965",
+   "years": "1965-2020",
+   "title": "Chinese and wider Asian arrivals after the 1965 Immigration Act",
+   "summary": "The Hart-Celler Act of 1965 ended the national-origins quotas that had held Chinese immigration to a token number, and family-reunification arrivals followed: first working-class Cantonese speakers from Hong Kong and Guangdong who crowded into Chinatown's restaurants and garment shops, then Taiwanese and, from the 1980s, mainland Chinese, alongside Filipinos, Koreans and Southeast Asians. Chinatown could not hold them, and established families moved west into the Richmond (Clement Street became a 'second Chinatown') and then the Sunset (Irving, Noriega and Taraval), replacing the Irish, Italian and Jewish households that had left for the suburbs. Later the pattern spread south to the Excelsior, Portola, Visitacion Valley and Oceanview. By the 2010s Asians were about a third of the city and a majority in the Sunset.",
+   "numbers": "Asian share of population by neighborhood, American Community Survey 2012-2016 (SF Planning Department neighborhood profiles): San Francisco 34% of 841,820; Chinatown 81% (71% foreign-born); Sunset/Parkside 57% of 81,050; Portola 55% of 16,410; Visitacion Valley 55% of 18,570; Outer Mission 54% of 24,270; Oceanview/Merced/Ingleside 54% of 28,010; Outer Richmond 46% of 44,870; Inner Richmond 36% of 22,500; Inner Sunset 33% of 29,120; Tenderloin 31% of 28,220. Citywide, 2010 census: 265,700 Asian residents, 33% of 805,235, up 11% in the decade (SF Bay Guardian report of the census release).",
+   "sources": [
+    "https://default.sfplanning.org/publications_reports/SF_NGBD_SocioEconomic_Profiles/2012-2016_ACS_Profile_Neighborhoods_Final.pdf",
+    "https://sfbgarchive.48hills.org/?p=20617",
+    "https://en.wikipedia.org/wiki/History_of_Chinese_Americans_in_San_Francisco",
+    "https://en.wikipedia.org/wiki/Sunset_District,_San_Francisco",
+    "https://en.wikipedia.org/wiki/Richmond_District,_San_Francisco"
+   ],
+   "not_confirmed": "No flow numbers (arrivals per year or decade from Hong Kong, Taiwan or mainland China to San Francisco) were found in any source I opened; none are given. The narrative of the sequence (Hong Kong in the 1960s, Sunset shift from the late 1960s accelerating in the 1980s) rests on Wikipedia articles, which are leads rather than sources. Wikipedia-only figures, not confirmed at their origin: Chinese residents 21.4% of the city, at least 150,000, as of 2012; 'around 60% of the homeowners in the Sunset and Richmond districts were Chinese' in 1999 (cited there to a Los Angeles Times article of 11 Oct 1999 that I did not open); Sunset '40,000+' and Chinatown '15,000+' Chinese residents. The Planning profiles give 'Asian', not 'Chinese', shares, and no decade-by-decade neighborhood series (1970-2000) was found. The description of the 1965 Act and of Filipino and Korean arrivals is general knowledge, not from an opened San Francisco source."
+  },
+  {
+   "id": "black_out_migration",
+   "years": "1970-2020",
+   "title": "Black out-migration",
+   "summary": "San Francisco's Black population peaked around 1970 and has fallen in every census since. The causes stack up: redevelopment destroyed the Fillmore's housing and businesses in the 1960s and 70s; the Navy closed the Hunters Point shipyard in 1974, removing the industrial jobs that had brought the wartime migrants; and from the 1990s rising housing costs pushed out moderate-income families while the remaining population became concentrated in public and subsidized housing. Many who left bought houses in the outer East Bay and Central Valley. A mayor's task force on out-migration issued its report in 2009; its draft, as reported at the time, warned that the city was losing Black residents faster than any other large American city, and task force members later complained that key recommendations were ignored.",
+   "numbers": "2010 census: 46,781 Black residents, 5.8% of 805,235, down 22.6% from 2000 (SF Bay Guardian report of the census release). Mayor's Task Force on African-American Out-Migration, 2009 report, as quoted by the Bay Guardian: the African American population 'declined by 40.8 percent since 1990' and fell from 10.9% of the city in 1990 to 6.5% in 2005 (46,779 people; about one-sixteenth of the city). Task force background research (hosted by the Mayor's Office of Housing, 2007): about 79,000 in 1990 to about 47,000 by 2005; Bay Area Black households were relocating to Antioch, Pittsburg, Brentwood and Stockton. Hunters Point Naval Shipyard: Navy operations closed in 1974 with 'over 5,000 workers laid off or reassigned' (Office of Community Investment and Infrastructure signage text). Bayview-Hunters Point (South Bayshore) 79% Black in 1980, 62.5% in 1990 (FoundSF); 28% of 37,600 in 2012-2016; Western Addition 21% Black of 22,220 and the city 5% in 2012-2016 (SF Planning ACS profiles). Census counts by decade (series.race_ethnicity in this file): 96,078 in 1970, 86,414 in 1980, 79,039 in 1990, 60,515 in 2000, 48,870 in 2010 and 46,725 in 2020 (Black alone; 45,071 non-Hispanic).",
+   "sources": [
+    "https://sfbgarchive.48hills.org/?p=20617",
+    "https://sfmohcd.org/sites/default/files/FileCenter/Documents/2127-Product%20I%2007-18-07.pdf",
+    "https://sfocii.org/node/228",
+    "https://www.foundsf.org/A_Day's_Work:_Hunters_Point_Shipyard_Workers,_1940-1945",
+    "https://default.sfplanning.org/publications_reports/SF_NGBD_SocioEconomic_Profiles/2012-2016_ACS_Profile_Neighborhoods_Final.pdf",
+    "https://www2.census.gov/library/working-papers/2005/demo/pop-twps0076/catab.xls",
+    "https://data.census.gov/api/access/data/table?id=DECENNIALPL2020.P1&g=1600000US0667000"
+   ],
+   "not_confirmed": "I could not open the 2009 task force report itself (the copy at static1.squarespace.com returned 404), so its figures are second-hand from the Bay Guardian's quotation. The research scan's text literally says '79,000 in 1990 to 47,000 in 1995'; the chart beside it is labelled 1990 / 2000 / 2005 estimate, so '1995' is evidently a slip for 2005. The 1970 peak (96,078) and the 2020 count (46,725) were checked afterwards against Census Working Paper 76 and the 2020 Census table P1. The destination list (Antioch, Pittsburg, Brentwood, Stockton) describes Bay Area Black out-movers generally and cites a 2001 newspaper article; I found no sourced numbers by destination, and nothing specific on Vallejo or Sacramento. The 5,000 shipyard figure is from interpretive signage text, not a Navy record; the Navy's own page returned 403."
+  },
+  {
+   "id": "soviet_jewish_emigres_richmond",
+   "years": "1970s-1990s",
+   "title": "Soviet Jewish and post-Soviet emigres in the Richmond",
+   "summary": "The Richmond District had held a Russian community since refugees from the Revolution and civil war settled around Geary Boulevard and built the Orthodox cathedral there. That older community had thinned as families moved to the suburbs, but a new wave revived it: Soviet Jews allowed to emigrate from the 1970s, and then a larger group after the Soviet Union broke up, some fleeing antisemitism and others economic collapse. Russian groceries, restaurants and businesses filled a stretch of Geary in the outer avenues, and Jews and Orthodox Christians shared the same commercial strip.",
+   "numbers": "None confirmed. FoundSF's essay 'Russians in the Richmond' (written in the late 1990s) describes 'dozens' of Russian stores, restaurants and companies on one stretch of Geary and a 'tremendous rebirth' of the community in the preceding decade, without counts.",
+   "sources": [
+    "https://foundsf.org/Russians_in_the_Richmond",
+    "https://en.wikipedia.org/wiki/Richmond_District,_San_Francisco"
+   ],
+   "not_confirmed": "No number of Soviet or post-Soviet Jewish emigres resettled in San Francisco was found (I looked for Jewish Family and Children's Services or Jewish Community Federation resettlement totals and found none I could open). A Federation page seen only in a search summary says over 180,000 Jews left the Soviet Union in 1990 - a worldwide figure, not local. The earlier Russian wave (after 1917, and the 1949-1950s arrivals via Harbin and Shanghai) was not researched here beyond the Wikipedia mention of White Russian refugees and Holy Virgin Cathedral on Geary. The 1970s start of Soviet Jewish settlement in the Richmond comes from a search summary; the FoundSF essay I read describes only the post-Soviet revival."
+  },
+  {
+   "id": "southeast_asian_refugees_tenderloin",
+   "years": "1975-1990s",
+   "title": "Southeast Asian refugees in the Tenderloin",
+   "summary": "After the fall of Saigon, and in larger numbers from the late 1970s into the early 1980s, refugees from Vietnam (many of them ethnic Chinese), Cambodia and Laos were resettled in San Francisco. The Tenderloin, a district of residential hotels and small apartments with the cheapest rents in the city, became their main landing place. A neighborhood that had been mostly single adults suddenly held thousands of children living in studios and one-bedroom flats, which exposed how few parks, playgrounds, groceries and family services the district had. Vietnamese businesses clustered on Larkin Street, later designated Little Saigon.",
+   "numbers": "'Thousands' of Southeast Asian refugees arrived in the Tenderloin from the late 1970s, intensifying in the early 1980s, and the district became home to 'thousands of children' (Rob Waters and Wade Hudson, FoundSF, excerpted from 'Reclaiming San Francisco', 1998). Tenderloin in 2012-2016: 28,220 residents, 31% Asian, 45% foreign-born (SF Planning neighborhood profiles, ACS).",
+   "sources": [
+    "https://foundsf.org/From_Southeast_Asia_to_the_Tenderloin",
+    "https://default.sfplanning.org/publications_reports/SF_NGBD_SocioEconomic_Profiles/2012-2016_ACS_Profile_Neighborhoods_Final.pdf"
+   ],
+   "not_confirmed": "No count of refugees resettled in San Francisco or in the Tenderloin was found; the only quantity in an opened source is 'thousands'. The Little Saigon designation (two blocks of Larkin Street) and the order of arrival (ethnic Chinese from Vietnam first, then Khmer and Hmong) were seen only in a search summary of Wikipedia, not on a page I opened."
+  },
+  {
+   "id": "aids_epidemic",
+   "years": "1981-1996 (deaths continue)",
+   "title": "The AIDS epidemic",
+   "summary": "The migration of the 1970s was followed by mass death in the same neighborhoods. The first San Francisco AIDS cases date from 1980-81; diagnoses and deaths rose every year through the 1980s and both peaked in 1992. For five straight years, 1991 to 1995, roughly 1,500 to 1,600 San Franciscans with AIDS died each year, the great majority of them men. Combination antiretroviral therapy arrived in 1996 and deaths fell by more than half within a year. The Department of Public Health has tracked every case since 1980, so these are counts, not estimates.",
+   "numbers": "SF Department of Public Health, HIV Epidemiology Annual Report 2025, Figure 1.1 data table (HIV disease stage 3 / AIDS, San Francisco residents): deaths per year 1981: 8; 1982: 32; 1983: 111; 1984: 273; 1985: 534; 1986: 807; 1987: 878; 1988: 1,038; 1989: 1,278; 1990: 1,363; 1991: 1,512; 1992: 1,639 (peak); 1993: 1,603; 1994: 1,597; 1995: 1,486; 1996: 992; 1997: 424; 2000: 349; 2010: 193; 2025: 192. New AIDS diagnoses peaked at 2,324 in 1992 (1980: 3; 1985: 859; 1989: 2,157). People living with an AIDS diagnosis peaked at 9,434 in 2012 and were 8,211 in 2025. Cumulative deaths from all causes among people diagnosed with HIV in San Francisco: 23,515 as of 31 December 2024 (Table 5.1), of whom 22,109 cis men; 16,766 White, 3,148 Black, 2,573 Latino. New HIV diagnoses in 2025: 136.",
+   "sources": [
+    "https://media.api.sf.gov/documents/AnnualReport2025_Blue_20260917FinalwCoverV2.pdf"
+   ],
+   "not_confirmed": "The sum of the yearly AIDS-death column for 1981-1996 is 15,151 - that is my own addition of the report's table, not a figure the report prints. The report's 23,515 cumulative total counts deaths from any cause among everyone ever diagnosed with HIV, so it is not strictly 'AIDS deaths'; older SFDPH reports printed a cumulative AIDS-death total (around 20,000) that I did not open. Yearly figures are revised slightly from report to report. The arrival of combination antiretroviral therapy in 1996 is general knowledge, consistent with the drop from 1,486 deaths in 1995 to 424 in 1997 in the table."
+  },
+  {
+   "id": "dotcom_boom",
+   "years": "1995-2004",
+   "title": "The dot-com boom and bust",
+   "summary": "The first internet boom filled South of Market and the northeast Mission with start-ups and brought a wave of young, well-paid workers into a city with a nearly fixed housing stock. Landlords and buyers responded with no-fault evictions: owner move-in evictions peaked in the late 1990s, and Ellis Act evictions (taking a building off the rental market, usually to sell units as tenancies-in-common) went from almost none to hundreds a year. The Mission, with three-quarters of its homes rented, took much of the pressure and became the center of anti-displacement protest. The crash of 2000-2001 cut the city's technology jobs roughly in half by 2004, and no-fault evictions fell away with it.",
+   "numbers": "San Francisco Rent Board eviction notices by Rent Board year (March to February), from the Budget and Legislative Analyst's 2013 report, Exhibit 4: owner/relative move-in 1,253 (1998), 1,480 (1999, the peak), 869 (2000), 1,018 (2001), 726 (2002), 516 (2003); Ellis Act 7 (1998), 144 (1999), 384 (2000, the peak), 314 (2001), 148 (2002), 187 (2003); all notices 2,623 (1998), 2,735 (1999), 2,492 (2000), 2,535 (2001), 1,993 (2002), 1,561 (2003). Mission District, 2000: 254 notices, of which 96 owner move-in and 17 Ellis Act (Rent Board data in SF Planning's MAP2020 report). Technology jobs in the city: 34,116 in 2000, 18,210 in 2004, 32,180 in 2010 (Jones Lang LaSalle analysis of state employment data, reported by the SF Chronicle, 2011). Technology was under 1% of private-sector jobs in 1990 and 4% at the 2000 peak; in 2013 the city still had close to 30,000 fewer private-sector jobs than in 2000 (SPUR, 2013). Home sales fell 55% from 1999 through 2001; median home value $587,020 in 2000 (Analyst's 2013 report).",
+   "sources": [
+    "https://sfbos.org/sites/default/files/FileCenter/Documents/47040-BLA%20Displacement%20103013.pdf",
+    "https://default.sfplanning.org/Citywide/Mission2020/MAP2020_Status_Report_2020.pdf",
+    "https://www.techceocouncil.org/news/2011/03/27/recent_news/s.f._tech_jobs_climb_near_level_of_dot_com_peak/",
+    "https://spur.org/publications/urbanist-article/2013-12-17/tech-boom"
+   ],
+   "not_confirmed": "The tech-job figures are a real-estate consultancy's analysis as relayed in a short reprint of a Chronicle story (the Chronicle original was not opened); definitions of 'tech' vary and other counts will differ. No figure for total jobs gained in the city during 1995-2000 was confirmed. A Bay Area-wide loss of about 193,200 tech jobs from December 2000 to December 2004 appeared only in a search summary and is regional, not the city. 'Rent Board year 2000' means March 1999 to February 2000, so the Ellis Act peak of 384 falls in 1999-2000. I did not open the Rent Board's own annual eviction reports; the series is the Rent Board's as reproduced by the Analyst. That the Mission was the center of anti-displacement protest in 1999-2000 is general knowledge, not taken from an opened source."
+  },
+  {
+   "id": "homelessness_counts",
+   "years": "2005-2024",
+   "title": "Homeless population (point-in-time counts)",
+   "summary": "Not a migration wave in the usual sense, but a visible population the city has counted on one night every two years since federal rules standardized the method in 2005. The total rose between 2022 and 2024, but since 2019 the growth has been among people in shelters rather than on sidewalks, as the city added shelter beds. The city stresses that far more people pass through homelessness in a year than are found on one night.",
+   "numbers": "2024 point-in-time count: 8,323 people, up 7% from 7,754 in 2022; 4,354 unsheltered (down 1% from 2022 and 16% from 2019) and 3,969 in shelters (up 39% since 2019); more than 20,000 people seek homeless services in the city over a year (SF Department of Homelessness and Supportive Housing). Central Market / Tenderloin area held 2,611 of the city's counted homeless in 2011 (40% of the city total) and 3,038 in 2013 (47%) (Controller's review slides, 2014).",
+   "sources": [
+    "https://www.sf.gov/reports--september-2024--2024-point-time-count",
+    "https://www.spur.org/sites/default/files/2014-11/Reviewing%20the%20Central%20Market%20Payroll%20Tax%20Exclusion.pdf"
+   ],
+   "not_confirmed": "City totals for earlier counts (2005-2019, e.g. the 2019 total) were not opened; a 2019 figure of 8,035 appeared only in my search query and is unverified. No 2026 count result was looked up. Counts before 2005 used other methods and are not comparable."
+  },
+  {
+   "id": "tech_boom_2010s",
+   "years": "2010-2019",
+   "title": "The second tech boom",
+   "summary": "After the 2008 recession, social-media, mobile and cloud companies chose the city itself rather than the Peninsula office parks. A 2011 payroll-tax exclusion for the Central Market and Tenderloin area, passed to keep Twitter from leaving, anchored a cluster on Market Street, and tech firms came to occupy more than a fifth of the city's office space. Thousands of other tech workers lived in the city and rode private commuter coaches, the 'Google buses', to Silicon Valley campuses; protests blocking those buses in 2013-14 made them the symbol of displacement, and the city began regulating them with a permit program in 2014. The population rose by about 69,000 in the decade while housing construction lagged, Ellis Act evictions climbed again, and market rents rose far above what sitting tenants paid.",
+   "numbers": "Population 805,235 (2010 census) -> 873,965 (2020 census). Tech jobs in the city about 37,000 in 2013, three-quarters of them in computer systems design; tech about 7.5-8% of private-sector jobs; tech firms occupied 22% of office space; unemployment fell from over 10% in 2010 to 5.6% in August 2013 (SPUR, Dec 2013). Central Market / Tenderloin payroll-tax exclusion (enacted 2011): 19 businesses had taken it by 2014; payroll-tax-paying businesses in the area rose from 124 (2010) to 185 (2013), +49% versus +23% in the rest of the city; about 3,000 jobs and $7.1 million in payroll-tax growth above the citywide trend (Controller's Office of Economic Analysis review, Nov 2014). Commuter shuttles (SFMTA pilot evaluation, 2015): about 17,000 boardings on an average weekday, i.e. about 8,500 people making a daily round trip; 124 permitted loading locations; shuttle stop-events up from 2,302 to 2,978 a day; 1,200 citations issued August 2014 to May 2015; 47% of surveyed riders said they would otherwise drive alone. Evictions (Rent Board years, via Budget and Legislative Analyst): Ellis Act 43 (2010) -> 116 (2013), +169.8%, and 162 in the twelve months to September 2013; all notices 1,242 -> 1,716. Rents: median rent actually paid about $1,655 a month in 2013 against a median market rate for a one-bedroom of $2,800 (2013) and $3,620 (2015) (Analyst, 2015). Median home value $897,338 in 2013 (Analyst, 2013). San Francisco metro area (Marin to San Mateo and part of the East Bay) net gain of 20,566 tech jobs in 2018 alone (CompTIA, via SF Chronicle).",
+   "sources": [
+    "https://spur.org/publications/urbanist-article/2013-12-17/tech-boom",
+    "https://www.spur.org/sites/default/files/2014-11/Reviewing%20the%20Central%20Market%20Payroll%20Tax%20Exclusion.pdf",
+    "https://www.sfmta.com/node/12739",
+    "https://sfbos.org/sites/default/files/FileCenter/Documents/47040-BLA%20Displacement%20103013.pdf",
+    "https://sfbos.org/sites/default/files/FileCenter/Documents/54068-BLA.MissionDisplacement.102715.Final.pdf",
+    "https://preview-prod.w.sfchronicle.com/business/article/San-Francisco-s-tech-workforce-is-still-growing-13718815.php",
+    "https://sfbgarchive.48hills.org/?p=20617",
+    "https://www2.census.gov/programs-surveys/popest/datasets/2020-2021/counties/totals/co-est2021-alldata.csv"
+   ],
+   "not_confirmed": "No city-level tech employment figure for the 2019 peak was confirmed. A CBRE figure (100,644 tech jobs in San Francisco at the end of 2018, 'more than quadrupled since 2010') and a Controller's figure (57% tech job growth 2010-2013) appeared only in search summaries and were not opened; they also use different definitions from the 37,000 SPUR cites, so the series cannot be joined. Later shuttle-program numbers (about 450 shuttle vehicles a day in the 2017 status report) were seen only in a search summary. No sourced peak median rent or peak home price for 2015-2019 was found beyond the 2015 one-bedroom figure. The 2010 census total is confirmed from a news report of the release, the 2020 count from the estimates-base column of the Census Bureau's Vintage 2021 county file. The 2013-14 bus blockades and the statement that the 2011 exclusion was passed to keep Twitter in the city are general knowledge (the Controller's slides say only that the exclusion may have kept businesses from leaving); neither is quantified here."
+  },
+  {
+   "id": "pandemic_outflow_and_recovery",
+   "years": "2020-2025",
+   "title": "The pandemic outflow and partial recovery",
+   "summary": "When offices closed in March 2020, San Francisco emptied faster than almost any county in the country: renters with remote jobs gave up expensive apartments, and few newcomers replaced them. Postal change-of-address data show the loss peaking in August 2020 and returning to normal by mid-2021, and most movers went no farther than other Bay Area counties. The Census Bureau's estimates put the one-year loss at about 59,000 people, nearly 7%, second only to Manhattan among sizeable counties. Recovery has been slow and driven by immigration from abroad rather than by Americans moving back: the estimated population bottomed in 2022 and by July 2025 had regained only about a fifth of the loss. Downtown office vacancy climbed to roughly a third of all space in 2024 before an artificial-intelligence leasing boom began to pull it down.",
+   "numbers": "Census Bureau Vintage 2025 county estimates, San Francisco County: 1 April 2020 estimates base 878,550; 1 July 2020 875,139; 1 July 2021 816,169 (down 58,970, or 6.7%, in one year); 1 July 2022 813,266 (the low); 2023 816,926; 2024 820,945; 1 July 2025 826,079 - up 12,813 from the low and still 52,471 below the April 2020 base. Net domestic migration: -56,494 (year to July 2021), -11,463 (2022), -6,125 (2023), -5,690 (2024), -137 (2025); net international migration +2,040, +7,837, +9,643, +9,164, +4,667 for the same years. As first published (Vintage 2021): 2020 census count 873,965; July 2020 870,014; July 2021 815,201, a 6.3% drop, the second-largest percentage loss after New York County (6.6%) among US counties of 100,000 or more. Other vintages for comparison: July 2022 was 808,437 in Vintage 2022 and 807,774 in Vintage 2023; July 2024 was 827,526 in Vintage 2024. California Department of Finance (E-1): 844,394 on 1 January 2025 and 845,658 on 1 January 2026 (+0.1%). USPS change-of-address: nearly 80,000 households moved out and 27,000 moved in from March to November 2020, a net loss of about 53,000 households, with some 28,000 of the leavers going to another Bay Area county (KTVU, Feb 2021); monthly net loss peaked at almost 7,000 households in August 2020 and was a little over 1,400 in May 2021 and about 1,600 in June 2021 (SF Chronicle analysis). Office vacancy: about 34.7% in the second quarter of 2025 and 29.7% in the second quarter of 2026 (CBRE figures via The Real Deal); 26.0% in the third quarter of 2026, down from a 32% peak in 2024 (Kidder Mathews, a different measure).",
+   "sources": [
+    "https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/counties/totals/co-est2025-alldata.csv",
+    "https://www2.census.gov/programs-surveys/popest/datasets/2020-2021/counties/totals/co-est2021-alldata.csv",
+    "https://www2.census.gov/programs-surveys/popest/datasets/2020-2022/counties/totals/co-est2022-alldata.csv",
+    "https://www2.census.gov/programs-surveys/popest/datasets/2020-2023/counties/totals/co-est2023-alldata.csv",
+    "https://www2.census.gov/programs-surveys/popest/datasets/2020-2024/counties/totals/co-est2024-alldata.csv",
+    "https://dof.ca.gov/media/docs/forecasting/Demographics/estimates/E-1_2026_Press_Release.pdf",
+    "https://ktvu.com/news/usps-data-reveals-households-fled-sf-during-pandemic-but-didnt-go-far",
+    "https://preview-prod.w.sfchronicle.com/sf/article/S-F-s-pandemic-exodus-is-over-USPS-data-shows-16333755.php",
+    "https://therealdeal.com/san-francisco/2026/07/01/san-francisco-office-vacancy-down-5-points-in-a-year/",
+    "https://kidder.com/wp-content/uploads/market_report/office-market-research-san-francisco-2026-3q.pdf"
+   ],
+   "not_confirmed": "The ranking ('second only to New York County') and the percentages are my own calculation from the Census Bureau's county files, restricted to counties of at least 100,000 people; the Bureau's press release was not opened. Every vintage revises earlier years, and Vintage 2024 raised the 2020 base from 873,965 to about 878,400, so figures from different vintages must not be mixed in one series - use Vintage 2025 throughout, or the census count 873,965 only as the decennial benchmark. The state Department of Finance estimate is about 20,000 higher than the Census Bureau's for the same period (845,658 in January 2026 versus 826,079 in July 2025); the two agencies use different methods and I did not open the E-4 historical series for 2021-2024. USPS figures count households filing permanent change-of-address forms, not people. CBRE's own reports (all-time-high vacancy of 36.9% in the third quarter of 2024, per a search summary) returned 403; a pre-pandemic vacancy figure for 2019 was not confirmed. Brokerages' vacancy figures differ from one another by several points."
+  }
+ ],
+ "generic_sources": [
+  {
+   "item": "everything from 2000 to the latest ACS",
+   "source": "data.census.gov table backend (keyless JSON)",
+   "url_pattern": "https://data.census.gov/api/access/data/table?id={TABLEID}&g={GEOID}  (labels: https://data.census.gov/api/search/metadata/table?id={TABLEID}&g={GEOID})",
+   "works_without_key": true,
+   "note": "All 43 table requests for 1600000US0667000 returned HTTP 200 in December 2026. Table ids used: DECENNIALSF12000.P003/P004/P013/P017/H001/H004, DECENNIALDPSF32000.DP2/DP3/DP4, DECENNIALSF12010.P3/P5/P13/P17/H1/H4, DECENNIALPL2020.P1/P2/H1, DECENNIALDHC2020.P13/P17/H4/H12, DECENNIALDP2020.DP1, ACSDP5Y2010/2020/2024.DP02-DP05, ACSDP1Y2024/2025.DP02-DP05."
+  },
+  {
+   "item": "race by decade to 1990",
+   "source": "Census Working Paper 76, state workbook",
+   "url_pattern": "https://www2.census.gov/library/working-papers/2005/demo/pop-twps0076/{st}tab.xls",
+   "works_without_key": true,
+   "note": "Old .xls; read with xlrd. Footnotes carry the 1852 state-census substitution for San Francisco."
+  },
+  {
+   "item": "foreign-born by decade to 1990",
+   "source": "Census Working Paper 29, Table 22",
+   "url_pattern": "https://www2.census.gov/library/working-papers/1999/demo/pop-twps0029/table22.xlsx",
+   "works_without_key": true,
+   "note": "The 50 largest cities, 1850 or 1860 to 1990."
+  },
+  {
+   "item": "1940-2010 detail (age, households, schooling, housing, commuting, Asian groups)",
+   "source": "MTC/ABAG Bay Area Census compilation PDFs",
+   "url_pattern": "https://files.mtc.ca.gov/library/pub/48117_County_{Name}.pdf, 48117_Place_{Name}City.pdf",
+   "works_without_key": true,
+   "note": "Bay Area cities and counties only. The old site bayareacensus.ca.gov is gone (Wayback copies need an explicit timestamp); these PDFs carry the same tables. Secondary and not error-free: for San Francisco its 1980 median age, 1990 median age, 1990 poverty rate, 1990 per capita income and a 1970 income label disagree with the census volumes."
+  },
+  {
+   "item": "1950 city figures (median age, family income, housing, rent)",
+   "source": "County and City Data Book 1952 (scan at archive.org)",
+   "url_pattern": "https://archive.org/details/aah3435.1952.001.umich.edu/page/n{leaf}/mode/1up ; image: https://archive.org/download/aah3435.1952.001.umich.edu/page/n{leaf}.jpg",
+   "works_without_key": true,
+   "note": "Table 4, cities of 25,000 or more; California cities are on leaves 475-480. Read by eye from the page image."
+  },
+  {
+   "item": "1980 city figures",
+   "source": "County and City Data Book 1983 (scan at archive.org)",
+   "url_pattern": "https://archive.org/details/countycitydatabo00unit/page/n{leaf}/mode/1up",
+   "works_without_key": true,
+   "note": "Table C, cities; San Francisco is on leaves 737-743. The jp2 file numbers inside the item run 3 ahead of the reader's leaf numbers (file _0743 is leaf n740)."
+  },
+  {
+   "item": "1970 city figures",
+   "source": "1970 Census of Population (California, PC(1) parts) and Census of Housing HC(1)-A6",
+   "url_pattern": "https://www2.census.gov/library/publications/decennial/1970/population-volume-1/1970a_ca1-{NN}.pdf ; https://www2.census.gov/library/publications/decennial/1970/housing-volume-1/33261611v1p6ch01.pdf",
+   "works_without_key": true,
+   "note": "Scans with poor or no text layer; render the page with pdftoppm and read it. Tables used: 24 (median age), 44 (family income), 83 (schooling), 90 (poverty), housing Table 1."
+  },
+  {
+   "item": "1990 city figures",
+   "source": "1990 Census printed reports CPH-5-6, CP-1-6, CH-1-6",
+   "url_pattern": "https://www2.census.gov/library/publications/decennial/1990/{cph-5|cp-1|ch-1}/...",
+   "works_without_key": true,
+   "note": "Text layer works with pdftotext -layout."
+  },
+  {
+   "item": "sex of the population, 1860-1880",
+   "source": "Decennial census volumes at www2.census.gov",
+   "url_pattern": "1860: .../decennial/1860/population/1860a-06.pdf (California, Table 2); 1870: .../1870/population/1870a-58.pdf (Table XXV); 1880: .../1880/vol-01-population/1880_v1-16.pdf (Table XXIII)",
+   "works_without_key": true,
+   "note": "Image scans; found by running tesseract over each page and searching for the county name."
+  },
+  {
+   "item": "vehicles registered by county (California)",
+   "source": "California DMV county registration reports",
+   "url_pattern": "https://libraryarchives.metro.net/DPGTL/data/dmv1950_2005.pdf (1950-2005, scanned); https://www.dmv.ca.gov/portal/uploads/2020/06/2019-Estimated-Vehicles-Registered-by-County-1.pdf ; https://www.dmv.ca.gov/portal/uploads/2021/02/estimated_fee_paid_by_county_report.pdf ; https://www.dmv.ca.gov/portal/file/estimated-fee-paid-vehicle-registration-by-county-report-pdf/",
+   "works_without_key": true,
+   "note": "Totals include trailers and motorcycles. Nothing found before 1950 or for 2006-2018."
+  },
+  {
+   "item": "things that did not work",
+   "source": "notes",
+   "url_pattern": "",
+   "works_without_key": false,
+   "note": "api.census.gov data queries need a key. bayareacensus.ca.gov pages are 404. HUD SOCDS returned an empty reply. library.sfgenealogy.org (city directories) and foundsf.org refuse some automated fetches (HTTP 403)."
+  }
+ ]
+}

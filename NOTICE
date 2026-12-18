@@ -8,6 +8,8 @@ records that keep their own terms:
 
 - Streams, lakes, roads, railways and place names: OpenStreetMap, (c) OpenStreetMap
   contributors, Open Database License (ODbL) 1.0. https://www.openstreetmap.org/copyright
+- Downtown tower positions: OpenStreetMap (ODbL). Their completion years and heights are facts
+  taken from Wikipedia's list of the tallest buildings in Houston (CC BY-SA 4.0).
 - Elevation: Copernicus DEM GLO-90, via the Open-Meteo Elevation API, CC BY 4.0.
 - Weather from 1940: ECMWF ERA5 reanalysis, via the Open-Meteo Historical Weather API,
   CC BY 4.0.

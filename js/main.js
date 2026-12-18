@@ -15,6 +15,9 @@ const SAVE_KEY = `rcs.save.${CITY}`;
 const load = (url) => fetch(url).then((r) => { if (!r.ok) throw new Error(`${url}: ${r.status}`); return r.json(); });
 // The city list is only for the picker, and a city that is not there (a mistyped ?city=) gets the picker too.
 const [pack, usa, cities] = await Promise.all([load(`data/cities/${CITY}.json`).catch(() => null), load("data/usa.json"), load("data/cities/index.json").catch(() => [])]);
+// real towers, for the cities that have a list of them
+const towers = await load(`data/cities/${CITY}.towers.json`).catch(() => null);
+if (pack && towers) { pack.towers = towers.towers; pack.sources.push(...towers.sources); }
 
 let city, view, ui;
 let paused = false, acc = 0, last = performance.now(), sinceSave = 0;
@@ -63,6 +66,7 @@ function start(saved, opts = {}) {
     }
   }
   ui.refresh(true);
+  if (opts.tour) ui.tour(0, "start");
   requestAnimationFrame(frame);
 }
 
@@ -130,6 +134,7 @@ function bindMap(cv) {
   window.addEventListener("keydown", (ev) => {
     if (ev.target.tagName === "INPUT" || ev.target.tagName === "SELECT") return;
     const k = ev.key.toLowerCase(), stepPx = 80 * view.dpr;
+    if (ui.tourKey(k)) return;
     if (k === "w" || k === "arrowup") view.pan(0, stepPx);
     else if (k === "s" || k === "arrowdown") view.pan(0, -stepPx);
     else if (k === "a" || k === "arrowleft") view.pan(stepPx, 0);
@@ -151,4 +156,4 @@ if (qs.get("new")) saved = null;
 if (!pack) UI.noCity(CITY, cities);
 else if (saved && saved.s?.city === CITY) start(saved);
 else if (qs.get("pace")) start(null, { pace: qs.get("pace") });
-else UI.newGame(pack, usa, (pace) => start(null, { pace }), cities);
+else UI.newGame(pack, usa, (pace) => start(null, { pace, tour: !UI.toured() }), cities);

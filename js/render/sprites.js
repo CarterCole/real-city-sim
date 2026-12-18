@@ -1,7 +1,11 @@
 // Pixel sprites, drawn in code. One tile is a 32x16 diamond; a sprite is 32 wide and up to
-// TOP pixels taller than the diamond. Everything is built from shaded boxes in tile space.
+// TOP pixels taller than the diamond. Those are layout units: the bitmap is ART times finer,
+// so draw a sprite at TW x (TH + TOP). Everything is built from shaded boxes in tile space.
 
 export const TW = 32, TH = 16, TOP = 60;
+// bitmap pixels per layout unit; the view raises it as you zoom in, so close up stays sharp
+export let ART = 2;
+export function setArt(k) { if (k !== ART) { ART = k; cache.clear(); } }
 
 const cache = new Map();
 
@@ -26,8 +30,10 @@ function rnd(seed) {
 
 class Pen {
   constructor() {
-    this.cv = typeof OffscreenCanvas !== "undefined" ? new OffscreenCanvas(TW, TH + TOP) : Object.assign(document.createElement("canvas"), { width: TW, height: TH + TOP });
+    const w = TW * ART, h = (TH + TOP) * ART;
+    this.cv = typeof OffscreenCanvas !== "undefined" ? new OffscreenCanvas(w, h) : Object.assign(document.createElement("canvas"), { width: w, height: h });
     this.g = this.cv.getContext("2d");
+    this.g.scale(ART, ART);
   }
   px(u, v, z = 0) { return [16 + (u - v) * 16, TOP + (u + v) * 8 - z]; }
   poly(pts, fill) {
@@ -36,40 +42,82 @@ class Pen {
     pts.forEach(([x, y], i) => (i ? g.lineTo(x, y) : g.moveTo(x, y)));
     g.closePath(); g.fillStyle = fill; g.fill();
   }
-  // a box standing on the ground: back corner (u, v), size w x d in tile units, h pixels tall
-  box(u, v, w, d, h, col, roof) {
-    const p = (a, b, z) => this.px(a, b, z);
-    this.poly([p(u, v + d, 0), p(u + w, v + d, 0), p(u + w, v + d, h), p(u, v + d, h)], shade(col, 0.72));
-    this.poly([p(u + w, v, 0), p(u + w, v + d, 0), p(u + w, v + d, h), p(u + w, v, h)], shade(col, 0.9));
-    this.poly([p(u, v, h), p(u + w, v, h), p(u + w, v + d, h), p(u, v + d, h)], roof || shade(col, 1.12));
-  }
-  // rows of windows on both visible faces
-  windows(u, v, w, d, h, col, step = 3, from = 2) {
+  line(pts, col, width = 0.5) {
     const g = this.g;
-    for (let z = from; z < h - 1; z += step) {
-      const [ax, ay] = this.px(u, v + d, z), [bx, by] = this.px(u + w, v + d, z), [cx, cy] = this.px(u + w, v, z);
-      g.fillStyle = col;
-      for (let x = Math.ceil(ax) + 1; x < bx - 0.5; x += 2) g.fillRect(x, Math.round(ay + ((by - ay) * (x - ax)) / (bx - ax || 1)), 1, 1);
-      g.fillStyle = shade("#ffffff", 0.0) && col;
-      for (let x = Math.ceil(bx) + 1; x < cx - 0.5; x += 2) g.fillRect(x, Math.round(by + ((cy - by) * (x - bx)) / (cx - bx || 1)), 1, 1);
-    }
+    g.beginPath(); pts.forEach(([x, y], i) => (i ? g.lineTo(x, y) : g.moveTo(x, y)));
+    g.strokeStyle = col; g.lineWidth = width; g.stroke();
   }
-  gable(u, v, w, d, h, wall, roof) {
+  // a box standing z pixels up: back corner (u, v), size w x d in tile units, h pixels tall
+  box(u, v, w, d, h, col, roof, z = 0) {
+    const p = (a, b, zz) => this.px(a, b, z + zz), top = roof || shade(col, 1.14);
+    this.poly([p(u, v + d, 0), p(u + w, v + d, 0), p(u + w, v + d, h), p(u, v + d, h)], shade(col, 0.66));
+    this.poly([p(u + w, v, 0), p(u + w, v + d, 0), p(u + w, v + d, h), p(u + w, v, h)], shade(col, 0.95));
+    this.poly([p(u, v, h), p(u + w, v, h), p(u + w, v + d, h), p(u, v + d, h)], top);
+    // a lit rim round the roof and a dark corner and footing, so neighbours read as separate buildings
+    this.line([p(u, v + d, h), p(u + w, v + d, h), p(u + w, v, h)], shade(top, 1.25));
+    this.line([p(u, v + d, h), p(u, v + d, 0), p(u + w, v + d, 0), p(u + w, v, 0), p(u + w, v, h)], "rgba(20,16,24,.45)");
+    this.line([p(u + w, v + d, 0), p(u + w, v + d, h)], shade(col, 1.2), 0.4);
+  }
+  // rows of windows on both visible faces; a few catch the light, a few are dark
+  windows(u, v, w, d, h, col, step = 3, from = 2, z0 = 0) {
+    const faces = [[(t, z) => this.px(u + w * t, v + d, z0 + z), w, shade(col, 0.82)], [(t, z) => this.px(u + w, v + d * (1 - t), z0 + z), d, col]];
+    const tall = Math.max(1, step * 0.55);
+    faces.forEach(([p, len, c], f) => {
+      const n = Math.max(1, Math.round((len * 16) / 2.4));
+      for (let z = from, row = 0; z + tall < h - 0.5; z += step, row++) for (let k = 0; k < n; k++) {
+        const t0 = (k + 0.22) / n, t1 = (k + 0.78) / n, q = (row * 7 + k * 5 + f * 3) % 11;
+        this.poly([p(t0, z), p(t1, z), p(t1, z + tall), p(t0, z + tall)], q === 0 ? shade(c, 1.45) : q === 4 || q === 7 ? shade(c, 0.7) : c);
+      }
+    });
+  }
+  // horizontal floor lines (ribbon glass and masonry cornices)
+  bands(u, v, w, d, h, col, step = 3, from = 2, z0 = 0) {
+    for (let z = from; z < h; z += step) this.line([this.px(u, v + d, z0 + z), this.px(u + w, v + d, z0 + z), this.px(u + w, v, z0 + z)], col, 0.6);
+  }
+  gable(u, v, w, d, h, wall, roof, rise = 3.5) {
     this.box(u, v, w, d, h, wall, roof);
-    const [ax, ay] = this.px(u + w / 2, v, h + 2), [bx, by] = this.px(u + w / 2, v + d, h + 2);
     const p = (a, b, z) => this.px(a, b, z);
-    this.poly([p(u, v, h), [ax, ay], [bx, by], p(u, v + d, h)], shade(roof, 0.85));
-    this.poly([p(u + w, v, h), [ax, ay], [bx, by], p(u + w, v + d, h)], roof);
+    const back = p(u + w / 2, v, h + rise), front = p(u + w / 2, v + d, h + rise);
+    this.poly([p(u, v, h), back, front, p(u, v + d, h)], shade(roof, 1.22));
+    this.poly([p(u, v + d, h), front, p(u + w, v + d, h)], shade(wall, 0.7));
+    this.poly([p(u + w, v, h), back, front, p(u + w, v + d, h)], shade(roof, 0.86));
+    this.line([back, front], shade(roof, 1.45));
+    this.line([p(u, v + d, h), front, p(u + w, v + d, h)], shade(roof, 0.55));
+  }
+  // flat-topped pyramid roof or spire
+  hip(u, v, w, d, z, rise, col) {
+    const p = (a, b, zz) => this.px(a, b, zz), apex = p(u + w / 2, v + d / 2, z + rise);
+    this.poly([p(u, v, z), apex, p(u, v + d, z)], shade(col, 1.2));
+    this.poly([p(u, v + d, z), apex, p(u + w, v + d, z)], shade(col, 0.7));
+    this.poly([p(u + w, v, z), apex, p(u + w, v + d, z)], shade(col, 0.98));
+  }
+  shadow(u, v, w, d, h) {
+    const k = Math.min(0.2, h * 0.008);
+    this.poly([this.px(u, v + d), this.px(u + w, v + d), this.px(u + w - k, v + d + k), this.px(u - k, v + d + k)], "rgba(10,14,30,.28)");
   }
   tree(u, v, col = "#2f6b33", s = 1) {
     const [x, y] = this.px(u, v), g = this.g;
-    g.fillStyle = "#4a3320"; g.fillRect(Math.round(x), Math.round(y) - 2, 1, 2);
-    g.fillStyle = shade(col, 0.8); g.fillRect(Math.round(x) - 1 * s, Math.round(y) - 3 - s, 2 * s + 1, 2 + s);
-    g.fillStyle = col; g.fillRect(Math.round(x) - s + 1, Math.round(y) - 5 - s, 2 * s - 1 || 1, 2);
+    const disc = (cx, cy, rx, ry, fill) => { g.fillStyle = fill; g.beginPath(); g.ellipse(cx, cy, rx, ry, 0, 0, Math.PI * 2); g.fill(); };
+    disc(x - 1.2 * s, y + 0.2, 2.4 * s, 1.1 * s, "rgba(10,20,20,.3)");
+    g.fillStyle = "#4a3320"; g.fillRect(x - 0.5, y - 2.5 * s, 1, 2.5 * s);
+    disc(x, y - 4 * s, 2.4 * s, 2.3 * s, shade(col, 0.68));
+    disc(x + 0.4 * s, y - 4.6 * s, 1.8 * s, 1.7 * s, col);
+    disc(x + 0.8 * s, y - 5.2 * s, 0.9 * s, 0.8 * s, shade(col, 1.35));
   }
-  dot(u, v, z, col, w = 1, h = 1) { const [x, y] = this.px(u, v, z); this.g.fillStyle = col; this.g.fillRect(Math.round(x), Math.round(y), w, h); }
-  ground(col) { const p = (a, b) => this.px(a, b); this.poly([p(0, 0), p(1, 0), p(1, 1), p(0, 1)], col); }
+  pine(u, v, col = "#245a37", s = 1) {
+    const [x, y] = this.px(u, v), g = this.g;
+    g.fillStyle = "rgba(10,20,20,.3)"; g.beginPath(); g.ellipse(x - s, y + 0.2, 2 * s, s, 0, 0, Math.PI * 2); g.fill();
+    for (let k = 0; k < 3; k++) {
+      const by = y - 1.5 - k * 2 * s, hw = (2.6 - k * 0.6) * s;
+      this.poly([[x - hw, by], [x, by - 3.2 * s], [x, by + 0.6]], shade(col, 0.75));
+      this.poly([[x + hw, by], [x, by - 3.2 * s], [x, by + 0.6]], shade(col, 1.12));
+    }
+  }
+  dot(u, v, z, col, w = 1, h = 1) { const [x, y] = this.px(u, v, z); this.g.fillStyle = col; this.g.fillRect(Math.round(x * ART) / ART, Math.round(y * ART) / ART, w, h); }
+  ground(col) { this.patch(-0.015, -0.015, 1.03, 1.03, col); } // a hair over, so tiles leave no seam
   patch(u, v, w, d, col) { const p = (a, b) => this.px(a, b); this.poly([p(u, v), p(u + w, v), p(u + w, v + d), p(u, v + d)], col); }
+  // grain: speckle the diamond with a few shades
+  grain(r, cols, count, w = 0.5, h = 0.5) { for (let k = 0; k < count; k++) this.dot(0.03 + r() * 0.94, 0.03 + r() * 0.94, 0, cols[k % cols.length], w, h); }
 }
 
 // era palettes: walls, roofs, glass
@@ -84,112 +132,194 @@ const ERA = [
 ];
 
 export const TERRAIN = {
-  prairie: ["#7d9a4b", "#86a352", "#789447", "#8aa655"],
-  woods: ["#5f8a45", "#648f49", "#5a8441", "#69944c"],
-  marsh: ["#6f8f5e", "#688a63", "#75946a", "#62865c"],
-  plat: ["#9aa56a", "#a0aa70", "#95a065", "#a4ae74"],
-  water: ["#2d6a9c", "#2f6fa2", "#2b6696", "#3172a6"],
-  stream: "#3f84b4",
+  prairie: ["#739b45", "#769e47", "#709843", "#79a049"],
+  woods: ["#4f7f3a", "#52823c", "#4c7c38", "#55853e"],
+  marsh: ["#647f55", "#678258", "#617c52", "#6a855a"],
+  plat: ["#97965f", "#9a9962", "#94935c", "#9d9b64"],
+  water: ["#245f96", "#266299", "#235d93", "#28649b"],
+  stream: "#3b86bd",
 };
 
 function terrainSprite(kind, variant) {
-  const p = new Pen();
-  if (kind === "water") { p.ground(TERRAIN.water[variant]); p.dot(0.3 + variant * 0.1, 0.5, 0, "#4f8fc0", 2); p.dot(0.7, 0.3 + variant * 0.1, 0, "#4f8fc0", 2); return p.cv; }
-  p.ground(TERRAIN[kind][variant]);
-  const r = rnd(variant * 7 + kind.length);
-  if (kind === "woods") for (let k = 0; k < 4; k++) p.tree(0.12 + r() * 0.76, 0.12 + r() * 0.76, ["#2f6b33", "#35733a", "#2a6230"][k % 3]);
-  if (kind === "prairie") for (let k = 0; k < 5; k++) p.dot(0.1 + r() * 0.8, 0.1 + r() * 0.8, 0, k % 2 ? "#93ad5c" : "#6f8c41", 1);
-  if (kind === "marsh") for (let k = 0; k < 6; k++) p.dot(0.1 + r() * 0.8, 0.1 + r() * 0.8, 0, k % 2 ? "#3f84b4" : "#8fa66a", 2);
-  if (kind === "plat") { p.g.globalAlpha = 0.35; for (let k = 1; k < 4; k++) { p.patch(k / 4 - 0.01, 0.04, 0.02, 0.92, "#c9c2a0"); p.patch(0.04, k / 4 - 0.01, 0.92, 0.02, "#c9c2a0"); } p.g.globalAlpha = 1; }
+  const p = new Pen(), base = TERRAIN[kind][variant & 3], r = rnd(variant * 37 + kind.length * 11 + 1);
+  p.ground(base);
+  if (kind === "water") {
+    p.grain(r, [shade(base, 1.08), shade(base, 0.92)], 60, 1.5, 0.5);
+    for (let k = 0; k < 3; k++) { const u = 0.2 + r() * 0.6, v = 0.2 + r() * 0.6; p.dot(u, v, 0, "#5b9bd0", 3, 0.5); p.dot(u + 0.04, v - 0.04, 0.6, "#a9d0ee", 1.5, 0.5); }
+    return p.cv;
+  }
+  p.grain(r, [shade(base, 1.13), shade(base, 0.87), shade(base, 1.06), shade(base, 0.94)], 130, 1, 0.5);
+  if (kind === "prairie") for (let k = 0; k < 6; k++) { const u = 0.1 + r() * 0.8, v = 0.1 + r() * 0.8; p.dot(u, v, 1, "#98b95c", 0.5, 1.5); p.dot(u + 0.03, v - 0.01, 0.8, "#5c8636", 0.5, 1.2); if (variant > 1 && k < 2) p.dot(u, v + 0.05, 0.5, k ? "#e6d46a" : "#d9d9c8", 0.5, 0.5); }
+  if (kind === "woods") {
+    const spots = [[0.24, 0.24], [0.7, 0.22], [0.47, 0.47], [0.22, 0.7], [0.75, 0.55], [0.55, 0.8]];
+    spots.sort((a, b) => a[0] + a[1] - (b[0] + b[1]));
+    for (const [u, v] of spots) if (r() < 0.9) { const uu = u + (r() - 0.5) * 0.14, vv = v + (r() - 0.5) * 0.14, c = ["#34783a", "#3d8340", "#2c6a34", "#478a3c"][Math.floor(r() * 4)]; if (r() < 0.3) p.pine(uu, vv, shade(c, 0.85)); else p.tree(uu, vv, c, 0.95 + r() * 0.35); }
+  }
+  if (kind === "marsh") { for (let k = 0; k < 7; k++) p.patch(0.08 + r() * 0.72, 0.08 + r() * 0.72, 0.12, 0.07, "#3f7ea6"); for (let k = 0; k < 14; k++) { const u = 0.1 + r() * 0.8, v = 0.1 + r() * 0.8; p.dot(u, v, 1.6, k % 3 ? "#a7b06c" : "#7a5a32", 0.5, 2); } }
+  if (kind === "plat") { // graded lots, surveyor's strings and stakes
+    for (let k = 1; k < 4; k++) { p.patch(k / 4 - 0.008, 0.05, 0.016, 0.9, "rgba(232,224,184,.4)"); p.patch(0.05, k / 4 - 0.008, 0.9, 0.016, "rgba(232,224,184,.4)"); }
+    for (const [u, v] of [[0.06, 0.06], [0.94, 0.06], [0.06, 0.94], [0.94, 0.94]]) p.dot(u, v, 1.5, "#f4ead0", 0.5, 2);
+    p.patch(0.14 + r() * 0.5, 0.14 + r() * 0.5, 0.2, 0.18, "rgba(150,112,70,.5)");
+  }
   return p.cv;
 }
 
-function lots(r, count, hasRoad) {
-  // scatter positions on a jittered grid, keeping the middle cross clear when a road runs through
-  const out = [];
-  const g = count <= 2 ? 2 : count <= 6 ? 3 : 4;
-  const cells = [];
-  for (let a = 0; a < g; a++) for (let b = 0; b < g; b++) cells.push([a, b]);
-  for (let k = cells.length - 1; k > 0; k--) { const j = Math.floor(r() * (k + 1)); [cells[k], cells[j]] = [cells[j], cells[k]]; }
-  for (const [a, b] of cells) {
-    if (out.length >= count) break;
-    const u = 0.08 + (a + 0.15 + r() * 0.2) * (0.84 / g), v = 0.08 + (b + 0.15 + r() * 0.2) * (0.84 / g);
-    if (hasRoad && Math.abs(u + 0.5 * (0.84 / g) * 0.5 - 0.5) < 0.09 && Math.abs(v - 0.5) < 0.09) continue;
-    out.push([u, v, 0.84 / g]);
-  }
-  out.sort((p, q) => p[0] + p[1] - (q[0] + q[1]));
-  return out;
+// The ground under a developed tile. Roads are painted over it, buildings over those.
+function lotSprite(use, lvl, era, variant) {
+  const p = new Pen(), r = rnd(use * 131 + lvl * 17 + era * 5 + variant + 3);
+  const early = era <= 1;
+  let base;
+  if (use === 1) base = lvl >= 6 && !early ? "#9b9c94" : early ? "#8e9457" : "#66963f";
+  else if (use === 2) base = early ? "#a08d64" : lvl >= 3 ? "#a7a59c" : "#98968c";
+  else base = early ? "#927c55" : "#85807a";
+  p.ground(base);
+  p.grain(r, [shade(base, 1.1), shade(base, 0.9)], 90, 1, 0.5);
+  if (use === 1) { if (!early) for (let k = 0; k < 2; k++) p.patch(0.06 + r() * 0.6, 0.08 + r() * 0.8, 0.28, 0.035, "#b9b6aa"); }
+  else if (use === 2 && !early) { for (let k = 1; k < 5; k++) p.patch(k / 5, 0.03, 0.008, 0.94, "rgba(60,60,60,.18)"); p.line([p.px(0.02, 0.98), p.px(0.98, 0.98), p.px(0.98, 0.02)], "#c9c6ba", 0.8); }
+  else if (use === 3) for (let k = 0; k < 4; k++) p.patch(0.06 + r() * 0.75, 0.06 + r() * 0.75, 0.14, 0.12, "rgba(60,45,30,.3)");
+  return p.cv;
 }
 
-function buildingSprite(use, lvl, era, variant, blight) {
-  const p = new Pen(), r = rnd(use * 1000 + lvl * 100 + era * 10 + variant), E = ERA[era];
+const FLAT_ROOF = ["#8d8a84", "#6f6b68", "#a9a498", "#5d5f66", "#7d5548"];
+
+// a flat roof's clutter: parapet, plant room, air handlers, a water tank or a mast
+function rooftop(p, u, v, w, d, h, r, era) {
+  const q = (a, b) => p.px(a, b, h);
+  p.poly([q(u + 0.03, v + 0.03), q(u + w - 0.03, v + 0.03), q(u + w - 0.03, v + d - 0.03), q(u + 0.03, v + d - 0.03)], FLAT_ROOF[Math.floor(r() * FLAT_ROOF.length)]);
+  const k = r();
+  if (era >= 4) { p.box(u + w * 0.2, v + d * 0.2, w * 0.28, d * 0.22, 1.6, "#c9ccd0", null, h); if (k < 0.5) p.box(u + w * 0.55, v + d * 0.55, w * 0.22, d * 0.2, 1.2, "#aeb2b8", null, h); }
+  if (k > 0.72 && era >= 2 && era <= 4) { // wooden water tank on legs
+    p.box(u + w * 0.55, v + d * 0.25, w * 0.04, d * 0.04, 2, "#4a3a2a", null, h);
+    p.box(u + w * 0.48, v + d * 0.18, w * 0.24, d * 0.24, 3, "#8a6038", null, h + 2);
+    p.hip(u + w * 0.48, v + d * 0.18, w * 0.24, d * 0.24, h + 5, 2, "#5a4434");
+  } else if (k < 0.22 && era >= 4 && h > 18) { p.box(u + w * 0.45, v + d * 0.45, 0.015, 0.015, 7, "#d8d8d8", null, h); p.dot(u + w * 0.46, v + d * 0.46, h + 8, "#ff5a4a", 1, 1); }
+}
+
+function block(p, u, v, w, d, h, wall, glass, r, era, step = 3) {
+  p.shadow(u, v, w, d, h);
+  p.box(u, v, w, d, h, wall);
+  p.windows(u, v, w, d, h, glass, step);
+  if (era <= 3 && h > 6) p.bands(u, v, w, d, h + 1, shade(wall, 1.3), h, h - 1.2);
+  rooftop(p, u, v, w, d, h, r, era);
+}
+
+function tower(p, u, v, w, h, wall, E, r, era, blight) {
+  const glass = blight ? "#26242a" : E.glass;
+  p.shadow(u, v, w, w, h);
+  if (era >= 5 && r() < 0.65) { // curtain wall: glass all over, with a sheen down one face
+    const body = blight ? "#44505a" : ["#4f8cab", "#3d6f8e", "#6aa3a0", "#8a6650", "#3c4c60", "#7f9fc0"][Math.floor(r() * 6)];
+    p.box(u, v, w, w, h, body);
+    p.bands(u, v, w, w, h, shade(body, 1.4), 3, 3);
+    p.poly([p.px(u + w, v + w * 0.55, 0), p.px(u + w, v + w * 0.3, 0), p.px(u + w, v + w * 0.3, h), p.px(u + w, v + w * 0.55, h)], "rgba(220,240,255,.28)");
+    const k = r();
+    if (k < 0.33) { p.box(u + w * 0.15, v + w * 0.15, w * 0.7, w * 0.7, 3, body, null, h); p.box(u + w * 0.3, v + w * 0.3, w * 0.4, w * 0.4, 3, body, null, h + 3); }
+    else if (k < 0.5) p.hip(u, v, w, w, h, 6, shade(body, 1.2));
+    else rooftop(p, u, v, w, w, h, r, era);
+  } else if (era >= 3 && h > 14 && r() < 0.6) { // setbacks, stone piers and a crown
+    const h1 = Math.round(h * 0.58), h2 = Math.round(h * 0.28), h3 = h - h1 - h2;
+    p.box(u, v, w, w, h1, wall); p.windows(u, v, w, w, h1, glass);
+    p.box(u + w * 0.14, v + w * 0.14, w * 0.72, w * 0.72, h2, wall, null, h1); p.windows(u + w * 0.14, v + w * 0.14, w * 0.72, w * 0.72, h2, glass, 3, 1, h1);
+    p.box(u + w * 0.28, v + w * 0.28, w * 0.44, w * 0.44, h3, wall, null, h1 + h2); p.windows(u + w * 0.28, v + w * 0.28, w * 0.44, w * 0.44, h3, glass, 3, 1, h1 + h2);
+    p.hip(u + w * 0.28, v + w * 0.28, w * 0.44, w * 0.44, h, 4, r() < 0.5 ? "#5f9a86" : shade(wall, 0.9));
+  } else block(p, u, v, w, w, h, wall, glass, r, era, era >= 4 ? 2.5 : 3);
+}
+
+function house(p, u, v, w, h, E, r, era, col) {
   const pick = (a) => a[Math.floor(r() * a.length)];
-  const dim = blight ? 0.72 : 1;
-  const col = (c) => (blight ? shade(c, dim) : c);
+  const wall = col(pick(E.wall)), roof = col(pick(E.roof));
+  p.shadow(u, v, w, w * 0.9, h + 2);
+  p.gable(u, v, w, w * 0.9, h, wall, roof);
+  const face = (t, z) => p.px(u + w * t, v + w * 0.9, z);
+  p.poly([face(0.16, 0), face(0.36, 0), face(0.36, 2.4), face(0.16, 2.4)], "#4a2f22"); // door
+  p.poly([face(0.56, 1), face(0.82, 1), face(0.82, 2.4), face(0.56, 2.4)], "#bfe0ee"); // window
+  p.poly([p.px(u + w, v + w * 0.6, 1), p.px(u + w, v + w * 0.3, 1), p.px(u + w, v + w * 0.3, 2.4), p.px(u + w, v + w * 0.6, 2.4)], "#35506a");
+  if (r() < 0.4) p.box(u + w * 0.62, v + w * 0.2, 0.035, 0.035, 3.5, "#8a4a3a", null, h + 0.5); // chimney
+}
+
+// Where buildings stand on a tile: the four corners when a road crosses it, else a 2 x 2 block.
+function corners(road) {
+  const s = road ? 0.33 : 0.43, a = 0.03, b = 1 - 0.03 - s;
+  return { s, at: [[a, a], [b, a], [a, b], [b, b]] }; // back, right, left, front: painting order
+}
+
+function buildingSprite(use, lvl, era, variant, blight, road = false) {
+  const p = new Pen(), r = rnd(use * 4001 + lvl * 307 + era * 41 + variant + 1), E = ERA[era];
+  const pick = (a) => a[Math.floor(r() * a.length)];
+  const col = (c) => (blight ? shade(c, 0.68) : c);
+  const { s, at } = corners(road);
+  const green = () => pick(["#3a7f3c", "#4a8c3a", "#2f6e38"]);
+  const garden = (u, v) => { if (r() < 0.7) p.tree(u + s * (0.25 + r() * 0.5), v + s * (0.25 + r() * 0.5), green()); if (r() < 0.45) p.tree(u + s * r(), v + s * r(), green(), 0.7); };
   if (use === 1) {
-    const n = [0, 2, 4, 7, 10, 6, 4][lvl];
-    for (const [u, v, c] of lots(r, n, true)) {
-      if (lvl <= 4) {
-        const big = lvl === 4 && r() < 0.3;
-        const w = c * (big ? 0.62 : 0.42), h = big ? 5 : lvl >= 3 && r() < 0.4 ? 4 : 3;
-        p.gable(u, v, w, w * 0.9, h, col(pick(E.wall)), col(pick(E.roof)));
-        if (era >= 3 && r() < 0.5) p.tree(u + c * 0.7, v + c * 0.6);
-        else if (r() < 0.25) p.tree(u + c * 0.75, v + c * 0.2);
-      } else {
-        const h = lvl === 5 ? 6 + Math.floor(r() * 6) : 12 + Math.floor(r() * 16);
-        const w = c * (lvl === 5 ? 0.7 : 0.6), wc = col(pick(era >= 5 ? E.tower : E.wall));
-        p.box(u, v, w, w, h, wc);
-        p.windows(u, v, w, w, h, blight ? "#222" : era >= 4 ? "#cfe4ee" : "#f1e2a8", lvl === 5 ? 2 : 3);
-      }
+    if (lvl <= 4) {
+      const filled = [0, 1 + (variant & 1), 2 + (variant & 1), 3 + (variant & 1), 4][lvl];
+      const order = [0, 1, 2, 3].sort(() => r() - 0.5).slice(0, filled);
+      at.forEach(([u, v], k) => {
+        if (!order.includes(k)) return garden(u, v);
+        const w = s * (lvl === 4 ? 0.82 : 0.6 + r() * 0.12), h = lvl >= 3 && r() < 0.5 ? 6 : 3.6;
+        house(p, u + (s - w) * r(), v + (s - w) * r(), w, h, E, r, era, col);
+        if (era >= 2 && r() < 0.5) p.tree(u + s * 0.92, v + s * 0.92, green(), 0.75);
+      });
+    } else if (lvl === 5) {
+      at.forEach(([u, v]) => {
+        if (r() < 0.18) return garden(u, v);
+        const h = 6 + Math.floor(r() * 5), wall = col(pick(era >= 5 ? E.tower : E.wall));
+        block(p, u, v, s * 0.94, s * 0.94, h, wall, blight ? "#222" : E.glass, r, era);
+      });
+    } else {
+      at.forEach(([u, v], k) => {
+        if (k === 3 && r() < 0.6) return garden(u, v);
+        tower(p, u, v, s * 0.92, k === 0 ? 24 + Math.floor(r() * 12) : 9 + Math.floor(r() * 11), col(pick(era >= 5 ? E.tower : E.wall)), E, r, era, blight);
+      });
     }
   } else if (use === 2) {
     if (lvl <= 2) {
-      for (const [u, v, c] of lots(r, lvl === 1 ? 2 : 5, true)) {
-        const w = c * 0.7, h = 3 + Math.floor(r() * 2) + (lvl - 1);
-        p.box(u, v, w, c * 0.55, h, col(pick(E.wall)), col(pick(E.roof)));
-        p.dot(u + w, v + c * 0.2, 1, era >= 3 ? "#ffd75e" : "#e8d9a0", 2, 1); // lit shopfront
-      }
+      at.forEach(([u, v], k) => {
+        if (lvl === 1 && k !== (variant & 3) && r() < 0.6) return;
+        const w = s * 0.9, d = s * 0.8, h = 4.5 + Math.floor(r() * 3) + (lvl - 1) * 2, wall = col(pick(E.wall));
+        p.shadow(u, v, w, d, h); p.box(u, v, w, d, h, wall);
+        rooftop(p, u, v, w, d, h, r, era);
+        const awn = col(pick(["#c8443a", "#2f7f6a", "#d99a2e", "#3a62a8", "#8a4a7a"]));
+        const f = (t, z, out = 0) => p.px(u + w * t, v + d + out, z);
+        p.poly([f(0.08, 0.3), f(0.92, 0.3), f(0.92, 2.6), f(0.08, 2.6)], blight ? "#2a2628" : "#cfe6ee");
+        p.poly([f(0.02, 3.8), f(0.98, 3.8), f(0.98, 2.4, 0.05), f(0.02, 2.4, 0.05)], awn);
+        if (h > 6) p.windows(u, v, w, d, h, E.glass, 3, 5);
+      });
+    } else if (lvl <= 4) {
+      at.forEach(([u, v], k) => {
+        if (k === 3 && r() < 0.35) return;
+        const h = lvl === 3 ? 6 + Math.floor(r() * 7) : 9 + Math.floor(r() * 12);
+        if (lvl === 4 && k === 0) tower(p, u, v, s * 0.95, h + 8, col(pick(E.tower)), E, r, era, blight);
+        else block(p, u, v, s * 0.95, s * 0.95, h, col(pick(k % 2 ? E.wall : E.tower)), blight ? "#222" : E.glass, r, era);
+      });
     } else {
-      const n = lvl === 3 ? 5 : lvl === 4 ? 5 : lvl === 5 ? 4 : 4;
-      const hmin = [0, 0, 0, 6, 11, 18, 28][lvl], hvar = [0, 0, 0, 5, 9, 14, 20][lvl];
-      for (const [u, v, c] of lots(r, n, true)) {
-        const tall = r();
-        const h = Math.round(hmin + hvar * tall * tall + (tall > 0.8 ? hvar * 0.4 : 0));
-        const w = c * (0.62 + r() * 0.2), wc = col(pick(E.tower));
-        if (era === 3 && h > 12) { // setback tower of the 1920s and 30s
-          p.box(u, v, w, w, Math.round(h * 0.6), wc); p.windows(u, v, w, w, Math.round(h * 0.6), "#f3e3a2");
-          const q = Math.round(h * 0.6);
-          const pp = new Proxy(p, {});
-          void pp;
-          shiftBox(p, u + w * 0.2, v + w * 0.2, w * 0.6, w * 0.6, q, h - q, wc);
-        } else if (era >= 5 && h > 20 && r() < 0.5) { // glass tower with a pitched or stepped crown
-          p.box(u, v, w, w, h, wc); p.windows(u, v, w, w, h, shade(E.glass, 1.6), 2);
-          shiftBox(p, u + w * 0.15, v + w * 0.15, w * 0.7, w * 0.7, h, 3, wc);
-          shiftBox(p, u + w * 0.32, v + w * 0.32, w * 0.36, w * 0.36, h + 3, 3, wc);
-        } else {
-          p.box(u, v, w, w, h, wc);
-          p.windows(u, v, w, w, h, blight ? "#222" : era >= 4 ? shade(E.glass, 1.7) : "#f3e3a2", era >= 4 ? 2 : 3);
-        }
-      }
+      const top = lvl === 5 ? 30 : 42;
+      at.forEach(([u, v], k) => {
+        const main = k === (variant & 1 ? 1 : 0);
+        const h = main ? top + Math.floor(r() * 12) : k === 3 ? 7 + Math.floor(r() * 8) : 16 + Math.floor(r() * (lvl === 5 ? 14 : 22));
+        const wall = col(pick(E.tower));
+        if (k === 3 && !main) block(p, u, v, s * 0.95, s * 0.95, h, wall, blight ? "#222" : E.glass, r, era);
+        else tower(p, u, v, main && !road ? s * 1.05 : s * 0.95, h, wall, E, r, era, blight);
+      });
     }
   } else if (use === 3) {
-    const wall = col(era <= 1 ? "#8c6e4a" : era <= 3 ? "#9c5a44" : "#b9b6ae"), roof = col(era <= 1 ? "#5c4630" : "#6f7378");
-    if (lvl === 1) { p.box(0.15, 0.2, 0.3, 0.22, 3, wall, roof); p.box(0.58, 0.55, 0.26, 0.2, 2, wall, roof); p.patch(0.2, 0.6, 0.25, 0.2, col("#a08a5c")); }
-    if (lvl === 2) {
-      p.box(0.12, 0.14, 0.42, 0.3, 4, wall, roof); p.box(0.58, 0.5, 0.3, 0.34, 3, wall, roof);
-      p.box(0.5, 0.2, 0.06, 0.06, 11, col("#7a4a3a")); smoke(p, 0.53, 0.23, 11);
-      p.box(0.16, 0.62, 0.22, 0.2, 2, wall, roof);
-    }
-    if (lvl === 3) {
-      if (era >= 3) { // tank farm and cracking towers
-        tank(p, 0.14, 0.14, 0.2, 4, col("#d8d8d2")); tank(p, 0.42, 0.12, 0.2, 4, col("#cfcfc8")); tank(p, 0.14, 0.44, 0.2, 4, col("#c8c8c2"));
-        p.box(0.62, 0.5, 0.07, 0.07, 14, col("#9aa0a6")); p.box(0.74, 0.62, 0.06, 0.06, 18, col("#8e949a")); p.dot(0.77, 0.65, 20, "#ff9a2e", 2, 2); p.dot(0.77, 0.65, 22, "#ffd75e", 1, 1);
-        p.box(0.46, 0.62, 0.22, 0.2, 3, wall, roof); p.box(0.66, 0.2, 0.05, 0.05, 10, col("#9aa0a6")); smoke(p, 0.68, 0.22, 10);
-      } else {
-        p.box(0.1, 0.12, 0.5, 0.34, 5, wall, roof); p.box(0.14, 0.56, 0.4, 0.28, 4, wall, roof); p.box(0.66, 0.5, 0.2, 0.36, 3, wall, roof);
-        p.box(0.62, 0.16, 0.06, 0.06, 13, col("#7a4a3a")); smoke(p, 0.65, 0.19, 13); p.box(0.76, 0.3, 0.05, 0.05, 10, col("#7a4a3a")); smoke(p, 0.78, 0.32, 10);
-      }
-    }
+    const wall = col(era <= 1 ? "#8c6e4a" : era <= 3 ? "#9c5a44" : pick(["#b9b6ae", "#8fa0ac", "#c2a878"]));
+    const roof = col(era <= 1 ? "#5c4630" : "#6f7378");
+    const shed = (u, v, w, d, h) => { // saw-tooth factory roof
+      p.shadow(u, v, w, d, h + 2); p.box(u, v, w, d, h, wall, roof);
+      p.windows(u, v, w, d, h, blight ? "#222" : "#d9c98a", 3, 1.5);
+      if (era >= 1) for (let k = 0; k < 3; k++) { const a = u + (w * k) / 3, q = (x, y, z) => p.px(x, y, z); p.poly([q(a, v, h), q(a, v + d, h), q(a + w * 0.08, v + d, h + 2.6), q(a + w * 0.08, v, h + 2.6)], "#a9cbd8"); p.poly([q(a + w * 0.08, v, h + 2.6), q(a + w * 0.08, v + d, h + 2.6), q(a + w / 3, v + d, h), q(a + w / 3, v, h)], shade(roof, 1.15)); }
+    };
+    const stack = (u, v, h) => { const c = col(era >= 4 ? "#c9c6c0" : "#8a4a38"); p.box(u, v, 0.06, 0.06, h, c); p.box(u - 0.005, v - 0.005, 0.07, 0.07, 1.5, col("#b8362e"), null, h - 4); if (!blight) smoke(p, u + 0.03, v + 0.03, h); };
+    const crates = (u, v) => { for (let k = 0; k < 5; k++) p.box(u + r() * s * 0.7, v + r() * s * 0.7, 0.09, 0.07, 1.5 + r() * 2, col(pick(era >= 4 ? ["#b8362e", "#2f6f8c", "#d9902e", "#3f8a4a"] : ["#9c7a4e", "#7d5f3c"]))); };
+    const [A, B, C, D] = at;
+    if (lvl === 1) { shed(...A, s, s * 0.8, 4); crates(...B); shed(...D, s * 0.8, s * 0.7, 3); }
+    else if (lvl === 2) { shed(...A, s, s, 5); stack(B[0] + 0.1, B[1] + 0.1, 12); shed(...C, s * 0.9, s * 0.8, 4); crates(...D); }
+    else if (era >= 3 && variant & 1) { // tank farm and cracking towers
+      for (const [u, v] of [A, C]) tank(p, u + 0.04, v + 0.04, s * 0.8, 5, col("#dcdcd4"));
+      for (let k = 0; k < 3; k++) p.box(B[0] + k * 0.09, B[1] + k * 0.05, 0.055, 0.055, 15 + k * 5, col("#9aa0a6"));
+      p.dot(B[0] + 0.2, B[1] + 0.12, 28, "#ff9a2e", 1.5, 2.5); p.dot(B[0] + 0.21, B[1] + 0.13, 29, "#ffe070", 1, 1);
+      shed(...D, s, s, 4);
+    } else { shed(...A, s, s, 7); stack(B[0] + 0.08, B[1] + 0.08, 16); stack(B[0] + 0.22, B[1] + 0.16, 13); shed(...C, s, s, 5); shed(...D, s, s * 0.9, 4); }
   }
   return p.cv;
 }
@@ -220,6 +350,30 @@ function dome(p, u, v, s, h, col) {
   g.fillStyle = shade(col, 1.15); g.beginPath(); g.ellipse(x - rx * 0.25, y - 4 - h * 0.5, rx * 0.45, (ry + h) * 0.4, 0, 0, Math.PI * 2); g.fill();
 }
 
+// Real towers that share a tile. Each is { h, style, color }, at most four, listed back to front.
+function towerSprite(list, road) {
+  const p = new Pen(), { s, at } = corners(road), r = rnd(list.length * 97 + Math.round(list[0].h));
+  list.forEach(({ slot, h, style, color }) => {
+    const [u, v] = at[slot], w = s * 0.96;
+    p.shadow(u, v, w, w, h);
+    p.box(u, v, w, w, h, color);
+    if (style === "glass" || style === "crown") {
+      p.bands(u, v, w, w, h, shade(color, 1.45), 3, 3);
+      p.poly([p.px(u + w, v + w * 0.6, 0), p.px(u + w, v + w * 0.32, 0), p.px(u + w, v + w * 0.32, h), p.px(u + w, v + w * 0.6, h)], "rgba(225,242,255,.25)");
+    } else p.windows(u, v, w, w, h, style === "stone" ? "#4a5868" : "#2c3a4c", style === "stone" ? 3 : 2.5);
+    if (style === "crown") { p.box(u + w * 0.14, v + w * 0.14, w * 0.72, w * 0.72, 3, color, null, h); p.hip(u + w * 0.14, v + w * 0.14, w * 0.72, w * 0.72, h + 3, 4, shade(color, 1.15)); }
+    else rooftop(p, u, v, w, w, h, r, 5);
+  });
+  return p.cv;
+}
+
+export function towersSprite(list, road) {
+  const key = `tw|${road ? 1 : 0}|${JSON.stringify(list)}`;
+  let s = cache.get(key);
+  if (!s) { s = towerSprite(list, road); cache.set(key, s); }
+  return s;
+}
+
 // Landmarks. Each is a small picture of a real kind of place; the name comes from the pack.
 const SPECIAL = {
   school(p) { p.ground("#8fa860"); p.box(0.18, 0.24, 0.56, 0.3, 5, "#b9694c", "#5c4640"); p.windows(0.18, 0.24, 0.56, 0.3, 5, "#f3e3a2", 2); p.box(0.42, 0.3, 0.08, 0.08, 9, "#b9694c", "#39302e"); p.dot(0.46, 0.34, 12, "#c93a3a", 2, 1); p.patch(0.3, 0.66, 0.36, 0.2, "#b9a878"); p.tree(0.84, 0.7); },
@@ -243,7 +397,7 @@ const SPECIAL = {
     for (const u of [0.2, 0.55]) { p.box(u, 0.58, 0.04, 0.04, 16, "#2f6f8c"); shiftBox(p, u, 0.58, 0.04, 0.34, 15, 1, "#2f6f8c"); }
     p.box(0.25, 0.78, 0.55, 0.12, 2, "#2b3038", "#3f8a4a");
   },
-  refinery(p) { p.ground("#8a8678"); const c = buildingSprite(3, 3, 4, 1, false); p.g.drawImage(c, 0, 0); },
+  refinery(p) { p.ground("#8a8678"); const c = buildingSprite(3, 3, 4, 1, false); p.g.drawImage(c, 0, 0, TW, TH + TOP); },
   campus(p) { p.ground("#6fa052"); p.box(0.14, 0.14, 0.5, 0.16, 5, "#d6b48a", "#a8523c"); p.box(0.14, 0.34, 0.14, 0.4, 4, "#d6b48a", "#a8523c"); p.box(0.56, 0.5, 0.26, 0.2, 4, "#c9a57c", "#a8523c"); p.box(0.36, 0.16, 0.08, 0.1, 10, "#d6b48a", "#a8523c"); for (const [u, v] of [[0.4, 0.5], [0.46, 0.66], [0.8, 0.3], [0.34, 0.8]]) p.tree(u, v); },
   medical(p) {
     p.ground("#8f8d82");
@@ -337,7 +491,8 @@ export function sprite(kind, a = 0, b = 0, c = 0, d = 0) {
   let s = cache.get(key);
   if (s) return s;
   if (kind === "terrain") s = terrainSprite(a, b);
-  else if (kind === "building") s = buildingSprite(a, b, c, d & 3, d & 4);
+  else if (kind === "lot") s = lotSprite(a, b, c, d);
+  else if (kind === "building") s = buildingSprite(a, b, c, d & 7, d & 8, !!(d & 16)); // variant | 8 run down | 16 road through
   else {
     const p = new Pen(), f = SPECIAL[kind] || SPECIAL.hall;
     f(p, a || {});

@@ -42,6 +42,9 @@ export class UI {
     $("modalCard").addEventListener("input", (e) => this.input(e));
     $("modalCard").addEventListener("change", (e) => this.changed(e));
     $("ticker").onclick = () => this.open("news");
+    $("help").onclick = () => this.tour(0, "help");
+    $("coach").addEventListener("click", (e) => { const b = e.target.closest("[data-coach]"); if (b) this.tourGo(b.dataset.coach); });
+    addEventListener("resize", () => { if (this.touring()) this.tour(this.tourAt); });
     city.on((type, data) => {
       // the yearly budget, for a mayor who is running things (at Sprint, every fifth year)
       if (type === "tick" && city.month === 0 && city.s.council !== "historian" && city.s.budgetWindow !== false && city.s.pop > 1000 && (city.s.pace !== "sprint" || city.year % 5 === 0) && !this.queue.some((q) => q.type === "budget")) this.queue.push({ type: "budget" });
@@ -66,27 +69,41 @@ export class UI {
     const ne = $("net"); ne.textContent = `${net >= 0 ? "+" : ""}${money(net)}/yr`; ne.className = net >= 0 ? "up" : "down";
     const w = st.weather;
     if (w) $("weather").innerHTML = `<b>${w.rain.toFixed(1)}"</b> rain · <b>${Math.round(w.hi)}°</b>/${w.lo == null ? "–" : Math.round(w.lo) + "°"} <span title="${w.source === "era5" ? "ERA5 reanalysis, real daily record" : w.source === "nclimdiv" ? "NOAA county monthly record" : w.source === "projected" ? `Past the end of the record: the weather of ${w.from}, come round again` : "No record this early: borrowed from a recorded year"}">${w.source === "era5" ? "●" : w.source === "nclimdiv" ? "◐" : w.source === "projected" ? "↻" : "○"}</span>`;
-    // demand meter: how much each use wants against the room it has
-    const want = Math.max(0, c._want || 0);
-    const lots = (st.roomR || 0) + (st.vacantR ?? st.vacant ?? 0) * 600, sh = st.shortage || 0, crowded = (st.crowded || 0) / Math.max(1, c.s.pop);
-    const r = clamp((want * 12) / Math.max(100, lots), 0.05, 1);
-    $("dR").style.height = `${Math.round(Math.max(r, sh) * 22)}px`;
-    $("dC").style.height = `${Math.round(clamp((((st.wantC || 0) - (st.curC || 0)) * 8) / Math.max(200, st.roomC || 0), 0.05, 1) * 22)}px`;
-    $("dI").style.height = `${Math.round(clamp((((st.wantI || 0) - (st.curI || 0)) * 8) / Math.max(200, st.roomI || 0), 0.05, 1) * 22)}px`;
-    $("demand").title = sh > 0.05 ? "Newcomers are being turned away: open more land" : crowded > 0.05 ? `No room in reach: ${Math.round(crowded * 100)}% of people are doubled up in crowded blocks. Faster transit or more land relieves it` : `Room for about ${num(lots)} more people on opened land`;
+    const dm = this.demand();
+    $("dR").style.height = `${Math.round(dm.r * 22)}px`;
+    $("dC").style.height = `${Math.round(dm.c * 22)}px`;
+    $("dI").style.height = `${Math.round(dm.i * 22)}px`;
+    $("demand").title = (dm.sh > 0.05 ? "Newcomers are being turned away: open more land" : dm.crowded > 0.05 ? `No room in reach: ${Math.round(dm.crowded * 100)}% of people are doubled up in crowded blocks. Faster transit or more land relieves it` : `Room for about ${num(dm.lots)} more people on opened land`) + ". Click for the numbers.";
     $("pause").textContent = this.host.isPaused() ? "▶" : "❚❚";
     const unseen = s.news.length - this.seenNews;
     const badge = $("newsBadge"); badge.hidden = unseen <= 0 || this.panel === "news"; badge.textContent = unseen > 99 ? "99+" : unseen;
     const last = s.news[s.news.length - 1];
     if (last) $("ticker").innerHTML = `<time>${MONTHS[last.m]} ${last.y}</time><b>${esc(last.title)}</b><span>${esc(last.text || "")}</span>`;
-    if (this.panel && (full || c.month === 0 || this.panel === "news" || this.panel === "projects")) this.render();
+    if (this.panel && (full || c.month === 0 || this.panel === "news" || this.panel === "projects" || this.panel === "demand")) this.render();
     this.pump();
+  }
+
+  // The demand meter: how much each use wants against the room it has. Each bar runs from 0 to 1.
+  //   R: a year of newcomers against the room for them (room left in built blocks, plus about 600 people
+  //      for each empty lot homes would take), or the share turned away this month if that is worse.
+  //   C, I: the jobs still missing against the room in blocks of that kind.
+  demand() {
+    const c = this.city, st = c.s.stat;
+    const want = c._want || 0, lots = (st.roomR || 0) + (st.vacantR ?? st.vacant ?? 0) * 600;
+    const sh = st.shortage || 0, crowded = (st.crowded || 0) / Math.max(1, c.s.pop);
+    const gapC = (st.wantC || 0) - (st.curC || 0), gapI = (st.wantI || 0) - (st.curI || 0);
+    return {
+      want, lots, sh, crowded, gapC, gapI,
+      r: Math.max(clamp((Math.max(0, want) * 12) / Math.max(100, lots), 0.05, 1), sh),
+      c: clamp((gapC * 8) / Math.max(200, st.roomC || 0), 0.05, 1),
+      i: clamp((gapI * 8) / Math.max(200, st.roomI || 0), 0.05, 1),
+    };
   }
 
   clock(frac) { $("monthBar").firstElementChild.style.width = `${Math.round(clamp(frac, 0, 1) * 100)}%`; }
   togglePause() { this.host.setPaused(!this.host.isPaused()); trackIn(this.city, "pause", { on: this.host.isPaused() }); $("pause").textContent = this.host.isPaused() ? "▶" : "❚❚"; }
-  blocking() { return !$("modal").hidden; }
-  escape() { if (!$("modal").hidden && this.modalDismiss) this.closeModal(); else if (this.panel) this.open(null); else this.pickTool("inspect"); }
+  blocking() { return !$("modal").hidden || this.touring(); }
+  escape() { if (this.touring()) this.tourGo("end"); else if (!$("modal").hidden && this.modalDismiss) this.closeModal(); else if (this.panel) this.open(null); else this.pickTool("inspect"); }
 
   toast(text, bad) { const box = $("toasts"); while (box.children.length >= 4) box.firstElementChild.remove(); const t = document.createElement("div"); t.className = "toast" + (bad ? " bad" : ""); t.textContent = text; $("toasts").append(t); setTimeout(() => t.remove(), 4600); }
   quote(x, y, text, ok) { const q = $("quote"); if (text == null) { q.hidden = true; return; } q.hidden = false; q.textContent = text; q.className = ok ? "" : "bad"; q.style.left = x + 14 + "px"; q.style.top = y + 14 + "px"; }
@@ -408,6 +425,49 @@ export class UI {
     return out;
   }
 
+  // The numbers behind the demand meter, and what to do about each bar.
+  p_demand() {
+    const c = this.city, s = c.s, st = s.stat, d = this.demand();
+    const meter = (v, col) => `<div class="bar"><i style="width:${Math.round(v * 100)}%;background:${col}"></i></div>`;
+    const row = (k, v) => `<tr><td>${k}</td><td>${v}</td></tr>`;
+    const jobs = (st.wantC || 0) + (st.wantI || 0), iPct = jobs > 0 ? Math.round(((st.wantI || 0) / jobs) * 100) : 42;
+    const auto = c.has("automobile"), lotsR = st.vacantR ?? st.vacant ?? 0;
+    let h = `<h2>Demand</h2><p class="lede">What the three bars in the top bar are measuring this month. A tall bar means that use wants more room than the opened land gives it.</p>`;
+
+    // homes
+    const years = d.want > 0 ? d.lots / (d.want * 12) : Infinity;
+    const whyR = d.sh > 0.05 ? [`${Math.round(d.sh * 100)}% of this month's newcomers found no home and went elsewhere. Open more land within about half an hour of work.`, 1]
+      : d.crowded > 0.05 ? [`No room in reach: ${Math.round(d.crowded * 100)}% of people are doubled up in crowded blocks. More opened land, better roads or faster transit lets the town spread.`, 1]
+      : d.want <= 0 ? [d.want < -0.5 ? "People are leaving, so homes want nothing new. The Progress panel shows what is dragging growth down." : "Nobody is arriving this month, so homes want nothing new.", 0]
+      : years < 1 ? ["Less than a year of room left at this rate. Open land now.", 1]
+      : [`Room for about ${years > 20 ? "20 years or more" : years < 2 ? "a year and a half" : Math.round(years) + " years"} of newcomers at this rate.`, 0];
+    h += `<h3><i class="sw" style="background:var(--good)"></i>R · Homes</h3><div class="item">${meter(d.r, "var(--good)")}<table>
+      ${row(d.want < -0.5 ? "People leaving this month" : "People arriving this month", num(Math.abs(d.want)))}
+      ${row("Room left in blocks already built", num(st.roomR || 0))}
+      ${row("Empty opened lots homes would take", lotsR ? `${lotsR} · about ${num(lotsR * 600)} people` : "none")}
+      ${row("Turned away since the founding", num(s.lost))}</table>
+      <p class="why${whyR[1] ? " bad" : ""}">${whyR[0]}</p></div>`;
+
+    // jobs: the same three rows and the same reasoning for shops and for industry
+    const work = (gap, want, cur, room, lots, what, where, zoned, fix) => {
+      const short = Math.max(0, gap);
+      const why = short < 1 ? [`As many ${what} jobs as the people here support.`, 0]
+        : short * 6 <= room ? [`${num(short)} jobs short. The blocks have room, and about a quarter of the gap fills each month.`, 0]
+        : (lots ?? 1) > 0 ? [`${num(short)} jobs short and the blocks are nearly full. Builders are starting new ones on the best empty lots: ${where}.`, 0]
+        : [`${num(short)} jobs short, and there is no empty opened land ${s.zoning ? `zoned ${zoned} ` : ""}that suits. It has to be ${where}. ${fix}`, 1];
+      return `<table>${row("Jobs the city wants", num(want))}${row("Jobs there now", num(cur))}${row("Room in the blocks of this kind", num(room))}</table><p class="why${why[1] ? " bad" : ""}">${why[0]}</p>`;
+    };
+    h += `<h3><i class="sw" style="background:#5aa2ff"></i>C · Shops &amp; offices</h3><div class="item">${meter(d.c, "#5aa2ff")}${work(d.gapC, st.wantC || 0, st.curC || 0, st.roomC || 0, st.vacantC, "shop and office", `close to the centre, on a main road or a streetcar line${auto ? ", or where freeways cross" : ""}`, "commercial", "Open land there.")}</div>`;
+    h += `<h3><i class="sw" style="background:var(--gold)"></i>I · Industry</h3><div class="item">${meter(d.i, "var(--gold)")}${work(d.gapI, st.wantI || 0, st.curI || 0, st.roomI || 0, st.vacantI, "industrial", `beside a railroad or the port${auto ? ", or by a freeway" : ""}, and within an hour of the centre`, "industrial", "Open land along one, or fund one under Projects.")}</div>`;
+
+    h += `<h3>How it works</h3><div class="item"><p><b>R is people.</b> Each month the city draws newcomers at its growth rate (Progress shows what that is made of). They fill the blocks with room, the best placed first. When room runs short, builders start new blocks on empty opened lots within reach of work. The bar is a year of newcomers against all that room: full means it is gone within the year.</p>
+      <p><b>C and I are jobs.</b> The city wants about 42 jobs for every 100 people, ${iPct}% of them in industry in ${c.year}, a share that falls as the decades pass. Each bar is the jobs still missing against the room in blocks of that kind: it is full once the room is under eight times the gap, which is about when builders start new blocks. Jobs follow people, so these bars rise after the homes do.</p>
+      <p><b>Nothing is built on land you have not opened.</b> ${s.zoning ? "Under zoning each lot takes only the use it is zoned for." : "With no zoning, builders choose the use for each lot; a deed restriction (Zone) keeps a lot for houses."}</p></div>
+      <h3>What jobs are for</h3><div class="item"><p>Jobs do not raise growth by themselves. A block with thousands of them becomes a second downtown and shortens the trip to work around it, which puts more land in reach of homes. Real firms open only where a commercial or industrial block can take them. Industry dirties the air over the homes beside it, and that does cost growth.</p>
+      <p class="why">The Land use lens colours the map the same way: homes green, commerce blue, industry gold.</p></div>`;
+    return h;
+  }
+
   p_almanac() {
     const c = this.city, p = c.pack;
     let h = `<h2>Almanac</h2><p class="lede">What is real here and what is the game. The map, the weather, the storms, the prices, the dates and the costs are real and listed below. How fast you grow relative to the real city is the game's model.</p>
@@ -448,7 +508,7 @@ export class UI {
 
   // ---------------------------------------------------------------- modals
   pump() {
-    if (!$("modal").hidden || !this.queue.length) return;
+    if (this.blocking() || !this.queue.length) return;
     const q = this.queue.shift();
     if (q.type === "decision") { if (this.city.s.pending.some((p) => p.id === q.id)) this.decision(q.id); else this.pump(); }
     else if (q.type === "census") this.census(q.year);
@@ -488,6 +548,70 @@ export class UI {
     const c = this.city, d = c.s.pop - p0;
     this.showModal(`<div class="kicker">While you were away</div><h2>${months >= 12 ? `${(months / 12).toFixed(1)} years` : `${months} months`} passed</h2><p>It is ${MONTHS[c.month]} ${c.year}. The city ${d >= 0 ? "gained" : "lost"} ${num(Math.abs(d))} people.${capped ? ` Time stopped after ${c.usa.pace.offline_cap_hours} hours and waited for you.` : ""}</p>
       ${c.s.news.slice(-6).reverse().map((n) => `<div class="news ${n.big ? "big" : ""}"><time>${MONTHS[n.m]} ${n.y}</time><b>${esc(n.title)}</b></div>`).join("")}<p style="text-align:right"><button class="btn" data-m="close">Back to work</button></p>`);
+  }
+
+  // ---------------------------------------------------------------- the tour
+  // A walk round the screen, one control at a time. It starts by itself after the start screen the first
+  // time anyone plays, and the ? in the top bar brings it back. `at` is what a step rings (several
+  // selectors are ringed together); a step with nothing to ring, or whose control is hidden, sits mid-screen.
+  tourSteps() {
+    const c = this.city, name = esc(c.pack.name);
+    return [
+      { title: `Running ${c.pack.name}`, html: `<p>It is ${c.year}. Your ${name} grows as fast as the real one did: faster where you get ahead of history, slower where you fall behind it.</p><p>This tour goes round the screen one control at a time.</p>` },
+      { at: "#popChip, #moneyChip", title: "People and money", html: `<p><b>People</b> is your population, and how far ahead of or behind the real ${name} you are on this date.</p><p><b>Treasury</b> is the city's money and its yearly balance. Below zero it is bonded debt.</p><p>Click either one for the detail.</p>` },
+      { at: ".chip.pace", title: "Time", html: `<p>The bar under the date fills as each month passes. Pause with ❚❚ or the space bar, and choose here how fast time runs.</p><p>Time waits while a pop-up or this tour is open.</p>` },
+      { at: "#demand", title: "Demand: R, C, I", html: `<p>Three bars: <b class="rc-r">R</b> homes, <b class="rc-c">C</b> shops and offices, <b class="rc-i">I</b> industry. A tall bar means that use wants more room than the opened land gives it.</p><p>R is people: newcomers come every month and need a block with room, or an empty lot within reach of work. C and I are jobs, about 42 for every 100 people, and they follow the homes.</p><p>When R stands tall, open land. Click the meter for the numbers behind each bar.</p>` },
+      { at: '[data-tool="plat"]', title: "Open land", html: `<p>Nothing is built on land you have not opened. Pick this tool and drag across the map: ${money(c.cost("plat"))} a tile.</p><p>Builders do the rest, month by month: homes within about half an hour of work, shops and offices near the centre and on main roads, industry beside a railroad or the port.</p>` },
+      { at: '[data-tool="zone"]', title: "Zone", html: c.s.zoning ? `<p>Each opened lot takes only the use it is zoned for: houses only, any homes, commerce or industry. Drag across the map to rezone.</p>` : `<p>Without zoning, builders choose what goes on each lot. The one rule you have is a deed restriction, which keeps lots for houses.</p><p>Adopt Zoning under Progress${c.year < 1916 ? " (New York invents it in 1916)" : ""} and you say where homes, commerce and industry go.</p>` },
+      { at: '[data-tool="build"], [data-tool="bulldoze"]', title: "Build and Clear", html: `<p>Schools, fire and police stations and hospitals cover the people within reach of them, and good cover adds to growth. Parks raise the value of the land around them.</p><p>Clear buys out whatever stands on a tile.</p>` },
+      { at: "#tools [data-panel]", title: "The panels", html: `<p><b>Projects</b> and <b>Progress</b> hold the real city's railroads, port, freeways and landmarks, and the inventions of each age. Each carries the year the real ${name} got it: have it sooner and you grow faster than history, later and you grow slower.</p><p><b>Budget</b> sets taxes, services and what the council does while you are away. <b>News</b> is the paper, <b>History</b> charts you against the real city, and the <b>Almanac</b> says where every number comes from.</p>` },
+      { at: "#lens", title: "Lens", html: `<p>Colours the map by one measure. <b>Land use</b> shows homes green, commerce blue and industry gold, the colours of the demand bars. <b>Minutes to work</b> shows how far out people will settle.</p>` },
+      { title: "Now open some land", html: `<p>Pick <b>Open land</b>, drag across a few tiles beside the town and let the months run. Hover over any tile to see who lives and works there.</p><p>The <b class="rc-c">?</b> in the top bar brings this tour back.</p>` },
+    ];
+  }
+
+  static toured() { try { return !!localStorage.getItem("rcs.tour"); } catch { return false; } }
+  touring() { return !$("coach").hidden; }
+
+  tour(k, from) {
+    const steps = this.tourSteps(), st = steps[k], last = k === steps.length - 1;
+    if (from) { this.tourFrom = from; this.open(null); this.pickTool("inspect"); this.hideTip(); }
+    this.tourAt = k;
+    const coach = $("coach"), card = $("coachCard"), ring = $("coachRing");
+    card.innerHTML = `<div class="kicker">A tour of the screen · ${k + 1} of ${steps.length}</div><h2>${esc(st.title)}</h2>${st.html}
+      <footer>${last ? "" : `<button class="btn ghost" data-coach="end">Skip</button>`}<span class="spacer"></span>${k ? `<button class="btn ghost" data-coach="back">Back</button>` : ""}<button class="btn" data-coach="${last ? "end" : "next"}">${last ? "Done" : "Next"}</button></footer>`;
+    coach.hidden = false;
+    const rects = st.at ? [...document.querySelectorAll(st.at)].map((e) => e.getBoundingClientRect()).filter((r) => r.width > 0 && r.left < innerWidth && r.top < innerHeight) : []; // shown, and not pushed off a narrow screen
+    coach.classList.toggle("plain", !rects.length);
+    const w = card.offsetWidth, h = card.offsetHeight, m = 8, gap = 12;
+    let spot = [(innerWidth - w) / 2, (innerHeight - h) / 2];
+    if (rects.length) {
+      const x0 = Math.min(...rects.map((r) => r.left)) - 5, y0 = Math.min(...rects.map((r) => r.top)) - 5, x1 = Math.max(...rects.map((r) => r.right)) + 5, y1 = Math.max(...rects.map((r) => r.bottom)) + 5;
+      Object.assign(ring.style, { left: x0 + "px", top: y0 + "px", width: x1 - x0 + "px", height: y1 - y0 + "px" });
+      // beside the control, wherever the card fits without covering it: below for the top bar, to the right for the rest
+      const cx = clamp(x0, m, innerWidth - w - m), cy = clamp(y0, m, innerHeight - h - m);
+      const right = [x1 + gap, cy], below = [cx, y1 + gap], above = [cx, y0 - gap - h], left = [x0 - gap - w, cy];
+      spot = (y0 < 50 ? [below, right, left, above] : [right, below, above, left]).find(([x, y]) => x >= m && y >= m && x + w <= innerWidth - m && y + h <= innerHeight - m) || spot;
+    }
+    card.style.left = Math.max(m, spot[0]) + "px"; card.style.top = Math.max(m, spot[1]) + "px";
+    card.querySelector(".btn:not(.ghost)").focus();
+  }
+
+  tourGo(where) {
+    const n = this.tourSteps().length;
+    if (where === "next" && this.tourAt < n - 1) return this.tour(this.tourAt + 1);
+    if (where === "back") { if (this.tourAt > 0) this.tour(this.tourAt - 1); return; }
+    $("coach").hidden = true;
+    try { localStorage.setItem("rcs.tour", "1"); } catch { /* it will offer itself again */ }
+    trackIn(this.city, "tour", { from: this.tourFrom, step: this.tourAt + 1, finished: this.tourAt === n - 1 });
+    this.pump();
+  }
+
+  // Keys while the tour is up: arrows step, Esc leaves. Enter and space press the focused button by themselves.
+  tourKey(k) {
+    if (!this.touring()) return false;
+    if (k === "escape") this.tourGo("end"); else if (k === "arrowright") this.tourGo("next"); else if (k === "arrowleft") this.tourGo("back");
+    return true;
   }
 
   // ---------------------------------------------------------------- choosing a city

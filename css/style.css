@@ -24,10 +24,12 @@ button { cursor: pointer; }
 .date > i > i { display: block; height: 100%; width: 0; background: var(--cyan); }
 #weather { font-size: 11px; color: var(--dim); }
 #weather b { font-size: 12px; color: var(--ink); }
-.rci div { display: flex; align-items: flex-end; gap: 3px; height: 22px; }
+.rci .bars { display: flex; align-items: flex-end; gap: 3px; height: 22px; }
 .rci i { width: 7px; background: var(--good); min-height: 2px; display: block; }
 .rci i:nth-child(2) { background: #5aa2ff; } .rci i:nth-child(3) { background: var(--gold); }
 .rci small { color: var(--dim); font-size: 9px; letter-spacing: 3px; }
+button.chip:hover { border-color: var(--cyan); }
+#help { color: var(--cyan); font-weight: 700; }
 .spacer { flex: 1; }
 .pace button { background: none; border: 0; color: var(--gold); padding: 0 4px; }
 .pace select, #lens select { background: var(--panel2); border: 1px solid var(--line); border-radius: 3px; padding: 2px 4px; }
@@ -101,6 +103,19 @@ svg.chart { width: 100%; height: 190px; background: #0b1626; border: 1px solid v
 .opt { display: block; width: 100%; text-align: left; margin: 8px 0; padding: 9px 12px; background: var(--panel2); border: 1px solid var(--line); border-radius: 4px; }
 .opt:hover { border-color: var(--cyan); } .opt b { display: block; color: #fff; } .opt small { color: var(--dim); } .opt .hist { color: var(--gold); font-size: 10px; text-transform: uppercase; letter-spacing: .5px; }
 .paces { display: grid; gap: 8px; }
+/* the tour: a ring round one control, everything else dimmed, a card beside it */
+#coach { position: fixed; inset: 0; z-index: 8; }
+#coach[hidden] { display: none; }
+#coach.plain { background: #060d18c4; }
+#coach.plain #coachRing { display: none; }
+#coachRing { position: fixed; border: 2px solid var(--cyan); border-radius: 6px; box-shadow: 0 0 0 9999px #060d18b8, 0 0 18px #40e0ff88; pointer-events: none; }
+#coachCard { position: fixed; width: min(370px, calc(100vw - 16px)); padding: 14px 16px; }
+#coachCard p { margin: 8px 0; font-size: 12px; }
+#coachCard footer { display: flex; align-items: center; gap: 8px; margin-top: 12px; }
+#coachCard footer .spacer { flex: 1; }
+.rc-r { color: var(--good); } .rc-c { color: #5aa2ff; } .rc-i { color: var(--gold); }
+h3 .sw { display: inline-block; width: 8px; height: 8px; margin-right: 6px; }
+.item .why.bad { color: var(--bad); }
 .cities { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 14px; padding-bottom: 12px; border-bottom: 1px solid var(--line); }
 .cities button { padding: 3px 10px; background: var(--panel2); border: 1px solid var(--line); border-radius: 3px; color: var(--dim); }
 .cities button:hover { border-color: var(--cyan); color: #fff; }

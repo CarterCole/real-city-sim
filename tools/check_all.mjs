@@ -12,7 +12,7 @@ import { fileURLToPath } from "node:url";
 
 const root = fileURLToPath(new URL("..", import.meta.url));
 const verify = ".claude/skills/verify-real-city-sim/verify.mjs";
-const all = readdirSync(new URL("../data/cities/", import.meta.url)).filter((f) => f.endsWith(".json") && f !== "index.json").map((f) => f.slice(0, -5)).sort();
+const all = readdirSync(new URL("../data/cities/", import.meta.url)).filter((f) => /^[a-z0-9]+\.json$/.test(f) && f !== "index.json").map((f) => f.slice(0, -5)).sort();
 const ids = process.argv.slice(2).length ? process.argv.slice(2) : all;
 
 // Each tool prints JSON and exits 1 on failure; either way the JSON is what we want.
