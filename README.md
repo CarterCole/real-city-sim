@@ -68,13 +68,16 @@ the city and the game year, and nothing about the player:
 
 ## What you control, and what history controls
 
-You do not draw roads. Roads, railroads, the port, the airports, the reservoirs and the
-landmarks all go where the real ones are, because the map is the real map. You decide
-everything else:
+You can lay streets, highways, rail and streetcar lines by hand, but only where the real ones
+run: pick Streets, Rail or Transit and gold lines show the real alignments to drag across.
+Nothing can be drawn anywhere else. Street crews also pave the real arterials on their own as
+land opens, unless you tell them to wait. The port, the airports, the reservoirs and the
+landmarks go where the real ones are, because the map is the real map. You decide:
 
 | You decide | History decides |
 |---|---|
 | Which land to open for building, and when | Where the bayous, coast and high ground are |
+| Which real streets and lines to lay yourself, and when | The alignments: there is no other place to put them |
 | Whether to adopt zoning at all, or use deed restrictions | Where every freeway, rail line and toll road runs |
 | Parks, schools, fire and police stations, hospitals, detention basins | Where the port, airports, universities and stadiums stand |
 | The tax rate and how well each service is funded | What each real project cost (scaled to the money of the day) |

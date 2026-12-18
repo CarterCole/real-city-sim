@@ -727,11 +727,25 @@ export class City {
   maxDrain() { return this.has("flood_control") ? 3 : this.has("sewers") ? 2 : 1; }
   maxTransit() { return this.has("light_rail") ? 2 : this.has("horsecar") ? 1 : 0; }
 
+  // Streets, lines and highways can only be laid where the real ones run. Returns those tiles, or null for tools that go anywhere.
+  realSet(tool, level) {
+    if (tool !== "road" && tool !== "rail" && tool !== "transit") return null;
+    const k = tool === "rail" ? "rail" : tool === "road" ? (level >= 4 ? "highway" : "street") : level >= 2 ? "lightrail" : "streetcar";
+    this._real ||= {};
+    if (!this._real[k]) {
+      const p = this.pack, streets = Object.values(p.arterials || {}).flat(), highways = Object.values(p.routes || {}).flatMap((r) => r.tiles);
+      const src = { rail: Object.values(p.rail || {}).flat(), highway: highways, street: streets.concat(highways), streetcar: streets, lightrail: p.light_rail || [] };
+      this._real[k] = new Set(src[k]);
+    }
+    return this._real[k];
+  }
+
   quote(tool, tiles, level) {
     let cost = 0, count = 0;
-    const c = this.usa.costs;
+    const c = this.usa.costs, real = this.realSet(tool, level);
     for (const i of tiles) {
       const wtr = this.water[i];
+      if (real && (!real.has(i) || (this.wip[i] && tool !== "transit"))) continue; // not on a real line, or already being built
       if (tool === "plat") { if (wtr || this.plat[i]) continue; cost += this.cost("plat"); count++; }
       else if (tool === "road") {
         if (this.road[i] >= level) continue;
@@ -758,13 +772,15 @@ export class City {
       if (b.needs && !this.has(b.needs)) return { ok: false, why: `Needs ${this.techById[b.needs].name}` };
     }
     if (tool === "zone" && level >= ZONE.R && !this.s.zoning) return { ok: false, why: "The city has no zoning. Deed restrictions (homes only) are all you can apply" };
-    const { cost, count } = this.quote(tool, tiles, level);
-    if (!count) return { ok: false, why: "Nothing to do there" };
+    const { cost, count } = this.quote(tool, tiles, level), real = this.realSet(tool, level);
+    if (real && !tiles.some((i) => real.has(i))) return { ok: false, why: tool === "rail" ? "No real railroad ran there" : tool === "road" ? (level >= 4 ? "No real highway runs there" : "No real street runs there") : level >= 2 ? "No real light rail runs there" : "Streetcars ran on the real main streets only" };
+    if (!count) return { ok: false, why: tool === "transit" ? "Pave the street first, or the line is already there" : "Nothing to do there" };
     if (!this.pay(cost)) return { ok: false, why: "Not enough money or credit", cost };
     const slow = (tool === "road" && level >= 4) || tool === "rail";
     const done = [];
     for (const i of tiles) {
       const wtr = this.water[i];
+      if (real && (!real.has(i) || (this.wip[i] && tool !== "transit"))) continue;
       if (tool === "plat") { if (wtr || this.plat[i]) continue; this.plat[i] = 1; this.cond[i] = 85; if (this.s.zoning && !this.zone[i]) this.zone[i] = level || ZONE.R; }
       else if (tool === "road") { if (this.road[i] >= level || (wtr === 1 && level < 3)) continue; if (slow) { done.push(i); this.wip[i] = 1; } else this.road[i] = level; }
       else if (tool === "rail") { if (this.rail[i]) continue; done.push(i); this.wip[i] = 1; }
@@ -955,14 +971,15 @@ export class City {
   _publicWorks() {
     // Streets are not yours to route: the real arterial roads get built, on their real lines,
     // as land near them is opened. The streets budget sets how fast the crews keep up.
-    const s = this.s, n = this.n, art = this.artTiles;
-    if (!art.length) return;
+    const s = this.s, n = this.n;
+    // A player laying streets by hand can tell the crews to wait. The history council always lets them work.
+    const art = s.autoStreets === false && s.council !== "historian" ? [] : this.artTiles;
     const lvl = Math.min(3, this.maxRoad());
     // Paid out of the Streets & drainage budget: half of it goes to new work, so the pace follows the city's size.
     const works = this.usa.services.items.find((it) => it.id === "works").share;
     s.stat.worksAcc = Math.min(40, (s.stat.worksAcc || 0) + (Math.max(300, s.pop) * works * s.svc.works * 0.5) / 12 / this.usa.costs.road[lvl]);
     let scanned = 0;
-    while (s.stat.worksAcc >= 1 && scanned < 600) {
+    while (art.length && s.stat.worksAcc >= 1 && scanned < 600) {
       const i = art[this.artCursor]; this.artCursor = (this.artCursor + 1) % art.length; scanned++;
       if (this.road[i] >= lvl || this.wip[i]) continue;
       const x = i % n, y = (i / n) | 0;
@@ -986,7 +1003,7 @@ export class City {
       const yrs = (s.t - s.techs.horsecar) / 12, el = this.has("electric_streetcar") ? (s.t - s.techs.electric_streetcar) / 12 : -1;
       const reach = Math.min(el >= 0 ? 10 : 4, 2 + yrs * 0.2 + Math.max(0, el) * 0.35);
       const c = s.center, cx = c % n, cy = (c / n) | 0;
-      for (const i of art) {
+      for (const i of this.artTiles) {
         if (this.transit[i] || !this.road[i]) continue;
         if (Math.hypot((i % n) - cx, ((i / n) | 0) - cy) <= reach) { this.transit[i] = 1; this.touch(i); this.netDirty = true; } // a private company lays the track
       }

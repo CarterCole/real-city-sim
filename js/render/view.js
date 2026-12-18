@@ -19,6 +19,7 @@ export class View {
     this.overlay = "none";
     this.ghost = null;   // Set of tile indices to highlight (a project's real alignment)
     this.brush = null;   // { tiles: [], ok: bool }
+    this.guide = null;   // { todo, all }: real tiles the tool in hand could still build a real street or line
     this.hover = -1;
     this.dirty = true;
     this.rain = 0;
@@ -185,6 +186,27 @@ export class View {
     return [clamp(Math.floor(Math.min(a[0], c[0])) - 1, 0, n - 1), clamp(Math.floor(Math.min(a[1], b[1])) - 1, 0, n - 1), clamp(Math.ceil(Math.max(b[0], d[0])) + 1, 0, n - 1), clamp(Math.ceil(Math.max(c[1], d[1])) + 1, 0, n - 1)];
   }
 
+  // The real streets or lines still to be built, as thin gold strokes from tile to tile.
+  _guide(g, z) {
+    const city = this.city, n = city.n, { todo, all } = this.guide, mid = (TH / 2) * z;
+    g.strokeStyle = "rgba(255,206,70,.85)"; g.lineWidth = Math.max(1, 1.1 * z); g.lineCap = "round";
+    g.beginPath();
+    for (const i of todo) {
+      const x = i % n, y = (i / n) | 0, [sx, sy] = this.toScreen(x, y);
+      if (sx < -64 || sy < -64 || sx > this.cv.width + 64 || sy > this.cv.height + 64) continue;
+      let links = 0;
+      for (const [dx, dy] of DIRS) {
+        const xx = x + dx, yy = y + dy;
+        if (!city.inMap(xx, yy) || !all.has(yy * n + xx)) continue;
+        // skip a diagonal when the two straight steps around it exist
+        if (dx && dy && (all.has(y * n + xx) || all.has(yy * n + x))) continue;
+        links++; g.moveTo(sx, sy + mid); g.lineTo(sx + (dx - dy) * (TW / 4) * z, sy + mid + (dx + dy) * (TH / 4) * z);
+      }
+      if (!links) { g.moveTo(sx - 4 * z, sy + mid); g.lineTo(sx + 4 * z, sy + mid); }
+    }
+    g.stroke();
+  }
+
   _tilePath(g, x, y, z) {
     const [sx, sy] = this.toScreen(x, y), hw = (TW / 2) * z, hh = (TH / 2) * z;
     g.beginPath(); g.moveTo(sx, sy); g.lineTo(sx + hw, sy + hh); g.lineTo(sx, sy + 2 * hh); g.lineTo(sx - hw, sy + hh); g.closePath();
@@ -208,6 +230,7 @@ export class View {
         if (col) { g.fillStyle = col; this._tilePath(g, x, y, z); g.fill(); }
       }
     }
+    if (this.guide) this._guide(g, z);
     if (this.ghost) {
       const pulse = 0.45 + 0.25 * Math.sin(time / 300);
       g.fillStyle = `rgba(64,224,255,${pulse})`;

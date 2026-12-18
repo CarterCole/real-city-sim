@@ -95,7 +95,8 @@ function bindMap(cv) {
     const tiles = tool.single ? [i] : tilesFor(painting.from, i);
     const q = city.quote(tool.id, tiles, tool.level);
     const ok = q.count > 0 && city.canPay(q.cost);
-    view.brush = { tiles, ok }; view.dirty = true; painting.tiles = tiles;
+    const real = city.realSet(tool.id, tool.level);
+    view.brush = { tiles: real ? tiles.filter((t) => real.has(t)) : tiles, ok }; view.dirty = true; painting.tiles = tiles;
     ui.quote(ev.clientX, ev.clientY, q.count ? `${q.count} tile${q.count > 1 ? "s" : ""} · ${money(q.cost)}` : "nothing to do here", ok);
   };
   cv.addEventListener("pointerdown", (ev) => {
@@ -136,7 +137,7 @@ function bindMap(cv) {
     else if (k === "-") view.setZoom(-1);
     else if (k === " ") { ev.preventDefault(); ui.togglePause(); }
     else if (k === "escape") ui.escape();
-    else if (k >= "1" && k <= "5") ui.pickTool(["inspect", "plat", "zone", "build", "bulldoze"][k - 1]);
+    else if (k >= "1" && k <= "8") ui.pickTool(["inspect", "plat", "zone", "build", "bulldoze", "road", "rail", "transit"][k - 1]);
   });
   document.addEventListener("visibilitychange", () => { if (document.hidden) save(); });
   window.addEventListener("beforeunload", save);

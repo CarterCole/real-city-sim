@@ -47,6 +47,7 @@ export class UI {
   // ---------------------------------------------------------------- top bar
   refresh(full) {
     const c = this.city, s = c.s, st = s.stat;
+    this.guide();
     $("date").textContent = `${MONTHS[c.month]} ${c.year}`;
     const era = [...c.usa.eras].reverse().find((e) => c.year >= e.from);
     $("era").textContent = era ? era.name : "";
@@ -112,6 +113,35 @@ export class UI {
       this.view.overlay = "services"; $("overlay").value = "services";
     }
     if (id === "bulldoze") { this.tool = { id }; const p = document.createElement("p"); p.textContent = "Drag to clear buildings (a buy-out). The land stays open."; sub.append(p); }
+    if (id === "road" || id === "rail" || id === "transit") this.lineTool(id, opt, sub);
+    this.guide();
+    this.view.dirty = true;
+  }
+
+  // Streets, rails and streetcars: the player lays them, but only where the real ones run.
+  lineTool(id, opt, sub) {
+    const c = this.city;
+    const all = id === "road" ? [[1, "Trail"], [2, "Graded road"], [3, "Paved arterial"], [4, "Highway"], [5, "Freeway"]] : id === "rail" ? [[1, "Railroad"]] : [[1, "Streetcar"], [2, "Light rail"]];
+    const max = id === "road" ? c.maxRoad() : id === "rail" ? (c.has("railroad") ? 1 : 0) : c.maxTransit();
+    const prev = this.tool.id === id ? this.tool.level : 0;
+    const cur = prev && prev <= max ? prev : Math.max(1, id === "road" ? Math.min(3, max) : 1);
+    this.tool = { id, level: cur };
+    for (const [lv, name] of all) opt(`${name} · ${money(c.cost(id === "road" ? "road" : id, id === "rail" ? undefined : lv))}`, lv <= max ? "a tile" : "not invented or adopted yet", lv === cur, () => { this.tool.level = lv; this.pickTool(id); }, lv > max);
+    const p = document.createElement("p");
+    p.textContent = `Gold lines show where the real ${id === "rail" ? "railroads" : id === "transit" ? "lines" : cur >= 4 ? "highways" : "streets"} of ${c.pack.name} run. Drag across them to build; nothing can be laid anywhere else.` + (id === "transit" ? " A line needs a street under it." : id === "rail" ? " Private companies carry almost all of the cost. Track steers where works and yards go; the trade a great line brings comes from funding it under Projects." : "");
+    sub.append(p);
+    if (id === "road") {
+      const auto = c.s.autoStreets !== false;
+      opt(auto ? "Crews also pave on their own" : "Crews wait for you", auto ? "Press to lay every street yourself" : "Press to let the works budget pave streets", false, () => { c.s.autoStreets = !auto; this.host.save(); trackIn(c, "auto_streets", { on: !auto }); this.pickTool(id); });
+    }
+  }
+
+  // What the tool in hand could still build, shown on the map.
+  guide() {
+    const t = this.tool, c = this.city, real = c.realSet(t.id, t.level);
+    if (!real) { this.view.guide = null; return; }
+    const have = c[t.id], level = t.id === "rail" ? 1 : t.level;
+    this.view.guide = { all: real, todo: [...real].filter((i) => have[i] < level && !(c.wip[i] && t.id !== "transit") && c.water[i] !== 1) };
     this.view.dirty = true;
   }
 
