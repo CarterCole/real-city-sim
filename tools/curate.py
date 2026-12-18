@@ -62,6 +62,34 @@ DRAFT = {
 }
 
 
+# Sentences written to whoever reads the research file, not to the player.
+RESEARCH_NOTE = re.compile(r"Wikipedia|local_from|local_until|founded_year|_year\b|not (?:been )?(?:found|confirmed|sourced|verified|read)|general knowledge|left out of the game|"
+                           r"search (?:summar|result|extract)|infobox|sources? (?:disagree|conflict|say|give|state|read)|in the (?:pages?|passages?|sources?) read|"
+                           r"used here|[a-z]+_[a-z]+|the brief\b|the importer|unsourced|unverified|\bnull\b", re.I)
+ABBREV = re.compile(r"(?:\b(?:St|Co|Mt|Ft|Mr|Mrs|Dr|Jr|Sr|Inc|Corp|Bros|Ave|No|Gen|Col|Capt|Gov|Rev|Sen|Rep|vs|ca)|\b[A-Z])\.$")
+
+
+def tidy(text):
+    """The same text without the researcher's notes to us."""
+    parts = []
+    for piece in re.split(r"(?<=[.!?])\s+(?=[A-Z\"'(“])", (text or "").strip()):
+        if parts and ABBREV.search(parts[-1]):
+            parts[-1] += " " + piece
+        else:
+            parts.append(piece)
+    return " ".join(filter(None, map(_without_notes, parts)))
+
+
+def _without_notes(sentence):
+    """A note tacked on after a semicolon goes by itself; a sentence that opens with one goes whole."""
+    if not RESEARCH_NOTE.search(sentence):
+        return sentence
+    clauses = sentence.split("; ")
+    if RESEARCH_NOTE.search(clauses[0]):
+        return ""
+    return "; ".join(c for c in clauses if not RESEARCH_NOTE.search(c)).rstrip(".;") + "."
+
+
 def die(msg):
     print(json.dumps(dict(ok=False, error=msg), indent=1))
     sys.exit(1)
@@ -154,7 +182,7 @@ def main():
         kind = g.pop("kind", None) or KIND_FIX.get(r["kind"], r["kind"])
         cost, cy = r.get("cost_nominal_usd"), r.get("cost_year")
         note = (r.get("cost_note") or "").strip()
-        first = re.split(r"(?<=[.;])\s", note)[0] if note else ""
+        first = tidy(re.split(r"(?<=[.;])\s", note)[0]) if note else ""
         if re.search(r"field|null|confidence|unverified|not found", first, re.I):
             first = ""  # a note to the researcher, not to the player
         # year=None means the real city never built it: the player still can
@@ -162,11 +190,11 @@ def main():
         if g.pop("gate", False):  # arrives once the city is about as big as the real one was shortly before
             g.setdefault("needs", {})["pop"] = int(round(0.92 * bench_at(year - g.get("months", 24) / 12), -3))
         p = dict(id=pid, name=g.pop("name", None) or NAME.get(pid) or re.sub(r"\s*(\(| / ).*$", "", r["name"]).strip(), kind=kind, year=year,
-                 build_months=g.pop("months", 24), why=r.get("why_it_mattered", ""), sources=r.get("sources", [])[:4],
+                 build_months=g.pop("months", 24), why=tidy(r.get("why_it_mattered", "")), sources=r.get("sources", [])[:4],
                  confidence=r.get("confidence"))
         if cost and "cost_ipc" not in g:
             p["cost"], p["cost_year"] = cost, cy or r.get("first_open_year")
-            p["real_note"] = f"Recorded cost: ${cost:,.0f} ({p['cost_year']}). {first}"[:330]
+            p["real_note"] = f"Recorded cost: ${cost:,.0f} ({p['cost_year']}). {first}".rstrip()[:330]
         elif "cost_ipc" in g:
             p["real_note"] = "No cost was found on record; the price here is a game estimate."
         else:
@@ -191,7 +219,7 @@ def main():
     undesigned = 0
     for e in (hist or {}).get("events", []):
         y, m = MOVE.get(e["id"], (e["year"], e.get("month")))
-        ev = dict(id=e["id"], year=y, month=m, title=e["title"], text=e["summary"], category=e["category"], sources=e.get("sources", [])[:3], kind="real")
+        ev = dict(id=e["id"], year=y, month=m, title=e["title"], text=tidy(e["summary"]), category=e["category"], sources=e.get("sources", [])[:3], kind="real")
         rn = e.get("real_numbers") or {}
         bits = []
         if rn.get("rain_inches"): bits.append(f"up to {rn['rain_inches']} in. of rain")
@@ -266,7 +294,7 @@ def main():
         curated["demographics"] = dict(
             groups=["white", "black", "hispanic", "asian", "other"],
             labels=dict(white="White (non-Hispanic from 1970)", black="Black", hispanic="Hispanic or Latino (counted from 1970)", asian="Asian", other="Other"),
-            shares=shares, facts=facts, waves=demo.get("migration_waves", []),
+            shares=shares, facts=facts, waves=[dict(w, summary=tidy(w.get("summary", ""))) for w in demo.get("migration_waves", [])],
             note=G.get("DEMOGRAPHICS_NOTE", f"Real figures are the census counts for the city of {name} ({cfg.get('county', 'its county')} where the city series has gaps). Your city's mix is modelled: newcomers arrive in the proportions the census shows for the period, so a city that grows at a different time fills with different people."))
         curated["extra_sources"].append(dict(what="Census demographics by decade", name="U.S. Census Bureau (Working Paper 76 for 1850-1990; decennial census and ACS after); researched for this pack with links per figure", url="https://www.census.gov/library/working-papers/2005/demo/POP-twps0076.html", licence="Public domain (U.S. Government work)"))
 
@@ -281,9 +309,9 @@ def main():
             sl = (b.get("slogans") or [{}])[0] if b.get("slogans") else {}
             tm = sl.get("trademark") or {}
             hexes = (b.get("sign_colors") or {}).get("hex") or []
-            out.append(dict(id=b["id"], name=b["name"], sign=re.sub(r"\s*\(.*$", "", b["name"])[:22], what=b.get("what", ""), category=b.get("category"),
+            out.append(dict(id=b["id"], name=b["name"], sign=re.sub(r"\s*\(.*$", "", b["name"])[:22], what=tidy(b.get("what", "")), category=b.get("category"),
                             tile_use="industrial" if b.get("tile_use") == "industrial" else "commercial", **{"from": frm}, until=until,
-                            fate=b.get("fate", ""), fate_short="closes" if until else "", lat=b.get("lat"), lon=b.get("lon"),
+                            fate=tidy(b.get("fate", "")), fate_short="closes" if until else "", lat=b.get("lat"), lon=b.get("lon"),
                             needs_flag=FLAG.get(b.get("category")), slogan=sl.get("text"), trademark=tm.get("registration_or_serial"), trademark_url=tm.get("url"),
                             sign_color=hexes[0] if hexes else None, sources=(b.get("sources") or [])[:2]))
         curated["businesses"] = sorted(out, key=lambda b: b["from"])
