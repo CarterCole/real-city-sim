@@ -1,6 +1,7 @@
 // Everything outside the map: the top bar, tools, panels, the newspaper, decisions.
 
 import { USE, ZONE } from "./sim/city.js";
+import * as utilities from "./sim/utilities.js";
 import { money, num, MONTHS, clamp } from "./sim/util.js";
 import { track, trackIn } from "./track.js";
 
@@ -48,6 +49,7 @@ export class UI {
   refresh(full) {
     const c = this.city, s = c.s, st = s.stat;
     this.guide();
+    const us = $("utilState"); if (us) us.innerHTML = this.utilityState();
     $("date").textContent = `${MONTHS[c.month]} ${c.year}`;
     const era = [...c.usa.eras].reverse().find((e) => c.year >= e.from);
     $("era").textContent = era ? era.name : "";
@@ -88,6 +90,7 @@ export class UI {
   pickTool(id) {
     const c = this.city;
     document.querySelectorAll("[data-tool]").forEach((b) => b.classList.toggle("on", b.dataset.tool === id));
+    this.view.utilities = id === "util";
     const sub = $("sub"); sub.innerHTML = "";
     const opt = (label, small, on, fn, disabled) => { const b = document.createElement("button"); b.innerHTML = `${esc(label)}<small>${esc(small)}</small>`; if (on) b.className = "on"; b.disabled = !!disabled; b.onclick = fn; sub.append(b); };
     if (id === "inspect") this.tool = { id };
@@ -114,8 +117,35 @@ export class UI {
     }
     if (id === "bulldoze") { this.tool = { id }; const p = document.createElement("p"); p.textContent = "Drag to clear buildings (a buy-out). The land stays open."; sub.append(p); }
     if (id === "road" || id === "rail" || id === "transit") this.lineTool(id, opt, sub);
+    if (id === "util") this.utilityTool(opt, sub);
     this.guide();
     this.view.dirty = true;
+  }
+
+  // Lines, mains and plants: choose what to lay, and see whether there is enough of each.
+  utilityTool(opt, sub) {
+    const c = this.city, u = c.usa.utilities;
+    const types = u.plants.filter((t) => utilities.available(c, t));
+    const pick = this.utilPick && (this.utilPick === "wire" || this.utilPick === "pipe" || types.some((t) => t.id === this.utilPick)) ? this.utilPick : "wire";
+    this.tool = pick === "wire" || pick === "pipe" ? { id: pick, nav: "util" } : { id: "plant", level: pick, single: true, nav: "util" };
+    const state = document.createElement("p");
+    state.innerHTML = this.utilityState();
+    state.id = "utilState";
+    sub.append(state);
+    const choose = (id) => () => { this.utilPick = id; this.pickTool("util"); };
+    const power = utilities.active(c, "power"), water = utilities.active(c, "water") || utilities.active(c, "sewage");
+    opt(`Power lines · ${money(utilities.lineCost(c, "wire"))}`, power ? "a tile, along real streets" : "adopt Electric light first", pick === "wire", choose("wire"), !power);
+    opt(`Water mains · ${money(utilities.lineCost(c, "pipe"))}`, water ? "a tile, under real streets" : "adopt Waterworks first", pick === "pipe", choose("pipe"), !water);
+    for (const t of types) opt(`${t.name} · ${money(utilities.plantCost(c, t))}`, `${t.size.toLocaleString()} ${u.kinds[t.kind].unit}`, pick === t.id, choose(t.id));
+  }
+
+  utilityState() {
+    const c = this.city, s = c.s, u = c.usa.utilities;
+    const on = utilities.KINDS.filter((k) => utilities.active(c, k));
+    if (!on.length) return "The town has wells, lamps and privies. Adopt Waterworks, Sewers or Electric light under Progress to take on a utility.";
+    const fmt = (v) => (v < 10 ? v.toFixed(1) : Math.round(v).toLocaleString());
+    const rows = on.map((k) => `<b>${k[0].toUpperCase() + k.slice(1)}</b> ${fmt(s.util.cap[k] || 0)} of ${fmt(utilities.demand(c, k))} ${u.kinds[k].unit}${s.util.short[k] > 0.01 ? ` · <span class="down">${Math.round(s.util.short[k] * 100)}% without</span>` : ""}`);
+    return rows.join("<br>") + `<br>Utility fund ${money(s.util.fund)} (rates, not taxes)` + (s.council !== "off" ? "<br>The council keeps these up for you." : "<br>Plants and lines are yours to build.");
   }
 
   // Streets, rails and streetcars: the player lays them, but only where the real ones run.
@@ -138,7 +168,18 @@ export class UI {
 
   // What the tool in hand could still build, shown on the map.
   guide() {
-    const t = this.tool, c = this.city, real = c.realSet(t.id, t.level);
+    const t = this.tool, c = this.city;
+    this.view.sites = null;
+    if (t.id === "plant") {
+      const pt = utilities.plantType(c, t.level);
+      this.view.guide = null; this.view.sites = utilities.realSites(c, pt.kind).filter((i) => !utilities.siteProblem(c, pt, i)); this.view.dirty = true; return;
+    }
+    if (t.id === "wire" || t.id === "pipe") {
+      const layer = c[t.id], streets = new Set(c.realSet("road", 1));
+      for (let i = 0; i < c.n2; i++) if (c.road[i]) streets.add(i);
+      this.view.guide = { all: streets, todo: [...streets].filter((i) => !layer[i] && c.water[i] !== 1) }; this.view.dirty = true; return;
+    }
+    const real = c.realSet(t.id, t.level);
     if (!real) { this.view.guide = null; return; }
     const have = c[t.id], level = t.id === "rail" ? 1 : t.level;
     this.view.guide = { all: real, todo: [...real].filter((i) => have[i] < level && !(c.wip[i] && t.id !== "transit") && c.water[i] !== 1) };
@@ -152,7 +193,8 @@ export class UI {
     const lines = [];
     let title = w === 1 ? "Open water" : w === 2 ? this.streamName(i) || c.pack.terms?.stream || "Stream" : c.plat[i] ? USE_NAME[u] : c.veg[i] === 1 ? "Woods" : c.veg[i] === 2 ? "Marsh" : "Prairie";
     const bcode = c.bld[i], mark = c.s.marks[i];
-    if (bcode) title = bcode >= 50 ? c.pack.projects[bcode - 50].name : c.usa.buildings[bcode - 1].name + (u === USE.R ? " and homes" : "");
+    if (bcode >= utilities.PLANT_BASE) title = c.usa.utilities.plants[bcode - utilities.PLANT_BASE].name;
+    else if (bcode) title = bcode >= 50 ? c.pack.projects[bcode - 50].name : c.usa.buildings[bcode - 1].name + (u === USE.R ? " and homes" : "");
     else if (mark != null) title = c.pack.projects[mark].name;
     if (c.pop[i] >= 1) lines.push(`${num(c.pop[i])} residents` + (u === USE.R && c.crowdLimit() > 1.001 && c.pop[i] > c.capR(i, c.densityTech()) * 1.15 ? " · <i>crowded</i>" : ""));
     if (c.jobs[i] >= 1) lines.push(`${num(c.jobs[i])} jobs`);
@@ -187,7 +229,7 @@ export class UI {
     t.hidden = false; t.style.left = Math.min(x + 16, innerWidth - 300) + "px"; t.style.top = Math.min(y + 18, innerHeight - 160) + "px";
   }
   hideTip() { $("tip").hidden = true; }
-  inspect(i) { const c = this.city, b = c.bld[i], k = b >= 50 ? b - 50 : c.s.marks[i]; if (k != null && c.pack.projects[k]) { this.focus = c.pack.projects[k].id; this.open("projects"); } }
+  inspect(i) { const c = this.city, b = c.bld[i], k = b >= utilities.PLANT_BASE ? null : b >= 50 ? b - 50 : c.s.marks[i]; if (k != null && c.pack.projects[k]) { this.focus = c.pack.projects[k].id; this.open("projects"); } }
   ghost(id) { const p = id && this.city.projById[id]; const tiles = p ? this.city.projectTiles(p) : null; const site = p ? this.city.siteTile(p) : -1; this.view.ghost = p ? new Set(site >= 0 ? [...tiles, site] : tiles) : null; this.view.dirty = true; }
 
   // ---------------------------------------------------------------- panels

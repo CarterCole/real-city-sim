@@ -90,6 +90,18 @@ that is your choice. Some decisions and projects never happened in the real city
 (keeping the capital, keeping the streetcars, building the 1991 monorail): they are marked
 as such and they are where the game departs furthest from the record.
 
+## Power, water and sewage
+
+Once the town takes up electric light, waterworks or sewers, the Utilities tool is how it keeps
+up. Plants go on the real power plant, water works and sewage works sites from OpenStreetMap,
+marked in gold. The small early works (steam power house, pumping station, sewer outfall) may
+also stand on a real street, beside water for the last two. Lines and mains run only along real
+streets. They are paid from a utility fund filled by rates, not from taxes. After a few years'
+grace, people left without a service slow the town's growth, and plants wear out after sixty
+years. When the council is set to work, it looks after all of this itself.
+
+The demand, capacity and price figures (in `data/usa.json`) are round game numbers, not research.
+
 ## How growth works
 
 Each month the city grows at the rate the real Houston grew that month, plus or minus what

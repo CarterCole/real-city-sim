@@ -19,6 +19,8 @@ export class View {
     this.overlay = "none";
     this.ghost = null;   // Set of tile indices to highlight (a project's real alignment)
     this.brush = null;   // { tiles: [], ok: bool }
+    this.utilities = false; // draw the power lines and mains
+    this.sites = null;   // tiles of the real plant sites, while a plant is in hand
     this.guide = null;   // { todo, all }: real tiles the tool in hand could still build a real street or line
     this.hover = -1;
     this.dirty = true;
@@ -105,9 +107,11 @@ export class View {
       if (w === 2) this._stream(g, px, py, i);
       if (city.drain[i] >= 2 && w === 2) { g.fillStyle = "rgba(210,210,200,.5)"; g.fillRect(px + 13, py + 7, 6, 2); }
       this._roads(g, px, py, i);
+      if ((this.utilities || this.overlay === "utilities") && (city.wire[i] || city.pipe[i])) this._lines(g, px, py, i);
       if (city.wip[i]) { g.fillStyle = "#f2c230"; g.fillRect(px + 14, py + 6, 4, 4); g.fillStyle = "#1f1f1f"; g.fillRect(px + 15, py + 7, 2, 2); }
       const b = city.bld[i];
-      if (b >= 50) { const p = city.pack.projects[b - 50]; g.drawImage(specialSprite(p.sprite || "hall", p.sprite_opts), px, py - TOP); }
+      if (b >= 200) g.drawImage(specialSprite(city.usa.utilities.plants[b - 200].sprite), px, py - TOP);
+      else if (b >= 50) { const p = city.pack.projects[b - 50]; g.drawImage(specialSprite(p.sprite || "hall", p.sprite_opts), px, py - TOP); }
       else if (b >= 1) { g.drawImage(specialSprite(city.usa.buildings[b - 1].sprite), px, py - TOP);
       } else if (city.s.marks[i] != null) {
         const p = city.pack.projects[city.s.marks[i]];
@@ -120,6 +124,24 @@ export class View {
         }
       }
       if (city.depth[i] > 0) { g.fillStyle = `rgba(70,140,210,${clamp(0.3 + city.depth[i] * 0.1, 0.3, 0.7)})`; diamond(g, px, py); g.fill(); }
+    }
+  }
+
+  // Power lines and water mains, run a little to either side of the street they follow.
+  _lines(g, px, py, i) {
+    const city = this.city, n = city.n, x = i % n, y = (i / n) | 0;
+    for (const [layer, col, off] of [[city.wire, "#ffe14a", -2], [city.pipe, "#38d8ff", 2]]) {
+      if (!layer[i]) continue;
+      g.strokeStyle = col; g.lineWidth = 1; g.beginPath();
+      let links = 0;
+      for (const [dx, dy] of DIRS) {
+        const xx = x + dx, yy = y + dy;
+        if (!city.inMap(xx, yy) || !layer[yy * n + xx]) continue;
+        if (dx && dy && (layer[y * n + xx] || layer[yy * n + x])) continue;
+        links++; g.moveTo(px + 16, py + 8 + off); g.lineTo(px + 16 + (dx - dy) * 8, py + 8 + off + (dx + dy) * 4);
+      }
+      if (!links) { g.moveTo(px + 13, py + 8 + off); g.lineTo(px + 19, py + 8 + off); }
+      g.stroke();
     }
   }
 
@@ -225,12 +247,17 @@ export class View {
         else if (ov === "value") { if (city.use[i] === USE.EMPTY && !city.plat[i]) continue; const v = Math.exp(-city.access[i] / 14) * (1 + city.amen[i]) * (1 - Math.min(0.8, city.nuis[i])); col = `hsla(${clamp(v * 160, 0, 150)},80%,50%,.45)`; }
         else if (ov === "pollution") { const p = city.nuis[i]; col = p > 0.03 ? `rgba(150,70,30,${clamp(p * 0.9, 0.12, 0.7)})` : null; }
         else if (ov === "zones") { const u = city.use[i], zn = city.zone[i]; col = u === 1 ? "rgba(80,190,90,.45)" : u === 2 ? "rgba(70,130,230,.5)" : u === 3 ? "rgba(230,190,60,.5)" : u === 4 ? "rgba(200,200,200,.4)" : zn === 1 ? "rgba(150,230,150,.35)" : zn === 2 ? "rgba(80,190,90,.25)" : zn === 3 ? "rgba(70,130,230,.25)" : zn === 4 ? "rgba(230,190,60,.25)" : city.plat[i] ? "rgba(255,255,255,.16)" : null; }
+        else if (ov === "utilities") { if (!city.plat[i]) continue; let want = 0; ["power", "water", "sewage"].forEach((k, b) => { if (city.has(city.usa.utilities.kinds[k].tech)) want |= 1 << b; }); const have = city.covered[i] & want; col = !want ? "rgba(255,255,255,.14)" : have === want ? "rgba(80,190,90,.35)" : have ? "rgba(230,150,50,.45)" : "rgba(220,60,50,.5)"; }
         else if (ov === "services") { const c = city.cover[i]; if (!city.plat[i]) continue; const k = (c & 1) + ((c >> 1) & 1) + ((c >> 2) & 1); col = ["rgba(220,60,50,.45)", "rgba(230,150,50,.4)", "rgba(220,210,70,.35)", "rgba(80,190,90,.35)"][k]; }
         else if (ov === "density") { const p = city.pop[i] + city.jobs[i]; col = p > 5 ? `rgba(240,${clamp(220 - p / 30, 40, 220)},60,${clamp(0.2 + p / 6000, 0.2, 0.7)})` : null; }
         if (col) { g.fillStyle = col; this._tilePath(g, x, y, z); g.fill(); }
       }
     }
     if (this.guide) this._guide(g, z);
+    if (this.sites) {
+      g.strokeStyle = "rgba(255,206,70,1)"; g.fillStyle = "rgba(255,206,70,.45)"; g.lineWidth = Math.max(1.5, 1.5 * z);
+      for (const i of this.sites) { this._tilePath(g, i % n, (i / n) | 0, z); g.fill(); g.stroke(); }
+    }
     if (this.ghost) {
       const pulse = 0.45 + 0.25 * Math.sin(time / 300);
       g.fillStyle = `rgba(64,224,255,${pulse})`;

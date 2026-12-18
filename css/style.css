@@ -40,7 +40,8 @@ button { cursor: pointer; }
 #tools hr { width: 100%; border: 0; border-top: 1px solid var(--line); margin: 3px 0; }
 #newsBadge { position: absolute; top: 2px; right: 3px; background: var(--bad); color: #fff; font-size: 9px; border-radius: 7px; padding: 1px 4px; }
 
-#sub { position: fixed; top: 56px; left: 82px; display: flex; flex-direction: column; gap: 4px; z-index: 5; max-width: 250px; }
+#sub { position: fixed; top: 56px; left: 82px; display: flex; flex-direction: column; gap: 4px; z-index: 5; max-width: 250px; max-height: calc(100vh - 110px); overflow-y: auto; }
+#sub > * { flex: none; }
 #sub button { text-align: left; padding: 5px 8px; background: var(--panel); border: 1px solid var(--line); border-radius: 4px; }
 #sub button.on { border-color: var(--cyan); background: #173a5e; }
 #sub button small { display: block; color: var(--dim); font-size: 10px; }
@@ -117,3 +118,5 @@ svg.chart { width: 100%; height: 190px; background: #0b1626; border: 1px solid v
 #era { white-space: nowrap; }
 @media (max-width: 1100px) { #weather { display: none; } }
 @media (max-width: 900px) { .chip.rci span, #era { display: none; } .chip { padding: 0 6px; } .chip em { display: none; } }
+
+@media (max-height: 900px) { #tools { gap: 2px; } #tools button { padding: 2px 2px 1px; font-size: 13px; gap: 0; } #tools hr { margin: 1px 0; } }

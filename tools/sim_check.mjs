@@ -24,6 +24,7 @@ city.on((type, item) => {
 });
 const $ = (v) => (Math.abs(v) >= 1e9 ? (v / 1e9).toFixed(1) + "B" : Math.abs(v) >= 1e6 ? (v / 1e6).toFixed(1) + "M" : Math.abs(v) >= 1e3 ? (v / 1e3).toFixed(0) + "k" : v.toFixed(0));
 while (city.year < until) {
+  city.s.council = mode; // the utilities ask whether a council is at work
   councilStep(city, mode);
   city.tick();
   const s = city.s;

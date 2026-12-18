@@ -8,6 +8,7 @@
 // shape of the city follows the transport you build. Real monthly weather falls on the real
 // terrain, and what floods depends on where you let people build.
 
+import * as utilities from "./utilities.js";
 import { rng32, hash2, lerpSeries, logSeries, clamp, Heap, b64, unb64 } from "./util.js";
 
 export const USE = { EMPTY: 0, R: 1, C: 2, I: 3, SPECIAL: 4 };
@@ -25,6 +26,7 @@ const SAVE_ARRAYS = [
   ["road", Uint8Array], ["rail", Uint8Array], ["transit", Uint8Array], ["plat", Uint8Array], ["zone", Uint8Array],
   ["use", Uint8Array], ["pop", Float32Array], ["jobs", Float32Array], ["built", Uint16Array], ["cond", Uint8Array],
   ["drain", Uint8Array], ["bld", Uint16Array], ["fmem", Uint8Array], ["wip", Uint8Array],
+  ["wire", Uint8Array], ["pipe", Uint8Array],
 ];
 
 export class City {
@@ -69,6 +71,7 @@ export class City {
     if (save) this._load(save);
     else this._found();
     this.s.marks = this.s.marks || {};
+    utilities.setup(this);
     { // radial highway tiles, nearest first
       const n1 = this.n, c = this.s.center, cx = c % n1, cy = (c / n1) | 0, set = new Set();
       for (const ref of pack.highway_routes || []) for (const i of pack.routes[ref]?.tiles || []) set.add(i);
@@ -409,6 +412,7 @@ export class City {
     if (this.netDirty || mo === 0) this.recomputeAccess();
     this._land();
     this._budget();
+    utilities.monthly(this);
     if (mo === 0) this._yearly(false);
     this._businesses(yr, mo);
     if (mo === 0 && yr % 10 === 0) this._census(yr);
@@ -452,8 +456,9 @@ export class City {
     for (const m of s.mods) if (m.g && m.until > s.t) mods += m.g;
     // being far ahead or far behind history stops adding up: the tenth missing thing matters less than the first
     const raw = drivers; drivers = TUNE.driverCap * Math.tanh(drivers / TUNE.driverCap);
-    const total = Math.max(TUNE.growthFloor, gB + drivers + svc + tax + cong + flood + env + zoning + mods);
-    return { total, gB, drivers, raw, svc, tax, cong, flood, env, zoning, mods, lead, lag };
+    const util = utilities.penalty(this);
+    const total = Math.max(TUNE.growthFloor, gB + drivers + svc + tax + cong + flood + env + zoning + mods + util);
+    return { total, gB, drivers, raw, svc, tax, cong, flood, env, zoning, mods, util, lead, lag };
   }
 
   _economy() {
@@ -741,6 +746,7 @@ export class City {
   }
 
   quote(tool, tiles, level) {
+    if (tool === "wire" || tool === "pipe" || tool === "plant") return this._utility(tool, tiles, level, true);
     let cost = 0, count = 0;
     const c = this.usa.costs, real = this.realSet(tool, level);
     for (const i of tiles) {
@@ -761,7 +767,33 @@ export class City {
     return { cost, count };
   }
 
+  // Lines, mains and plants are paid from the utility fund, not the treasury.
+  _utility(tool, tiles, level, dry) {
+    const u = this.usa.utilities;
+    if (!u) return { ok: false, why: "No utilities here", cost: 0, count: 0 };
+    if (tool === "plant") {
+      const t = utilities.plantType(this, level), why = t && utilities.available(this, t) ? utilities.siteProblem(this, t, tiles[0]) : "That plant cannot be built now";
+      if (dry) return { cost: why ? 0 : utilities.plantCost(this, t), count: why ? 0 : 1, why, fund: true };
+      const r = utilities.place(this, level, tiles[0]);
+      if (r.ok) { utilities.update(this); this.emit("change"); }
+      return r;
+    }
+    const layer = tool === "wire" ? this.wire : this.pipe;
+    const todo = tiles.filter((i) => !layer[i] && this.water[i] !== 1 && utilities.onStreet(this, i));
+    const cost = todo.length * utilities.lineCost(this, tool), count = todo.length;
+    if (dry) return { cost, count, fund: true };
+    if (tool === "wire" ? !utilities.active(this, "power") : !(utilities.active(this, "water") || utilities.active(this, "sewage"))) return { ok: false, why: tool === "wire" ? "Adopt Electric light first" : "Adopt Waterworks first" };
+    if (!count) return { ok: false, why: tool === "wire" ? "Lines run along real streets, and there is none to wire there" : "Mains run under real streets, and there is none to pipe there" };
+    if (cost > utilities.creditLeft(this)) return { ok: false, why: "The utility cannot borrow that much", cost };
+    this.s.util.fund -= cost;
+    for (const i of todo) { layer[i] = 1; this.touch(i); }
+    utilities.update(this);
+    this.emit("change");
+    return { ok: true, cost, count };
+  }
+
   apply(tool, tiles, level = 1) {
+    if (tool === "wire" || tool === "pipe" || tool === "plant") return this._utility(tool, tiles, level);
     if (tool === "road" && level > this.maxRoad()) return { ok: false, why: "That road type is not invented yet" };
     if (tool === "rail" && !this.has("railroad")) return { ok: false, why: "Adopt the Railroad first" };
     if (tool === "transit" && level > this.maxTransit()) return { ok: false, why: "Adopt streetcars first" };
@@ -793,7 +825,7 @@ export class City {
         if (!this.usa.buildings[level].service || this.use[i] === USE.EMPTY) { this._evict(i); this.use[i] = USE.SPECIAL; this.built[i] = this.year; }
         this.bld[i] = 1 + level; this.plat[i] = 1; this.cond[i] = 100;
       } else if (tool === "bulldoze") {
-        this._evict(i); if (this.use[i] !== USE.EMPTY || this.bld[i]) { this.use[i] = USE.EMPTY; this.bld[i] = 0; } else { this.road[i] = 0; this.rail[i] = 0; this.transit[i] = 0; }
+        this._evict(i); if (this.use[i] !== USE.EMPTY || this.bld[i]) { if (this.bld[i] >= utilities.PLANT_BASE) utilities.remove(this, i); this.use[i] = USE.EMPTY; this.bld[i] = 0; } else { this.road[i] = 0; this.rail[i] = 0; this.transit[i] = 0; this.wire[i] = 0; this.pipe[i] = 0; }
       }
       this.touch(i);
     }
@@ -1293,7 +1325,9 @@ export class City {
       if (this.water[i] !== 1) land++;
       const u = this.use[i];
       if (this.bld[i]) {
-        const p = this.bld[i] >= 50 ? projs[this.bld[i] - 50] : null, b = p ? null : this.usa.buildings[this.bld[i] - 1];
+        const plant = this.bld[i] >= utilities.PLANT_BASE ? this.usa.utilities.plants[this.bld[i] - utilities.PLANT_BASE] : null;
+        if (plant?.nuis) spread(this.nuis, i, 3, plant.nuis);
+        const p = !plant && this.bld[i] >= 50 ? projs[this.bld[i] - 50] : null, b = p || plant ? null : this.usa.buildings[this.bld[i] - 1];
         if (p) { spread(this.amen, i, 3, p.gives?.amenity ?? 0.2); if (p.gives?.nuisance) spread(this.nuis, i, 3, p.gives.nuisance); }
         else if (b) {
           if (b.amenity) spread(this.amen, i, b.radius, b.amenity);
@@ -1343,6 +1377,7 @@ export class City {
     s.stat.developed = land ? developed / land : 0;
     s.stat.platted = platted;
     s.stat.specialJobs = special;
+    utilities.update(this);
     s.stat.floodCap = floodCap;
     s.stat.landValue = lvN ? clamp(lvSum / lvN, 0, 1) : 0.5;
     s.stat.nuisR = popR ? nuisR / popR : 0;

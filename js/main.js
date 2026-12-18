@@ -3,6 +3,7 @@
 import { City } from "./sim/city.js";
 import { councilStep } from "./sim/council.js";
 import { View } from "./render/view.js";
+import * as utilities from "./sim/utilities.js";
 import { UI } from "./ui.js";
 import { money } from "./sim/util.js";
 import { trackIn } from "./track.js";
@@ -94,10 +95,10 @@ function bindMap(cv) {
     if (!painting || i < 0) return;
     const tiles = tool.single ? [i] : tilesFor(painting.from, i);
     const q = city.quote(tool.id, tiles, tool.level);
-    const ok = q.count > 0 && city.canPay(q.cost);
-    const real = city.realSet(tool.id, tool.level);
-    view.brush = { tiles: real ? tiles.filter((t) => real.has(t)) : tiles, ok }; view.dirty = true; painting.tiles = tiles;
-    ui.quote(ev.clientX, ev.clientY, q.count ? `${q.count} tile${q.count > 1 ? "s" : ""} · ${money(q.cost)}` : "nothing to do here", ok);
+    const ok = q.count > 0 && (q.fund ? q.cost <= utilities.creditLeft(city) : city.canPay(q.cost));
+    const real = city.realSet(tool.id, tool.level), line = tool.id === "wire" || tool.id === "pipe";
+    view.brush = { tiles: real ? tiles.filter((t) => real.has(t)) : line ? tiles.filter((t) => utilities.onStreet(city, t)) : tiles, ok }; view.dirty = true; painting.tiles = tiles;
+    ui.quote(ev.clientX, ev.clientY, q.count ? `${q.count} tile${q.count > 1 ? "s" : ""} · ${money(q.cost)}` : q.why || "nothing to do here", ok);
   };
   cv.addEventListener("pointerdown", (ev) => {
     cv.setPointerCapture(ev.pointerId);
@@ -137,7 +138,7 @@ function bindMap(cv) {
     else if (k === "-") view.setZoom(-1);
     else if (k === " ") { ev.preventDefault(); ui.togglePause(); }
     else if (k === "escape") ui.escape();
-    else if (k >= "1" && k <= "8") ui.pickTool(["inspect", "plat", "zone", "build", "bulldoze", "road", "rail", "transit"][k - 1]);
+    else if (k >= "1" && k <= "9") ui.pickTool(["inspect", "plat", "zone", "build", "bulldoze", "road", "rail", "transit", "util"][k - 1]);
   });
   document.addEventListener("visibilitychange", () => { if (document.hidden) save(); });
   window.addEventListener("beforeunload", save);

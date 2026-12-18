@@ -165,6 +165,27 @@ def geom(el):
 LAKES = {}  # name -> tiles of named standing water drawn on the map ("-name" for the ones water_exclude dropped); --ascii prints it
 
 
+def build_utilities(cfg, g, cache):
+    """The real power plants, water works and sewage works on the map: the only sites a player may build on."""
+    els = overpass(cache, "osm_utilities.json", g,
+                   '(nwr["power"="plant"]["name"];nwr["man_made"~"^(water_works|wastewater_plant)$"];);out tags center;')
+    out = {"power": [], "water": [], "sewage": []}
+    seen = set()
+    for el in els:
+        t = el.get("tags", {})
+        at = el if "lat" in el else el.get("center")
+        if not at:
+            continue
+        kind = "power" if t.get("power") == "plant" else "water" if t.get("man_made") == "water_works" else "sewage"
+        x, y = g.to_xy(at["lat"], at["lon"])
+        x, y = int(x), int(y)
+        if not (0 <= x < g.n and 0 <= y < g.n) or (kind, y * g.n + x) in seen:
+            continue
+        seen.add((kind, y * g.n + x))
+        out[kind].append({"name": t.get("name", ""), "tile": y * g.n + x})
+    return out
+
+
 def build_water(cfg, g, cache, elev, lattice, m):
     n = g.n
     water = [0] * (n * n)  # 0 land, 1 open water (bay, lake), 2 stream/bayou
@@ -507,6 +528,7 @@ def main():
     log("roads"); routes, arterials = build_roads(cfg, g, cache)
     log("rail"); rail, light_rail = build_rail(cfg, g, cache)
     log("places"); places = build_places(cfg, g, cache)
+    log("plants and works"); utilities = build_utilities(cfg, g, cache)
     veg = build_vegetation(cfg, g, elev, water)
 
     if a.ascii:
@@ -554,6 +576,7 @@ def main():
         "routes": routes,
         "arterials": arterials,
         "rail": rail,
+        "utilities": utilities,
         "light_rail": light_rail,
         "places": places,
         "weather": {"columns": ["rain_in", "wettest_day_in", "wettest_3day_in", "mean_high_F", "low_F", "peak_gust_mph"],

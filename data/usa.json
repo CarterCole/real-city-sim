@@ -1042,5 +1042,217 @@
   "income_growth": 0.035,
   "price_growth": 0.024,
   "weather_years": 30
+ },
+ "utilities": {
+  "note": "Plants are priced as income per person per unit of capacity (per MW of power, per million gallons a day of water or sewage). Rates bring in return_rate of what the served load cost to build, each year.",
+  "grace_years": 5,
+  "life": 60,
+  "reach": 3,
+  "return_rate": 0.08,
+  "rate_penalty": 0.004,
+  "lines": {
+   "wire": 2,
+   "pipe": 4
+  },
+  "kinds": {
+   "power": {
+    "tech": "electric_light",
+    "cost": 17,
+    "penalty": 0.012,
+    "unit": "MW",
+    "demand": [
+     [
+      1882,
+      0.02
+     ],
+     [
+      1920,
+      0.2
+     ],
+     [
+      1950,
+      0.6
+     ],
+     [
+      1970,
+      1.6
+     ],
+     [
+      2000,
+      2.2
+     ],
+     [
+      2040,
+      2.4
+     ]
+    ]
+   },
+   "water": {
+    "tech": "waterworks",
+    "cost": 80,
+    "penalty": 0.015,
+    "unit": "mgd",
+    "demand": [
+     [
+      1800,
+      40
+     ],
+     [
+      1900,
+      100
+     ],
+     [
+      1950,
+      150
+     ],
+     [
+      1980,
+      180
+     ],
+     [
+      2030,
+      130
+     ]
+    ]
+   },
+   "sewage": {
+    "tech": "sewers",
+    "cost": 100,
+    "penalty": 0.008,
+    "unit": "mgd",
+    "demand": [
+     [
+      1855,
+      40
+     ],
+     [
+      1950,
+      100
+     ],
+     [
+      2030,
+      100
+     ]
+    ]
+   }
+  },
+  "plants": [
+   {
+    "id": "steam",
+    "kind": "power",
+    "name": "Steam power house",
+    "from": 1882,
+    "to": 1945,
+    "size": 20,
+    "early": true,
+    "nuis": 0.35,
+    "sprite": "powerhouse"
+   },
+   {
+    "id": "coal",
+    "kind": "power",
+    "name": "Coal station",
+    "from": 1915,
+    "to": 2010,
+    "size": 400,
+    "nuis": 0.6,
+    "sprite": "coalstation"
+   },
+   {
+    "id": "gas",
+    "kind": "power",
+    "name": "Gas power station",
+    "from": 1945,
+    "size": 1600,
+    "nuis": 0.3,
+    "sprite": "gasstation"
+   },
+   {
+    "id": "nuclear",
+    "kind": "power",
+    "name": "Nuclear station",
+    "from": 1960,
+    "size": 2600,
+    "nuis": 0.1,
+    "sprite": "nuclear"
+   },
+   {
+    "id": "solar",
+    "kind": "power",
+    "name": "Solar and battery park",
+    "from": 2012,
+    "size": 600,
+    "nuis": 0,
+    "sprite": "solar"
+   },
+   {
+    "id": "fusion",
+    "kind": "power",
+    "name": "Fusion station",
+    "from": 2055,
+    "needs": "fusion",
+    "size": 4000,
+    "nuis": 0,
+    "sprite": "gasstation"
+   },
+   {
+    "id": "pumps",
+    "kind": "water",
+    "name": "Pumping station",
+    "from": 1801,
+    "to": 1950,
+    "size": 8,
+    "early": true,
+    "nuis": 0,
+    "sprite": "pumps"
+   },
+   {
+    "id": "filters",
+    "kind": "water",
+    "name": "Filtration plant",
+    "from": 1900,
+    "size": 80,
+    "nuis": 0,
+    "sprite": "waterworks"
+   },
+   {
+    "id": "regional",
+    "kind": "water",
+    "name": "Regional water works",
+    "from": 1945,
+    "size": 400,
+    "nuis": 0,
+    "sprite": "waterworks"
+   },
+   {
+    "id": "outfall",
+    "kind": "sewage",
+    "name": "Sewer outfall",
+    "from": 1855,
+    "to": 1940,
+    "size": 10,
+    "early": true,
+    "nuis": 0.6,
+    "sprite": "outfall"
+   },
+   {
+    "id": "treatment",
+    "kind": "sewage",
+    "name": "Sewage treatment plant",
+    "from": 1915,
+    "size": 80,
+    "nuis": 0.3,
+    "sprite": "treatment"
+   },
+   {
+    "id": "reclaim",
+    "kind": "sewage",
+    "name": "Water reclamation plant",
+    "from": 1972,
+    "size": 300,
+    "nuis": 0.15,
+    "sprite": "treatment"
+   }
+  ]
  }
 }
