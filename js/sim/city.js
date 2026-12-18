@@ -624,7 +624,8 @@ export class City {
 
   level(i) {
     const u = this.use[i];
-    if (u === USE.R) { const p = this.pop[i]; return p < 1 ? 0 : p < 60 ? 1 : p < 260 ? 2 : p < 750 ? 3 : p < 1500 ? 4 : p < 2600 ? 5 : 6; }
+    // A city's HOME_DENSITY puts more people in the same buildings: it should not turn its bungalows into towers.
+    if (u === USE.R) { const p = this.zone[i] === ZONE.R_LOW || !this.pack.home_density ? this.pop[i] : this.pop[i] / Math.max(1, lerpSeries(this.pack.home_density, this.year)); return this.pop[i] < 1 ? 0 : p < 60 ? 1 : p < 260 ? 2 : p < 750 ? 3 : p < 1500 ? 4 : p < 2600 ? 5 : 6; }
     if (u === USE.C) { const j = this.jobs[i]; return j < 1 ? 0 : j < 150 ? 1 : j < 600 ? 2 : j < 2200 ? 3 : j < 7000 ? 4 : j < 16000 ? 5 : 6; }
     if (u === USE.I) { const j = this.jobs[i]; return j < 1 ? 0 : j < 200 ? 1 : j < 700 ? 2 : 3; }
     return 0;
