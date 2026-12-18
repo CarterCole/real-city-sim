@@ -1,0 +1,37 @@
+{
+  "id": "lasvegas",
+  "name": "Las Vegas",
+  "state": "Nevada",
+  "state_abbr": "NV",
+  "county": "Clark County",
+  "county_fips": "32003",
+  "place_fips": "3240000",
+  "cbsa": "29820",
+  "lat": 36.1718,
+  "lon": -115.1458,
+  "founded": {
+    "year": 1905,
+    "month": 5
+  },
+  "grid": {
+    "size": 128,
+    "tile_miles": 0.5
+  },
+  "timezone": "America/Los_Angeles",
+  "vegetation": {
+    "note": "Stylised tree cover before settlement.",
+    "forest_bearing_deg": 270.0,
+    "forest_share": 0.01
+  },
+  "terms": {
+    "stream": "Wash",
+    "streams": "washes"
+  },
+  "curated": "lasvegas.curated.json",
+  "water_exclude": [
+    "Lake Mead",
+    "Lake Las Vegas",
+    "Lake Mohave"
+  ],
+  "stream_min_tiles": 26
+}

@@ -1,0 +1,42 @@
+{
+  "id": "losangeles",
+  "name": "Los Angeles",
+  "state": "California",
+  "state_abbr": "CA",
+  "county": "Los Angeles County",
+  "county_fips": "06037",
+  "place_fips": "0644000",
+  "cbsa": "31080",
+  "lat": 34.0569,
+  "lon": -118.2389,
+  "founded": {
+    "year": 1781,
+    "month": 9
+  },
+  "grid": {
+    "size": 128,
+    "tile_miles": 0.5
+  },
+  "timezone": "America/Los_Angeles",
+  "vegetation": {
+    "note": "Stylised tree cover before settlement.",
+    "forest_bearing_deg": 0.0,
+    "forest_share": 0.1
+  },
+  "terms": {
+    "stream": "Wash",
+    "streams": "washes"
+  },
+  "curated": "losangeles.curated.json",
+  "water_exclude": [
+    "Lake Piru",
+    "San Gabriel Reservoir",
+    "Cogswell Reservoir",
+    "Puddingstone Reservoir",
+    "Santa Fe Dam",
+    "Irvine Lake",
+    "Santiago Creek Recharge",
+    "Marina del Rey"
+  ],
+  "stream_min_tiles": 26
+}

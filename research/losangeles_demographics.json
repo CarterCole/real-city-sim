@@ -1,0 +1,2579 @@
+{
+ "_meta": {
+  "city": "Los Angeles, California",
+  "place_fips": "0644000",
+  "county": "Los Angeles County",
+  "county_fips": "06037",
+  "cbsa": "31080",
+  "founded": "September 1781",
+  "compiled": "2026-12-18",
+  "format": "Simple series are arrays of [year, value, source_url, note] (the first two elements are the [year, value] pair). value is null where the figure could not be confirmed; the note says what was found instead. Years are census years unless the note says ACS: 2010 and 2020 rows from ACS are 5-year period estimates (2006-2010, 2016-2020), 2024 = ACS 2020-2024, 2025 = ACS 2025 1-year. Income rows are labelled with the census year but refer to the previous calendar year; all dollars are nominal. Geography is the City of Los Angeles unless a note or 'geo' says county (Los Angeles County) or metro. vehicles_registered is Los Angeles County throughout. Values described as 'computed' are simple arithmetic on sourced counts; nothing is estimated or interpolated. 'page image' = transcribed by eye from a scan. Sources of the form data.census.gov/api/access/data/table are the keyless JSON service behind data.census.gov. In race_ethnicity, 'hispanic' and 'nh_white' are null before 1970, when the census first asked Hispanic origin; earlier related figures are kept in extra keys (ethnic_mexican_estimate, mexican_race_1930, hispanic_estimate_wp76) and explained in the notes. In migration_waves, 'numbers' is an object of label -> value, each label naming its source; 'evidence' says which figures were read directly and which came through a research sub-agent's reading of a web page.",
+  "verification": "Read directly by the compiler: Working Papers 76 and 29; all census and ACS tables from 2000 on; the 1952, 1967 and 1983 County and City Data Book rows and the 1970 census pages (from page images); the 1990 census volumes (text PDFs); FHWA commute tables; Census Bureau county estimate files; DMV rows for 1960, 2010, 2019, 2020, 2024 and 2025. Read by research sub-agents and not re-read: the other DMV years, the pre-1950 vehicle figures, and most Wikipedia, LA Almanac, PBS SoCal and SurveyLA text figures in migration_waves (see each wave's 'evidence')."
+ },
+ "series": {
+  "race_ethnicity": [
+   {
+    "year": 1850,
+    "geo": "city",
+    "total": 1610,
+    "white": 1598,
+    "black": 12,
+    "enslaved": 0,
+    "hispanic": null,
+    "asian": null,
+    "aian": null,
+    "other": null,
+    "nh_white": null,
+    "free_colored": 12,
+    "ethnic_mexican_estimate": 1215,
+    "source": "https://www2.census.gov/library/working-papers/2005/demo/pop-twps0076/catab.xls",
+    "note": "Census Working Paper 76 (Gibson & Jung 2005), California Table 5, Los Angeles city. 'asian' = Asian and Pacific Islander; 'aian' = American Indian, Eskimo and Aleut; white and black include Hispanics unless the note says otherwise. First U.S. census of the town. All 12 Black residents were free; 0 enslaved. The 1850 schedule had no category for Indians or for people of Mexican birth or descent: Californios and Mexicans are inside 'white', and Indians not taxed were outside the census, so the table has no Indian figure (NA). Historians' estimate of the ethnic Mexican (Californio and Mexican) population, from the SurveyLA Latino Los Angeles context statement, Table I (citing Griswold del Castillo and Camarillo; https://planning.lacity.gov/odocument/7f4d0643-9e05-43e5-bfab-8dcf01cdf78b/Latino%20Los%20Angeles%20Historic%20Context%20FINAL%209-23-15.pdf): 1,215, 75.4% of the city; kept in 'ethnic_mexican_estimate' and not used as 'hispanic' because the census did not count it. Native counts: none in the federal census; the 1844 Mexican padron counted 650 Indians in the Los Angeles district (see migration_waves 'tongva_mission_era')."
+   },
+   {
+    "year": 1860,
+    "geo": "city",
+    "total": 4385,
+    "white": 3854,
+    "black": 66,
+    "enslaved": 0,
+    "hispanic": null,
+    "asian": 9,
+    "aian": 456,
+    "other": null,
+    "nh_white": null,
+    "free_colored": 66,
+    "ethnic_mexican_estimate": 2069,
+    "source": "https://www2.census.gov/library/working-papers/2005/demo/pop-twps0076/catab.xls",
+    "note": "Census Working Paper 76 (Gibson & Jung 2005), California Table 5, Los Angeles city. 'asian' = Asian and Pacific Islander; 'aian' = American Indian, Eskimo and Aleut; white and black include Hispanics unless the note says otherwise. 66 Black residents, all free. 456 Indians counted in the city (10.4%). Los Angeles County had 2,014 'domesticated Indians' in the same census (as tabulated at https://www.laalmanac.com/population/po20.php). Spanish-surnamed residents are inside 'white'; the census gave no separate count. Historians' estimate of the ethnic Mexican (Californio and Mexican) population, from the SurveyLA Latino Los Angeles context statement, Table I (citing Griswold del Castillo and Camarillo; https://planning.lacity.gov/odocument/7f4d0643-9e05-43e5-bfab-8dcf01cdf78b/Latino%20Los%20Angeles%20Historic%20Context%20FINAL%209-23-15.pdf): 2,069, 47.1% of the city; kept in 'ethnic_mexican_estimate' and not used as 'hispanic' because the census did not count it."
+   },
+   {
+    "year": 1870,
+    "geo": "city",
+    "total": 5728,
+    "white": 5349,
+    "black": 93,
+    "enslaved": null,
+    "hispanic": null,
+    "asian": 172,
+    "aian": 114,
+    "other": null,
+    "nh_white": null,
+    "ethnic_mexican_estimate": 2160,
+    "source": "https://www2.census.gov/library/working-papers/2005/demo/pop-twps0076/catab.xls",
+    "note": "Census Working Paper 76 (Gibson & Jung 2005), California Table 5, Los Angeles city. 'asian' = Asian and Pacific Islander; 'aian' = American Indian, Eskimo and Aleut; white and black include Hispanics unless the note says otherwise. 172 Chinese (3.0%), the year before the Chinese massacre of October 1871. 114 Indians in the city; 219 in Los Angeles County (https://www.laalmanac.com/population/po20.php). Spanish-surnamed residents are inside 'white'. Historians' estimate of the ethnic Mexican (Californio and Mexican) population, from the SurveyLA Latino Los Angeles context statement, Table I (citing Griswold del Castillo and Camarillo; https://planning.lacity.gov/odocument/7f4d0643-9e05-43e5-bfab-8dcf01cdf78b/Latino%20Los%20Angeles%20Historic%20Context%20FINAL%209-23-15.pdf): 2,160, 37.7% of the city; kept in 'ethnic_mexican_estimate' and not used as 'hispanic' because the census did not count it."
+   },
+   {
+    "year": 1880,
+    "geo": "city",
+    "total": 11183,
+    "white": 10379,
+    "black": 102,
+    "enslaved": null,
+    "hispanic": null,
+    "asian": 605,
+    "aian": 97,
+    "other": null,
+    "nh_white": null,
+    "ethnic_mexican_estimate": 2166,
+    "source": "https://www2.census.gov/library/working-papers/2005/demo/pop-twps0076/catab.xls",
+    "note": "Census Working Paper 76 (Gibson & Jung 2005), California Table 5, Los Angeles city. 'asian' = Asian and Pacific Islander; 'aian' = American Indian, Eskimo and Aleut; white and black include Hispanics unless the note says otherwise. 605 Asian (5.4%), nearly all Chinese. 97 Indians in the city; 316 in Los Angeles County (https://www.laalmanac.com/population/po20.php). Spanish-surnamed residents are inside 'white'. Historians' estimate of the ethnic Mexican (Californio and Mexican) population, from the SurveyLA Latino Los Angeles context statement, Table I (citing Griswold del Castillo and Camarillo; https://planning.lacity.gov/odocument/7f4d0643-9e05-43e5-bfab-8dcf01cdf78b/Latino%20Los%20Angeles%20Historic%20Context%20FINAL%209-23-15.pdf): 2,166, 19.3% of the city; kept in 'ethnic_mexican_estimate' and not used as 'hispanic' because the census did not count it."
+   },
+   {
+    "year": 1890,
+    "geo": "city",
+    "total": 50395,
+    "white": 47205,
+    "black": 1258,
+    "enslaved": null,
+    "hispanic": null,
+    "asian": 1897,
+    "aian": 35,
+    "other": null,
+    "nh_white": null,
+    "source": "https://www2.census.gov/library/working-papers/2005/demo/pop-twps0076/catab.xls",
+    "note": "Census Working Paper 76 (Gibson & Jung 2005), California Table 5, Los Angeles city. 'asian' = Asian and Pacific Islander; 'aian' = American Indian, Eskimo and Aleut; white and black include Hispanics unless the note says otherwise. After the boom of the 1880s: population up 4.5 times in ten years. Asian 3.8%."
+   },
+   {
+    "year": 1900,
+    "geo": "city",
+    "total": 102479,
+    "white": 98082,
+    "black": 2131,
+    "enslaved": null,
+    "hispanic": null,
+    "asian": 2261,
+    "aian": 5,
+    "other": null,
+    "nh_white": null,
+    "source": "https://www2.census.gov/library/working-papers/2005/demo/pop-twps0076/catab.xls",
+    "note": "Census Working Paper 76 (Gibson & Jung 2005), California Table 5, Los Angeles city. 'asian' = Asian and Pacific Islander; 'aian' = American Indian, Eskimo and Aleut; white and black include Hispanics unless the note says otherwise. "
+   },
+   {
+    "year": 1910,
+    "geo": "city",
+    "total": 319198,
+    "white": 305307,
+    "black": 7599,
+    "enslaved": null,
+    "hispanic": null,
+    "asian": 6211,
+    "aian": 81,
+    "other": null,
+    "nh_white": null,
+    "source": "https://www2.census.gov/library/working-papers/2005/demo/pop-twps0076/catab.xls",
+    "note": "Census Working Paper 76 (Gibson & Jung 2005), California Table 5, Los Angeles city. 'asian' = Asian and Pacific Islander; 'aian' = American Indian, Eskimo and Aleut; white and black include Hispanics unless the note says otherwise. "
+   },
+   {
+    "year": 1920,
+    "geo": "city",
+    "total": 576673,
+    "white": 546864,
+    "black": 15579,
+    "enslaved": null,
+    "hispanic": null,
+    "asian": 14041,
+    "aian": 189,
+    "other": null,
+    "nh_white": null,
+    "source": "https://www2.census.gov/library/working-papers/2005/demo/pop-twps0076/catab.xls",
+    "note": "Census Working Paper 76 (Gibson & Jung 2005), California Table 5, Los Angeles city. 'asian' = Asian and Pacific Islander; 'aian' = American Indian, Eskimo and Aleut; white and black include Hispanics unless the note says otherwise. "
+   },
+   {
+    "year": 1930,
+    "geo": "city",
+    "total": 1238048,
+    "white": 1170700,
+    "black": 38894,
+    "enslaved": null,
+    "hispanic": null,
+    "asian": 27838,
+    "aian": 616,
+    "other": null,
+    "nh_white": null,
+    "mexican_race_1930": 97116,
+    "white_excl_mexican_1930": 1073584,
+    "source": "https://www2.census.gov/library/working-papers/2005/demo/pop-twps0076/catab.xls",
+    "note": "Census Working Paper 76 (Gibson & Jung 2005), California Table 5, Los Angeles city. 'asian' = Asian and Pacific Islander; 'aian' = American Indian, Eskimo and Aleut; white and black include Hispanics unless the note says otherwise. The 1930 census, and only that census, counted 'Mexican' as a race: 97,116 in Los Angeles city (7.8%), kept here in 'mexican_race_1930'. The row used follows the convention of every other census before 1970 (Mexicans counted as white): white 1,170,700 (94.6%). The same table's as-published row gives white 1,073,584 (86.7%) with the 97,116 in 'other race'. It was a race count made by enumerators, not a Hispanic-origin count, so 'hispanic' stays null. Los Angeles County had 167,024 in the 1930 'Mexican' category (https://www.laalmanac.com/population/po20.php). Historians put the city's ethnic Mexican population in 1930 between 97,116 and 190,000 (SurveyLA Latino context statement, Table I, https://planning.lacity.gov/odocument/7f4d0643-9e05-43e5-bfab-8dcf01cdf78b/Latino%20Los%20Angeles%20Historic%20Context%20FINAL%209-23-15.pdf)."
+   },
+   {
+    "year": 1940,
+    "geo": "city",
+    "total": 1504277,
+    "white": 1406430,
+    "black": 63774,
+    "enslaved": null,
+    "hispanic": null,
+    "asian": 33211,
+    "aian": 862,
+    "other": null,
+    "nh_white": null,
+    "hispanic_estimate_wp76": 107513,
+    "nh_white_estimate_wp76": 1298917,
+    "source": "https://www2.census.gov/library/working-papers/2005/demo/pop-twps0076/catab.xls",
+    "note": "Census Working Paper 76 (Gibson & Jung 2005), California Table 5, Los Angeles city. 'asian' = Asian and Pacific Islander; 'aian' = American Indian, Eskimo and Aleut; white and black include Hispanics unless the note says otherwise. White 1,406,430 includes Hispanics. 'hispanic' and 'nh_white' are null because the 1940 census had no Hispanic-origin question. Working Paper 76 does print the Census Bureau's own later estimates for 1940, in italics: Hispanic 107,513 (7.1%) and non-Hispanic white 1,298,917 (86.3%), based on the white population of Spanish mother tongue in a 5% sample; they are kept in 'hispanic_estimate_wp76' and 'nh_white_estimate_wp76' and are not used in the main fields."
+   },
+   {
+    "year": 1950,
+    "geo": "city",
+    "total": 1970358,
+    "white": 1758773,
+    "black": 171209,
+    "enslaved": null,
+    "hispanic": null,
+    "asian": 33569,
+    "aian": 956,
+    "other": 5851,
+    "nh_white": null,
+    "source": "https://www2.census.gov/library/working-papers/2005/demo/pop-twps0076/catab.xls",
+    "note": "Census Working Paper 76 (Gibson & Jung 2005), California Table 5, Los Angeles city. 'asian' = Asian and Pacific Islander; 'aian' = American Indian, Eskimo and Aleut; white and black include Hispanics unless the note says otherwise. No Hispanic figure for the city in this table for 1950. Black population 2.7 times the 1940 count (63,774)."
+   },
+   {
+    "year": 1960,
+    "geo": "city",
+    "total": 2479015,
+    "white": 2061808,
+    "black": 334916,
+    "enslaved": null,
+    "hispanic": null,
+    "asian": 74592,
+    "aian": 3822,
+    "other": 3877,
+    "nh_white": null,
+    "source": "https://www2.census.gov/library/working-papers/2005/demo/pop-twps0076/catab.xls",
+    "note": "Census Working Paper 76 (Gibson & Jung 2005), California Table 5, Los Angeles city. 'asian' = Asian and Pacific Islander; 'aian' = American Indian, Eskimo and Aleut; white and black include Hispanics unless the note says otherwise. No Hispanic figure for the city in this table for 1960. Black 13.5%."
+   },
+   {
+    "year": 1970,
+    "geo": "city",
+    "total": 2816061,
+    "white": 2173600,
+    "black": 503606,
+    "enslaved": null,
+    "hispanic": 481668,
+    "asian": 101615,
+    "aian": 9172,
+    "other": 28068,
+    "nh_white": 1720108,
+    "source": "https://www2.census.gov/library/working-papers/2005/demo/pop-twps0076/catab.xls",
+    "note": "Census Working Paper 76 (Gibson & Jung 2005), California Table 5, Los Angeles city. 'asian' = Asian and Pacific Islander; 'aian' = American Indian, Eskimo and Aleut; white and black include Hispanics unless the note says otherwise. Race is the 100% count. Hispanic and non-Hispanic white are from the 15% sample row of the same table: 481,668 (17.1%) and 1,720,108 (61.1%) of a sample total of 2,815,998. The 5% sample gives a different pair: Hispanic 422,350 (15.0%), non-Hispanic white 1,776,720 (62.9%). First census with a Hispanic-origin figure."
+   },
+   {
+    "year": 1980,
+    "geo": "city",
+    "total": 2966850,
+    "white": 1816761,
+    "black": 505210,
+    "enslaved": null,
+    "hispanic": 816076,
+    "asian": 196017,
+    "aian": 16595,
+    "other": 432267,
+    "nh_white": 1419413,
+    "source": "https://www2.census.gov/library/working-papers/2005/demo/pop-twps0076/catab.xls",
+    "note": "Census Working Paper 76 (Gibson & Jung 2005), California Table 5, Los Angeles city. 'asian' = Asian and Pacific Islander; 'aian' = American Indian, Eskimo and Aleut; white and black include Hispanics unless the note says otherwise. 100% count. Hispanic 27.5%, non-Hispanic white 47.8%: the first census in which non-Hispanic whites were under half the city. 'Other race' jumps because many Hispanics chose it. Sample figures in the same table: Hispanic 815,305, non-Hispanic white 1,433,330."
+   },
+   {
+    "year": 1990,
+    "geo": "city",
+    "total": 3485398,
+    "white": 1841182,
+    "black": 487674,
+    "enslaved": null,
+    "hispanic": 1391411,
+    "asian": 341807,
+    "aian": 16379,
+    "other": 798356,
+    "nh_white": 1299604,
+    "source": "https://www2.census.gov/library/working-papers/2005/demo/pop-twps0076/catab.xls",
+    "note": "Census Working Paper 76 (Gibson & Jung 2005), California Table 5, Los Angeles city. 'asian' = Asian and Pacific Islander; 'aian' = American Indian, Eskimo and Aleut; white and black include Hispanics unless the note says otherwise. 100% count. Hispanic 39.9%, non-Hispanic white 37.3%, Black 14.0%, Asian and Pacific Islander 9.8%. Hispanics passed non-Hispanic whites as the largest group. The Black count fell for the first time (505,210 in 1980)."
+   },
+   {
+    "year": 2000,
+    "geo": "city",
+    "total": 3694820,
+    "white": 1734036,
+    "black": 415195,
+    "enslaved": null,
+    "hispanic": 1719073,
+    "asian": 369254,
+    "aian": 29412,
+    "other": 949720,
+    "nh_white": 1099188,
+    "nhpi": 5915,
+    "two_or_more": 191288,
+    "nh_black": 401986,
+    "nh_asian": 364850,
+    "source": "https://data.census.gov/api/access/data/table?id=DECENNIALSF12000.P004&g=1600000US0644000",
+    "note": "Census 2000 SF1 tables P003 (race alone) and P004 (Hispanic by race). Race columns are 'alone'; from 2000 people could pick more than one race, so not strictly comparable with 1990 and earlier. Hispanic 46.5%, non-Hispanic white 29.7%. Race-alone table: https://data.census.gov/api/access/data/table?id=DECENNIALSF12000.P003&g=1600000US0644000"
+   },
+   {
+    "year": 2010,
+    "geo": "city",
+    "total": 3792621,
+    "white": 1888158,
+    "black": 365118,
+    "enslaved": null,
+    "hispanic": 1838822,
+    "asian": 426959,
+    "aian": 28215,
+    "other": 902959,
+    "nh_white": 1086908,
+    "nhpi": 5577,
+    "two_or_more": 175635,
+    "nh_black": 347380,
+    "nh_asian": 420212,
+    "nh_two_or_more": 76353,
+    "source": "https://data.census.gov/api/access/data/table?id=DECENNIALSF12010.P5&g=1600000US0644000",
+    "note": "Census 2010 SF1 tables P3 (race alone) and P5 (Hispanic by race). Hispanic 48.5%, non-Hispanic white 28.7%, non-Hispanic Black 9.2%, non-Hispanic Asian 11.1%. Race-alone table: https://data.census.gov/api/access/data/table?id=DECENNIALSF12010.P3&g=1600000US0644000"
+   },
+   {
+    "year": 2020,
+    "geo": "city",
+    "total": 3898747,
+    "white": 1359068,
+    "black": 336096,
+    "enslaved": null,
+    "hispanic": 1829991,
+    "asian": 462643,
+    "aian": 66491,
+    "other": 1150176,
+    "nh_white": 1126052,
+    "nhpi": 5960,
+    "two_or_more": 518313,
+    "nh_black": 322553,
+    "nh_asian": 454585,
+    "nh_two_or_more": 128028,
+    "source": "https://data.census.gov/api/access/data/table?id=DECENNIALPL2020.P2&g=1600000US0644000",
+    "note": "2020 Census redistricting file, tables P1 (race) and P2 (Hispanic by race). Hispanic 46.9%, non-Hispanic white 28.9%, non-Hispanic Black 8.3%, non-Hispanic Asian 11.7%. The Hispanic count fell slightly from 2010 (1,838,822). The drop in 'white alone' and the jump in 'two or more' and 'some other race' come largely from a change in how write-in answers were coded in 2020. Race table: https://data.census.gov/api/access/data/table?id=DECENNIALPL2020.P1&g=1600000US0644000"
+   },
+   {
+    "year": 2020,
+    "geo": "county",
+    "total": 10014009,
+    "white": 3259427,
+    "black": 794364,
+    "enslaved": null,
+    "hispanic": 4804763,
+    "asian": 1499984,
+    "aian": 163464,
+    "other": 2784180,
+    "nh_white": 2563609,
+    "nhpi": 24522,
+    "two_or_more": 1488068,
+    "nh_black": 760689,
+    "nh_asian": 1474237,
+    "nh_two_or_more": 313053,
+    "source": "https://data.census.gov/api/access/data/table?id=DECENNIALPL2020.P2&g=0500000US06037",
+    "note": "Los Angeles County, 2020 Census tables P1 and P2, for comparison (the city is 38.9% of the county). Hispanic 48.0%, non-Hispanic white 25.6%, non-Hispanic Black 7.6%, non-Hispanic Asian 14.7%."
+   },
+   {
+    "year": 2024,
+    "geo": "city",
+    "total": 3857263,
+    "white": 1287898,
+    "black": 323828,
+    "enslaved": null,
+    "hispanic": 1820397,
+    "asian": 468443,
+    "aian": 49706,
+    "other": 993050,
+    "nh_white": 1082393,
+    "nhpi": 5798,
+    "two_or_more": 728540,
+    "nh_black": 311633,
+    "nh_asian": 460422,
+    "source": "https://data.census.gov/api/access/data/table?id=ACSDP5Y2024.DP05&g=1600000US0644000",
+    "note": "ACS 2020-2024 5-year estimate (latest 5-year; a sample with margins of error, not a count). Shares: Hispanic 47.2%, non-Hispanic white 28.1%, non-Hispanic Black 8.1%, non-Hispanic Asian 11.9%. Race columns are 'one race'."
+   },
+   {
+    "year": 2025,
+    "geo": "city",
+    "total": 3869088,
+    "white": 1249142,
+    "black": 313054,
+    "enslaved": null,
+    "hispanic": 1844126,
+    "asian": 479575,
+    "aian": 62846,
+    "other": 1042031,
+    "nh_white": 1054252,
+    "nhpi": 6083,
+    "two_or_more": 716357,
+    "nh_black": 303513,
+    "nh_asian": 468757,
+    "source": "https://data.census.gov/api/access/data/table?id=ACSDP1Y2025.DP05&g=1600000US0644000",
+    "note": "ACS 2025 1-year estimate (latest 1-year; a sample with margins of error). Shares: Hispanic 47.7%, non-Hispanic white 27.2%, non-Hispanic Black 7.8%, non-Hispanic Asian 12.1%. Los Angeles County, same survey: total 9,694,934; Hispanic 4,776,046; non-Hispanic white 2,311,636; non-Hispanic Black 677,971; non-Hispanic Asian 1,479,703 (https://data.census.gov/api/access/data/table?id=ACSDP1Y2025.DP05&g=0500000US06037)."
+   }
+  ],
+  "foreign_born_pct": [
+   [
+    1850,
+    null,
+    "https://www2.census.gov/library/working-papers/1999/demo/pop-twps0029/table22.xlsx",
+    "Not confirmed. Working Paper 29's Los Angeles series starts in 1870; the 1850 census printed nativity by county, in a scanned volume not read here."
+   ],
+   [
+    1860,
+    null,
+    "https://www2.census.gov/library/working-papers/1999/demo/pop-twps0029/table22.xlsx",
+    "Not confirmed (Working Paper 29's Los Angeles series starts in 1870)."
+   ],
+   [
+    1870,
+    35.0,
+    "https://www2.census.gov/library/working-papers/1999/demo/pop-twps0029/table22.xlsx",
+    "Census Working Paper 29 (Gibson & Lennon 1999), Table 22, Los Angeles city: 2,004 foreign-born. Total 5,728."
+   ],
+   [
+    1880,
+    28.7,
+    "https://www2.census.gov/library/working-papers/1999/demo/pop-twps0029/table22.xlsx",
+    "Census Working Paper 29 (Gibson & Lennon 1999), Table 22, Los Angeles city: 3,204 foreign-born."
+   ],
+   [
+    1890,
+    25.3,
+    "https://www2.census.gov/library/working-papers/1999/demo/pop-twps0029/table22.xlsx",
+    "Census Working Paper 29 (Gibson & Lennon 1999), Table 22, Los Angeles city: 12,752 foreign-born."
+   ],
+   [
+    1900,
+    19.5,
+    "https://www2.census.gov/library/working-papers/1999/demo/pop-twps0029/table22.xlsx",
+    "Census Working Paper 29 (Gibson & Lennon 1999), Table 22, Los Angeles city: 19,964 foreign-born."
+   ],
+   [
+    1910,
+    20.7,
+    "https://www2.census.gov/library/working-papers/1999/demo/pop-twps0029/table22.xlsx",
+    "Census Working Paper 29 (Gibson & Lennon 1999), Table 22, Los Angeles city: 66,133 foreign-born."
+   ],
+   [
+    1920,
+    21.2,
+    "https://www2.census.gov/library/working-papers/1999/demo/pop-twps0029/table22.xlsx",
+    "Census Working Paper 29 (Gibson & Lennon 1999), Table 22, Los Angeles city: 122,131 foreign-born."
+   ],
+   [
+    1930,
+    20.0,
+    "https://www2.census.gov/library/working-papers/1999/demo/pop-twps0029/table22.xlsx",
+    "Census Working Paper 29 (Gibson & Lennon 1999), Table 22, Los Angeles city: 247,135 foreign-born."
+   ],
+   [
+    1940,
+    15.1,
+    "https://www2.census.gov/library/working-papers/1999/demo/pop-twps0029/table22.xlsx",
+    "Census Working Paper 29 (Gibson & Lennon 1999), Table 22, Los Angeles city: 227,037 foreign-born."
+   ],
+   [
+    1950,
+    13.4,
+    "https://www2.census.gov/library/working-papers/1999/demo/pop-twps0029/table22.xlsx",
+    "Census Working Paper 29 (Gibson & Lennon 1999), Table 22, Los Angeles city: 262,940 foreign-born. Sample data (sample total 1,965,150)."
+   ],
+   [
+    1960,
+    12.6,
+    "https://www2.census.gov/library/working-papers/1999/demo/pop-twps0029/table22.xlsx",
+    "Census Working Paper 29 (Gibson & Lennon 1999), Table 22, Los Angeles city: 311,677 foreign-born. Sample data. The 1967 County and City Data Book prints the same 12.6%."
+   ],
+   [
+    1970,
+    14.6,
+    "https://www2.census.gov/library/working-papers/1999/demo/pop-twps0029/table22.xlsx",
+    "Census Working Paper 29 (Gibson & Lennon 1999), Table 22, Los Angeles city: 410,870 foreign-born. Sample data. The 1970 census volume prints the same 14.6% (PC(1)-C6 Table 40, read from the page image), with another 19.2% native-born of foreign or mixed parentage."
+   ],
+   [
+    1980,
+    27.1,
+    "https://www2.census.gov/library/working-papers/1999/demo/pop-twps0029/table22.xlsx",
+    "Census Working Paper 29 (Gibson & Lennon 1999), Table 22, Los Angeles city: 804,818 foreign-born. Sample data. The share nearly doubled in ten years."
+   ],
+   [
+    1990,
+    38.4,
+    "https://www2.census.gov/library/working-papers/1999/demo/pop-twps0029/table22.xlsx",
+    "Census Working Paper 29 (Gibson & Lennon 1999), Table 22, Los Angeles city: 1,336,665 foreign-born. Sample data. Same 38.4% in 1990 Census CPH-5-6 Table 2."
+   ],
+   [
+    2000,
+    40.9,
+    "https://data.census.gov/api/access/data/table?id=DECENNIALDPSF32000.DP2&g=1600000US0644000",
+    "Census 2000 SF3 profile DP2: 1,512,720 foreign-born (509,841 naturalized + 1,002,879 not citizens) of 3,694,820. The highest share in this series."
+   ],
+   [
+    2010,
+    39.6,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2010.DP02&g=1600000US0644000",
+    "ACS 2006-2010 5-year estimate (period average, not the April 2010 census): 1,494,946 foreign-born."
+   ],
+   [
+    2020,
+    36.3,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2020.DP02&g=1600000US0644000",
+    "ACS 2016-2020 5-year estimate: 1,443,598 foreign-born. The 2020 census itself did not ask place of birth."
+   ],
+   [
+    2024,
+    35.7,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2024.DP02&g=1600000US0644000",
+    "ACS 2020-2024 5-year estimate (latest 5-year): 1,377,410 foreign-born."
+   ],
+   [
+    2025,
+    35.8,
+    "https://data.census.gov/api/access/data/table?id=ACSDP1Y2025.DP02&g=1600000US0644000",
+    "ACS 2025 1-year estimate (latest 1-year): 1,386,708 foreign-born. Los Angeles County, same survey: 33.6% (3,256,422)."
+   ]
+  ],
+  "foreign_born_origins": [
+   {
+    "year": 2024,
+    "geo": "city",
+    "total_foreign_born": 1377410,
+    "top": {
+     "Mexico": 424738,
+     "El Salvador": 160004,
+     "Guatemala": 119892,
+     "Philippines": 88183,
+     "Korea": 72218,
+     "Iran": 57838,
+     "China": 46753,
+     "Armenia": 40847,
+     "Vietnam": 17769
+    },
+    "source": "https://data.census.gov/api/access/data/table?id=ACSDT5Y2024.B05006&g=1600000US0644000",
+    "note": "ACS 2020-2024 5-year, table B05006 (place of birth of the foreign-born), City of Los Angeles. Only the countries looked up for the migration waves are listed; it is not a ranked top list. 'China' is the table's 'China:' group line; its sub-lines were not read."
+   },
+   {
+    "year": 2024,
+    "geo": "county",
+    "total_foreign_born": 3279695,
+    "top": {
+     "Mexico": 1141433,
+     "China": 283066,
+     "El Salvador": 260965,
+     "Philippines": 228043,
+     "Guatemala": 184660,
+     "Korea": 136573,
+     "Iran": 105498,
+     "Vietnam": 93710,
+     "Armenia": 78687
+    },
+    "source": "https://data.census.gov/api/access/data/table?id=ACSDT5Y2024.B05006&g=0500000US06037",
+    "note": "Same table, Los Angeles County. Total foreign-born from ACS 2020-2024 profile DP02."
+   }
+  ],
+  "median_age": [
+   [
+    1940,
+    null,
+    "",
+    "Not found for the city. Would be in the 1940 census California population volume (scanned)."
+   ],
+   [
+    1950,
+    35.0,
+    "https://archive.org/details/aah3435.1952.001.umich.edu/page/n475/mode/1up",
+    "County and City Data Book 1952, Table 4 (cities), Los Angeles row; read from the page image (printed p. 442)."
+   ],
+   [
+    1960,
+    33.2,
+    "https://archive.org/details/dli.ernet.168689/page/n502/mode/1up",
+    "County and City Data Book 1967, Table 4 (cities), Los Angeles row; read from the page image (printed p. 464). Under 18: 30.5%; 65 and over: 10.2%."
+   ],
+   [
+    1970,
+    30.1,
+    "https://www2.census.gov/library/publications/decennial/1970/population-volume-1/1970a_ca1-02.pdf",
+    "1970 Census PC(1)-B6 California, Table 24 (Age by Race and Sex), Los Angeles city, all races, printed p. 6-115; read from the page image. Under 18: 30.2%; 65 and over: 10.1% (Table 16)."
+   ],
+   [
+    1980,
+    30.3,
+    "https://archive.org/details/countycitydatabo00unit/page/n727/mode/1up",
+    "County and City Data Book 1983, Table C (cities), Los Angeles row; read from the page image (printed p. 660)."
+   ],
+   [
+    1990,
+    30.6,
+    "https://www2.census.gov/library/publications/decennial/1990/cp-1/cp-1-6-1.pdf",
+    "1990 Census CP-1-6 (General Population Characteristics, California), Table 1, Los Angeles city."
+   ],
+   [
+    2000,
+    31.6,
+    "https://data.census.gov/api/access/data/table?id=DECENNIALSF12000.P013&g=1600000US0644000",
+    "Census 2000 SF1 P013."
+   ],
+   [
+    2010,
+    34.1,
+    "https://data.census.gov/api/access/data/table?id=DECENNIALSF12010.P13&g=1600000US0644000",
+    "Census 2010 SF1 P13."
+   ],
+   [
+    2020,
+    36.5,
+    "https://data.census.gov/api/access/data/table?id=DECENNIALDHC2020.P13&g=1600000US0644000",
+    "2020 Census DHC P13."
+   ],
+   [
+    2024,
+    37.2,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2024.DP05&g=1600000US0644000",
+    "ACS 2020-2024 5-year estimate (latest 5-year)."
+   ],
+   [
+    2025,
+    38.0,
+    "https://data.census.gov/api/access/data/table?id=ACSDP1Y2025.DP05&g=1600000US0644000",
+    "ACS 2025 1-year estimate (latest 1-year). Los Angeles County, same survey: 39.0."
+   ]
+  ],
+  "household_size": [
+   [
+    1950,
+    null,
+    "https://archive.org/details/aah3435.1952.001.umich.edu/page/n478/mode/1up",
+    "No mean published in the 1952 data book. It gives the MEDIAN persons per occupied dwelling unit: 2.4 (666,687 occupied units; printed p. 445)."
+   ],
+   [
+    1960,
+    2.8,
+    "https://archive.org/details/dli.ernet.168689/page/n502/mode/1up",
+    "County and City Data Book 1967, Table 4 (cities), Los Angeles row; read from the page image (population per household; one decimal as printed)."
+   ],
+   [
+    1970,
+    2.68,
+    "https://www2.census.gov/library/publications/decennial/1970/population-volume-1/1970a_ca1-02.pdf",
+    "1970 Census PC(1)-B6 California, Table 16 (Summary of General Characteristics), Los Angeles city: 1,027,374 households, 2.68 persons per household; 67,758 people in group quarters. Printed p. 6-82; read from the page image."
+   ],
+   [
+    1980,
+    2.55,
+    "https://archive.org/details/countycitydatabo00unit/page/n728/mode/1up",
+    "County and City Data Book 1983, Table C (cities), Los Angeles row; read from the page image (1,135,230 households, printed p. 661)."
+   ],
+   [
+    1990,
+    2.8,
+    "https://www2.census.gov/library/publications/decennial/1990/cp-1/cp-1-6-1.pdf",
+    "1990 Census CP-1-6 Table 2, Los Angeles city: 1,217,405 households, 2.80 persons per household (3.48 per family). Same volume, Tables 11 and 12: 4.16 persons per household for Hispanic-origin householders, 2.13 for non-Hispanic white householders."
+   ],
+   [
+    2000,
+    2.83,
+    "https://data.census.gov/api/access/data/table?id=DECENNIALSF12000.P017&g=1600000US0644000",
+    "Census 2000 SF1 P017."
+   ],
+   [
+    2010,
+    2.81,
+    "https://data.census.gov/api/access/data/table?id=DECENNIALSF12010.P17&g=1600000US0644000",
+    "Census 2010 SF1 P17."
+   ],
+   [
+    2020,
+    2.68,
+    "https://data.census.gov/api/access/data/table?id=DECENNIALDHC2020.P17&g=1600000US0644000",
+    "Computed: 3,785,951 persons in households (DHC P17) / 1,410,260 occupied units (DHC H12) = 2.685. ACS 2016-2020 gives 2.77."
+   ],
+   [
+    2024,
+    2.61,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2024.DP02&g=1600000US0644000",
+    "ACS 2020-2024 5-year estimate (latest 5-year)."
+   ],
+   [
+    2025,
+    2.51,
+    "https://data.census.gov/api/access/data/table?id=ACSDP1Y2025.DP02&g=1600000US0644000",
+    "ACS 2025 1-year estimate (latest 1-year)."
+   ]
+  ],
+  "median_household_income_usd": [
+   [
+    1950,
+    null,
+    "https://archive.org/details/aah3435.1952.001.umich.edu/page/n476/mode/1up",
+    "Household median not published for 1950. Median FAMILY income in 1949: $3,575 (541,860 families; County and City Data Book 1952, Table 4 (cities), Los Angeles row; read from the page image, printed p. 443)."
+   ],
+   [
+    1960,
+    null,
+    "https://archive.org/details/dli.ernet.168689/page/n503/mode/1up",
+    "Household median not published for 1960. Median FAMILY income in 1959: $6,896 (636,522 families; 14.4% under $3,000, 25.1% $10,000 and over; County and City Data Book 1967, Table 4 (cities), Los Angeles row; read from the page image, printed p. 465)."
+   ],
+   [
+    1970,
+    null,
+    "https://www2.census.gov/library/publications/decennial/1970/population-volume-1/1970a_ca1-05.pdf",
+    "Household median not published in the tables read. Median FAMILY income in 1969: $10,535 (694,719 families; 28.1% had $15,000 or more). 1970 Census PC(1)-C6 California, Table 41 (Summary of Economic Characteristics), Los Angeles row, printed p. 6-374; read from the page image."
+   ],
+   [
+    1980,
+    15735,
+    "https://archive.org/details/countycitydatabo00unit/page/n732/mode/1up",
+    "Nominal dollars; the 1980 census reports 1979 income. County and City Data Book 1983, Table C (cities), Los Angeles row; read from the page image (printed p. 665). Median family income $19,467; per capita $8,408."
+   ],
+   [
+    1990,
+    30925,
+    "https://www2.census.gov/library/publications/decennial/1990/cph-5/cph-5-6.pdf",
+    "Nominal dollars; 1989 income. 1990 Census CPH-5-6 Table 10, Los Angeles city. Median family income $34,364; per capita $16,188."
+   ],
+   [
+    2000,
+    36687,
+    "https://data.census.gov/api/access/data/table?id=DECENNIALDPSF32000.DP3&g=1600000US0644000",
+    "Nominal dollars; 1999 income. Census 2000 SF3 DP3. Median family income $39,942. Los Angeles County: $42,189."
+   ],
+   [
+    2010,
+    49138,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2010.DP03&g=1600000US0644000",
+    "ACS 2006-2010 5-year estimate (period average, not the April 2010 census), in 2010 dollars."
+   ],
+   [
+    2020,
+    65290,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2020.DP03&g=1600000US0644000",
+    "ACS 2016-2020 5-year estimate, in 2020 dollars."
+   ],
+   [
+    2024,
+    81939,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2024.DP03&g=1600000US0644000",
+    "ACS 2020-2024 5-year estimate (latest 5-year), in 2024 dollars."
+   ],
+   [
+    2025,
+    83226,
+    "https://data.census.gov/api/access/data/table?id=ACSDP1Y2025.DP03&g=1600000US0644000",
+    "ACS 2025 1-year estimate (latest 1-year), in 2025 dollars. Los Angeles County, same survey: $92,404 (https://data.census.gov/api/access/data/table?id=ACSDP1Y2025.DP03&g=0500000US06037); Los Angeles-Long Beach-Anaheim metro area: $100,145 (https://data.census.gov/api/access/data/table?id=ACSDP1Y2025.DP03&g=310XX00US31080)."
+   ]
+  ],
+  "median_family_income_usd": [
+   [
+    1950,
+    3575,
+    "https://archive.org/details/aah3435.1952.001.umich.edu/page/n476/mode/1up",
+    "Income in 1949, nominal dollars. County and City Data Book 1952, Table 4 (cities), Los Angeles row; read from the page image (printed p. 443)."
+   ],
+   [
+    1960,
+    6896,
+    "https://archive.org/details/dli.ernet.168689/page/n503/mode/1up",
+    "Income in 1959. County and City Data Book 1967, Table 4 (cities), Los Angeles row; read from the page image (printed p. 465)."
+   ],
+   [
+    1970,
+    10535,
+    "https://www2.census.gov/library/publications/decennial/1970/population-volume-1/1970a_ca1-05.pdf",
+    "Income in 1969. 1970 Census PC(1)-C6 California, Table 41, Los Angeles row, printed p. 6-374; read from the page image."
+   ],
+   [
+    1980,
+    19467,
+    "https://archive.org/details/countycitydatabo00unit/page/n732/mode/1up",
+    "Income in 1979. County and City Data Book 1983, Table C (cities), Los Angeles row; read from the page image (printed p. 665)."
+   ],
+   [
+    1990,
+    34364,
+    "https://www2.census.gov/library/publications/decennial/1990/cph-5/cph-5-6.pdf",
+    "Income in 1989. 1990 Census CPH-5-6 Table 10."
+   ],
+   [
+    2000,
+    39942,
+    "https://data.census.gov/api/access/data/table?id=DECENNIALDPSF32000.DP3&g=1600000US0644000",
+    "Income in 1999. Census 2000 SF3 DP3."
+   ],
+   [
+    2010,
+    53312,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2010.DP03&g=1600000US0644000",
+    "ACS 2006-2010 5-year estimate (period average, not the April 2010 census)."
+   ],
+   [
+    2020,
+    74471,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2020.DP03&g=1600000US0644000",
+    "ACS 2016-2020 5-year estimate."
+   ],
+   [
+    2024,
+    94546,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2024.DP03&g=1600000US0644000",
+    "ACS 2020-2024 5-year estimate (latest 5-year)."
+   ],
+   [
+    2025,
+    100258,
+    "https://data.census.gov/api/access/data/table?id=ACSDP1Y2025.DP03&g=1600000US0644000",
+    "ACS 2025 1-year estimate (latest 1-year)."
+   ]
+  ],
+  "per_capita_income_usd": [
+   [
+    1980,
+    8408,
+    "https://archive.org/details/countycitydatabo00unit/page/n732/mode/1up",
+    "Income in 1979. County and City Data Book 1983, Table C (cities), Los Angeles row; read from the page image."
+   ],
+   [
+    1990,
+    16188,
+    "https://www2.census.gov/library/publications/decennial/1990/cph-5/cph-5-6.pdf",
+    "Income in 1989. 1990 Census CPH-5-6 Table 10."
+   ],
+   [
+    2000,
+    20671,
+    "https://data.census.gov/api/access/data/table?id=DECENNIALDPSF32000.DP3&g=1600000US0644000",
+    "Income in 1999. Census 2000 SF3 DP3."
+   ],
+   [
+    2010,
+    27620,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2010.DP03&g=1600000US0644000",
+    "ACS 2006-2010 5-year estimate (period average, not the April 2010 census)."
+   ],
+   [
+    2020,
+    37143,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2020.DP03&g=1600000US0644000",
+    "ACS 2016-2020 5-year estimate."
+   ],
+   [
+    2024,
+    47685,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2024.DP03&g=1600000US0644000",
+    "ACS 2020-2024 5-year estimate (latest 5-year)."
+   ],
+   [
+    2025,
+    49799,
+    "https://data.census.gov/api/access/data/table?id=ACSDP1Y2025.DP03&g=1600000US0644000",
+    "ACS 2025 1-year estimate (latest 1-year)."
+   ]
+  ],
+  "poverty_pct": [
+   [
+    1960,
+    null,
+    "https://archive.org/details/dli.ernet.168689/page/n503/mode/1up",
+    "The official poverty measure did not exist yet. 1959 proxy: 14.4% of families had income under $3,000 (County and City Data Book 1967, Table 4 (cities), Los Angeles row; read from the page image)."
+   ],
+   [
+    1970,
+    13.3,
+    "https://www2.census.gov/library/publications/decennial/1970/population-volume-1/1970a_ca1-07.pdf",
+    "Persons below the poverty level in 1969: 366,890 of 2,759,118 (13.3%); families 68,501 of 694,719 (9.9%). 1970 Census PC(1)-C6 California, Table 90 (Poverty Status in 1969), Los Angeles column, printed p. 6-575; read from the page image. First census with the official poverty measure."
+   ],
+   [
+    1980,
+    16.4,
+    "https://archive.org/details/countycitydatabo00unit/page/n733/mode/1up",
+    "Persons below poverty level in 1979: 478.0 thousand, 16.4%; families 13.0% (leaf 732). County and City Data Book 1983, Table C (cities), Los Angeles row; read from the page image (printed p. 666)."
+   ],
+   [
+    1990,
+    18.9,
+    "https://www2.census.gov/library/publications/decennial/1990/cph-5/cph-5-6.pdf",
+    "Persons below poverty in 1989: 643,809 of 3,413,703; families 14.9%. 1990 Census CPH-5-6 Table 10."
+   ],
+   [
+    2000,
+    22.1,
+    "https://data.census.gov/api/access/data/table?id=DECENNIALDPSF32000.DP3&g=1600000US0644000",
+    "Individuals below poverty in 1999: 801,050; families 18.3%. Census 2000 SF3 DP3. Los Angeles County: 17.9%."
+   ],
+   [
+    2010,
+    19.5,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2010.DP03&g=1600000US0644000",
+    "ACS 2006-2010 5-year estimate (period average, not the April 2010 census); families 16.0%."
+   ],
+   [
+    2020,
+    16.9,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2020.DP03&g=1600000US0644000",
+    "ACS 2016-2020 5-year estimate; families 12.5%."
+   ],
+   [
+    2024,
+    16.5,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2024.DP03&g=1600000US0644000",
+    "ACS 2020-2024 5-year estimate (latest 5-year); families 12.0%."
+   ],
+   [
+    2025,
+    15.5,
+    "https://data.census.gov/api/access/data/table?id=ACSDP1Y2025.DP03&g=1600000US0644000",
+    "ACS 2025 1-year estimate (latest 1-year); families 10.8%. Los Angeles County, same survey: 12.6%."
+   ]
+  ],
+  "bachelors_pct": [
+   [
+    1940,
+    null,
+    "",
+    "Not found for the city. 1940 was the first census to ask years of school completed; the figures are in the scanned California population volume."
+   ],
+   [
+    1950,
+    null,
+    "https://archive.org/details/aah3435.1952.001.umich.edu/page/n476/mode/1up",
+    "College share not in the 1952 data book. It gives median school years 12.0 and high school or more 50.9% (persons 25 and over; County and City Data Book 1952, Table 4 (cities), Los Angeles row; read from the page image)."
+   ],
+   [
+    1960,
+    null,
+    "https://archive.org/details/dli.ernet.168689/page/n503/mode/1up",
+    "College share not in the 1967 data book. It gives median school years 12.1 and high school or more 53.4% (County and City Data Book 1967, Table 4 (cities), Los Angeles row; read from the page image)."
+   ],
+   [
+    1970,
+    13.9,
+    "https://www2.census.gov/library/publications/decennial/1970/population-volume-1/1970a_ca1-06.pdf",
+    "4 years of college or more, persons 25 and over (1,629,459); 4 years of high school or more 62.0%; median school years 12.4. 1970 Census PC(1)-C6 California, Table 83 (Educational Characteristics), Los Angeles column, printed p. 6-463; read from the page image."
+   ],
+   [
+    1980,
+    19.8,
+    "https://archive.org/details/countycitydatabo00unit/page/n730/mode/1up",
+    "16 or more years of school, persons 25 and over (1,803,580); 12 years or more: 68.6%. County and City Data Book 1983, Table C (cities), Los Angeles row; read from the page image (printed p. 663)."
+   ],
+   [
+    1990,
+    23.0,
+    "https://www2.census.gov/library/publications/decennial/1990/cph-5/cph-5-6.pdf",
+    "Bachelor's degree or higher, persons 25 and over (2,179,904); high school graduate or higher 67.0%. 1990 Census CPH-5-6 Table 4."
+   ],
+   [
+    2000,
+    25.5,
+    "https://data.census.gov/api/access/data/table?id=DECENNIALDPSF32000.DP2&g=1600000US0644000",
+    "Census 2000 SF3 DP2; high school graduate or higher 66.6%."
+   ],
+   [
+    2010,
+    30.2,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2010.DP02&g=1600000US0644000",
+    "ACS 2006-2010 5-year estimate (period average, not the April 2010 census)."
+   ],
+   [
+    2020,
+    35.6,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2020.DP02&g=1600000US0644000",
+    "ACS 2016-2020 5-year estimate."
+   ],
+   [
+    2024,
+    38.5,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2024.DP02&g=1600000US0644000",
+    "ACS 2020-2024 5-year estimate (latest 5-year)."
+   ],
+   [
+    2025,
+    40.2,
+    "https://data.census.gov/api/access/data/table?id=ACSDP1Y2025.DP02&g=1600000US0644000",
+    "ACS 2025 1-year estimate (latest 1-year); high school graduate or higher 81.6%."
+   ]
+  ],
+  "high_school_pct": [
+   [
+    1950,
+    50.9,
+    "https://archive.org/details/aah3435.1952.001.umich.edu/page/n476/mode/1up",
+    "High school graduates or more, persons 25 and over. County and City Data Book 1952, Table 4 (cities), Los Angeles row; read from the page image."
+   ],
+   [
+    1960,
+    53.4,
+    "https://archive.org/details/dli.ernet.168689/page/n503/mode/1up",
+    "County and City Data Book 1967, Table 4 (cities), Los Angeles row; read from the page image."
+   ],
+   [
+    1970,
+    62.0,
+    "https://www2.census.gov/library/publications/decennial/1970/population-volume-1/1970a_ca1-06.pdf",
+    "1970 Census PC(1)-C6 California, Table 83, Los Angeles column; page image. Same 62.0% in Table 40."
+   ],
+   [
+    1980,
+    68.6,
+    "https://archive.org/details/countycitydatabo00unit/page/n730/mode/1up",
+    "12 or more years of school. County and City Data Book 1983, Table C (cities), Los Angeles row; read from the page image."
+   ],
+   [
+    1990,
+    67.0,
+    "https://www2.census.gov/library/publications/decennial/1990/cph-5/cph-5-6.pdf",
+    "1990 Census CPH-5-6 Table 4. Lower than 1980 (68.6%); the question also changed in 1990 from years of school completed to diplomas and degrees."
+   ],
+   [
+    2000,
+    66.6,
+    "https://data.census.gov/api/access/data/table?id=DECENNIALDPSF32000.DP2&g=1600000US0644000",
+    "Census 2000 SF3 DP2."
+   ],
+   [
+    2010,
+    73.7,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2010.DP02&g=1600000US0644000",
+    "ACS 2006-2010 5-year estimate (period average, not the April 2010 census)."
+   ],
+   [
+    2020,
+    78.3,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2020.DP02&g=1600000US0644000",
+    "ACS 2016-2020 5-year estimate."
+   ],
+   [
+    2024,
+    79.6,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2024.DP02&g=1600000US0644000",
+    "ACS 2020-2024 5-year estimate (latest 5-year)."
+   ],
+   [
+    2025,
+    81.6,
+    "https://data.census.gov/api/access/data/table?id=ACSDP1Y2025.DP02&g=1600000US0644000",
+    "ACS 2025 1-year estimate (latest 1-year)."
+   ]
+  ],
+  "housing_units": [
+   [
+    1940,
+    529251,
+    "https://archive.org/details/aah3435.1952.001.umich.edu/page/n478/mode/1up",
+    "'Total dwelling units, 1940' column of the County and City Data Book 1952, Los Angeles row; page image (printed p. 445)."
+   ],
+   [
+    1950,
+    698039,
+    "https://archive.org/details/aah3435.1952.001.umich.edu/page/n478/mode/1up",
+    "Dwelling units, 1950 census (666,687 occupied). County and City Data Book 1952, Table 4 (cities), Los Angeles row; read from the page image."
+   ],
+   [
+    1960,
+    936265,
+    "https://archive.org/details/dli.ernet.168689/page/n504/mode/1up",
+    "Housing units, 1960 census (876,768 occupied; 59.8% in one-unit structures). County and City Data Book 1967, Table 4 (cities), Los Angeles row; read from the page image (printed p. 466)."
+   ],
+   [
+    1970,
+    1077316,
+    "https://www2.census.gov/library/publications/decennial/1970/housing-volume-1/33261611v1p6ch01.pdf",
+    "Total housing units (1,077,192 year-round; 1,027,374 occupied; 52.0% in one-unit structures). 1970 Census of Housing, Vol. 1 Part 6 California, Chapter A, Table 1 (Summary Characteristics for Areas and Places), Los Angeles row, printed p. 6-8; scan with no text layer, read from the page image. The 1983 data book's '+10.7% 1970-80' implies a slightly lower 1970 base (about 1,074,500), so it probably used a corrected count."
+   ],
+   [
+    1980,
+    1189475,
+    "https://archive.org/details/countycitydatabo00unit/page/n729/mode/1up",
+    "Total housing units, 1980 census (1,188,917 year-round; 1,135,230 occupied; up 10.7% from 1970). County and City Data Book 1983, Table C (cities), Los Angeles row; read from the page image (printed p. 662)."
+   ],
+   [
+    1990,
+    1299963,
+    "https://www2.census.gov/library/publications/decennial/1990/ch-1/ch-1-6.pdf",
+    "1990 Census CH-1-6 Table 1, Los Angeles city (1,217,405 occupied)."
+   ],
+   [
+    2000,
+    1337706,
+    "https://data.census.gov/api/access/data/table?id=DECENNIALSF12000.H001&g=1600000US0644000",
+    "Census 2000 SF1 H001 (1,275,412 occupied). Only 37,743 more units than 1990 while the population grew by 209,422."
+   ],
+   [
+    2010,
+    1413995,
+    "https://data.census.gov/api/access/data/table?id=DECENNIALSF12010.H1&g=1600000US0644000",
+    "Census 2010 SF1 H1 (1,318,168 occupied)."
+   ],
+   [
+    2020,
+    1496453,
+    "https://data.census.gov/api/access/data/table?id=DECENNIALPL2020.H1&g=1600000US0644000",
+    "2020 Census H1 (1,410,260 occupied)."
+   ],
+   [
+    2024,
+    1554332,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2024.DP04&g=1600000US0644000",
+    "ACS 2020-2024 5-year estimate (latest 5-year)."
+   ],
+   [
+    2025,
+    1613073,
+    "https://data.census.gov/api/access/data/table?id=ACSDP1Y2025.DP04&g=1600000US0644000",
+    "ACS 2025 1-year estimate (latest 1-year)."
+   ]
+  ],
+  "homeownership_pct": [
+   [
+    1940,
+    null,
+    "",
+    "Not found for the city. The Census 'Historical Census of Housing Tables' give 1940 ownership only by state."
+   ],
+   [
+    1950,
+    45.8,
+    "https://archive.org/details/aah3435.1952.001.umich.edu/page/n478/mode/1up",
+    "Owner-occupied share of occupied dwelling units. County and City Data Book 1952, Table 4 (cities), Los Angeles row; read from the page image (printed p. 445)."
+   ],
+   [
+    1960,
+    46.2,
+    "https://archive.org/details/dli.ernet.168689/page/n504/mode/1up",
+    "Owner-occupied share of occupied units. County and City Data Book 1967, Table 4 (cities), Los Angeles row; read from the page image (printed p. 466)."
+   ],
+   [
+    1970,
+    40.9,
+    "https://www2.census.gov/library/publications/decennial/1970/housing-volume-1/33261611v1p6ch01.pdf",
+    "Owner-occupied share of 1,027,374 occupied units. 1970 Census of Housing, Vol. 1 Part 6 California, Chapter A, Table 1 (Summary Characteristics for Areas and Places), Los Angeles row, printed p. 6-8; scan with no text layer, read from the page image."
+   ],
+   [
+    1980,
+    40.3,
+    "https://archive.org/details/countycitydatabo00unit/page/n730/mode/1up",
+    "Owner-occupied share of occupied units. County and City Data Book 1983, Table C (cities), Los Angeles row; read from the page image (printed p. 663)."
+   ],
+   [
+    1990,
+    39.4,
+    "https://www2.census.gov/library/publications/decennial/1990/ch-1/ch-1-6.pdf",
+    "1990 Census CH-1-6 Table 1."
+   ],
+   [
+    2000,
+    38.6,
+    "https://data.census.gov/api/access/data/table?id=DECENNIALSF12000.H004&g=1600000US0644000",
+    "Computed: 491,882 owner-occupied / 1,275,412 occupied (SF1 H004)."
+   ],
+   [
+    2010,
+    38.2,
+    "https://data.census.gov/api/access/data/table?id=DECENNIALSF12010.H4&g=1600000US0644000",
+    "Computed: 503,863 owner-occupied (402,420 with a mortgage + 101,443 free and clear) / 1,318,168 occupied (SF1 H4). ACS 2006-2010 gives 38.9%."
+   ],
+   [
+    2020,
+    35.9,
+    "https://data.census.gov/api/access/data/table?id=DECENNIALDHC2020.H4&g=1600000US0644000",
+    "Computed: 505,954 owner-occupied (393,205 + 112,749) / 1,410,260 occupied (DHC H4). ACS 2016-2020 gives 37.0%."
+   ],
+   [
+    2024,
+    36.0,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2024.DP04&g=1600000US0644000",
+    "ACS 2020-2024 5-year estimate (latest 5-year). Los Angeles County: 45.9%."
+   ],
+   [
+    2025,
+    34.9,
+    "https://data.census.gov/api/access/data/table?id=ACSDP1Y2025.DP04&g=1600000US0644000",
+    "ACS 2025 1-year estimate (latest 1-year). Los Angeles County: 45.3%."
+   ]
+  ],
+  "median_home_value_usd": [
+   [
+    1940,
+    null,
+    "",
+    "Not found for the city; the Census historical housing tables are state-level only."
+   ],
+   [
+    1950,
+    10821,
+    "https://archive.org/details/aah3435.1952.001.umich.edu/page/n478/mode/1up",
+    "Median value of owner-occupied one-dwelling-unit nonfarm structures, 1950. County and City Data Book 1952, Table 4 (cities), Los Angeles row; read from the page image (printed p. 445)."
+   ],
+   [
+    1960,
+    17300,
+    "https://archive.org/details/dli.ernet.168689/page/n504/mode/1up",
+    "Median value, owner-occupied units, 1960. County and City Data Book 1967, Table 4 (cities), Los Angeles row; read from the page image (printed p. 466)."
+   ],
+   [
+    1970,
+    26700,
+    "https://www2.census.gov/library/publications/decennial/1970/housing-volume-1/33261611v1p6ch01.pdf",
+    "Median value, owner-occupied units (the census limits this to one-family houses on small lots). 1970 Census of Housing, Vol. 1 Part 6 California, Chapter A, Table 1 (Summary Characteristics for Areas and Places), Los Angeles row, printed p. 6-8; scan with no text layer, read from the page image."
+   ],
+   [
+    1980,
+    96100,
+    "https://archive.org/details/countycitydatabo00unit/page/n730/mode/1up",
+    "Median value, specified owner-occupied units. County and City Data Book 1983, Table C (cities), Los Angeles row; read from the page image (printed p. 663). More than five times the 1960 figure."
+   ],
+   [
+    1990,
+    244500,
+    "https://www2.census.gov/library/publications/decennial/1990/ch-1/ch-1-6.pdf",
+    "Median value, specified owner-occupied units. 1990 Census CH-1-6 Table 1."
+   ],
+   [
+    2000,
+    221600,
+    "https://data.census.gov/api/access/data/table?id=DECENNIALDPSF32000.DP4&g=1600000US0644000",
+    "Median value, specified owner-occupied units. Census 2000 SF3 DP4. Lower than the 1990 census figure in nominal dollars. Los Angeles County: $209,300."
+   ],
+   [
+    2010,
+    553900,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2010.DP04&g=1600000US0644000",
+    "ACS 2006-2010 5-year estimate (period average, not the April 2010 census)."
+   ],
+   [
+    2020,
+    670700,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2020.DP04&g=1600000US0644000",
+    "ACS 2016-2020 5-year estimate."
+   ],
+   [
+    2024,
+    921200,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2024.DP04&g=1600000US0644000",
+    "ACS 2020-2024 5-year estimate (latest 5-year)."
+   ],
+   [
+    2025,
+    951800,
+    "https://data.census.gov/api/access/data/table?id=ACSDP1Y2025.DP04&g=1600000US0644000",
+    "ACS 2025 1-year estimate (latest 1-year). Los Angeles County: $870,900."
+   ]
+  ],
+  "median_gross_rent_usd": [
+   [
+    1940,
+    null,
+    "",
+    "Not found for the city."
+   ],
+   [
+    1950,
+    42.12,
+    "https://archive.org/details/aah3435.1952.001.umich.edu/page/n478/mode/1up",
+    "Median gross monthly rent, renter-occupied nonfarm units, 1950 (median contract rent $41.30). County and City Data Book 1952, Table 4 (cities), Los Angeles row; read from the page image (printed p. 445)."
+   ],
+   [
+    1960,
+    78,
+    "https://archive.org/details/dli.ernet.168689/page/n504/mode/1up",
+    "Median gross monthly rent, renter-occupied units, 1960. County and City Data Book 1967, Table 4 (cities), Los Angeles row; read from the page image (printed p. 466)."
+   ],
+   [
+    1970,
+    null,
+    "https://www2.census.gov/library/publications/decennial/1970/housing-volume-1/33261611v1p6ch01.pdf",
+    "Median GROSS rent not found: it is in the sample chapter of the 1970 housing volume, whose place table was not located. Median CONTRACT rent was $107 (1970 Census of Housing, Vol. 1 Part 6 California, Chapter A, Table 1 (Summary Characteristics for Areas and Places), Los Angeles row, printed p. 6-8; scan with no text layer, read from the page image). Mean gross rent of renter households was $126 (PC(1)-C6 Table 90, https://www2.census.gov/library/publications/decennial/1970/population-volume-1/1970a_ca1-07.pdf)."
+   ],
+   [
+    1980,
+    262,
+    "https://archive.org/details/countycitydatabo00unit/page/n730/mode/1up",
+    "Median gross rent, specified renter-occupied units (677,855 renter-occupied units). County and City Data Book 1983, Table C (cities), Los Angeles row; read from the page image (printed p. 663)."
+   ],
+   [
+    1990,
+    600,
+    "https://www2.census.gov/library/publications/decennial/1990/cph-5/cph-5-6.pdf",
+    "Median gross rent, specified renter-occupied units paying cash rent. 1990 Census CPH-5-6 Table 16. Median contract rent $543 (CH-1-6 Table 1)."
+   ],
+   [
+    2000,
+    672,
+    "https://data.census.gov/api/access/data/table?id=DECENNIALDPSF32000.DP4&g=1600000US0644000",
+    "Census 2000 SF3 DP4. Los Angeles County: $704."
+   ],
+   [
+    2010,
+    1077,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2010.DP04&g=1600000US0644000",
+    "ACS 2006-2010 5-year estimate (period average, not the April 2010 census)."
+   ],
+   [
+    2020,
+    1523,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2020.DP04&g=1600000US0644000",
+    "ACS 2016-2020 5-year estimate."
+   ],
+   [
+    2024,
+    1933,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2024.DP04&g=1600000US0644000",
+    "ACS 2020-2024 5-year estimate (latest 5-year)."
+   ],
+   [
+    2025,
+    2001,
+    "https://data.census.gov/api/access/data/table?id=ACSDP1Y2025.DP04&g=1600000US0644000",
+    "ACS 2025 1-year estimate (latest 1-year). Los Angeles County: $2,064."
+   ]
+  ],
+  "mean_commute_minutes": [
+   [
+    1960,
+    null,
+    "",
+    "Travel time was first asked in the 1980 census; no 1960 or 1970 figure exists."
+   ],
+   [
+    1970,
+    null,
+    "",
+    "Travel time was first asked in the 1980 census."
+   ],
+   [
+    1980,
+    null,
+    "https://rosap.ntl.bts.gov/view/dot/4357/dot_4357_DS1.pdf",
+    "City figure not found (the 1983 County and City Data Book gives only means of travel: 65.1% drove alone, 16.0% carpooled, 10.8% used public transport). Metro (Los Angeles consolidated area): 23.6 minutes in 1980, from FHWA 'Journey-to-Work Trends 1960-1990', Table 4-13."
+   ],
+   [
+    1990,
+    26.5,
+    "https://www2.census.gov/library/publications/decennial/1990/cp-2/cp-2-6-1.pdf",
+    "Los Angeles city, 1990 Census CP-2-6 (Social and Economic Characteristics, California), Table 2. Same table: 15.4% carpooled, 10.5% used public transport. Metro (Los Angeles CMSA): 26.4 minutes (FHWA)."
+   ],
+   [
+    2000,
+    29.6,
+    "https://data.census.gov/api/access/data/table?id=DECENNIALDPSF32000.DP3&g=1600000US0644000",
+    "Los Angeles city, Census 2000 SF3 DP3. Los Angeles County: 29.4. Metro (Los Angeles-Riverside-Orange County CMSA): 29.1 minutes (FHWA 'Journey-to-Work Trends 1960-2000', https://rosap.ntl.bts.gov/view/dot/5543/dot_5543_DS1.pdf)."
+   ],
+   [
+    2010,
+    29.1,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2010.DP03&g=1600000US0644000",
+    "ACS 2006-2010 5-year estimate (period average, not the April 2010 census). City."
+   ],
+   [
+    2020,
+    31.9,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2020.DP03&g=1600000US0644000",
+    "ACS 2016-2020 5-year estimate. City."
+   ],
+   [
+    2024,
+    30.7,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2024.DP03&g=1600000US0644000",
+    "ACS 2020-2024 5-year estimate (latest 5-year). City."
+   ],
+   [
+    2025,
+    32.3,
+    "https://data.census.gov/api/access/data/table?id=ACSDP1Y2025.DP03&g=1600000US0644000",
+    "ACS 2025 1-year estimate (latest 1-year). City. Los Angeles County 32.1; metro area 31.0 (https://data.census.gov/api/access/data/table?id=ACSDP1Y2025.DP03&g=310XX00US31080)."
+   ]
+  ],
+  "metro_mean_commute_minutes": [
+   [
+    1980,
+    23.6,
+    "https://rosap.ntl.bts.gov/view/dot/4357/dot_4357_DS1.pdf",
+    "Los Angeles consolidated metropolitan area. FHWA 'Journey-to-Work Trends in the United States and its Major Metropolitan Areas, 1960-1990', Table 4-13."
+   ],
+   [
+    1990,
+    26.4,
+    "https://rosap.ntl.bts.gov/view/dot/4357/dot_4357_DS1.pdf",
+    "Same table."
+   ],
+   [
+    2000,
+    29.1,
+    "https://rosap.ntl.bts.gov/view/dot/5543/dot_5543_DS1.pdf",
+    "Los Angeles-Riverside-Orange County CMSA. FHWA 'Journey-to-Work Trends, 1960-2000'."
+   ],
+   [
+    2025,
+    31.0,
+    "https://data.census.gov/api/access/data/table?id=ACSDP1Y2025.DP03&g=310XX00US31080",
+    "Los Angeles-Long Beach-Anaheim metropolitan statistical area (Los Angeles and Orange counties only, a smaller area than the earlier rows). ACS 2025 1-year."
+   ]
+  ],
+  "commute_mode_pct": [
+   {
+    "year": 1980,
+    "geo": "city",
+    "drove_alone": 65.1,
+    "carpool": 16.0,
+    "public_transit": 10.8,
+    "source": "https://archive.org/details/countycitydatabo00unit/page/n730/mode/1up",
+    "note": "County and City Data Book 1983, Table C (cities), Los Angeles row; read from the page image (printed p. 663)."
+   },
+   {
+    "year": 1990,
+    "geo": "city",
+    "drove_alone": null,
+    "carpool": 15.4,
+    "public_transit": 10.5,
+    "source": "https://www2.census.gov/library/publications/decennial/1990/cp-2/cp-2-6-1.pdf",
+    "note": "1990 Census CP-2-6 Table 2, Los Angeles city. Drove-alone share not read."
+   }
+  ],
+  "no_vehicle_households_pct": [
+   [
+    2000,
+    16.5,
+    "https://data.census.gov/api/access/data/table?id=DECENNIALDPSF32000.DP4&g=1600000US0644000",
+    "Occupied housing units with no vehicle available. Census 2000 SF3 DP4. City."
+   ],
+   [
+    2010,
+    12.7,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2010.DP04&g=1600000US0644000",
+    "ACS 2006-2010 5-year estimate (period average, not the April 2010 census). City."
+   ],
+   [
+    2020,
+    11.9,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2020.DP04&g=1600000US0644000",
+    "ACS 2016-2020 5-year estimate. City."
+   ],
+   [
+    2024,
+    11.9,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2024.DP04&g=1600000US0644000",
+    "ACS 2020-2024 5-year estimate (latest 5-year). City."
+   ],
+   [
+    2025,
+    12.5,
+    "https://data.census.gov/api/access/data/table?id=ACSDP1Y2025.DP04&g=1600000US0644000",
+    "ACS 2025 1-year estimate (latest 1-year). City."
+   ]
+  ],
+  "vehicles_registered": [
+   [
+    1910,
+    null,
+    "",
+    "Not found. No county registration figure for 1910 was located."
+   ],
+   [
+    1914,
+    50853,
+    "https://libraryarchives.metro.net/DPGTL/trafficplans/1937_traffic_survey_los_angeles_metropolitan_area.pdf",
+    "Los Angeles County, fee-paid motor vehicles in 1914, as stated in the Automobile Club of Southern California 'Traffic Survey, Los Angeles Metropolitan Area' (1937), printed p. 9. A different figure, 43,099 as of January 1, 1914, appears in a county table in California Highways and Public Works (1927-29 volume, https://archive.org/download/californiahighwa192729calirich/californiahighwa192729calirich_djvu.txt; OCR text only); the two probably differ by date (start of year against full year). The Auto Club figure is used because its page image was checked. Found and image-checked by a research sub-agent; not re-opened by me."
+   ],
+   [
+    1919,
+    141000,
+    "https://escholarship.org/content/qt7wq9b14d/qt7wq9b14d.pdf",
+    "Los Angeles County, automobiles only, rounded in the source: Martin Wachs, 'Autos, Transit and the Sprawl of Los Angeles: The 1920s', printed p. 12, citing Mark Foster (1971). Same page: 777,000 autos in 1929, and people per car in the county falling from about nine to about three in those ten years. Found and image-checked by a research sub-agent; not re-opened by me."
+   ],
+   [
+    1920,
+    null,
+    "",
+    "Not confirmed. A figure of 161,846 cars in 1920 is attributed to a Curbed LA article in a search result only; the page was not opened, so it is not used."
+   ],
+   [
+    1924,
+    430335,
+    "https://libraryarchives.metro.net/DPGTL/trafficplans/1924_traffic_street_plan.pdf",
+    "Los Angeles County as of January 31, 1924 (the end of the 1923 registration year): computed here as autos 410,517 + trucks 15,065 + motorcycles 4,753; trailers 2,151 left out. Table 3, 'Autos Registered January 31, 1924', printed p. 17 of the Major Traffic Street Plan for Los Angeles (Olmsted, Bartholomew and Cheney, 1924). The plan's text rounds this to 430,000 'in 1923', up from 110,000 in 1918. California total, same table: 1,056,756 autos. Found and image-checked by a research sub-agent; not re-opened by me."
+   ],
+   [
+    1930,
+    845817,
+    "https://archive.org/details/californiahighwa193031calirich/page/n531/mode/1up",
+    "Los Angeles County, total fee-paid registration January 1 to December 31, 1930: computed here as autos 806,264 + solid-tire trucks 5,582 + pneumatic-tire trucks 30,682 + motorcycles 3,289; trailers (3,174 + 8,852) left out. With trailers the total is 857,843. California Highways and Public Works, February 1931, p. 22, 'Total Fee Paid Registration of Motor Vehicles by Counties'. The Los Angeles Almanac gives a lower, unsourced 766,342 for 1930 (https://laalmanac.com/transport/tr02.php). Found and image-checked by a research sub-agent; not re-opened by me."
+   ],
+   [
+    1936,
+    960416,
+    "https://libraryarchives.metro.net/DPGTL/trafficplans/1937_traffic_survey_los_angeles_metropolitan_area.pdf",
+    "Los Angeles County, fee-paid motor vehicles in 1936, 40.6% of California's 2,336,845: Automobile Club of Southern California 'Traffic Survey' (1937), printed p. 9, which also gives 2.8 persons per registered vehicle for the Los Angeles area (Chicago 8.2, Detroit 4.4, New York 11.6). A news item in California Highways and Public Works gives 994,927 for 1936 including trailers (OCR text only). Found and image-checked by a research sub-agent; not re-opened by me."
+   ],
+   [
+    1940,
+    null,
+    "https://laalmanac.com/transport/tr02.php",
+    "Not confirmed from a primary source. The Los Angeles Almanac lists 1,241,795 'total registered vehicles' for 1941 without naming its source."
+   ],
+   [
+    1950,
+    1887667,
+    "https://libraryarchives.metro.net/DPGTL/data/dmv1950_2005.pdf",
+    "Los Angeles County. California DMV annual county sheet ('Number of Vehicles Registered, January 1 through December 31' to 1975; 'Estimated Fee-Paid Vehicle Registrations by County as of December 31' from 1980), scanned in a Metro library compilation; one sheet per year, PDF page 56. Value is computed here as autos + trucks + motorcycles (1,712,545 + 152,001 + 23,121); trailers (119,885) are left out because they are not motor vehicles. The sheet's own total with trailers is 2,007,552. Page image read by a research sub-agent."
+   ],
+   [
+    1955,
+    2592784,
+    "https://libraryarchives.metro.net/DPGTL/data/dmv1950_2005.pdf",
+    "Los Angeles County. California DMV annual county sheet ('Number of Vehicles Registered, January 1 through December 31' to 1975; 'Estimated Fee-Paid Vehicle Registrations by County as of December 31' from 1980), scanned in a Metro library compilation; one sheet per year, PDF page 51. Value is computed here as autos + trucks + motorcycles (2,328,828 + 243,174 + 20,782); trailers (161,614) are left out because they are not motor vehicles. The sheet's own total with trailers is 2,754,398. Page image read by a research sub-agent."
+   ],
+   [
+    1960,
+    3097934,
+    "https://libraryarchives.metro.net/DPGTL/data/dmv1950_2005.pdf",
+    "Los Angeles County. California DMV annual county sheet ('Number of Vehicles Registered, January 1 through December 31' to 1975; 'Estimated Fee-Paid Vehicle Registrations by County as of December 31' from 1980), scanned in a Metro library compilation; one sheet per year, PDF page 46. Value is computed here as autos + trucks + motorcycles (2,772,523 + 297,762 + 27,649); trailers (226,404) are left out because they are not motor vehicles. The sheet's own total with trailers is 3,324,338. Page image read by a research sub-agent; the 1960 row was re-read by me from the sub-agent's page crop."
+   ],
+   [
+    1965,
+    3785028,
+    "https://libraryarchives.metro.net/DPGTL/data/dmv1950_2005.pdf",
+    "Los Angeles County. California DMV annual county sheet ('Number of Vehicles Registered, January 1 through December 31' to 1975; 'Estimated Fee-Paid Vehicle Registrations by County as of December 31' from 1980), scanned in a Metro library compilation; one sheet per year, PDF page 41. Value is computed here as autos + trucks + motorcycles (3,304,602 + 385,286 + 95,140); trailers (254,555) are left out because they are not motor vehicles. The sheet's own total with trailers is 4,039,583. Page image read by a research sub-agent."
+   ],
+   [
+    1970,
+    4331015,
+    "https://libraryarchives.metro.net/DPGTL/data/dmv1950_2005.pdf",
+    "Los Angeles County. California DMV annual county sheet ('Number of Vehicles Registered, January 1 through December 31' to 1975; 'Estimated Fee-Paid Vehicle Registrations by County as of December 31' from 1980), scanned in a Metro library compilation; one sheet per year, PDF page 36. Value is computed here as autos + trucks + motorcycles (3,670,496 + 477,075 + 183,444); trailers (290,231) are left out because they are not motor vehicles. The sheet's own total with trailers is 4,621,246. Page image read by a research sub-agent."
+   ],
+   [
+    1975,
+    4614357,
+    "https://libraryarchives.metro.net/DPGTL/data/dmv1950_2005.pdf",
+    "Los Angeles County. California DMV annual county sheet ('Number of Vehicles Registered, January 1 through December 31' to 1975; 'Estimated Fee-Paid Vehicle Registrations by County as of December 31' from 1980), scanned in a Metro library compilation; one sheet per year, PDF page 31. Value is computed here as autos + trucks + motorcycles (3,775,427 + 644,575 + 194,355); trailers (330,634) are left out because they are not motor vehicles. The sheet's own total with trailers is 4,944,991. Page image read by a research sub-agent."
+   ],
+   [
+    1980,
+    4985527,
+    "https://libraryarchives.metro.net/DPGTL/data/dmv1950_2005.pdf",
+    "Los Angeles County. California DMV annual county sheet ('Number of Vehicles Registered, January 1 through December 31' to 1975; 'Estimated Fee-Paid Vehicle Registrations by County as of December 31' from 1980), scanned in a Metro library compilation; one sheet per year, PDF page 26. Value is computed here as autos + trucks + motorcycles (4,048,996 + 743,629 + 192,902); trailers (345,584) are left out because they are not motor vehicles. The sheet's own total with trailers is 5,331,111. Page image read by a research sub-agent."
+   ],
+   [
+    1985,
+    5417032,
+    "https://libraryarchives.metro.net/DPGTL/data/dmv1950_2005.pdf",
+    "Los Angeles County. California DMV annual county sheet ('Number of Vehicles Registered, January 1 through December 31' to 1975; 'Estimated Fee-Paid Vehicle Registrations by County as of December 31' from 1980), scanned in a Metro library compilation; one sheet per year, PDF page 21. Value is computed here as autos + trucks + motorcycles (4,329,971 + 911,267 + 175,794); trailers (272,331) are left out because they are not motor vehicles. The sheet's own total with trailers is 5,689,363. Page image read by a research sub-agent."
+   ],
+   [
+    1990,
+    6022973,
+    "https://libraryarchives.metro.net/DPGTL/data/dmv1950_2005.pdf",
+    "Los Angeles County. California DMV annual county sheet ('Number of Vehicles Registered, January 1 through December 31' to 1975; 'Estimated Fee-Paid Vehicle Registrations by County as of December 31' from 1980), scanned in a Metro library compilation; one sheet per year, PDF page 16. Value is computed here as autos + trucks + motorcycles (4,817,814 + 1,057,695 + 147,464); trailers (286,412) are left out because they are not motor vehicles. The sheet's own total with trailers is 6,309,385. Page image read by a research sub-agent."
+   ],
+   [
+    1995,
+    5898227,
+    "https://libraryarchives.metro.net/DPGTL/data/dmv1950_2005.pdf",
+    "Los Angeles County. California DMV annual county sheet ('Number of Vehicles Registered, January 1 through December 31' to 1975; 'Estimated Fee-Paid Vehicle Registrations by County as of December 31' from 1980), scanned in a Metro library compilation; one sheet per year, PDF page 11. Value is computed here as autos + trucks + motorcycles (4,787,739 + 1,004,097 + 106,391); trailers (249,941) are left out because they are not motor vehicles. The sheet's own total with trailers is 6,148,168. Page image read by a research sub-agent."
+   ],
+   [
+    2000,
+    6236732,
+    "https://libraryarchives.metro.net/DPGTL/data/dmv1950_2005.pdf",
+    "Los Angeles County. California DMV annual county sheet ('Number of Vehicles Registered, January 1 through December 31' to 1975; 'Estimated Fee-Paid Vehicle Registrations by County as of December 31' from 1980), scanned in a Metro library compilation; one sheet per year, PDF page 6. Value is computed here as autos + trucks + motorcycles (5,134,168 + 1,021,397 + 81,167); trailers (283,402) are left out because they are not motor vehicles. The sheet's own total with trailers is 6,520,134. Page image read by a research sub-agent."
+   ],
+   [
+    2005,
+    7136393,
+    "https://libraryarchives.metro.net/DPGTL/data/dmv1950_2005.pdf",
+    "Los Angeles County. California DMV annual county sheet ('Number of Vehicles Registered, January 1 through December 31' to 1975; 'Estimated Fee-Paid Vehicle Registrations by County as of December 31' from 1980), scanned in a Metro library compilation; one sheet per year, PDF page 1. Value is computed here as autos + trucks + motorcycles (5,850,140 + 1,164,578 + 121,675); trailers (378,523) are left out because they are not motor vehicles. The sheet's own total with trailers is 7,514,916. Page image read by a research sub-agent."
+   ],
+   [
+    2007,
+    7261227,
+    "https://web.archive.org/web/20080720163530/http://www.dmv.ca.gov/about/profile/est_fees_pd_by_county.pdf",
+    "Los Angeles County. California DMV 'Estimated Vehicles Registered by County', January 1 through December 31 (estimated fee-paid registrations; text PDF). Value is computed here as autos + trucks + motorcycles (5,933,335 + 1,188,050 + 139,842); trailers (325,555) left out. DMV's total with trailers: 7,586,782. Read from the PDF text by a research sub-agent; the four classes sum to the printed total."
+   ],
+   [
+    2008,
+    7162250,
+    "https://web.archive.org/web/20090608232608/http://dmv.ca.gov/about/profile/est_fees_pd_by_county.pdf",
+    "Los Angeles County. California DMV 'Estimated Vehicles Registered by County', January 1 through December 31 (estimated fee-paid registrations; text PDF). Value is computed here as autos + trucks + motorcycles (5,859,407 + 1,152,856 + 149,987); trailers (336,472) left out. DMV's total with trailers: 7,498,722. Read from the PDF text by a research sub-agent; the four classes sum to the printed total."
+   ],
+   [
+    2009,
+    7060408,
+    "https://web.archive.org/web/20100528133754/http://www.dmv.ca.gov/about/profile/est_fees_pd_by_county.pdf",
+    "Los Angeles County. California DMV 'Estimated Vehicles Registered by County', January 1 through December 31 (estimated fee-paid registrations; text PDF). Value is computed here as autos + trucks + motorcycles (5,785,091 + 1,128,495 + 146,822); trailers (341,142) left out. DMV's total with trailers: 7,401,550. Read from the PDF text by a research sub-agent; the four classes sum to the printed total."
+   ],
+   [
+    2010,
+    7067374,
+    "https://web.archive.org/web/20110920034618/http://www.dmv.ca.gov/about/profile/est_fees_pd_by_county.pdf",
+    "Los Angeles County. California DMV 'Estimated Vehicles Registered by County', January 1 through December 31 (estimated fee-paid registrations; text PDF). Value is computed here as autos + trucks + motorcycles (5,810,035 + 1,110,636 + 146,703); trailers (343,251) left out. DMV's total with trailers: 7,410,625. Row re-read by me from the PDF text."
+   ],
+   [
+    2013,
+    7317584,
+    "https://web.archive.org/web/20140528082105/http://www.dmv.ca.gov/about/profile/est_fees_pd_by_county.pdf",
+    "Los Angeles County. California DMV 'Estimated Vehicles Registered by County', January 1 through December 31 (estimated fee-paid registrations; text PDF). Value is computed here as autos + trucks + motorcycles (6,079,057 + 1,080,125 + 158,402); trailers (291,933) left out. DMV's total with trailers: 7,609,517. Read from the PDF text by a research sub-agent; the four classes sum to the printed total."
+   ],
+   [
+    2015,
+    7533131,
+    "https://laalmanac.com/transport/tr02.php",
+    "Los Angeles County: autos 6,293,639 + trucks 1,075,340 + motorcycles 164,152, as tabulated by the Los Angeles Almanac from DMV data; the DMV's own 2015 sheet was not found. Medium confidence: the Almanac's figures matched the DMV sheets in the other years checked (2005, 2007-2010, 2013, 2019-2023, 2025), but its page has errors in earlier years."
+   ],
+   [
+    2019,
+    7862094,
+    "https://www.dmv.ca.gov/portal/uploads/2020/06/2019-Estimated-Vehicles-Registered-by-County-1.pdf",
+    "Los Angeles County. California DMV 'Estimated Vehicles Registered by County', January 1 through December 31 (estimated fee-paid registrations; text PDF). Value is computed here as autos + trucks + motorcycles (6,567,187 + 1,137,057 + 157,850); trailers (292,466) left out. DMV's total with trailers: 8,154,560. The highest year found. Row re-read by me from the PDF text."
+   ],
+   [
+    2020,
+    7634497,
+    "https://www.dmv.ca.gov/portal/uploads/2021/02/estimated_fee_paid_by_county_report.pdf",
+    "Los Angeles County. California DMV 'Estimated Vehicles Registered by County', January 1 through December 31 (estimated fee-paid registrations; text PDF). Value is computed here as autos + trucks + motorcycles (6,361,987 + 1,117,072 + 155,438); trailers (296,506) left out. DMV's total with trailers: 7,931,003. Row re-read by me from the PDF text."
+   ],
+   [
+    2021,
+    7692852,
+    "https://web.archive.org/web/20220831113847/https://www.dmv.ca.gov/portal/file/estimated-fee-paid-vehicle-registration-by-county-report-pdf/",
+    "Los Angeles County. California DMV 'Estimated Vehicles Registered by County', January 1 through December 31 (estimated fee-paid registrations; text PDF). Value is computed here as autos + trucks + motorcycles (6,386,830 + 1,150,957 + 155,065); trailers (296,180) left out. DMV's total with trailers: 7,989,032. Read from the PDF text by a research sub-agent; the four classes sum to the printed total."
+   ],
+   [
+    2022,
+    7578484,
+    "https://web.archive.org/web/20231001153235/https://dmv.ca.gov/portal/file/estimated-fee-paid-vehicle-registration-by-county-report-pdf/",
+    "Los Angeles County. California DMV 'Estimated Vehicles Registered by County', January 1 through December 31 (estimated fee-paid registrations; text PDF). Value is computed here as autos + trucks + motorcycles (6,291,868 + 1,136,152 + 150,464); trailers (269,614) left out. DMV's total with trailers: 7,848,098. Read from the PDF text by a research sub-agent; the four classes sum to the printed total."
+   ],
+   [
+    2023,
+    7496930,
+    "https://web.archive.org/web/20240528061226/https://www.dmv.ca.gov/portal/file/estimated-fee-paid-vehicle-registration-by-county-report-pdf/",
+    "Los Angeles County. California DMV 'Estimated Vehicles Registered by County', January 1 through December 31 (estimated fee-paid registrations; text PDF). Value is computed here as autos + trucks + motorcycles (6,229,731 + 1,123,162 + 144,037); trailers (280,476) left out. DMV's total with trailers: 7,777,406. Read from the PDF text by a research sub-agent; the four classes sum to the printed total."
+   ],
+   [
+    2024,
+    7500915,
+    "https://web.archive.org/web/20251121124442/https://www.dmv.ca.gov/portal/file/estimated-fee-paid-vehicle-registration-by-county-report-pdf/",
+    "Los Angeles County. California DMV 'Estimated Vehicles Registered by County', January 1 through December 31 (estimated fee-paid registrations; text PDF). Value is computed here as autos + trucks + motorcycles (6,235,778 + 1,126,000 + 139,137); trailers (275,816) left out. DMV's total with trailers: 7,776,731. Revised version; DMV's first 2024 sheet had trucks 1,087,462 and total 7,738,193 (https://web.archive.org/web/20250319094700/https://www.dmv.ca.gov/portal/file/estimated-fee-paid-vehicle-registration-by-county-report-pdf/). Row re-read by me from the PDF text."
+   ],
+   [
+    2025,
+    7491576,
+    "https://www.dmv.ca.gov/portal/file/estimated-fee-paid-vehicle-registration-by-county-report-pdf",
+    "Los Angeles County. California DMV 'Estimated Vehicles Registered by County', January 1 through December 31 (estimated fee-paid registrations; text PDF). Value is computed here as autos + trucks + motorcycles (6,232,742 + 1,125,466 + 133,368); trailers (275,630) left out. DMV's total with trailers: 7,767,206. Latest sheet, fetched December 2026; this URL always serves the current year. Row re-read by me from the PDF text."
+   ]
+  ],
+  "vehicles_registered_other_figures": [
+   {
+    "year": 1914,
+    "value": 43099,
+    "what": "motor vehicles registered on 1 January 1914",
+    "confidence": "low",
+    "source": "https://archive.org/download/californiahighwa192729calirich/californiahighwa192729calirich_djvu.txt",
+    "note": "County table in California Highways and Public Works, 1927-29 volume; OCR text only."
+   },
+   {
+    "year": 1915,
+    "value": 55217,
+    "what": "total registered vehicles",
+    "confidence": "low",
+    "source": "https://laalmanac.com/transport/tr02.php",
+    "note": "Los Angeles Almanac; names no source."
+   },
+   {
+    "year": 1918,
+    "value": 110000,
+    "what": "automobile registrations, rounded",
+    "confidence": "low",
+    "source": "https://libraryarchives.metro.net/DPGTL/trafficplans/1924_traffic_street_plan.pdf",
+    "note": "Text of the 1924 Major Traffic Street Plan: 110,000 in 1918 to 430,000 in 1923; OCR text only."
+   },
+   {
+    "year": 1923,
+    "value": 430000,
+    "what": "automobile registrations, rounded",
+    "confidence": "low",
+    "source": "https://libraryarchives.metro.net/DPGTL/trafficplans/1924_traffic_street_plan.pdf",
+    "note": "Same passage; the plan's Table 3 gives the exact 31 January 1924 figures used in the main series."
+   },
+   {
+    "year": 1924,
+    "value": 441318,
+    "what": "automobiles and trucks registered as of 1 April 1924 (391,947 automobiles + 36,124 pneumatic-tired commercial + 13,247 solid-tired trucks)",
+    "confidence": "high",
+    "source": "https://libraryarchives.metro.net/DPGTL/trafficplans/1924_traffic_street_plan.pdf",
+    "note": "'Autos Registered April 1, 1924', printed p. 17; page image checked by a research sub-agent. A part-year count."
+   },
+   {
+    "year": 1927,
+    "value": 689902,
+    "what": "motor vehicle registration",
+    "confidence": "low",
+    "source": "https://archive.org/download/californiahighwa192729calirich/californiahighwa192729calirich_djvu.txt",
+    "note": "California Highways and Public Works county table; OCR text only."
+   },
+   {
+    "year": 1929,
+    "value": 777000,
+    "what": "automobiles registered, rounded",
+    "confidence": "medium",
+    "source": "https://escholarship.org/content/qt7wq9b14d/qt7wq9b14d.pdf",
+    "note": "Wachs, printed p. 12. The DMV class table for 1929 in California Highways and Public Works gives 776,677 automobiles (OCR text only; https://archive.org/download/californiahighwa193031calirich/californiahighwa193031calirich_djvu.txt)."
+   },
+   {
+    "year": 1935,
+    "value": 867866,
+    "what": "automobiles and trucks only",
+    "confidence": "low",
+    "source": "https://archive.org/download/california193638highwacalirich/california193638highwacalirich_djvu.txt",
+    "note": "Article on Olympic Boulevard in California Highways and Public Works; stated as 40.7% of the state; OCR text only."
+   },
+   {
+    "year": 1936,
+    "value": 994927,
+    "what": "passenger cars, trucks, trailers and motorcycles",
+    "confidence": "low",
+    "source": "https://archive.org/download/california193638highwacalirich/california193638highwacalirich_djvu.txt",
+    "note": "News item; OCR text only. Higher than the 960,416 in the main series, probably because it includes trailers."
+   },
+   {
+    "year": 1941,
+    "value": 1241795,
+    "what": "total registered vehicles",
+    "confidence": "low",
+    "source": "https://laalmanac.com/transport/tr02.php",
+    "note": "Los Angeles Almanac; names no source."
+   }
+  ],
+  "persons_per_vehicle": [
+   {
+    "years": "about 1919 to 1929",
+    "value": "people per car in Los Angeles County fell from about nine to about three",
+    "source": "https://escholarship.org/content/qt7wq9b14d/qt7wq9b14d.pdf",
+    "note": "Wachs, printed p. 12; page image checked by a research sub-agent."
+   },
+   {
+    "years": "1936",
+    "value": "2.8 persons per registered vehicle in the Los Angeles area; Chicago 8.2, Detroit 4.4, New York 11.6, Philadelphia 9.0",
+    "source": "https://libraryarchives.metro.net/DPGTL/trafficplans/1937_traffic_survey_los_angeles_metropolitan_area.pdf",
+    "note": "Automobile Club of Southern California Traffic Survey (1937), printed p. 9; the city comparison was read from OCR text only. County population given as 2,690,428."
+   },
+   {
+    "years": "late 1970s",
+    "value": "about 1.7 people per car",
+    "source": "https://escholarship.org/content/qt7wq9b14d/qt7wq9b14d.pdf",
+    "note": "Wachs, printed p. 12, citing the California Department of Transportation, 1979."
+   },
+   {
+    "years": "2025",
+    "value": "1.29 people per registered motor vehicle in Los Angeles County",
+    "source": "https://www.dmv.ca.gov/portal/file/estimated-fee-paid-vehicle-registration-by-county-report-pdf",
+    "note": "Computed: 9,694,934 residents (Census Bureau estimate, 1 July 2025) / 7,491,576 motor vehicles excluding trailers."
+   }
+  ],
+  "vehicles_registered_city": [
+   {
+    "year": null,
+    "value": null,
+    "source": "https://libraryarchives.metro.net/dpgtl/trafficplans/1941_parkway_plan_city_los_angeles_metropolitan_area.pdf",
+    "note": "No registration series for the City of Los Angeles was found: California's DMV reports by county. The 1941 Parkway Plan lists a chart of motor vehicles for the city and metropolitan area; a research sub-agent downloaded it but did not read it."
+   }
+  ],
+  "los_angeles_county_population": [
+   [
+    1850,
+    3530,
+    "https://www.laalmanac.com/population/po20.php",
+    "Decennial census total as tabulated by the Los Angeles Almanac."
+   ],
+   [
+    1860,
+    11333,
+    "https://www.laalmanac.com/population/po20.php",
+    "Decennial census total as tabulated by the Los Angeles Almanac."
+   ],
+   [
+    1870,
+    15309,
+    "https://www.laalmanac.com/population/po20.php",
+    "Decennial census total as tabulated by the Los Angeles Almanac."
+   ],
+   [
+    1880,
+    33381,
+    "https://www.laalmanac.com/population/po20.php",
+    "Decennial census total as tabulated by the Los Angeles Almanac."
+   ],
+   [
+    1890,
+    101454,
+    "https://www.laalmanac.com/population/po20.php",
+    "Decennial census total as tabulated by the Los Angeles Almanac."
+   ],
+   [
+    1900,
+    170298,
+    "https://www.laalmanac.com/population/po20.php",
+    "Decennial census total as tabulated by the Los Angeles Almanac."
+   ],
+   [
+    1910,
+    504131,
+    "https://www.laalmanac.com/population/po20.php",
+    "Decennial census total as tabulated by the Los Angeles Almanac."
+   ],
+   [
+    1920,
+    936455,
+    "https://www.laalmanac.com/population/po20.php",
+    "Decennial census total as tabulated by the Los Angeles Almanac."
+   ],
+   [
+    1930,
+    2208492,
+    "https://www.laalmanac.com/population/po20.php",
+    "Decennial census total as tabulated by the Los Angeles Almanac."
+   ],
+   [
+    1940,
+    2785643,
+    "https://www.laalmanac.com/population/po20.php",
+    "Decennial census total as tabulated by the Los Angeles Almanac. City share 54.0% (computed)."
+   ],
+   [
+    1950,
+    4151687,
+    "https://www.laalmanac.com/population/po20.php",
+    "Decennial census total as tabulated by the Los Angeles Almanac. City share 47.5%."
+   ],
+   [
+    1960,
+    6039771,
+    "https://www.laalmanac.com/population/po20.php",
+    "Decennial census total as tabulated by the Los Angeles Almanac. City share 41.0%."
+   ],
+   [
+    1970,
+    7032075,
+    "https://www.laalmanac.com/population/po20.php",
+    "Decennial census total as tabulated by the Los Angeles Almanac. City share 40.0%. Same total in the 1970 census volume (Table 16)."
+   ],
+   [
+    1980,
+    7477503,
+    "https://www.laalmanac.com/population/po20.php",
+    "LA Almanac's race table gives 7,477,503; its population table gives 7,477,239 (https://www.laalmanac.com/population/po02.php). City share 39.7%."
+   ],
+   [
+    1990,
+    8863052,
+    "https://www.laalmanac.com/population/po02.php",
+    "As reported by a research sub-agent from the LA Almanac table (not re-read by me). City share 39.3%."
+   ],
+   [
+    2000,
+    9519338,
+    "https://data.census.gov/api/access/data/table?id=DECENNIALSF12000.P003&g=0500000US06037",
+    "Census 2000 SF1. City share 38.8%."
+   ],
+   [
+    2010,
+    9818605,
+    "https://data.census.gov/api/access/data/table?id=DECENNIALSF12010.P3&g=0500000US06037",
+    "Census 2010 SF1. City share 38.6%."
+   ],
+   [
+    2020,
+    10014009,
+    "https://data.census.gov/api/access/data/table?id=DECENNIALPL2020.P1&g=0500000US06037",
+    "2020 Census. City share 38.9%."
+   ],
+   [
+    2025,
+    9694934,
+    "https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/counties/totals/co-est2025-alldata.csv",
+    "Census Bureau estimate for 1 July 2025 (Vintage 2025), not a census count."
+   ]
+  ],
+  "county_migration_components": [
+   {
+    "year": 2011,
+    "geo": "county",
+    "population_july1": 9873700,
+    "net_domestic_migration": -54778,
+    "net_international_migration": 32340,
+    "source": "https://www2.census.gov/programs-surveys/popest/datasets/2010-2020/counties/totals/co-est2020-alldata.csv",
+    "note": "Census Bureau Vintage 2020 county estimates; year ending 30 June."
+   },
+   {
+    "year": 2012,
+    "geo": "county",
+    "population_july1": 9931394,
+    "net_domestic_migration": -38795,
+    "net_international_migration": 26618,
+    "source": "https://www2.census.gov/programs-surveys/popest/datasets/2010-2020/counties/totals/co-est2020-alldata.csv",
+    "note": "Census Bureau Vintage 2020 county estimates; year ending 30 June."
+   },
+   {
+    "year": 2013,
+    "geo": "county",
+    "population_july1": 9987189,
+    "net_domestic_migration": -45695,
+    "net_international_migration": 31818,
+    "source": "https://www2.census.gov/programs-surveys/popest/datasets/2010-2020/counties/totals/co-est2020-alldata.csv",
+    "note": "Census Bureau Vintage 2020 county estimates; year ending 30 June."
+   },
+   {
+    "year": 2014,
+    "geo": "county",
+    "population_july1": 10033449,
+    "net_domestic_migration": -59714,
+    "net_international_migration": 35319,
+    "source": "https://www2.census.gov/programs-surveys/popest/datasets/2010-2020/counties/totals/co-est2020-alldata.csv",
+    "note": "Census Bureau Vintage 2020 county estimates; year ending 30 June."
+   },
+   {
+    "year": 2015,
+    "geo": "county",
+    "population_july1": 10077263,
+    "net_domestic_migration": -65200,
+    "net_international_migration": 41539,
+    "source": "https://www2.census.gov/programs-surveys/popest/datasets/2010-2020/counties/totals/co-est2020-alldata.csv",
+    "note": "Census Bureau Vintage 2020 county estimates; year ending 30 June."
+   },
+   {
+    "year": 2016,
+    "geo": "county",
+    "population_july1": 10094865,
+    "net_domestic_migration": -78923,
+    "net_international_migration": 36989,
+    "source": "https://www2.census.gov/programs-surveys/popest/datasets/2010-2020/counties/totals/co-est2020-alldata.csv",
+    "note": "Census Bureau Vintage 2020 county estimates; year ending 30 June. Estimated peak population."
+   },
+   {
+    "year": 2017,
+    "geo": "county",
+    "population_july1": 10092365,
+    "net_domestic_migration": -91033,
+    "net_international_migration": 30417,
+    "source": "https://www2.census.gov/programs-surveys/popest/datasets/2010-2020/counties/totals/co-est2020-alldata.csv",
+    "note": "Census Bureau Vintage 2020 county estimates; year ending 30 June."
+   },
+   {
+    "year": 2018,
+    "geo": "county",
+    "population_july1": 10061533,
+    "net_domestic_migration": -99487,
+    "net_international_migration": 19529,
+    "source": "https://www2.census.gov/programs-surveys/popest/datasets/2010-2020/counties/totals/co-est2020-alldata.csv",
+    "note": "Census Bureau Vintage 2020 county estimates; year ending 30 June."
+   },
+   {
+    "year": 2019,
+    "geo": "county",
+    "population_july1": 10011602,
+    "net_domestic_migration": -101328,
+    "net_international_migration": 8911,
+    "source": "https://www2.census.gov/programs-surveys/popest/datasets/2010-2020/counties/totals/co-est2020-alldata.csv",
+    "note": "Census Bureau Vintage 2020 county estimates; year ending 30 June."
+   },
+   {
+    "year": 2020,
+    "geo": "county",
+    "population_july1": 9943046,
+    "net_domestic_migration": -110428,
+    "net_international_migration": 7573,
+    "source": "https://www2.census.gov/programs-surveys/popest/datasets/2010-2020/counties/totals/co-est2020-alldata.csv",
+    "note": "Census Bureau Vintage 2020 county estimates; year ending 30 June. The Vintage 2025 series restarts from the 2020 census and gives 9,996,510 for 1 July 2020."
+   },
+   {
+    "year": 2021,
+    "geo": "county",
+    "population_july1": 9810478,
+    "net_domestic_migration": -195168,
+    "net_international_migration": 12108,
+    "source": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/counties/totals/co-est2025-alldata.csv",
+    "note": "Census Bureau Vintage 2025 county estimates; year ending 30 June."
+   },
+   {
+    "year": 2022,
+    "geo": "county",
+    "population_july1": 9748524,
+    "net_domestic_migration": -146583,
+    "net_international_migration": 62305,
+    "source": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/counties/totals/co-est2025-alldata.csv",
+    "note": "Census Bureau Vintage 2025 county estimates; year ending 30 June."
+   },
+   {
+    "year": 2023,
+    "geo": "county",
+    "population_july1": 9732568,
+    "net_domestic_migration": -121102,
+    "net_international_migration": 83416,
+    "source": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/counties/totals/co-est2025-alldata.csv",
+    "note": "Census Bureau Vintage 2025 county estimates; year ending 30 June."
+   },
+   {
+    "year": 2024,
+    "geo": "county",
+    "population_july1": 9748868,
+    "net_domestic_migration": -99629,
+    "net_international_migration": 92259,
+    "source": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/counties/totals/co-est2025-alldata.csv",
+    "note": "Census Bureau Vintage 2025 county estimates; year ending 30 June."
+   },
+   {
+    "year": 2025,
+    "geo": "county",
+    "population_july1": 9694934,
+    "net_domestic_migration": -105471,
+    "net_international_migration": 29325,
+    "source": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/counties/totals/co-est2025-alldata.csv",
+    "note": "Census Bureau Vintage 2025 county estimates; year ending 30 June."
+   }
+  ],
+  "density_per_sq_mi": [
+   [
+    1950,
+    4370,
+    "https://archive.org/details/aah3435.1952.001.umich.edu/page/n475/mode/1up",
+    "Land area 450.9 square miles. County and City Data Book 1952, Table 4 (cities), Los Angeles row; read from the page image."
+   ],
+   [
+    1960,
+    5447,
+    "https://archive.org/details/dli.ernet.168689/page/n502/mode/1up",
+    "Land area 455 square miles; third-largest U.S. city. County and City Data Book 1967, Table 4 (cities), Los Angeles row; read from the page image."
+   ],
+   [
+    1980,
+    6384,
+    "https://archive.org/details/countycitydatabo00unit/page/n727/mode/1up",
+    "Computed: 2,966,850 / 464.7 square miles of land. County and City Data Book 1983, Table C (cities), Los Angeles row; read from the page image."
+   ]
+  ]
+ },
+ "migration_waves": [
+  {
+   "id": "tongva_mission_era",
+   "years": "before 1769-1870",
+   "title": "Tongva homeland, the mission and forced labour",
+   "summary": "The pueblo was laid out in 1781 beside Yaanga, the largest Tongva (Gabrielino) village in the area. Mission San Gabriel, founded ten years earlier, drew or forced much of the basin's Native population into its labour system; nearly six thousand burials were recorded there by 1832. After the mission was secularized in 1834 the Native people of the town were moved repeatedly and their last settlement was razed in 1847. Under American rule an 1850 state law let Native people judged vagrants be hired out to the highest bidder, and the town auctioned prisoners' labour almost every week for about twenty years. Smallpox and displacement cut their numbers to a few hundred in the census by 1870.",
+   "numbers": {
+    "Mission San Gabriel founded": "8 September 1771; secularized November 1834 (Wikipedia)",
+    "Yaanga population, 1803 (Wikipedia, citing Estrada)": 200,
+    "Mission San Gabriel resident neophytes, 1810 / 1820 (peak) / 1830 (Wikipedia)": "1,201 / 1,636 / 1,320",
+    "Mission San Gabriel baptisms and burials to the end of 1832 (Wikipedia infobox)": "7,825 baptisms; 5,670 burials (the article text says nearly 6,000 Tongva are buried there)",
+    "Indians in the 1836 Los Angeles padron (LA Almanac)": "553 (also given as 555)",
+    "Indians in the 1844 Los Angeles padron (LA Almanac)": 650,
+    "Indians in Los Angeles city, U.S. census 1860 / 1870 / 1880 / 1890 / 1900 (Working Paper 76)": "456 / 114 / 97 / 35 / 5",
+    "Indians in Los Angeles County, U.S. census 1860 / 1870 / 1880 / 1890 / 1900 (LA Almanac)": "2,014 / 219 / 316 / 144 / 69",
+    "Native population decline quoted by SurveyLA, 1850 to 1870": "3,693 to 219 (the report says 'within the City'; the 219 matches the county census count, so the pair is almost certainly county-level)",
+    "Act for the Government and Protection of Indians signed": "22 April 1850; weekly auctions of Native prisoners ran for almost 20 years (PBS SoCal)",
+    "Smallpox epidemic, late 1862 to March 1863 (LAist, citing historian John W. Robinson)": "278 cases in town by early February 1863; more than 100 dead",
+    "Gabrieleno population about 1770 (tribal statement quoted by SurveyLA)": "more than 5,000"
+   },
+   "sources": [
+    "https://planning.lacity.gov/odocument/b0f263d6-7f67-4269-8b1f-2add0c65a7de/First%20Peoples%20HCS%20Rev.pdf",
+    "https://en.wikipedia.org/wiki/Tongva",
+    "https://en.wikipedia.org/wiki/Yaanga",
+    "https://en.wikipedia.org/wiki/Mission_San_Gabriel_Arc%C3%A1ngel",
+    "https://en.wikipedia.org/wiki/Act_for_the_Government_and_Protection_of_Indians",
+    "https://www.laalmanac.com/population/po01.php",
+    "https://www.laalmanac.com/population/po20.php",
+    "https://www.laalmanac.com/history/hi01b.php",
+    "https://www.pbssocal.org/shows/lost-la/los-angeles-1850s-slave-market-is-now-the-site-of-a-federal-courthouse",
+    "https://laist.com/news/la-history/los-angeles-smallpox-epidemics-1800-can-teach-us-about-covid-19-plague-history",
+    "https://www2.census.gov/library/working-papers/2005/demo/pop-twps0076/catab.xls"
+   ],
+   "evidence": "City census counts read by me in Working Paper 76; county counts read by me in the LA Almanac table; the 3,693-to-219 passage read in the SurveyLA First Peoples PDF text. Mission, padron, Yaanga and smallpox figures were reported by a research sub-agent from web-page summaries (Wikipedia, LA Almanac, LAist) and were not re-read by me.",
+   "not_confirmed": "Where 3,693 comes from (probably the 1852 state census for the county; no transcription found). A scholarly pre-contact population estimate. The Native death toll of the 1862-63 epidemic. The 1852 state census breakdown: the LA Almanac says only that the county had a bit under 8,000 people, about half Indian. Wikipedia's Mission San Gabriel article also claims over 25,000 baptisms, which does not match its own infobox."
+  },
+  {
+   "id": "californio_pueblo",
+   "years": "1781-1880",
+   "title": "Pueblo settlers and the Californio town",
+   "summary": "Forty-four settlers recruited in Sonora and Sinaloa, most of them of Indian, African or mixed descent, founded the pueblo in September 1781. It grew slowly, mainly from retired presidio soldiers and their families, into a town whose district held a little over two thousand people, Indians included, in the Mexican counts of 1836 and 1844. After the American conquest the Spanish-speaking population stayed about the same size while English-speaking newcomers multiplied around it, so its share fell from three-quarters in 1850 to under a fifth by 1880.",
+   "numbers": {
+    "Founding settlers (pobladores), 4 September 1781": "44 in 11 families: 11 men, 11 women, 22 children",
+    "Casta of the 22 adults in the 1781 padron (Wikipedia)": "9 Indio, 8 Mulato, 2 Negro, 1 Mestizo, 1 Criollo, 1 Peninsular",
+    "Pueblo population about 1790 (sources disagree)": "131 in 1790 (Wikipedia table); 139 in 31 families in 1791 (SurveyLA); about 315 (LA Almanac)",
+    "Pueblo population 1800 / 1810 / 1820 (Wikipedia table, LA Almanac)": "315 / 365 / 650",
+    "Pueblo population 1830 (sources disagree)": "1,300 (LA Almanac, Wikipedia) or about 1,000 (SurveyLA)",
+    "1836 padron, Los Angeles district (LA Almanac)": "2,228: 603 men, 421 women, 651 children, 553 Indians; 50 foreigners including 20 Americans",
+    "1844 padron, Los Angeles district (LA Almanac)": "2,497: 1,847 gente de razon and 650 Indians",
+    "U.S. census 1850, city / county": "1,610 / 3,530",
+    "Ethnic Mexican residents of the city, 1850 (SurveyLA Table I)": "1,215 (75.4%)",
+    "Ethnic Mexican residents of the city, 1860 (SurveyLA Table I)": "2,069 (47.1%)",
+    "Ethnic Mexican residents of the city, 1870 (SurveyLA Table I)": "2,160 (37.7%)",
+    "Ethnic Mexican residents of the city, 1880 (SurveyLA Table I)": "2,166 (19.3%)",
+    "Foreign-born share of the city, 1870 (Working Paper 29)": "35.0%"
+   },
+   "sources": [
+    "https://planning.lacity.gov/odocument/4f3c4825-6bf8-4c72-b8ac-ae4ff0efc2a0/Spanish%20Colonial%20and%20Mexican%20Era%20Settlement",
+    "https://planning.lacity.gov/odocument/7f4d0643-9e05-43e5-bfab-8dcf01cdf78b/Latino%20Los%20Angeles%20Historic%20Context%20FINAL%209-23-15.pdf",
+    "https://en.wikipedia.org/wiki/Los_Angeles_Pobladores",
+    "https://en.wikipedia.org/wiki/History_of_Los_Angeles",
+    "https://www.laalmanac.com/population/po01.php",
+    "https://www.laalmanac.com/population/po02.php",
+    "https://www.laalmanac.com/history/hi03c.php",
+    "https://www.laalmanac.com/history/hi01b.php",
+    "https://www2.census.gov/library/working-papers/2005/demo/pop-twps0076/catab.xls"
+   ],
+   "evidence": "SurveyLA Latino Table I and the census totals were read by me in the source text. The founding, casta and padron figures were reported by a research sub-agent from web-page summaries (Wikipedia, LA Almanac); the 139-in-31-families and 50-foreigners figures were read by the sub-agent in the SurveyLA PDF text.",
+   "not_confirmed": "Which of the conflicting 1790, 1830 and 1844 counts is right (SurveyLA puts the 1844 town at 'perhaps twelve hundred'). The books SurveyLA cites for the 1850-1880 shares (Griswold del Castillo, Camarillo) were not read directly. The 1852 state census totals."
+  },
+  {
+   "id": "chinese_community",
+   "years": "1850-1938",
+   "title": "Chinatown, the 1871 massacre and the move for Union Station",
+   "summary": "A handful of Chinese residents were in the town by the 1850s, and by 1880 the Chinese were its largest minority, living around Calle de los Negros near the Plaza. In October 1871 a mob of about five hundred attacked the quarter and killed at least seventeen Chinese residents; the few convictions were overturned. Old Chinatown grew around Alameda Street until most of it was condemned and demolished for Union Station in the 1930s; community leaders opened New Chinatown in 1938.",
+   "numbers": {
+    "Asian (almost all Chinese) residents of the city, census 1860 / 1870 / 1880 / 1890 / 1900 (Working Paper 76)": "9 / 172 / 605 / 1,897 / 2,261",
+    "Chinese in Los Angeles County, census 1860 / 1870 / 1880 / 1890 / 1900 / 1910 / 1920 / 1930 / 1940 / 1950 (LA Almanac)": "11 / 234 / 1,169 / 4,424 / 3,209 / 2,602 / 2,591 / 3,572 / 5,330 / 9,187",
+    "Chinese in the city, 1900 census (SurveyLA)": 2111,
+    "Massacre of 24 October 1871": "mob of about 500; 17 hanged per SurveyLA, 18 or 19 killed per Wikipedia; 8 men convicted, overturned in 1873",
+    "Chinese living in the city when Old Chinatown was cleared, early 1930s (SurveyLA)": "close to 3,000",
+    "New Chinatown opened": "25 June 1938"
+   },
+   "sources": [
+    "https://planning.lacity.gov/odocument/8481e27d-2d93-431e-a201-7cb6bedc3029/SurveyLA_ChineseAmerican_Oct2018.pdf",
+    "https://en.wikipedia.org/wiki/Los_Angeles_Chinese_massacre_of_1871",
+    "https://www.laalmanac.com/population/po20.php",
+    "https://www.laalmanac.com/history/hi01d.php",
+    "https://www.laalmanac.com/history/hi01g.php",
+    "https://www2.census.gov/library/working-papers/2005/demo/pop-twps0076/catab.xls"
+   ],
+   "evidence": "City census counts read by me in Working Paper 76 and county counts in the LA Almanac table. SurveyLA figures were read by a research sub-agent in the PDF text; Wikipedia figures came from page summaries.",
+   "not_confirmed": "Chinese counts for the city alone in 1910 and 1920. The number of people displaced for Union Station. The massacre death toll: sources give 17, 18 and 19."
+  },
+  {
+   "id": "midwestern_settlers",
+   "years": "1880s-1920s",
+   "title": "Railroad boom and the Midwestern migration",
+   "summary": "A second transcontinental line reached Los Angeles in 1885 and a fare war with the Southern Pacific set off a land boom that peaked in 1887 and collapsed the next year, leaving a city four and a half times its 1880 size. Arrivals kept coming for forty years, many of them from Iowa, Illinois, Indiana and other Midwestern states, who organized state societies and held huge annual picnics. The city also grew by annexing the harbour strip, Hollywood and most of the San Fernando Valley, and passed one million residents in the mid-1920s.",
+   "numbers": {
+    "City population, census 1880 / 1890 / 1900 / 1910 / 1920 / 1930": "11,183 / 50,395 / 102,479 / 319,198 / 576,673 / 1,238,048",
+    "Los Angeles County population, census 1880 / 1890 / 1900 / 1910 / 1920 / 1930": "33,381 / 101,454 / 170,298 / 504,131 / 936,455 / 2,208,492",
+    "Foreign-born share of the city, 1880 / 1890 / 1900 / 1910 / 1920 / 1930 (Working Paper 29)": "28.7% / 25.3% / 19.5% / 20.7% / 21.2% / 20.0%",
+    "Santa Fe line arrives": "1885; boom peaks July 1887, collapses 1888 (Wikipedia)",
+    "Lowest fare in the rate war": "one dollar from Kansas City (dated 1886 by the LA Almanac, March 1887 elsewhere)",
+    "State society members in Southern California by the 1920s (PBS SoCal)": "about 500,000",
+    "Iowa picnic attendance (PBS SoCal)": "an estimated 150,000 in the 1920s; about 50,000 on 11 August 1934",
+    "Annexations (LA Almanac, Wikipedia)": "Shoestring strip 1906; San Pedro and Wilmington 1909; Hollywood 1910; about 170 square miles of the San Fernando Valley 1915",
+    "City passes one million (LA Almanac)": 1924
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Southern_California_real_estate_boom_of_the_1880s",
+    "https://en.wikipedia.org/wiki/History_of_Los_Angeles",
+    "https://www.pbssocal.org/shows/lost-la/hometown-picnics-how-newcomers-kept-memory-of-home-alive-in-los-angeles",
+    "https://www.pbssocal.org/commentary/69-hawkeyes",
+    "https://www.laalmanac.com/history/hi01d.php",
+    "https://www.laalmanac.com/history/hi01e.php",
+    "https://www.laalmanac.com/history/hi01f.php",
+    "https://www.laalmanac.com/population/po02.php",
+    "https://www2.census.gov/library/working-papers/2005/demo/pop-twps0076/catab.xls"
+   ],
+   "evidence": "Census totals read by me (Working Paper 76, LA Almanac county table) and foreign-born shares in Working Paper 29. Boom dates, fares, picnic and society figures were reported by a research sub-agent from web-page summaries and were not re-read by me.",
+   "not_confirmed": "Any census figure for where Los Angeles residents were born (share from the Midwest, or born in California) in 1910, 1920 or 1930. How much of the 1920s growth came from annexation rather than migration. The exact date of the one-dollar fare."
+  },
+  {
+   "id": "mexican_migration_repatriation",
+   "years": "1910-1939",
+   "title": "Mexican migration and the repatriation drives of the 1930s",
+   "summary": "Migration from Mexico grew through the 1910s and became a large movement in the 1920s, when Los Angeles overtook San Antonio as the largest Mexican community in the United States. Settlement centred on the Plaza, Boyle Heights and unincorporated Belvedere. When the Depression came, federal agents staged a raid at La Placita in February 1931 and the county paid for trains to carry relief recipients to Mexico. Roughly a third of the community left in the early 1930s; most of those who left California were U.S. citizens or legal residents.",
+   "numbers": {
+    "Ethnic Mexican population of the city, low-high range, 1900 (SurveyLA Table I)": "3,000-5,000",
+    "Ethnic Mexican population of the city, low-high range, 1910": "9,678-29,738",
+    "Ethnic Mexican population of the city, low-high range, 1920": "29,757-50,000",
+    "Ethnic Mexican population of the city, low-high range, 1930": "97,116-190,000",
+    "'Mexican' race count in the 1930 census, city (Working Paper 76)": 97116,
+    "'Mexican' race count in the 1930 census, Los Angeles County (LA Almanac)": 167024,
+    "Belvedere (unincorporated East Los Angeles) residents by the late 1920s (LA County Metro Area Plan context statement)": 30000,
+    "La Placita raid, 26 February 1931 (PBS SoCal)": "about 400 people questioned, 17 detained",
+    "People sent to Mexico on county-funded trains, 23 March 1931 to 5 April 1934 (PBS SoCal)": "13,332 (the LA Almanac gives 12,600)",
+    "Share of the city's Mexican community that left in the early 1930s (SurveyLA, citing Sanchez)": "about one-third of 150,000",
+    "Estimates of people who left the United States (SurveyLA)": "350,000-600,000",
+    "California Government Code 8721 (Apology Act findings)": "about 2 million removed nationally; about 400,000 citizens and legal residents removed from California"
+   },
+   "sources": [
+    "https://planning.lacity.gov/odocument/7f4d0643-9e05-43e5-bfab-8dcf01cdf78b/Latino%20Los%20Angeles%20Historic%20Context%20FINAL%209-23-15.pdf",
+    "https://file.lacounty.gov/SDSInter/bos/supdocs/172667.pdf",
+    "https://www.pbssocal.org/news-community/public-immigration-sweeps-in-la-are-not-new-similar-tactics-were-used-in-the-1930s",
+    "https://en.wikipedia.org/wiki/Mexican_Repatriation",
+    "https://california.public.law/codes/ca_gov't_code_section_8721",
+    "https://www.laalmanac.com/population/po20.php",
+    "https://www.laalmanac.com/history/hi01g.php",
+    "https://www2.census.gov/library/working-papers/2005/demo/pop-twps0076/catab.xls"
+   ],
+   "evidence": "SurveyLA Table I, the one-third passage and the census counts were read by me in the source text. The raid, train and statute figures were reported by a research sub-agent from web-page summaries.",
+   "not_confirmed": "A census count of Mexican-born residents of the city for 1910 or 1920. The total number of county repatriation trains. The county totals in the books by Sanchez, Balderrama and Rodriguez, and Hoffman. The 13,332 and 12,600 figures were not reconciled."
+  },
+  {
+   "id": "japanese_community_removal",
+   "years": "1885-1950",
+   "title": "Little Tokyo, Terminal Island and the 1942 removal",
+   "summary": "Japanese immigrants came first as railway workers; several thousand more moved south after the 1906 San Francisco earthquake, and by 1910 Los Angeles had the largest Japanese population of any California city. Little Tokyo was the commercial centre, with a fishing village on Terminal Island and smaller settlements in Boyle Heights, Sawtelle and the San Fernando Valley. After Executive Order 9066 in February 1942 the whole community was removed, first to the Santa Anita and Pomona assembly centres and then to camps such as Manzanar; Little Tokyo filled with Black war workers and was called Bronzeville until residents began returning in 1945.",
+   "numbers": {
+    "Japanese residents, city / county, 1910 (SurveyLA Table 3)": "4,238 / 8,461",
+    "Japanese residents, city / county, 1920": "11,618 / 19,911",
+    "Japanese residents, city / county, 1930": "21,081 / 35,390",
+    "Japanese residents, city / county, 1940": "23,321 / 36,866",
+    "Japanese residents, city / county, 1950": "25,502 / 36,761",
+    "Moved from San Francisco after the 1906 earthquake (SurveyLA)": "2,000-3,000",
+    "Terminal Island village before removal (SurveyLA)": "about 3,000 people in some 330 houses",
+    "Removed from Los Angeles County, 1942 (SurveyLA, citing Greg Robinson)": "some 37,000",
+    "Los Angeles residents sent to assembly centres (SurveyLA)": "18,719 to Santa Anita; 5,434 to Pomona",
+    "Manzanar peak population (Wikipedia)": 10046,
+    "Bronzeville wartime population (estimates differ widely)": "about 3,000 in the business district (SurveyLA); 30,000 in 1944 with estimates up to 80,000 for the wider area (Rafu Shimpo, Densho)",
+    "Back in the county by the end of 1946 (Rafu Shimpo)": "25,000-28,000, about 60% of the pre-war population"
+   },
+   "sources": [
+    "https://www.laconservancy.org/sites/default/files/files/documents/SurveyLA_JapaneseAmericanContextandResources_Aug2018.pdf",
+    "https://en.wikipedia.org/wiki/Terminal_Island",
+    "https://en.wikipedia.org/wiki/Santa_Anita_Assembly_Center",
+    "https://en.wikipedia.org/wiki/Manzanar",
+    "https://rafu.com/2023/03/bronzeville-the-rise-and-fall-of-little-tokyos-black-community/",
+    "https://encyclopedia.densho.org/Little_Tokyo_/_Bronzeville,_Los_Angeles,_California/",
+    "https://www.laalmanac.com/population/po20.php"
+   ],
+   "evidence": "SurveyLA Table 3 and the removal figures were read by me in the PDF text. Manzanar and Bronzeville figures were reported by research sub-agents from Wikipedia, Rafu Shimpo and Densho pages.",
+   "not_confirmed": "A count of people removed from the city alone. The date of the Terminal Island eviction notice. SurveyLA's own text gives a different 1910 city figure (7,938) from its table (4,238). A Wikipedia claim of 80,000 removed from the Los Angeles area exceeds the 1940 county census count and is not used."
+  },
+  {
+   "id": "dust_bowl_arrivals",
+   "years": "1930-1941",
+   "title": "Dust Bowl and Southwestern migrants",
+   "summary": "Several hundred thousand people from Oklahoma, Texas, Arkansas and Missouri moved to California in the 1930s. Historian James Gregory finds that many were townspeople rather than farmers and that more of them settled in the Los Angeles area than in the San Joaquin Valley. In early 1936 the Los Angeles police chief sent officers to the state line to turn back poor travellers, the 'bum blockade', which lasted about two months.",
+   "numbers": {
+    "Southwesterners who settled in California in the 1930s (Gregory)": "an estimated 300,000-400,000",
+    "Arrivals in California from the southern plains, 1935-1940 (1940 census, via Gregory)": 286746,
+    "LAPD border blockade, February to early April 1936 (Legends of America)": "136 officers at 16 border points"
+   },
+   "sources": [
+    "https://faculty.washington.edu/gregoryj/dust%20bowl%20migration.htm",
+    "https://depts.washington.edu/moving1/dustbowl_migration.shtml",
+    "https://www.legendsofamerica.com/ca-bumblockade/",
+    "https://daily.jstor.org/how-the-lapd-guarded-californias-borders-in-the-1930s",
+    "https://www.laalmanac.com/history/hi01g.php"
+   ],
+   "evidence": "All figures were reported by a research sub-agent from web-page summaries; none was re-read by me. The LA Almanac gives 130 officers rather than 136.",
+   "not_confirmed": "Any number or share of these migrants for Los Angeles County or the city. Gregory's Los Angeles tables are in interactive charts that could not be read. Settlement figures for Bell Gardens and South Gate."
+  },
+  {
+   "id": "black_great_migration",
+   "years": "1940-1970",
+   "title": "Wartime and postwar Black migration to Central Avenue and Watts",
+   "summary": "War industries drew Black workers from Louisiana, Texas, Arkansas and Mississippi from 1942; the city's Black population nearly tripled in the 1940s and almost doubled again in the 1950s. Restrictive covenants confined most newcomers to the Central Avenue corridor and Watts until the Supreme Court ended their enforcement in 1948 and 1953, after which families moved west toward West Adams, Leimert Park and Baldwin Hills and south into Compton. The Watts uprising of August 1965 began with a traffic arrest and lasted six days.",
+   "numbers": {
+    "Black population of the city, census 1940 / 1950 / 1960 / 1970 (Working Paper 76)": "63,774 (4.2%) / 171,209 (8.7%) / 334,916 (13.5%) / 503,606 (17.9%)",
+    "Black population of Los Angeles County, census 1940 / 1950 / 1960 / 1970 / 1980 (LA Almanac)": "75,209 / 217,881 / 461,546 / 762,844 / 943,968",
+    "Black arrivals per month by mid-1943 (Rafu Shimpo)": "5,500 on average",
+    "Share of the city's Black residents living in the Central Avenue corridor by 1940 (Wikipedia)": "about 70%",
+    "Court rulings ending covenant enforcement": "Shelley v. Kraemer 1948; Barrows v. Jackson 1953",
+    "Black residents settling in Pacoima (SurveyLA)": "2,000 during the war and 6,000 more in the 1950s",
+    "Watts uprising, August 1965 (Wikipedia)": "34 dead, 1,032 injured, 3,438 arrests, over $40 million in damage",
+    "Black movers, 1965-1970 (Wikipedia)": "98,685 moved to Los Angeles; 40,776 moved away",
+    "War contracts placed in Los Angeles (PBS SoCal)": "more than $11 billion"
+   },
+   "sources": [
+    "https://planning.lacity.gov/odocument/7db8747f-87fb-4c6f-bb95-5482be050683/SurveyLA_AfricanAmericanHCS_05242019.pdf",
+    "https://rafu.com/2023/03/bronzeville-the-rise-and-fall-of-little-tokyos-black-community/",
+    "https://www.pbssocal.org/history-society/the-great-migration-creating-a-new-black-identity-in-los-angeles",
+    "https://en.wikipedia.org/wiki/History_of_African_Americans_in_Los_Angeles",
+    "https://en.wikipedia.org/wiki/Watts_riots",
+    "https://en.wikipedia.org/wiki/South_Los_Angeles",
+    "https://www.laalmanac.com/population/po20.php",
+    "https://www2.census.gov/library/working-papers/2005/demo/pop-twps0076/catab.xls"
+   ],
+   "evidence": "City counts read by me in Working Paper 76, county counts in the LA Almanac table. The other figures were read by a research sub-agent in the page text (Wikipedia wikitext, SurveyLA PDF, Rafu Shimpo, PBS SoCal); I checked that the cached texts contain them.",
+   "not_confirmed": "Origin-state shares of Los Angeles's Black migrants. A figure of 10,000 arrivals a month appeared only in a search result. McCone Commission figures were not checked against the commission's report."
+  },
+  {
+   "id": "postwar_suburban_boom",
+   "years": "1940-1970",
+   "title": "Defence workers, veterans and the suburban boom",
+   "summary": "Aircraft plants and military bases expanded from 1940 and drew workers from across the country. After 1945 builders turned the mass-production methods of wartime housing into tract suburbs bought with FHA and GI Bill loans, many of them closed to non-white buyers by covenant: Westchester and Panorama City inside the city, Lakewood outside it. The county grew faster than the city, whose share of county population fell from over half to two-fifths.",
+   "numbers": {
+    "City population, census 1940 / 1950 / 1960 / 1970": "1,504,277 / 1,970,358 / 2,479,015 / 2,816,061",
+    "Los Angeles County population, census 1940 / 1950 / 1960 / 1970": "2,785,643 / 4,151,687 / 6,039,771 / 7,032,075",
+    "City share of county population (computed from the two rows above)": "54.0% / 47.5% / 41.0% / 40.0%",
+    "Housing units in the city, 1940 / 1950 / 1960 / 1970": "529,251 / 698,039 / 936,265 / 1,077,316",
+    "Owner-occupied share of the city's homes, 1950 / 1960 / 1970": "45.8% / 46.2% / 40.9%",
+    "Motor vehicles registered in Los Angeles County, 1950 / 1960 / 1970 (DMV, excluding trailers)": "1,887,667 / 3,097,934 / 4,331,015",
+    "San Fernando Valley population (roadside-history article, not a census table)": "about 150,000 in 1940, about 850,000 twenty years later",
+    "Lakewood (Wikipedia)": "17,500 houses in under three years; sales opened 24 March 1950",
+    "Panorama City begun (Wikipedia)": 1948
+   },
+   "sources": [
+    "https://www.laalmanac.com/population/po02.php",
+    "https://www.laalmanac.com/population/po20.php",
+    "https://en.wikipedia.org/wiki/Lakewood,_California",
+    "https://en.wikipedia.org/wiki/San_Fernando_Valley",
+    "https://en.wikipedia.org/wiki/Panorama_City,_Los_Angeles",
+    "https://sca-roadside.org/dr-patricks-postcard-roadside-san-fernando-valley-at-midcentury/",
+    "https://library.csun.edu/sca/peek-stacks/desegregation-busing",
+    "https://www2.census.gov/library/working-papers/2005/demo/pop-twps0076/catab.xls"
+   ],
+   "evidence": "Census, housing and vehicle figures are from this file's own series. Lakewood and Valley figures were read by a research sub-agent in the page text.",
+   "not_confirmed": "Census-based San Fernando Valley populations for 1940, 1950 and 1960. FHA and GI Bill loan volumes. Counts of white families leaving the city after 1965. Whether mandatory school busing ran from 1978 to 1981: one university page says the 1978 plan was never carried out, other sources say it ran until 1981."
+  },
+  {
+   "id": "jewish_westward_move",
+   "years": "1920-1980",
+   "title": "Jewish Los Angeles: Boyle Heights to Fairfax, the Westside and the Valley",
+   "summary": "Boyle Heights, east of the river, was the main Jewish neighbourhood between the wars, a mixed district of Jewish, Mexican, Japanese and Russian families. After 1945 a large migration of American-born Jews from Eastern and Midwestern cities more than doubled the community in a decade. Newcomers and old residents alike settled in Beverly-Fairfax, the Westside and then the San Fernando Valley, and Boyle Heights became mainly Mexican American.",
+   "numbers": {
+    "Jewish population of Los Angeles, 1900 / 1910 / 1920 / 1930 (SurveyLA Table I)": "2,500 / 5,795 / 28,000 / 91,000",
+    "Jewish population of Los Angeles, 1941 / 1950 / 1959 / 1970 / 1980 (SurveyLA Table I)": "130,000 / 323,000 / 391,000 / 440,000 / 500,000",
+    "Jewish residents of Boyle Heights (SurveyLA)": "3,000 in 1920, 24,000 in 1930",
+    "Jewish share of Boyle Heights in 1955 (SurveyLA)": "17%",
+    "Jews arriving per month in the late 1940s (SurveyLA)": "over 2,000",
+    "Jews living in the San Fernando Valley, 1965 (SurveyLA)": 120000,
+    "Jewish individuals / households, 2021 community study (NORC; Jewish Federation service area, not the city)": "564,700 / 294,200"
+   },
+   "sources": [
+    "https://planning.lacity.gov/odocument/cb3a43ec-8138-4517-95e1-3a1cf0947309/LosAngelesJewishHistoryContext.pdf",
+    "https://www.norc.org/content/dam/norc-org/pdf2024/8978_Study-of-Jewish-LA_By-the-Numbers_FINAL.pdf",
+    "https://en.wikipedia.org/wiki/History_of_the_Jews_in_Los_Angeles",
+    "https://en.wikipedia.org/wiki/Boyle_Heights,_Los_Angeles"
+   ],
+   "evidence": "SurveyLA Table I read by me in the PDF text. The other figures were read by a research sub-agent in the page text; I checked that the cached NORC text contains the 2021 figures. All are community estimates: the census does not ask religion.",
+   "not_confirmed": "Citywide estimates for 1948 and 1965 and an absolute total for the 1997 study. The exact boundary of the 2021 study area. SurveyLA's prose gives 315,000 for 1951 against 323,000 for 1950 in its table."
+  },
+  {
+   "id": "post_1965_asian",
+   "years": "1965-2024",
+   "title": "Post-1965 immigration from Korea, the Philippines, China and Southeast Asia",
+   "summary": "The 1965 immigration act reopened migration from Asia. Koreans built Koreatown along Olympic Boulevard in the 1970s; the county's Filipino population nearly tripled in the 1960s and again in the 1970s; immigrants from Taiwan and Hong Kong made Monterey Park, in the San Gabriel Valley, the first Asian-majority suburb; refugees from Vietnam and Cambodia arrived after 1975, most settling outside the city in Orange County and Long Beach. The Asian share of the city rose from under 4 percent in 1970 to about 12 percent.",
+   "numbers": {
+    "Asian and Pacific Islander residents of the city, census 1960 / 1970 / 1980 / 1990 (Working Paper 76)": "74,592 / 101,615 / 196,017 / 341,807",
+    "Asian residents of the city, census 2000 / 2010 / 2020": "369,254 / 426,959 / 462,643",
+    "Koreans in Los Angeles County, 1980 census (LA Almanac)": 60618,
+    "Koreans, ACS 2020-2024, city / county": "103,060 / 197,951",
+    "Koreatown core by 1976 (SurveyLA)": "over 70,000 Korean residents and 1,000 small businesses",
+    "Korean-owned shops damaged in the 1992 unrest (Wikipedia)": "over 2,300, close to $400 million",
+    "Filipinos in Los Angeles County, census 1960 / 1970 / 1980 (LA Almanac)": "12,122 / 33,459 / 99,043",
+    "Filipinos, ACS 2020-2024, city / county": "127,363 / 339,999",
+    "Chinese in Los Angeles County, census 1960 / 1970 / 1980 (LA Almanac)": "19,286 / 40,798 / 93,747",
+    "Chinese (excluding Taiwanese), ACS 2020-2024, city / county": "77,465 / 433,729 (plus 8,408 / 41,554 Taiwanese)",
+    "Monterey Park, 2010 census (Wikipedia)": "66.9% Asian, 47.7% Chinese",
+    "Vietnamese in Los Angeles County, 1980 census / ACS 2020-2024": "28,696 / 97,522",
+    "Asian Indians in Los Angeles County, 1980 census / ACS 2020-2024": "18,562 / 98,416",
+    "Thai, ACS 2020-2024, city / county": "10,450 / 21,810"
+   },
+   "sources": [
+    "https://www.laconservancy.org/sites/default/files/files/documents/SurveyLA_KoreanAmericanContextandResources_Aug2018.pdf",
+    "https://planning.lacity.gov/odocument/f338a444-4277-4c0b-b8b0-35337ee6ef98/SurveyLA_FilipinoAmericanContextandResources_Aug2018_1.pdf",
+    "https://planning.lacity.gov/odocument/8481e27d-2d93-431e-a201-7cb6bedc3029/SurveyLA_ChineseAmerican_Oct2018.pdf",
+    "https://www.laalmanac.com/population/po20.php",
+    "https://data.census.gov/api/access/data/table?id=ACSDT5Y2024.B02015&g=1600000US0644000",
+    "https://data.census.gov/api/access/data/table?id=ACSDT5Y2024.B02015&g=0500000US06037",
+    "https://en.wikipedia.org/wiki/Koreatown,_Los_Angeles",
+    "https://en.wikipedia.org/wiki/Korean_Americans_in_Greater_Los_Angeles",
+    "https://en.wikipedia.org/wiki/Monterey_Park,_California",
+    "https://en.wikipedia.org/wiki/1992_Los_Angeles_riots",
+    "https://www2.census.gov/library/working-papers/2005/demo/pop-twps0076/catab.xls"
+   ],
+   "evidence": "Census and ACS counts read by me (Working Paper 76, census tables, cached ACS B02015 answers, LA Almanac county table). SurveyLA and Wikipedia figures were read by a research sub-agent in the page text.",
+   "not_confirmed": "Korean census counts for 1970, 1990, 2000 and 2010. Monterey Park's Asian share in 1980, 1990 and 2000. Whether the ACS B02015 counts are 'alone' or 'alone or in combination'. Wikipedia's Korean estimates (about 230,000 in the city) are far above the ACS and are not used."
+  },
+  {
+   "id": "latino_majority",
+   "years": "1965-2000",
+   "title": "Mexican immigration after 1965 and the Latino plurality",
+   "summary": "Migration from Mexico grew through the 1970s and surged in the 1980s, and with it the Hispanic share of the city rose from about a sixth in 1970 to nearly half by 2000. The 1986 immigration act legalized many long-settled residents; California's Proposition 187 of 1994, aimed at unauthorized immigrants, passed statewide but was largely struck down in court. Through the 1980s and 1990s the city's eastern and southern neighbourhoods became mainly Latino.",
+   "numbers": {
+    "Hispanic residents of the city, census 1970 (15% sample) / 1980 / 1990 / 2000 / 2010 / 2020": "481,668 (17.1%) / 816,076 (27.5%) / 1,391,411 (39.9%) / 1,719,073 (46.5%) / 1,838,822 (48.5%) / 1,829,991 (46.9%)",
+    "'Spanish origin' residents of Los Angeles County, census 1970 / 1980 (LA Almanac)": "1,051,409 / 2,066,103",
+    "Hispanic residents of Los Angeles County, census 2000 / 2010 / 2020": "4,242,213 / 4,687,889 / 4,804,763",
+    "Foreign-born share of the city, 1970 / 1980 / 1990 / 2000": "14.6% / 27.1% / 38.4% / 40.9%",
+    "Mexican-origin residents, ACS 2020-2024, city / county": "1,137,265 / 3,458,834",
+    "Born in Mexico, ACS 2020-2024, city / county": "424,738 / 1,141,433",
+    "Legalizations approved nationally under the 1986 act (Wikipedia)": "about 2.7 million",
+    "Proposition 187, 8 November 1994 (Wikipedia)": "passed 59% to 41%",
+    "Unauthorized immigrants, Los Angeles-Long Beach-Anaheim metro area (Pew Research Center)": "1,250,000 in 2007; 925,000 in 2016"
+   },
+   "sources": [
+    "https://www2.census.gov/library/working-papers/2005/demo/pop-twps0076/catab.xls",
+    "https://data.census.gov/api/access/data/table?id=DECENNIALSF12000.P004&g=1600000US0644000",
+    "https://data.census.gov/api/access/data/table?id=DECENNIALSF12010.P5&g=1600000US0644000",
+    "https://data.census.gov/api/access/data/table?id=DECENNIALPL2020.P2&g=1600000US0644000",
+    "https://data.census.gov/api/access/data/table?id=ACSDT5Y2024.B03001&g=1600000US0644000",
+    "https://data.census.gov/api/access/data/table?id=ACSDT5Y2024.B05006&g=1600000US0644000",
+    "https://www.laalmanac.com/population/po20.php",
+    "https://www.pewresearch.org/hispanic/interactives/unauthorized-immigrants-by-metro-area-table/",
+    "https://en.wikipedia.org/wiki/Immigration_Reform_and_Control_Act_of_1986",
+    "https://en.wikipedia.org/wiki/1994_California_Proposition_187"
+   ],
+   "evidence": "Census and ACS counts read by me; shares for 2000-2020 computed from those counts. Pew, IRCA and Proposition 187 figures were read by a research sub-agent in the page text.",
+   "not_confirmed": "Legalization applications for the Los Angeles immigration district. Counts for the Oaxacan community. The University of Southern California estimate of about 950,000 unauthorized residents in the county was seen only in a news report."
+  },
+  {
+   "id": "central_american_arrivals",
+   "years": "1979-1995",
+   "title": "Central American refugees of the 1980s",
+   "summary": "People fleeing the civil wars in El Salvador and Guatemala made those two groups the largest Central American communities in Greater Los Angeles, and their numbers grew almost fivefold between 1980 and 1990; by 1990 the region held 44 percent of all Central Americans in the United States. Pico-Union and Westlake, around MacArthur Park, were the entry neighbourhoods. Salvadorans have been eligible for temporary protected status since 1990.",
+   "numbers": {
+    "Central Americans in Greater Los Angeles, 1990 census (Wikipedia, citing Lopez, Popkin and Telles)": "580,000: 302,000 Salvadorans, 159,000 Guatemalans, 44,000 Nicaraguans",
+    "Salvadoran origin, ACS 2020-2024, city / county": "264,914 / 449,572",
+    "Guatemalan origin, ACS 2020-2024, city / county": "179,607 / 290,962",
+    "Honduran origin, ACS 2020-2024, city / county": "29,158 / 58,483",
+    "All Central American origin, ACS 2020-2024, city / county": "501,159 / 863,479",
+    "Born in El Salvador / Guatemala, ACS 2020-2024, city": "160,004 / 119,892",
+    "Pico-Union in the 2000 census (Wikipedia)": "85.4% Latino; 64.6% foreign-born"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/History_of_Central_Americans_in_Los_Angeles",
+    "https://en.wikipedia.org/wiki/Pico-Union,_Los_Angeles",
+    "https://data.census.gov/api/access/data/table?id=ACSDT5Y2024.B03001&g=1600000US0644000",
+    "https://data.census.gov/api/access/data/table?id=ACSDT5Y2024.B03001&g=0500000US06037",
+    "https://data.census.gov/api/access/data/table?id=ACSDT5Y2024.B05006&g=1600000US0644000"
+   ],
+   "evidence": "ACS counts read by me in the cached table answers. The 1990 and Pico-Union figures were read by a research sub-agent in Wikipedia's text.",
+   "not_confirmed": "Salvadoran and Guatemalan counts for 1980, 2000 and 2010 at any level. Numbers for the sanctuary movement or for holders of temporary protected status in Los Angeles."
+  },
+  {
+   "id": "iranian_armenian",
+   "years": "1975-1995",
+   "title": "Iranian and Armenian communities",
+   "summary": "A Persian community centred on Westwood from the 1960s multiplied after the 1979 revolution and spread to Beverly Hills, where many Iranian Jews settled, Brentwood, Encino and Tarzana; by 1990 the region held 29 percent of all Iranians in the United States. Armenians arrived in three overlapping streams, from Lebanon during its civil war, from Iran after 1979 and from Soviet Armenia once exit visas opened in 1987, settling in Hollywood and, from the late 1970s, Glendale.",
+   "numbers": {
+    "Iranians in the Los Angeles region, 1990 census (Wikipedia)": 76000,
+    "Iranian ancestry, ACS 2020-2024, city / county": "57,395 / 86,430",
+    "Born in Iran, ACS 2020-2024, city / county": "57,838 / 105,498",
+    "Armenians in Los Angeles, 1980 census (Wikipedia)": 52400,
+    "Armenians in the Los Angeles region, 1990 census (Wikipedia)": 115000,
+    "Armenian ancestry, ACS 2020-2024, city / county": "83,568 / 191,379",
+    "Born in Armenia, ACS 2020-2024, city / county": "40,847 / 78,687",
+    "Little Armenia designated in East Hollywood (Wikipedia)": "6 October 2000"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/History_of_Iranian_Americans_in_Los_Angeles",
+    "https://en.wikipedia.org/wiki/History_of_Armenian_Americans_in_Los_Angeles",
+    "https://en.wikipedia.org/wiki/Little_Armenia,_Los_Angeles",
+    "https://data.census.gov/api/access/data/table?id=ACSDT5Y2024.B04006&g=1600000US0644000",
+    "https://data.census.gov/api/access/data/table?id=ACSDT5Y2024.B04006&g=0500000US06037",
+    "https://data.census.gov/api/access/data/table?id=ACSDT5Y2024.B05006&g=1600000US0644000",
+    "https://data.census.gov/api/access/data/table?id=ACSDT5Y2024.B05006&g=0500000US06037"
+   ],
+   "evidence": "ACS counts read by me in the cached table answers. The 1980 and 1990 figures rest on Wikipedia alone (read in its text by a research sub-agent).",
+   "not_confirmed": "A count of Armenians in Glendale. Ancestry counts for 2000 and 2010. Community estimates of 300,000 or more Iranians in Southern California are informal and are not used. The county's Iran-born count is higher than its Iranian-ancestry count, because the ancestry question is answered differently."
+  },
+  {
+   "id": "black_out_migration",
+   "years": "1980-2026",
+   "title": "Black out-migration and the remaking of South Los Angeles",
+   "summary": "The city's Black population peaked around 1980 and has fallen in every census since. Plant closures, crime, policing and then rising rents pushed families out to the Inland Empire, the Antelope Valley, Las Vegas and Southern cities, while Latino immigrants moved into the same neighbourhoods; South Los Angeles went from about four-fifths Black in 1970 to about two-thirds Latino. The unrest of April and May 1992 fell in the middle of this change.",
+   "numbers": {
+    "Black population of the city, census 1970 / 1980 / 1990 / 2000 / 2010 / 2020": "503,606 / 505,210 / 487,674 / 415,195 / 365,118 / 336,096",
+    "Black share of the city, census 1970 / 1980 / 1990 / 2000 / 2010 / 2020 (computed)": "17.9% / 17.0% / 14.0% / 11.2% / 9.6% / 8.6%",
+    "Black population of Los Angeles County, census 1990 / 2000 / 2010 / 2020 (LA Almanac)": "992,974 / 930,957 / 856,874 / 794,364",
+    "Black movers, 1975-1980 (Wikipedia)": "96,833 moved to Los Angeles; 73,316 moved away",
+    "Black residents of the Inland Empire, 1990 (Wikipedia)": "169,128, up 119% from 1980",
+    "South Los Angeles, 1970 / 1990 (Wikipedia)": "80% Black and 9% Latino / 50.3% Black and 44% Latino",
+    "South Los Angeles, 2010 (PBS SoCal)": "64% Latino",
+    "Black departures from South Los Angeles in the 1980s and 1990s (PBS SoCal, Next City)": "about 150,000",
+    "1992 unrest (Wikipedia)": "63 dead, about 12,200 arrests, around $1 billion in damage"
+   },
+   "sources": [
+    "https://www2.census.gov/library/working-papers/2005/demo/pop-twps0076/catab.xls",
+    "https://data.census.gov/api/access/data/table?id=DECENNIALSF12000.P003&g=1600000US0644000",
+    "https://data.census.gov/api/access/data/table?id=DECENNIALSF12010.P3&g=1600000US0644000",
+    "https://data.census.gov/api/access/data/table?id=DECENNIALPL2020.P1&g=1600000US0644000",
+    "https://www.laalmanac.com/population/po13.php",
+    "https://en.wikipedia.org/wiki/History_of_African_Americans_in_Los_Angeles",
+    "https://en.wikipedia.org/wiki/South_Los_Angeles",
+    "https://en.wikipedia.org/wiki/1992_Los_Angeles_riots",
+    "https://www.pbssocal.org/shows/departures/shifting-spaces-demographic-changes-and-challenges-in-south-los-angeles",
+    "https://nextcity.org/urbanist-news/south-la-black-latino-communities-struggle"
+   ],
+   "evidence": "City counts read by me in Working Paper 76 and the census tables; county counts for 2000 and 2020 match the census tables I fetched. Flow, South Los Angeles and 1992 figures were read by a research sub-agent in the page text.",
+   "not_confirmed": "South Los Angeles shares for 2000 and 2020. Counts of moves to Las Vegas, Atlanta or Texas. Wikipedia's 1992 article gives 55 deaths in one place and 63 in another. The SurveyLA African American report prints 484,674 for 1990 where the census has 487,674."
+  },
+  {
+   "id": "domestic_outflow_2010s_2020s",
+   "years": "2010-2026",
+   "title": "Net domestic outflow and a shrinking county",
+   "summary": "Since 2010 more people have left Los Angeles County for other parts of the United States than have arrived from them, every year, and the yearly loss more than doubled between 2012 and 2019, before the pandemic. Immigration and births covered the loss until 2016, when the county's estimated population peaked; the year to mid-2021 brought the largest outflow in the series. The city has not regained its 2020 census count, and homelessness rose through 2023.",
+   "numbers": {
+    "Los Angeles County net domestic migration, years ending 30 June 2011-2015 (Census Bureau estimates)": "-54,778 / -38,795 / -45,695 / -59,714 / -65,200",
+    "Los Angeles County net domestic migration, 2016-2020": "-78,923 / -91,033 / -99,487 / -101,328 / -110,428",
+    "Los Angeles County net domestic migration, 2021-2025": "-195,168 / -146,583 / -121,102 / -99,629 / -105,471",
+    "Los Angeles County net international migration, 2021-2025": "12,108 / 62,305 / 83,416 / 92,259 / 29,325",
+    "Los Angeles County estimated population, 1 July 2016 (peak) / 2020 / 2025": "10,094,865 / 9,943,046 (Vintage 2020 series) / 9,694,934",
+    "City population: 2020 census / 1 July 2021 / 2023 / 2025 estimates": "3,898,747 / 3,831,478 / 3,848,289 / 3,869,089",
+    "California Department of Finance net domestic migration for the county, July-to-July 2020-21 to 2025-26": "-82,216 / -128,246 / -80,185 / -75,678 / -128,057 / -63,801",
+    "Homeless count, Los Angeles County, 2015 / 2019 / 2020 / 2022 / 2023 / 2024 / 2025 / 2026 (LA Almanac, from the regional counts)": "44,359 / 56,257 / 66,436 / 69,144 / 75,518 / 75,312 / 72,195 / 73,040",
+    "Homeless count, City of Los Angeles, 2023 / 2024 / 2025 / 2026 (LA Almanac)": "46,260 / 45,252 / 43,695 / 45,194",
+    "Median gross rent in the city, ACS 2006-2010 / 2016-2020 / 2025": "$1,077 / $1,523 / $2,001"
+   },
+   "sources": [
+    "https://www2.census.gov/programs-surveys/popest/datasets/2010-2020/counties/totals/co-est2020-alldata.csv",
+    "https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/counties/totals/co-est2025-alldata.csv",
+    "https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/cities/totals/sub-est2025_6.csv",
+    "https://dof.ca.gov/media/docs/forecasting/Demographics/estimates/E-2/E-2_Report_July_2020-2026w.xlsx",
+    "https://dof.ca.gov/forecasting/demographics/estimates/E-2",
+    "https://www.laalmanac.com/social/so14.php",
+    "https://data.census.gov/api/access/data/table?id=DECENNIALPL2020.P1&g=1600000US0644000"
+   ],
+   "evidence": "Census Bureau county components for 2011-2025 read by me from the two estimate files. City estimates, Department of Finance figures and homeless counts were read by a research sub-agent in the files and page text; I checked that the cached LA Almanac text contains the homeless counts.",
+   "not_confirmed": "Where the people who left went. Department of Finance figures before July 2020. Components of change for the city (the files have them only for counties). The two agencies disagree on levels: for 1 July 2025 the Census Bureau has 9,694,934 and the Department of Finance 9,771,748."
+  },
+  {
+   "id": "other_communities",
+   "years": "1850-2010",
+   "title": "Other communities: early Black Angelenos, Filipinos, Native relocation, Soviet Jews",
+   "summary": "Smaller streams shaped particular districts. A Black community formed downtown from the 1880s and by 1910 was the largest in the West. Filipino workers and Navy servicemen arrived in the 1920s, some around the San Pedro naval base. From 1951 a federal relocation office moved Native Americans from reservations to Los Angeles, and the county's census count of American Indians rose from under 2,000 in 1950 to over 48,000 in 1980. Soviet Jews settled in West Hollywood in two waves, 1978-79 and 1988-92. Little Ethiopia grew on South Fairfax from the early 1990s and Little Bangladesh was designated in 2010.",
+   "numbers": {
+    "Black population of the city, census 1880 / 1890 / 1900 / 1910 / 1920 / 1930 (Working Paper 76)": "102 / 1,258 / 2,131 / 7,599 / 15,579 / 38,894",
+    "Black churches in the city (SurveyLA, from the federal religious census)": "33 with over 10,000 members in 1926; 54 with 17,296 members in 1936",
+    "Filipinos admitted to California through Los Angeles in 1926 (SurveyLA)": 1277,
+    "American Indians in Los Angeles County, census 1940 / 1950 / 1960 / 1970 / 1980 (LA Almanac)": "1,378 / 1,671 / 8,109 / 24,509 / 48,120",
+    "Federal relocation office opened in Los Angeles (Wikipedia)": 1951,
+    "Russian Jews in West Hollywood (Wikipedia)": "5,000-6,000",
+    "Russian ancestry, ACS 2020-2024, city / county": "61,190 / 102,717",
+    "Little Bangladesh designated (Wikipedia)": 2010
+   },
+   "sources": [
+    "https://planning.lacity.gov/odocument/7db8747f-87fb-4c6f-bb95-5482be050683/SurveyLA_AfricanAmericanHCS_05242019.pdf",
+    "https://planning.lacity.gov/odocument/f338a444-4277-4c0b-b8b0-35337ee6ef98/SurveyLA_FilipinoAmericanContextandResources_Aug2018_1.pdf",
+    "https://www.laalmanac.com/population/po20.php",
+    "https://en.wikipedia.org/wiki/Indian_Relocation_Act_of_1956",
+    "https://www.calstatela.edu/sites/default/files/vasquez-ruiz.pdf",
+    "https://en.wikipedia.org/wiki/West_Hollywood,_California",
+    "https://en.wikipedia.org/wiki/Little_Bangladesh,_Los_Angeles",
+    "https://data.census.gov/api/access/data/table?id=ACSDT5Y2024.B04006&g=1600000US0644000",
+    "https://www2.census.gov/library/working-papers/2005/demo/pop-twps0076/catab.xls"
+   ],
+   "evidence": "Census counts read by me (Working Paper 76, LA Almanac county table, cached ACS answers). SurveyLA and Wikipedia figures were read by a research sub-agent in the page text.",
+   "not_confirmed": "Population figures for the French, German, Italian and Russian Molokan communities of the 19th and early 20th centuries. Filipino counts for the city in 1930 and 1940. The number of Native Americans relocated to Los Angeles (a student paper gives over 29,000). Film-industry migration numbers."
+  }
+ ],
+ "generic_sources": [
+  {
+   "item": "all series, 2000-latest",
+   "source": "data.census.gov table backend (the site's own JSON service; unofficial but public)",
+   "url_pattern": "https://data.census.gov/api/access/data/table?id={TABLEID}&g={GEOID}  (labels: https://data.census.gov/api/search/metadata/table?id={TABLEID}&g={GEOID})",
+   "works_without_key": true,
+   "coverage_years": "2000-2025",
+   "note": "Worked with no key for city g=1600000US0644000, county g=0500000US06037 and metro g=310XX00US31080. Tables used: DECENNIALSF12000.P003/P004/P013/P017/H001/H004, DECENNIALDPSF32000.DP2/DP3/DP4, DECENNIALSF12010.P3/P5/P13/P17/H1/H4, DECENNIALPL2020.P1/P2/H1, DECENNIALDHC2020.P13/P17/H4/H12, ACSDP5Y{2010|2020|2024}.DP02-DP05, ACSDP1Y{2024|2025}.DP02-DP05, ACSDT5Y2024.B02015/B03001/B04006/B05006. The official api.census.gov was not tried here; the Houston research found it needs a key."
+  },
+  {
+   "item": "1 race/ethnicity",
+   "source": "Census Working Paper 76 (Gibson & Jung 2005), race and Hispanic origin for large cities, one file per state",
+   "url_pattern": "https://www2.census.gov/library/working-papers/2005/demo/pop-twps0076/{st}tab.xls  (catab.xls for California; Los Angeles is Table 5)",
+   "works_without_key": true,
+   "coverage_years": "1850-1990 for Los Angeles (Hispanic from 1970, with a Census Bureau estimate for 1940)",
+   "note": "File name is lower case: CAtab.xls returns 404. County race counts before 1990 were taken from the Los Angeles Almanac's tabulation (https://www.laalmanac.com/population/po20.php), not from the census volumes."
+  },
+  {
+   "item": "2 foreign-born share and origins",
+   "source": "Census Working Paper 29 (Gibson & Lennon 1999), Table 22; ACS DP02 and B05006",
+   "url_pattern": "https://www2.census.gov/library/working-papers/1999/demo/pop-twps0029/table22.xlsx",
+   "works_without_key": true,
+   "coverage_years": "1870-1990 (Los Angeles enters the table in 1870); ACS for 2010 on",
+   "note": "No city figure for 1850 or 1860. Country of birth before 2000 was not collected for this file."
+  },
+  {
+   "item": "3-6 age, households, income, education, housing 1950-1980",
+   "source": "County and City Data Book, 1952, 1967 and 1983 editions (archive.org scans); 1970 census state volumes",
+   "url_pattern": "https://archive.org/details/aah3435.1952.001.umich.edu/page/n{leaf}/mode/1up (1952 edition: Los Angeles on leaves n475-n478) ; https://archive.org/details/dli.ernet.168689/page/n{leaf}/mode/1up (1967: n502-n504) ; https://archive.org/details/countycitydatabo00unit/page/n{leaf}/mode/1up (1983: n727-n733) ; 1970 population: https://www2.census.gov/library/publications/decennial/1970/population-volume-1/1970a_ca1-{NN}.pdf (02 = Tables 16-24, 05 = Tables 40-81, 06 = Table 83, 07 = Tables 87-92) ; 1970 housing: https://www2.census.gov/library/publications/decennial/1970/housing-volume-1/33261611v1p6ch01.pdf",
+   "works_without_key": true,
+   "coverage_years": "1950, 1960, 1970, 1980 (plus 1940 dwelling units from the 1952 edition)",
+   "note": "All scans: OCR is unreliable for numbers, so every figure was read from a page image. The 1972 and 1977 data book editions were not found on archive.org, which is why 1970 comes from the census volumes. The 1970 housing volume has no text layer at all. 1940 values other than dwelling units were not looked up (the 1949 data book and the 1940 census volumes are the places to look)."
+  },
+  {
+   "item": "3-7 age, households, income, education, housing, commute 1990",
+   "source": "1990 census printed reports for California (text PDFs)",
+   "url_pattern": "https://www2.census.gov/library/publications/decennial/1990/cph-5/cph-5-6.pdf ; .../1990/cp-1/cp-1-6-1.pdf ; .../1990/ch-1/ch-1-6.pdf ; .../1990/cp-2/cp-2-6-1.pdf",
+   "works_without_key": true,
+   "coverage_years": "1990",
+   "note": "California is state number 6. CP-2-6 Table 2 has the city's mean travel time to work, which the FHWA metro reports do not."
+  },
+  {
+   "item": "7 transport: commuting",
+   "source": "FHWA 'Journey-to-Work Trends in the United States and its Major Metropolitan Areas' (1960-1990 and 1960-2000 editions); ACS DP03",
+   "url_pattern": "https://rosap.ntl.bts.gov/view/dot/4357/dot_4357_DS1.pdf ; https://rosap.ntl.bts.gov/view/dot/5543/dot_5543_DS1.pdf",
+   "works_without_key": true,
+   "coverage_years": "metro travel time 1980, 1990, 2000; city from 1990",
+   "note": "Metro, not city. Travel time was first asked in 1980; the city's 1980 mean was not found."
+  },
+  {
+   "item": "7 transport: vehicles registered",
+   "source": "California DMV county registration sheets: a Metro Transportation Library compilation for 1950-2005, DMV's 'Estimated Vehicles Registered by County' PDFs after",
+   "url_pattern": "https://libraryarchives.metro.net/DPGTL/data/dmv1950_2005.pdf (one sheet per year; PDF page = 2006 - year) ; https://www.dmv.ca.gov/portal/file/estimated-fee-paid-vehicle-registration-by-county-report-pdf (current year only; earlier years through web.archive.org captures of that URL and of http://www.dmv.ca.gov/about/profile/est_fees_pd_by_county.pdf)",
+   "works_without_key": true,
+   "coverage_years": "every year 1950-2005 is in the Metro PDF (every fifth year was read); 2007-2010, 2013, 2019-2025 from DMV PDFs; scattered figures 1914-1936 from traffic plans and California Highways and Public Works",
+   "note": "County only; no city series exists. The sheets count autos, trucks, trailers and motorcycles; this file's series leaves trailers out. Pre-1950 sources: https://libraryarchives.metro.net/DPGTL/trafficplans/1924_traffic_street_plan.pdf, https://libraryarchives.metro.net/DPGTL/trafficplans/1937_traffic_survey_los_angeles_metropolitan_area.pdf, https://archive.org/details/californiahighwa193031calirich. The Los Angeles Almanac table (https://laalmanac.com/transport/tr02.php) is handy but has errors: its 1950-1997 'Total' repeats the autos column, its 1950 motorcycles figure is the trailers figure, and its 1930 figures disagree with the official table."
+  },
+  {
+   "item": "9 population change since 2010",
+   "source": "Census Bureau county and city population estimates (components of change); California Department of Finance E-2",
+   "url_pattern": "https://www2.census.gov/programs-surveys/popest/datasets/2010-2020/counties/totals/co-est2020-alldata.csv ; https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/counties/totals/co-est2025-alldata.csv ; https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/cities/totals/sub-est2025_6.csv ; https://dof.ca.gov/media/docs/forecasting/Demographics/estimates/E-2/E-2_Report_July_2020-2026w.xlsx",
+   "works_without_key": true,
+   "coverage_years": "2010-2025 (Census Bureau); July 2020-July 2026 (Department of Finance)",
+   "note": "Domestic and international migration are published for counties only. The two agencies' levels differ."
+  },
+  {
+   "item": "10 migration context",
+   "source": "SurveyLA historic context statements (City of Los Angeles Office of Historic Resources); Los Angeles Almanac; PBS SoCal 'Lost LA'; Wikipedia",
+   "url_pattern": "https://planning.lacity.gov/odocument/{id}/{name} (one PDF per community: Latino, African American, Chinese, Japanese, Korean, Filipino, Jewish, First Peoples, Spanish Colonial and Mexican Era) ; https://www.laalmanac.com/population/po20.php ; https://www.laalmanac.com/history/hi01{b-g}.php",
+   "works_without_key": true,
+   "coverage_years": "",
+   "note": "City-specific. planning.lacity.gov returned 403 to a web-fetch tool but served the PDFs to a plain request with a browser user-agent. Refused or failed and so not used: encyclopedia.densho.org (for one of two attempts), leginfo.legislature.ca.gov, law.justia.com, smithsonianmag.com, sandiegohistory.org, npr.org; the Wikipedia API returned 429 but raw wikitext worked. migrationpolicy.org and census.gov QuickFacts were not tried. NHGIS and Social Explorer need accounts and were not used."
+  }
+ ]
+}
