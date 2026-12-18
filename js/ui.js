@@ -2,6 +2,7 @@
 
 import { USE, ZONE } from "./sim/city.js";
 import * as utilities from "./sim/utilities.js";
+import * as civics from "./sim/civics.js";
 import { money, num, MONTHS, clamp } from "./sim/util.js";
 import { track, trackIn } from "./track.js";
 
@@ -34,12 +35,16 @@ export class UI {
     $("panelBody").addEventListener("click", (e) => this.click(e));
     $("panelBody").addEventListener("input", (e) => this.input(e));
     // sliders report where they were left, not every step on the way
-    $("panelBody").addEventListener("change", (e) => { const el = e.target, k = el.dataset.in; if (k) trackIn(city, "budget", { what: k, ...(el.dataset.id ? { id: el.dataset.id } : {}), value: el.value }); });
+    $("panelBody").addEventListener("change", (e) => this.changed(e));
     $("panelBody").addEventListener("mouseover", (e) => { const el = e.target.closest("[data-ghost]"); if (el) this.ghost(el.dataset.ghost); });
     $("panelBody").addEventListener("mouseleave", () => this.ghost(null));
     $("modalCard").addEventListener("click", (e) => this.modalClick(e));
+    $("modalCard").addEventListener("input", (e) => this.input(e));
+    $("modalCard").addEventListener("change", (e) => this.changed(e));
     $("ticker").onclick = () => this.open("news");
     city.on((type, data) => {
+      // the yearly budget, for a mayor who is running things (at Sprint, every fifth year)
+      if (type === "tick" && city.month === 0 && city.s.council !== "historian" && city.s.budgetWindow !== false && city.s.pop > 1000 && (city.s.pace !== "sprint" || city.year % 5 === 0) && !this.queue.some((q) => q.type === "budget")) this.queue.push({ type: "budget" });
       if (type === "news") { if (data.decision) this.queue.push({ type: "decision", id: data.decision }); else if (data.census) { this.queue = this.queue.filter((q) => q.type !== "census"); this.queue.push({ type: "census", year: data.census }); } if (data.big) this.toast(data.title); }
     });
     for (const p of city.s.pending) this.queue.push({ type: "decision", id: p.id });
@@ -306,10 +311,10 @@ export class UI {
     return h;
   }
 
-  p_budget() {
+  budgetBody() {
     const c = this.city, s = c.s, st = s.stat;
     const net = (st.rev || 0) - (st.svc || 0) - (st.maintYear || 0) - (st.interest || 0);
-    let h = `<h2>Budget</h2><p class="lede">Dollars of ${c.year}. Income per person in the country this year is about ${money(c.ipc())}.</p>
+    let h = `<p class="lede">Dollars of ${c.year}. Income per person in the country this year is about ${money(c.ipc())}.</p>
     <table><tr><th></th><th>per year</th></tr><tr><td>Taxes</td><td>${money(st.rev || 0)}</td></tr><tr><td>Services</td><td>-${money(st.svc || 0)}</td></tr>
     <tr><td>Upkeep of streets and works</td><td>-${money(st.maintYear || 0)}</td></tr><tr><td>Interest (${((st.bondRate || 0) * 100).toFixed(1)}%)</td><td>-${money(st.interest || 0)}</td></tr>
     <tr><td><b>Balance</b></td><td><b>${money(net)}</b></td></tr><tr><td>Treasury</td><td>${money(s.money)}</td></tr><tr><td>Borrowing limit</td><td>${money(c.debtLimit())}</td></tr></table>
@@ -319,16 +324,52 @@ export class UI {
       const cov = st.cov?.[it.id];
       h += `<div class="row"><label>${esc(it.name)}${cov != null ? ` <span class="why">${Math.round(cov * 100)}% covered</span>` : ""}</label><input type="range" min="25" max="150" step="5" value="${Math.round(s.svc[it.id] * 100)}" data-in="svc" data-id="${it.id}"><output>${Math.round(s.svc[it.id] * 100)}%</output></div>`;
     }
-    h += `<p class="why">Coverage is the share of residents within reach of a school, station or hospital you have placed (Build). Streets & drainage sets how fast the real arterial roads follow newly opened land.</p>
-    <h3>While you are away</h3><div class="row"><label>City council</label><select data-in="council"><option value="off"${s.council === "off" ? " selected" : ""}>Does nothing</option><option value="keepup"${s.council === "keepup" ? " selected" : ""}>Opens land and sites schools</option><option value="historian"${s.council === "historian" ? " selected" : ""}>Does what the real city did, when it did it</option></select></div>
-    <p class="why">Time keeps passing for up to ${c.usa.pace.offline_cap_hours} hours after you close the page, then waits for you.</p>
-    <h3>Game</h3><p><button class="btn ghost" data-act="export">Save to a file</button> <button class="btn ghost" data-act="reset">Start over</button>${(this.host.cities || []).length > 1 ? ` <button class="btn ghost" data-act="cities">Another city</button>` : ""}</p>`;
+    h += `<p class="why">Coverage is the share of residents within reach of a school, station or hospital you have placed (Build). Streets & drainage sets how fast the real arterial roads follow newly opened land.</p>`;
+    if (utilities.KINDS.some((k) => utilities.active(c, k))) {
+      h += `<h3>Utility rates</h3><div class="row"><label>Water, power and sewer bills</label><select data-in="rate">${[[0.75, "Cheap"], [1, "Ordinary"], [1.5, "Dear"]].map(([v, n]) => `<option value="${v}"${(s.util.rate ?? 1) === v ? " selected" : ""}>${n}</option>`).join("")}</select></div>
+      <p class="why">Bills fill the utility fund (${money(s.util.fund)}), which pays for plants and lines. Cheap bills draw a few more people; dear ones build faster.</p>`;
+    }
+    h += `<h3>Ordinances</h3>`;
+    for (const o of c.usa.ordinances.filter((o) => c.year >= o.from)) h += `<label class="ord"><input type="checkbox" data-in="ord" data-id="${o.id}"${s.ord?.[o.id] ? " checked" : ""}> <b>${esc(o.name)}</b> <span class="why">${esc(o.does)}${o.cost ? ` Costs ${money(s.pop * c.ipc() * o.cost)} a year.` : o.revenue ? ` Brings ${money((st.rev || 0) * o.revenue)} a year.` : ""}</span></label>`;
     return h;
+  }
+
+  adviserList(limit) {
+    const list = civics.advisers(this.city).slice(0, limit);
+    return list.length ? list.map((a) => `<div class="news"><time>${esc(a.who)}</time><p>${esc(a.text)}</p></div>`).join("") : `<p class="why">Nobody has a complaint worth bringing you.</p>`;
+  }
+
+  p_budget() {
+    const c = this.city, s = c.s;
+    return `<h2>Budget</h2>${this.budgetBody()}<h3>Your advisers</h3>${this.adviserList(6)}
+    <h3>While you are away</h3><div class="row"><label>City council</label><select data-in="council"><option value="off"${s.council === "off" ? " selected" : ""}>Does nothing</option><option value="keepup"${s.council === "keepup" ? " selected" : ""}>Opens land, sites schools, runs utilities</option><option value="historian"${s.council === "historian" ? " selected" : ""}>Does what the real city did, when it did it</option></select></div>
+    <p class="why">Time keeps passing for up to ${c.usa.pace.offline_cap_hours} hours after you close the page, then waits for you.</p>
+    <label class="ord"><input type="checkbox" data-in="yearly"${s.budgetWindow !== false ? " checked" : ""}> <b>Bring me the budget every January</b></label>
+    <h3>Game</h3><p><button class="btn ghost" data-act="export">Save to a file</button> <button class="btn ghost" data-act="reset">Start over</button>${(this.host.cities || []).length > 1 ? ` <button class="btn ghost" data-act="cities">Another city</button>` : ""}</p>`;
+  }
+
+  budgetWindow() {
+    const c = this.city;
+    this.showModal(`<div class="kicker">The annual budget</div><h2>${c.year}</h2>${this.budgetBody()}<h3>Your advisers</h3>${this.adviserList(4)}
+      <label class="ord"><input type="checkbox" data-in="yearly"${c.s.budgetWindow !== false ? " checked" : ""}> <b>Bring me the budget every January</b></label>
+      <p style="text-align:right"><button class="btn" data-m="close">Adopt the budget</button></p>`);
+    this.budgetOpen = true;
+  }
+
+  // after a slider is let go or a box ticked, redraw the figures where they are being shown
+  changed(e) {
+    const el = e.target, k = el.dataset.in; if (!k) return;
+    trackIn(this.city, "budget", { what: k, ...(el.dataset.id ? { id: el.dataset.id } : {}), value: el.type === "checkbox" ? String(el.checked) : el.value });
+    if (!$("modal").hidden && this.budgetOpen) { const card = $("modalCard"), top = card.scrollTop; this.budgetWindow(); card.scrollTop = top; }
+    else if (this.panel === "budget") this.render();
   }
 
   p_news() {
     const c = this.city, items = c.s.news.slice(-120).reverse();
-    let h = `<h2>The ${esc(c.pack.name)} record</h2><p class="lede">What happened in your city, and what was happening in the real one.</p>`;
+    const lead = items.find((n) => n.big && !n.real) || items[0];
+    let h = `<div class="masthead"><h2>The ${esc(c.pack.name)} Ledger</h2><time>${MONTHS[c.month]} ${c.year} · ${num(c.s.pop)} readers, more or less</time></div>`;
+    if (lead) h += `<div class="lead"><h3>${esc(lead.title)}</h3><p>${esc(lead.text || "")}</p></div>`;
+    h += `<h3>Letters and grumbles</h3>${this.adviserList(3)}<h3>The record</h3><p class="lede">What happened in your city, and what was happening in the real one.</p>`;
     for (const n of items) h += `<div class="news ${n.big ? "big" : ""} ${n.cat || ""} ${n.real ? "realnote" : ""}"><time>${MONTHS[n.m]} ${n.y}${n.real ? " · in the real city" : ""}</time><b>${esc(n.title)}</b><p>${esc(n.text || "")}</p></div>`;
     return h;
   }
@@ -399,7 +440,10 @@ export class UI {
     if (k === "tax") { c.setTax(el.value / 100); el.nextElementSibling.textContent = Number(el.value).toFixed(1) + "%"; }
     if (k === "svc") { c.setService(el.dataset.id, el.value / 100); el.nextElementSibling.textContent = el.value + "%"; }
     if (k === "council") c.s.council = el.value;
-    c._budget(); c.s.money -= 0; this.host.save();
+    if (k === "rate") c.s.util.rate = Number(el.value);
+    if (k === "ord") (c.s.ord ||= {})[el.dataset.id] = el.checked;
+    if (k === "yearly") c.s.budgetWindow = el.checked;
+    c._budget(true); this.host.save();
   }
 
   // ---------------------------------------------------------------- modals
@@ -408,9 +452,10 @@ export class UI {
     const q = this.queue.shift();
     if (q.type === "decision") { if (this.city.s.pending.some((p) => p.id === q.id)) this.decision(q.id); else this.pump(); }
     else if (q.type === "census") this.census(q.year);
+    else if (q.type === "budget") this.budgetWindow();
   }
 
-  showModal(html, dismiss = true) { $("modalCard").innerHTML = html; $("modal").hidden = false; this.modalDismiss = dismiss; }
+  showModal(html, dismiss = true) { this.budgetOpen = false; $("modalCard").innerHTML = html; $("modal").hidden = false; this.modalDismiss = dismiss; }
   closeModal() { $("modal").hidden = true; this.pump(); }
   modalClick(e) {
     const pick = e.target.closest("[data-city]");

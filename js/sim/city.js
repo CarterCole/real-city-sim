@@ -9,6 +9,7 @@
 // terrain, and what floods depends on where you let people build.
 
 import * as utilities from "./utilities.js";
+import * as civics from "./civics.js";
 import { rng32, hash2, lerpSeries, logSeries, clamp, Heap, b64, unb64 } from "./util.js";
 
 export const USE = { EMPTY: 0, R: 1, C: 2, I: 3, SPECIAL: 4 };
@@ -450,15 +451,16 @@ export class City {
     const tax = -TUNE.taxGrowth * (s.tax - this.usa.services.tax_default);
     const cong = this.has("automobile") ? -0.006 * clamp((s.stat.congestion || 0) - TUNE.congNorm, -0.3, 2) : 0;
     const flood = clamp(-TUNE.floodGrowth * ((s.stat.floodIdx || 0) - TUNE.baselineFlood), TUNE.floodMin, TUNE.floodMax);
-    const env = -0.006 * ((s.stat.nuisR ?? TUNE.nuisNorm) - TUNE.nuisNorm);
+    const env = -0.006 * ((s.stat.nuisR ?? TUNE.nuisNorm) * civics.nuisanceMult(this) - TUNE.nuisNorm);
     const zoning = s.zoning ? -0.0015 : 0;
     let mods = 0;
     for (const m of s.mods) if (m.g && m.until > s.t) mods += m.g;
     // being far ahead or far behind history stops adding up: the tenth missing thing matters less than the first
     const raw = drivers; drivers = TUNE.driverCap * Math.tanh(drivers / TUNE.driverCap);
     const util = utilities.penalty(this);
-    const total = Math.max(TUNE.growthFloor, gB + drivers + svc + tax + cong + flood + env + zoning + mods + util);
-    return { total, gB, drivers, raw, svc, tax, cong, flood, env, zoning, mods, util, lead, lag };
+    const ord = civics.growth(this);
+    const total = Math.max(TUNE.growthFloor, gB + drivers + svc + tax + cong + flood + env + zoning + mods + util + ord);
+    return { total, gB, drivers, raw, svc, tax, cong, flood, env, zoning, mods, util, ord, lead, lag };
   }
 
   _economy() {
@@ -656,25 +658,27 @@ export class City {
     const s = this.s;
     let shock = 0;
     for (const m of s.mods) if (m.rev && m.until > s.t) shock += m.rev;
-    return s.pop * this.ipc() * s.tax * (0.85 + 0.3 * clamp(s.stat.landValue ?? 0.5, 0, 1)) * (1 + shock) * (s.stat.incomeIdx || 1);
+    return s.pop * this.ipc() * s.tax * (0.85 + 0.3 * clamp(s.stat.landValue ?? 0.5, 0, 1)) * (1 + shock) * (s.stat.incomeIdx || 1) * civics.revenueMult(this);
   }
 
   servicesYear() {
     const s = this.s;
     let share = 0;
     for (const it of this.usa.services.items) share += it.share * s.svc[it.id];
-    return s.pop * this.ipc() * share;
+    return s.pop * this.ipc() * (share + civics.costShare(this));
   }
 
   debtLimit() { return Math.max(2000, this.revenueYear() * TUNE.debtLimitYears); }
   canPay(cost) { return this.s.money - cost >= -this.debtLimit(); }
   pay(cost) { if (!this.canPay(cost)) return false; this.s.money -= cost; return true; }
 
-  _budget() {
+  // dry: work out the yearly figures for the budget window without spending a month of them
+  _budget(dry) {
     const s = this.s;
     const rev = this.revenueYear() / 12, svc = this.servicesYear() / 12, maint = (s.stat.maintYear || 0) / 12;
     const rate = lerpSeries(this.usa.bond_rate_pct.points, this.year) / 100;
     const interest = s.money < 0 ? (-s.money * rate) / 12 : 0;
+    if (dry) { s.stat.rev = rev * 12; s.stat.svc = svc * 12; s.stat.interest = interest * 12; s.stat.bondRate = rate; return; }
     s.money += rev - svc - maint - interest;
     // Past the limit the creditors take a loss rather than lend more: debt stops growing, and the city's name suffers.
     const floor = -this.debtLimit() * 1.25;

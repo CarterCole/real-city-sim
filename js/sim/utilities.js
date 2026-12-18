@@ -6,6 +6,7 @@
 
 import { USE } from "./city.js";
 import { lerpSeries, clamp } from "./util.js";
+import { demandMult } from "./civics.js";
 
 export const KINDS = ["power", "water", "sewage"];
 export const PLANT_BASE = 200; // bld codes from here up are plants, by their place in usa.utilities.plants
@@ -29,7 +30,7 @@ export const plantType = (city, id) => city.usa.utilities.plants.find((p) => p.i
 export function demand(city, kind) {
   const d = city.usa.utilities.kinds[kind], per = lerpSeries(d.demand, city.year);
   const people = city.s.pop + city.s.jobs * 0.5;
-  return kind === "power" ? (people * per) / 1000 : (people * per) / 1e6; // MW, or million gallons a day
+  return ((people * per) / (kind === "power" ? 1000 : 1e6)) * demandMult(city, kind); // MW, or million gallons a day
 }
 
 const retired = (city, p) => city.year - p.y >= (city.usa.utilities.life || 60);

@@ -102,6 +102,13 @@ years. When the council is set to work, it looks after all of this itself.
 
 The demand, capacity and price figures (in `data/usa.json`) are round game numbers, not research.
 
+## Running the town
+
+Each January (every fifth at Sprint pace) the budget comes to your desk, unless the council is
+running things or you switch it off: the tax rate, what each department gets, utility bills, and
+ordinances to pass or repeal. Advisers say what is wrong and what would fix it, and the News
+panel reads as the town's paper. Ordinance figures are round game numbers.
+
 ## How growth works
 
 Each month the city grows at the rate the real Houston grew that month, plus or minus what

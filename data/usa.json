@@ -1254,5 +1254,92 @@
     "sprite": "treatment"
    }
   ]
- }
+ },
+ "ordinances_note": "Round game numbers. growth is a change in yearly growth; cost is a share of residents' income; revenue is a change in tax take; the rest multiply demand or smoke.",
+ "ordinances": [
+  {
+   "id": "saloons",
+   "name": "License saloons and card rooms",
+   "from": 1836,
+   "revenue": 0.05,
+   "growth": -0.0009,
+   "does": "Licence fees add to the tax take. Some families stay away."
+  },
+  {
+   "id": "cleaning",
+   "name": "Street cleaning and rubbish collection",
+   "from": 1850,
+   "cost": 0.0009,
+   "growth": 0.0011,
+   "does": "A cleaner, healthier town."
+  },
+  {
+   "id": "inspection",
+   "name": "Health inspectors",
+   "from": 1855,
+   "cost": 0.0005,
+   "growth": 0.0006,
+   "does": "Markets, wells and privies are checked."
+  },
+  {
+   "id": "library",
+   "name": "Free public library",
+   "from": 1890,
+   "cost": 0.0004,
+   "growth": 0.0005,
+   "does": "Families with children like it."
+  },
+  {
+   "id": "smoke",
+   "name": "Smoke and noise rules",
+   "from": 1905,
+   "cost": 0.0001,
+   "growth": -0.0003,
+   "nuisance": 0.7,
+   "does": "Cleaner air over the houses. Works grumble."
+  },
+  {
+   "id": "recreation",
+   "name": "Parks and recreation programme",
+   "from": 1920,
+   "cost": 0.0006,
+   "growth": 0.0007,
+   "does": "Ball leagues, pools and summer playgrounds."
+  },
+  {
+   "id": "sales_tax",
+   "name": "City sales tax",
+   "from": 1967,
+   "revenue": 0.12,
+   "growth": -0.0012,
+   "does": "More money, dearer shopping."
+  },
+  {
+   "id": "water_rules",
+   "name": "Water conservation rules",
+   "from": 1970,
+   "cost": 0.0001,
+   "growth": -0.0001,
+   "water": 0.85,
+   "sewage": 0.9,
+   "does": "15% less water to supply."
+  },
+  {
+   "id": "impact_fees",
+   "name": "Impact fees on new building",
+   "from": 1975,
+   "revenue": 0.04,
+   "growth": -0.0008,
+   "does": "Builders pay towards streets and drains."
+  },
+  {
+   "id": "energy_code",
+   "name": "Building energy code",
+   "from": 1978,
+   "cost": 0.0001,
+   "growth": -0.0002,
+   "power": 0.9,
+   "does": "10% less power to supply."
+  }
+ ]
 }
