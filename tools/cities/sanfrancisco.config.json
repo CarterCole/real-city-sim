@@ -1,0 +1,33 @@
+{
+  "id": "sanfrancisco",
+  "name": "San Francisco",
+  "state": "California",
+  "state_abbr": "CA",
+  "county": "San Francisco County",
+  "county_fips": "06075",
+  "place_fips": "0667000",
+  "cbsa": "41860",
+  "lat": 37.7948,
+  "lon": -122.4052,
+  "founded": {
+    "year": 1835,
+    "month": 6
+  },
+  "grid": {
+    "size": 128,
+    "tile_miles": 0.5
+  },
+  "timezone": "America/Los_Angeles",
+  "vegetation": {
+    "note": "Stylised tree cover before settlement.",
+    "forest_bearing_deg": 160.0,
+    "forest_share": 0.2
+  },
+  "terms": {
+    "stream": "Creek",
+    "streams": "creeks"
+  },
+  "curated": "sanfrancisco.curated.json",
+  "water_exclude": [],
+  "stream_min_tiles": 26
+}

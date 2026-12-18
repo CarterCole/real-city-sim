@@ -1,0 +1,2415 @@
+{
+ "_meta": {
+  "city": "New York, New York",
+  "place_fips": "3651000",
+  "county": "New York County (Manhattan); the city is five counties: Bronx, Kings (Brooklyn), New York (Manhattan), Queens and Richmond (Staten Island)",
+  "county_fips": "36061 (the five: 36005, 36047, 36061, 36081, 36085)",
+  "cbsa": "35620",
+  "compiled": "2026-12-18",
+  "format": "Simple series are arrays of [year, value, source_url, note]. value is null where the figure could not be confirmed; the note says what was found instead. There is at most one non-null row per year in each simple series; a second source for the same year is quoted in the note. Years are census years unless the note says ACS: 2010 and 2020 rows from ACS are 5-year period estimates (2006-2010, 2016-2020), 2024 = ACS 2020-2024, 2025 = ACS 2025 1-year. Income rows are labelled with the census year but refer to the previous calendar year. BOUNDARIES: every race_ethnicity row and every pre-1900 foreign-born row says in its note which boundary it uses. Colonial rows (1698-1771) are the City and County of New York, which was Manhattan Island. For 1790-1890 there are two rows per census: geo 'city' is the area of today's five boroughs (total only, from a secondary table, black null so the importer skips it), and geo 'city_then' is the municipality as it was then bounded (Manhattan; from 1874 with the west Bronx), with the full race detail from the Census Bureau. From 1900 geo 'city' is the consolidated five-borough city. Race columns are race alone and from 1970 overlap with the Hispanic column (a large share of the city's Hispanic residents are counted as Black or 'other'), so white + black + hispanic + asian can exceed the total; nh_black is given from 1990 for anyone who wants non-overlapping groups. Figures marked 'read by eye from the page image' were transcribed from scanned census volumes that have no usable text layer. Anything marked computed is my arithmetic on printed numbers. migration_waves[].numbers is a label-to-value map; where a value ends with a bracketed address, that address is the source of that single figure."
+ },
+ "series": {
+  "race_ethnicity": [
+   {
+    "year": 1698,
+    "geo": "city",
+    "total": 4937,
+    "white": 4237,
+    "black": 700,
+    "enslaved": null,
+    "free_colored": null,
+    "hispanic": null,
+    "asian": null,
+    "aian": null,
+    "other": null,
+    "nh_white": null,
+    "source": "https://archive.org/details/centuryofpopula000unit/page/n199/mode/1up",
+    "note": "Boundary: the City and County of New York as then bounded, which was Manhattan Island. Colonial censuses counted 'negroes' or 'blacks' without separating enslaved from free people, so enslaved and free_colored are null; nearly all were enslaved. Transcribed in the Census Bureau's 'A Century of Population Growth' (1909) and read by eye from the page image. Table 88: New-York county, men 1,019, women 1,057, children 2,161, negroes 700, total 4,937. White is the sum of the first three columns (my addition)."
+   },
+   {
+    "year": 1703,
+    "geo": "city",
+    "total": 4375,
+    "white": 3745,
+    "black": 630,
+    "enslaved": null,
+    "free_colored": null,
+    "hispanic": null,
+    "asian": null,
+    "aian": null,
+    "other": null,
+    "nh_white": null,
+    "source": "https://archive.org/details/centuryofpopula000unit/page/n199/mode/1up",
+    "note": "Boundary: the City and County of New York as then bounded, which was Manhattan Island. Colonial censuses counted 'negroes' or 'blacks' without separating enslaved from free people, so enslaved and free_colored are null; nearly all were enslaved. Transcribed in the Census Bureau's 'A Century of Population Growth' (1909) and read by eye from the page image. Table 89 (census of 1703), New-York county: male negroes 102, female negroes 288, male negro children 131, female negro children 109 (630 by my addition), total 4,375; white is total minus Black (my subtraction). Two other figures for the same year are on the page: Table 90, a list of masters of families for the city about 1703, totals 298 male negroes, 276 female negroes, 124 male negro children and 101 female negro children (799), and a footnote says a 1712 letter quoted the 1703 total for New York as 4,436. The county census table is used here because it is a complete enumeration with a matching total."
+   },
+   {
+    "year": 1737,
+    "geo": "city",
+    "total": 10664,
+    "white": 8945,
+    "black": 1719,
+    "enslaved": null,
+    "free_colored": null,
+    "hispanic": null,
+    "asian": null,
+    "aian": null,
+    "other": null,
+    "nh_white": null,
+    "source": "https://archive.org/details/centuryofpopula000unit/page/n211/mode/1up",
+    "note": "Boundary: the City and County of New York as then bounded, which was Manhattan Island. Colonial censuses counted 'negroes' or 'blacks' without separating enslaved from free people, so enslaved and free_colored are null; nearly all were enslaved. Transcribed in the Census Bureau's 'A Century of Population Growth' (1909) and read by eye from the page image. Table 94: white males above 10 3,253, white females above 10 3,568, white males under 10 1,088, white females under 10 1,036; Black males above 10 674, Black females above 10 609, Black males under 10 229, Black females under 10 207; total 10,664 (1731 total 8,622). White and Black totals are my additions and sum to the printed total."
+   },
+   {
+    "year": 1746,
+    "geo": "city",
+    "total": 11717,
+    "white": 9273,
+    "black": 2444,
+    "enslaved": null,
+    "free_colored": null,
+    "hispanic": null,
+    "asian": null,
+    "aian": null,
+    "other": null,
+    "nh_white": null,
+    "source": "https://archive.org/details/centuryofpopula000unit/page/n211/mode/1up",
+    "note": "Boundary: the City and County of New York as then bounded, which was Manhattan Island. Colonial censuses counted 'negroes' or 'blacks' without separating enslaved from free people, so enslaved and free_colored are null; nearly all were enslaved. Transcribed in the Census Bureau's 'A Century of Population Growth' (1909) and read by eye from the page image. Table 95, City and County of New York: white males under 16 2,117, 16 to 60 2,097, above 60 149; white females under 16 2,013, 16 and over 2,897; Black males under 16 419, 16 to 60 645, above 60 76; Black females under 16 735, 16 and over 569; total 11,717. White (9,273) and Black (2,444) are my additions and sum to the printed total; a later transcription of the same O'Callaghan table gives 9,274 and 11,718. Black share 20.9 percent (computed), the highest among the colonial censuses read here."
+   },
+   {
+    "year": 1749,
+    "geo": "city",
+    "total": 13294,
+    "white": 10926,
+    "black": 2368,
+    "enslaved": null,
+    "free_colored": null,
+    "hispanic": null,
+    "asian": null,
+    "aian": null,
+    "other": null,
+    "nh_white": null,
+    "source": "https://archive.org/details/centuryofpopula000unit/page/n211/mode/1up",
+    "note": "Boundary: the City and County of New York as then bounded, which was Manhattan Island. Colonial censuses counted 'negroes' or 'blacks' without separating enslaved from free people, so enslaved and free_colored are null; nearly all were enslaved. Transcribed in the Census Bureau's 'A Century of Population Growth' (1909) and read by eye from the page image. Table 96, City and County of New York: total white 10,926, total Black 2,368; the total 13,294 is my addition."
+   },
+   {
+    "year": 1756,
+    "geo": "city",
+    "total": 13046,
+    "white": 10768,
+    "black": 2278,
+    "enslaved": null,
+    "free_colored": null,
+    "hispanic": null,
+    "asian": null,
+    "aian": null,
+    "other": null,
+    "nh_white": null,
+    "source": "https://archive.org/details/centuryofpopula000unit/page/n212/mode/1up",
+    "note": "Boundary: the City and County of New York as then bounded, which was Manhattan Island. Colonial censuses counted 'negroes' or 'blacks' without separating enslaved from free people, so enslaved and free_colored are null; nearly all were enslaved. Transcribed in the Census Bureau's 'A Century of Population Growth' (1909) and read by eye from the page image. Table 97, City and County of New York: whites 10,768; Black males 468 and 604 and 68, Black females 443 and 695, printed Black total 2,278; the total 13,046 is my addition and matches the figure Wikipedia quotes from Greene and Harrington."
+   },
+   {
+    "year": 1771,
+    "geo": "city",
+    "total": 21863,
+    "white": 18726,
+    "black": 3137,
+    "enslaved": null,
+    "free_colored": null,
+    "hispanic": null,
+    "asian": null,
+    "aian": null,
+    "other": null,
+    "nh_white": null,
+    "source": "https://archive.org/details/centuryofpopula000unit/page/n212/mode/1up",
+    "note": "Boundary: the City and County of New York as then bounded, which was Manhattan Island. Colonial censuses counted 'negroes' or 'blacks' without separating enslaved from free people, so enslaved and free_colored are null; nearly all were enslaved. Transcribed in the Census Bureau's 'A Century of Population Growth' (1909) and read by eye from the page image. Table 98, City and County of New York: whites 18,726, blacks 3,137, total 21,863. The last census before the Revolution."
+   },
+   {
+    "year": 1790,
+    "geo": "city",
+    "total": 49447,
+    "white": null,
+    "black": null,
+    "enslaved": null,
+    "free_colored": null,
+    "hispanic": null,
+    "asian": null,
+    "aian": null,
+    "other": null,
+    "nh_white": null,
+    "source": "https://en.wikipedia.org/w/index.php?title=Demographics_of_New_York_City&oldid=755933040",
+    "note": "Boundary: the area of the present five boroughs, recalculated to today's limits (the consolidated city did not exist until 1898). Total only: no race breakdown for this area was found, so the game should take shares from the companion row for the city as then bounded. Secondary source: a table on Wikipedia (permanent link to the December 2016 revision; the current page no longer carries it) that cites the Census Bureau's Forstall county compilation and NYC Planning. The city as then bounded had 33,131 of these people."
+   },
+   {
+    "year": 1790,
+    "geo": "city_then",
+    "total": 33131,
+    "white": 29661,
+    "black": 3470,
+    "enslaved": 2369,
+    "free_colored": 1101,
+    "hispanic": null,
+    "asian": null,
+    "aian": null,
+    "other": null,
+    "nh_white": null,
+    "source": "https://www2.census.gov/library/working-papers/2005/demo/pop-twps0076/nytab.xls",
+    "note": "Boundary: the city as then constituted, which was Manhattan (New York County) only. Census Bureau Working Paper 76, Table 33, New York city. First federal census: 2,369 enslaved and 1,101 free Black residents."
+   },
+   {
+    "year": 1800,
+    "geo": "city",
+    "total": 79215,
+    "white": null,
+    "black": null,
+    "enslaved": null,
+    "free_colored": null,
+    "hispanic": null,
+    "asian": null,
+    "aian": null,
+    "other": null,
+    "nh_white": null,
+    "source": "https://en.wikipedia.org/w/index.php?title=Demographics_of_New_York_City&oldid=755933040",
+    "note": "Boundary: the area of the present five boroughs, recalculated to today's limits (the consolidated city did not exist until 1898). Total only: no race breakdown for this area was found, so the game should take shares from the companion row for the city as then bounded. Secondary source: a table on Wikipedia (permanent link to the December 2016 revision; the current page no longer carries it) that cites the Census Bureau's Forstall county compilation and NYC Planning. The city as then bounded had 60,515 of these people."
+   },
+   {
+    "year": 1800,
+    "geo": "city_then",
+    "total": 60515,
+    "white": 54133,
+    "black": 6382,
+    "enslaved": 2876,
+    "free_colored": 3506,
+    "hispanic": null,
+    "asian": null,
+    "aian": null,
+    "other": null,
+    "nh_white": null,
+    "source": "https://www2.census.gov/library/working-papers/2005/demo/pop-twps0076/nytab.xls",
+    "note": "Boundary: the city as then constituted, which was Manhattan (New York County) only. Census Bureau Working Paper 76, Table 33, New York city. 2,876 enslaved (the largest census count of enslaved people in the city) and 3,506 free Black residents; the state's gradual abolition act had passed in 1799."
+   },
+   {
+    "year": 1810,
+    "geo": "city",
+    "total": 119734,
+    "white": null,
+    "black": null,
+    "enslaved": null,
+    "free_colored": null,
+    "hispanic": null,
+    "asian": null,
+    "aian": null,
+    "other": null,
+    "nh_white": null,
+    "source": "https://en.wikipedia.org/w/index.php?title=Demographics_of_New_York_City&oldid=755933040",
+    "note": "Boundary: the area of the present five boroughs, recalculated to today's limits (the consolidated city did not exist until 1898). Total only: no race breakdown for this area was found, so the game should take shares from the companion row for the city as then bounded. Secondary source: a table on Wikipedia (permanent link to the December 2016 revision; the current page no longer carries it) that cites the Census Bureau's Forstall county compilation and NYC Planning. The city as then bounded had 96,373 of these people."
+   },
+   {
+    "year": 1810,
+    "geo": "city_then",
+    "total": 96373,
+    "white": 86550,
+    "black": 9823,
+    "enslaved": 1686,
+    "free_colored": 8137,
+    "hispanic": null,
+    "asian": null,
+    "aian": null,
+    "other": null,
+    "nh_white": null,
+    "source": "https://www2.census.gov/library/working-papers/2005/demo/pop-twps0076/nytab.xls",
+    "note": "Boundary: the city as then constituted, which was Manhattan (New York County) only. Census Bureau Working Paper 76, Table 33, New York city. 1,686 enslaved and 8,137 free Black residents."
+   },
+   {
+    "year": 1820,
+    "geo": "city",
+    "total": 152056,
+    "white": null,
+    "black": null,
+    "enslaved": null,
+    "free_colored": null,
+    "hispanic": null,
+    "asian": null,
+    "aian": null,
+    "other": null,
+    "nh_white": null,
+    "source": "https://en.wikipedia.org/w/index.php?title=Demographics_of_New_York_City&oldid=755933040",
+    "note": "Boundary: the area of the present five boroughs, recalculated to today's limits (the consolidated city did not exist until 1898). Total only: no race breakdown for this area was found, so the game should take shares from the companion row for the city as then bounded. Secondary source: a table on Wikipedia (permanent link to the December 2016 revision; the current page no longer carries it) that cites the Census Bureau's Forstall county compilation and NYC Planning. The city as then bounded had 123,706 of these people."
+   },
+   {
+    "year": 1820,
+    "geo": "city_then",
+    "total": 123706,
+    "white": 112820,
+    "black": 10886,
+    "enslaved": 518,
+    "free_colored": 10368,
+    "hispanic": null,
+    "asian": null,
+    "aian": null,
+    "other": null,
+    "nh_white": null,
+    "source": "https://www2.census.gov/library/working-papers/2005/demo/pop-twps0076/nytab.xls",
+    "note": "Boundary: the city as then constituted, which was Manhattan (New York County) only. Census Bureau Working Paper 76, Table 33, New York city. 518 enslaved and 10,368 free Black residents. Brooklyn, then a separate town, had 7,175 people, 847 of them Black (657 free, 190 enslaved), in the same table."
+   },
+   {
+    "year": 1830,
+    "geo": "city",
+    "total": 242278,
+    "white": null,
+    "black": null,
+    "enslaved": null,
+    "free_colored": null,
+    "hispanic": null,
+    "asian": null,
+    "aian": null,
+    "other": null,
+    "nh_white": null,
+    "source": "https://en.wikipedia.org/w/index.php?title=Demographics_of_New_York_City&oldid=755933040",
+    "note": "Boundary: the area of the present five boroughs, recalculated to today's limits (the consolidated city did not exist until 1898). Total only: no race breakdown for this area was found, so the game should take shares from the companion row for the city as then bounded. Secondary source: a table on Wikipedia (permanent link to the December 2016 revision; the current page no longer carries it) that cites the Census Bureau's Forstall county compilation and NYC Planning. The city as then bounded had 202,589 of these people."
+   },
+   {
+    "year": 1830,
+    "geo": "city_then",
+    "total": 202589,
+    "white": 188613,
+    "black": 13976,
+    "enslaved": 17,
+    "free_colored": 13959,
+    "hispanic": null,
+    "asian": null,
+    "aian": null,
+    "other": null,
+    "nh_white": null,
+    "source": "https://www2.census.gov/library/working-papers/2005/demo/pop-twps0076/nytab.xls",
+    "note": "Boundary: the city as then constituted, which was Manhattan (New York County) only. Census Bureau Working Paper 76, Table 33, New York city. 17 people were still returned as enslaved three years after the state's abolition date of 4 July 1827; 13,959 free Black residents."
+   },
+   {
+    "year": 1840,
+    "geo": "city",
+    "total": 391114,
+    "white": null,
+    "black": null,
+    "enslaved": null,
+    "free_colored": null,
+    "hispanic": null,
+    "asian": null,
+    "aian": null,
+    "other": null,
+    "nh_white": null,
+    "source": "https://en.wikipedia.org/w/index.php?title=Demographics_of_New_York_City&oldid=755933040",
+    "note": "Boundary: the area of the present five boroughs, recalculated to today's limits (the consolidated city did not exist until 1898). Total only: no race breakdown for this area was found, so the game should take shares from the companion row for the city as then bounded. Secondary source: a table on Wikipedia (permanent link to the December 2016 revision; the current page no longer carries it) that cites the Census Bureau's Forstall county compilation and NYC Planning. The city as then bounded had 312,710 of these people."
+   },
+   {
+    "year": 1840,
+    "geo": "city_then",
+    "total": 312710,
+    "white": 296352,
+    "black": 16358,
+    "enslaved": 0,
+    "free_colored": 16358,
+    "hispanic": null,
+    "asian": null,
+    "aian": null,
+    "other": null,
+    "nh_white": null,
+    "source": "https://www2.census.gov/library/working-papers/2005/demo/pop-twps0076/nytab.xls",
+    "note": "Boundary: the city as then constituted, which was Manhattan (New York County) only. Census Bureau Working Paper 76, Table 33, New York city. No enslaved people returned; all 16,358 Black residents free."
+   },
+   {
+    "year": 1850,
+    "geo": "city",
+    "total": 696115,
+    "white": null,
+    "black": null,
+    "enslaved": null,
+    "free_colored": null,
+    "hispanic": null,
+    "asian": null,
+    "aian": null,
+    "other": null,
+    "nh_white": null,
+    "source": "https://en.wikipedia.org/w/index.php?title=Demographics_of_New_York_City&oldid=755933040",
+    "note": "Boundary: the area of the present five boroughs, recalculated to today's limits (the consolidated city did not exist until 1898). Total only: no race breakdown for this area was found, so the game should take shares from the companion row for the city as then bounded. Secondary source: a table on Wikipedia (permanent link to the December 2016 revision; the current page no longer carries it) that cites the Census Bureau's Forstall county compilation and NYC Planning. The city as then bounded had 515,547 of these people."
+   },
+   {
+    "year": 1850,
+    "geo": "city_then",
+    "total": 515547,
+    "white": 501732,
+    "black": 13815,
+    "enslaved": 0,
+    "free_colored": 13815,
+    "hispanic": null,
+    "asian": null,
+    "aian": null,
+    "other": null,
+    "nh_white": null,
+    "source": "https://www2.census.gov/library/working-papers/2005/demo/pop-twps0076/nytab.xls",
+    "note": "Boundary: the city as then constituted, which was Manhattan (New York County) only. Census Bureau Working Paper 76, Table 33, New York city. The Black population had fallen from 16,358 in 1840 while the city grew by two thirds."
+   },
+   {
+    "year": 1860,
+    "geo": "city",
+    "total": 1174779,
+    "white": null,
+    "black": null,
+    "enslaved": null,
+    "free_colored": null,
+    "hispanic": null,
+    "asian": null,
+    "aian": null,
+    "other": null,
+    "nh_white": null,
+    "source": "https://en.wikipedia.org/w/index.php?title=Demographics_of_New_York_City&oldid=755933040",
+    "note": "Boundary: the area of the present five boroughs, recalculated to today's limits (the consolidated city did not exist until 1898). Total only: no race breakdown for this area was found, so the game should take shares from the companion row for the city as then bounded. Secondary source: a table on Wikipedia (permanent link to the December 2016 revision; the current page no longer carries it) that cites the Census Bureau's Forstall county compilation and NYC Planning. The city as then bounded had 813,669 of these people."
+   },
+   {
+    "year": 1860,
+    "geo": "city_then",
+    "total": 813669,
+    "white": 801088,
+    "black": 12574,
+    "enslaved": 0,
+    "free_colored": 12574,
+    "hispanic": null,
+    "asian": null,
+    "aian": 7,
+    "other": null,
+    "nh_white": null,
+    "source": "https://www2.census.gov/library/working-papers/2005/demo/pop-twps0076/nytab.xls",
+    "note": "Boundary: the city as then constituted, which was Manhattan (New York County) only. Census Bureau Working Paper 76, Table 33, New York city. Brooklyn, a separate city of 266,661, is not included."
+   },
+   {
+    "year": 1870,
+    "geo": "city",
+    "total": 1478103,
+    "white": null,
+    "black": null,
+    "enslaved": null,
+    "free_colored": null,
+    "hispanic": null,
+    "asian": null,
+    "aian": null,
+    "other": null,
+    "nh_white": null,
+    "source": "https://en.wikipedia.org/w/index.php?title=Demographics_of_New_York_City&oldid=755933040",
+    "note": "Boundary: the area of the present five boroughs, recalculated to today's limits (the consolidated city did not exist until 1898). Total only: no race breakdown for this area was found, so the game should take shares from the companion row for the city as then bounded. Secondary source: a table on Wikipedia (permanent link to the December 2016 revision; the current page no longer carries it) that cites the Census Bureau's Forstall county compilation and NYC Planning. The city as then bounded had 942,292 of these people."
+   },
+   {
+    "year": 1870,
+    "geo": "city_then",
+    "total": 942292,
+    "white": 929199,
+    "black": 13072,
+    "enslaved": null,
+    "free_colored": null,
+    "hispanic": null,
+    "asian": 12,
+    "aian": 9,
+    "other": null,
+    "nh_white": null,
+    "source": "https://www2.census.gov/library/working-papers/2005/demo/pop-twps0076/nytab.xls",
+    "note": "Boundary: the city as then constituted, which was Manhattan (New York County) only. Census Bureau Working Paper 76, Table 33, New York city. Asian = 12. The Black population was barely above its 1860 level after the 1863 draft riots."
+   },
+   {
+    "year": 1880,
+    "geo": "city",
+    "total": 1911698,
+    "white": null,
+    "black": null,
+    "enslaved": null,
+    "free_colored": null,
+    "hispanic": null,
+    "asian": null,
+    "aian": null,
+    "other": null,
+    "nh_white": null,
+    "source": "https://en.wikipedia.org/w/index.php?title=Demographics_of_New_York_City&oldid=755933040",
+    "note": "Boundary: the area of the present five boroughs, recalculated to today's limits (the consolidated city did not exist until 1898). Total only: no race breakdown for this area was found, so the game should take shares from the companion row for the city as then bounded. Secondary source: a table on Wikipedia (permanent link to the December 2016 revision; the current page no longer carries it) that cites the Census Bureau's Forstall county compilation and NYC Planning. The city as then bounded had 1,206,299 of these people."
+   },
+   {
+    "year": 1880,
+    "geo": "city_then",
+    "total": 1206299,
+    "white": 1185843,
+    "black": 19663,
+    "enslaved": null,
+    "free_colored": null,
+    "hispanic": null,
+    "asian": 747,
+    "aian": 46,
+    "other": null,
+    "nh_white": null,
+    "source": "https://www2.census.gov/library/working-papers/2005/demo/pop-twps0076/nytab.xls",
+    "note": "Boundary: the city as then constituted: Manhattan plus the part of the Bronx west of the Bronx River annexed in 1874 (the east Bronx was not added until 1895). Census Bureau Working Paper 76, Table 33, New York city. Asian = 747."
+   },
+   {
+    "year": 1890,
+    "geo": "city",
+    "total": 2507414,
+    "white": null,
+    "black": null,
+    "enslaved": null,
+    "free_colored": null,
+    "hispanic": null,
+    "asian": null,
+    "aian": null,
+    "other": null,
+    "nh_white": null,
+    "source": "https://en.wikipedia.org/w/index.php?title=Demographics_of_New_York_City&oldid=755933040",
+    "note": "Boundary: the area of the present five boroughs, recalculated to today's limits (the consolidated city did not exist until 1898). Total only: no race breakdown for this area was found, so the game should take shares from the companion row for the city as then bounded. Secondary source: a table on Wikipedia (permanent link to the December 2016 revision; the current page no longer carries it) that cites the Census Bureau's Forstall county compilation and NYC Planning. The city as then bounded had 1,515,301 of these people."
+   },
+   {
+    "year": 1890,
+    "geo": "city_then",
+    "total": 1515301,
+    "white": 1489627,
+    "black": 23601,
+    "enslaved": null,
+    "free_colored": null,
+    "hispanic": null,
+    "asian": 2021,
+    "aian": 52,
+    "other": null,
+    "nh_white": null,
+    "source": "https://www2.census.gov/library/working-papers/2005/demo/pop-twps0076/nytab.xls",
+    "note": "Boundary: the city as then constituted: Manhattan plus the part of the Bronx west of the Bronx River annexed in 1874 (the east Bronx was not added until 1895). Census Bureau Working Paper 76, Table 33, New York city. Asian = 2,021. Brooklyn, a separate city of 806,343, is not included."
+   },
+   {
+    "year": 1900,
+    "geo": "city",
+    "total": 3437202,
+    "white": 3369898,
+    "black": 60666,
+    "enslaved": null,
+    "free_colored": null,
+    "hispanic": null,
+    "asian": 6607,
+    "aian": 31,
+    "other": null,
+    "nh_white": null,
+    "source": "https://www2.census.gov/library/working-papers/2005/demo/pop-twps0076/nytab.xls",
+    "note": "Boundary: the consolidated five-borough city (from 1 January 1898). Census Bureau Working Paper 76, Table 33, New York city. First census of the consolidated city. Asian = Asian and Pacific Islander."
+   },
+   {
+    "year": 1910,
+    "geo": "city",
+    "total": 4766883,
+    "white": 4669162,
+    "black": 91709,
+    "enslaved": null,
+    "free_colored": null,
+    "hispanic": null,
+    "asian": 5669,
+    "aian": 343,
+    "other": null,
+    "nh_white": null,
+    "source": "https://www2.census.gov/library/working-papers/2005/demo/pop-twps0076/nytab.xls",
+    "note": "Boundary: the consolidated five-borough city (from 1 January 1898). Census Bureau Working Paper 76, Table 33, New York city."
+   },
+   {
+    "year": 1920,
+    "geo": "city",
+    "total": 5620048,
+    "white": 5459463,
+    "black": 152467,
+    "enslaved": null,
+    "free_colored": null,
+    "hispanic": null,
+    "asian": 7969,
+    "aian": 149,
+    "other": null,
+    "nh_white": null,
+    "source": "https://www2.census.gov/library/working-papers/2005/demo/pop-twps0076/nytab.xls",
+    "note": "Boundary: the consolidated five-borough city (from 1 January 1898). Census Bureau Working Paper 76, Table 33, New York city."
+   },
+   {
+    "year": 1930,
+    "geo": "city",
+    "total": 6930446,
+    "white": 6589377,
+    "black": 327706,
+    "enslaved": null,
+    "free_colored": null,
+    "hispanic": null,
+    "asian": 12972,
+    "aian": 391,
+    "other": null,
+    "nh_white": null,
+    "source": "https://www2.census.gov/library/working-papers/2005/demo/pop-twps0076/nytab.xls",
+    "note": "Boundary: the consolidated five-borough city (from 1 January 1898). Census Bureau Working Paper 76, Table 33, New York city. The 1930 census classed 'Mexican' as a separate race; the working paper's revised row used here counts those 2,152 people as white (unrevised: white 6,587,225, other 2,152)."
+   },
+   {
+    "year": 1940,
+    "geo": "city",
+    "total": 7454995,
+    "white": 6977501,
+    "black": 458444,
+    "enslaved": null,
+    "free_colored": null,
+    "hispanic": 120915,
+    "asian": 17986,
+    "aian": 1064,
+    "other": null,
+    "nh_white": 6856586,
+    "source": "https://www2.census.gov/library/working-papers/2005/demo/pop-twps0076/nytab.xls",
+    "note": "Boundary: the consolidated five-borough city (from 1 January 1898). Census Bureau Working Paper 76, Table 33, New York city. Hispanic (120,915, 1.6 percent) and non-Hispanic white (6,856,586, 92.0 percent) are the Census Bureau's estimates from a 5 percent sample, the first such figures for the city."
+   },
+   {
+    "year": 1950,
+    "geo": "city",
+    "total": 7891957,
+    "white": 7116441,
+    "black": 747608,
+    "enslaved": null,
+    "free_colored": null,
+    "hispanic": null,
+    "asian": 21441,
+    "aian": 2023,
+    "other": 4444,
+    "nh_white": null,
+    "source": "https://www2.census.gov/library/working-papers/2005/demo/pop-twps0076/nytab.xls",
+    "note": "Boundary: the consolidated five-borough city (from 1 January 1898). Census Bureau Working Paper 76, Table 33, New York city. No Hispanic-origin figure in the working paper for 1950."
+   },
+   {
+    "year": 1960,
+    "geo": "city",
+    "total": 7781984,
+    "white": 6640662,
+    "black": 1087931,
+    "enslaved": null,
+    "free_colored": null,
+    "hispanic": null,
+    "asian": 43103,
+    "aian": 3262,
+    "other": 7026,
+    "nh_white": null,
+    "source": "https://www2.census.gov/library/working-papers/2005/demo/pop-twps0076/nytab.xls",
+    "note": "Boundary: the consolidated five-borough city (from 1 January 1898). Census Bureau Working Paper 76, Table 33, New York city. No Hispanic-origin figure in the working paper for 1960; the census counted 612,574 people of Puerto Rican birth or parentage (see the Puerto Rican wave)."
+   },
+   {
+    "year": 1970,
+    "geo": "city",
+    "total": 7894862,
+    "white": 6048841,
+    "black": 1668115,
+    "enslaved": null,
+    "free_colored": null,
+    "hispanic": 1278630,
+    "asian": 94499,
+    "aian": 9930,
+    "other": 73477,
+    "nh_white": 4969749,
+    "source": "https://www2.census.gov/library/working-papers/2005/demo/pop-twps0076/nytab.xls",
+    "note": "Boundary: the consolidated five-borough city (from 1 January 1898). Census Bureau Working Paper 76, Table 33, New York city. Race columns are the 100 percent count. Hispanic (1,278,630, 16.2 percent) and non-Hispanic white (4,969,749, 62.9 percent) are from the 15 percent sample; the 5 percent sample gives 1,202,281 (15.2 percent) and 5,053,007 (64.0 percent). Black includes Black Hispanics, so the columns overlap."
+   },
+   {
+    "year": 1980,
+    "geo": "city",
+    "total": 7071639,
+    "white": 4294075,
+    "black": 1784337,
+    "enslaved": null,
+    "free_colored": null,
+    "hispanic": 1406024,
+    "asian": 231501,
+    "aian": 11824,
+    "other": 749902,
+    "nh_white": 3668945,
+    "source": "https://www2.census.gov/library/working-papers/2005/demo/pop-twps0076/nytab.xls",
+    "note": "Boundary: the consolidated five-borough city (from 1 January 1898). Census Bureau Working Paper 76, Table 33, New York city. 100 percent count. Hispanic 1,406,024 (19.9 percent); non-Hispanic white 3,668,945 (51.9 percent). Black includes Black Hispanics."
+   },
+   {
+    "year": 1990,
+    "geo": "city",
+    "total": 7322564,
+    "white": 3827088,
+    "black": 2102512,
+    "enslaved": null,
+    "free_colored": null,
+    "hispanic": 1783511,
+    "asian": 512719,
+    "aian": 27531,
+    "other": 852714,
+    "nh_white": 3163125,
+    "nh_black": 1847049,
+    "source": "https://www2.census.gov/library/working-papers/2005/demo/pop-twps0076/nytab.xls",
+    "note": "Boundary: the consolidated five-borough city (from 1 January 1898). Census Bureau Working Paper 76, Table 33, New York city. 100 percent count. Hispanic 1,783,511 (24.4 percent); non-Hispanic white 3,163,125 (43.2 percent): the first census in which non-Hispanic whites were under half. NYC Planning's table gives non-Hispanic Black as 1,847,049 (25.2 percent)."
+   },
+   {
+    "year": 2000,
+    "geo": "city",
+    "total": 8008278,
+    "white": 3576385,
+    "black": 2129762,
+    "enslaved": null,
+    "free_colored": null,
+    "hispanic": 2160554,
+    "asian": 787047,
+    "aian": 41289,
+    "other": 1074406,
+    "nh_white": 2801267,
+    "nhpi": 5430,
+    "two_or_more": 393959,
+    "nh_black": 1962154,
+    "nh_asian": 780229,
+    "source": "https://data.census.gov/api/access/data/table?id=DECENNIALSF12000.P003&g=1600000US3651000",
+    "note": "Boundary: the consolidated five-borough city (from 1 January 1898). Census 2000 SF1 tables P003 and P004 (source link is P003; P004 is the same address with id=DECENNIALSF12000.P004). Race columns are race alone and include Hispanics; nh_ fields are non-Hispanic. The first census allowing more than one race."
+   },
+   {
+    "year": 2010,
+    "geo": "city",
+    "total": 8175133,
+    "white": 3597341,
+    "black": 2088510,
+    "enslaved": null,
+    "free_colored": null,
+    "hispanic": 2336076,
+    "asian": 1038388,
+    "aian": 57512,
+    "other": 1062334,
+    "nh_white": 2722904,
+    "nhpi": 5147,
+    "two_or_more": 325901,
+    "nh_black": 1861295,
+    "nh_asian": 1028119,
+    "nh_two_or_more": 148676,
+    "source": "https://data.census.gov/api/access/data/table?id=DECENNIALSF12010.P3&g=1600000US3651000",
+    "note": "Boundary: the consolidated five-borough city (from 1 January 1898). 2010 Census SF1 tables P3 and P5 (source link is P3; P5 is the same address with id=DECENNIALSF12010.P5). Race alone, Hispanics included; nh_ fields are non-Hispanic."
+   },
+   {
+    "year": 2020,
+    "geo": "city",
+    "total": 8804190,
+    "white": 3000945,
+    "black": 1943645,
+    "enslaved": null,
+    "free_colored": null,
+    "hispanic": 2490350,
+    "asian": 1385144,
+    "aian": 86218,
+    "other": 1494267,
+    "nh_white": 2719856,
+    "nhpi": 6874,
+    "two_or_more": 887097,
+    "nh_black": 1776891,
+    "nh_asian": 1373502,
+    "nh_two_or_more": 299959,
+    "source": "https://data.census.gov/api/access/data/table?id=DECENNIALPL2020.P1&g=1600000US3651000",
+    "note": "Boundary: the consolidated five-borough city (from 1 January 1898). 2020 Census redistricting file tables P1 and P2 (source link is P1; P2 is the same address with id=DECENNIALPL2020.P2). Race alone, Hispanics included; nh_ fields are non-Hispanic. Changes to the 2020 race question and its coding make 'white alone' and 'two or more' hard to compare with 2010. The highest census count in the city's history."
+   },
+   {
+    "year": 2024,
+    "geo": "city",
+    "total": 8483844,
+    "white": null,
+    "black": null,
+    "enslaved": null,
+    "free_colored": null,
+    "hispanic": 2420122,
+    "asian": null,
+    "aian": null,
+    "other": null,
+    "nh_white": 2627063,
+    "nh_black": 1730658,
+    "nh_asian": 1240270,
+    "source": "https://data.census.gov/api/access/data/table?id=ACSDP5Y2024.DP05&g=1600000US3651000",
+    "note": "Boundary: the consolidated five-borough city (from 1 January 1898). ACS 2020-2024 5-year estimates, profile DP05 (a period average, not a count; black is null so the game skips the row). Hispanic 28.5 percent, non-Hispanic white 31.0, non-Hispanic Black 20.4, non-Hispanic Asian 14.6. Puerto Rican 581,101; Mexican 341,040."
+   },
+   {
+    "year": 2025,
+    "geo": "city",
+    "total": 8584629,
+    "white": null,
+    "black": null,
+    "enslaved": null,
+    "free_colored": null,
+    "hispanic": 2542719,
+    "asian": null,
+    "aian": null,
+    "other": null,
+    "nh_white": 2535059,
+    "nh_black": 1620237,
+    "nh_asian": 1394981,
+    "source": "https://data.census.gov/api/access/data/table?id=ACSDP1Y2025.DP05&g=1600000US3651000",
+    "note": "Boundary: the consolidated five-borough city (from 1 January 1898). ACS 2025 1-year estimates, profile DP05 (sample estimate; black is null so the game skips the row). Hispanic 29.6 percent, non-Hispanic white 29.5, non-Hispanic Black 18.9, non-Hispanic Asian 16.2: in this release Hispanics slightly outnumber non-Hispanic whites, within sampling error. White alone 2,810,211; Asian alone 1,413,843; Puerto Rican 643,572; Mexican 331,616."
+   }
+  ],
+  "foreign_born_pct": [
+   [
+    1790,
+    null,
+    "https://www.nyc.gov/assets/planning/download/pdf/planning-level/nyc-population/historical-population/1790-2000_nyc_total_foreign_birth.pdf",
+    "No nativity question before 1850. NYC Planning's historical table leaves 1790, 1800, 1810 and 1840 blank."
+   ],
+   [
+    1820,
+    null,
+    "https://www.nyc.gov/assets/planning/download/pdf/planning-level/nyc-population/historical-population/1790-2000_nyc_total_foreign_birth.pdf",
+    "Not a foreign-born count: NYC Planning's table gives 5,390 'foreigners not naturalized' among 123,706 residents (4.4 percent by my division), which omits naturalized immigrants."
+   ],
+   [
+    1830,
+    null,
+    "https://www.nyc.gov/assets/planning/download/pdf/planning-level/nyc-population/historical-population/1790-2000_nyc_total_foreign_birth.pdf",
+    "Not a foreign-born count: 17,773 'foreigners not naturalized' among 202,589 residents (8.8 percent by my division)."
+   ],
+   [
+    1850,
+    45.7,
+    "https://www2.census.gov/library/working-papers/1999/demo/pop-twps0029/table22.xlsx",
+    "Census Bureau Working Paper 29, Table 22 (nativity of urban places, 1850-1990). Boundary: the city as then constituted, which was Manhattan (New York County) only. 235,733 foreign-born of 515,547: the first census to ask birthplace, taken at the height of the Irish famine and German migrations."
+   ],
+   [
+    1860,
+    47.2,
+    "https://www2.census.gov/library/working-papers/1999/demo/pop-twps0029/table22.xlsx",
+    "Census Bureau Working Paper 29, Table 22 (nativity of urban places, 1850-1990). Boundary: the city as then constituted, which was Manhattan (New York County) only. 383,717 foreign-born of 813,669. The highest share in any census of the city: the peak of the old (Manhattan) city."
+   ],
+   [
+    1870,
+    44.5,
+    "https://www2.census.gov/library/working-papers/1999/demo/pop-twps0029/table22.xlsx",
+    "Census Bureau Working Paper 29, Table 22 (nativity of urban places, 1850-1990). Boundary: the city as then constituted, which was Manhattan (New York County) only. 419,094 of 942,292. Brooklyn, a separate city, was 36.5 percent foreign-born."
+   ],
+   [
+    1880,
+    39.7,
+    "https://www2.census.gov/library/working-papers/1999/demo/pop-twps0029/table22.xlsx",
+    "Census Bureau Working Paper 29, Table 22 (nativity of urban places, 1850-1990). Boundary: the city as then constituted: Manhattan plus the part of the Bronx west of the Bronx River annexed in 1874 (the east Bronx was not added until 1895). 478,670 of 1,206,299. Brooklyn 31.4 percent."
+   ],
+   [
+    1890,
+    42.2,
+    "https://www2.census.gov/library/working-papers/1999/demo/pop-twps0029/table22.xlsx",
+    "Census Bureau Working Paper 29, Table 22 (nativity of urban places, 1850-1990). Boundary: the city as then constituted: Manhattan plus the part of the Bronx west of the Bronx River annexed in 1874 (the east Bronx was not added until 1895). 639,943 of 1,515,301. Brooklyn 32.5 percent."
+   ],
+   [
+    1900,
+    37.0,
+    "https://www2.census.gov/library/working-papers/1999/demo/pop-twps0029/table22.xlsx",
+    "Census Bureau Working Paper 29, Table 22 (nativity of urban places, 1850-1990). Boundary: the consolidated five-borough city (from 1 January 1898). 1,270,080 of 3,437,202. Consolidation diluted the share by adding the outer boroughs; Manhattan alone was 42.7 percent."
+   ],
+   [
+    1910,
+    40.8,
+    "https://www2.census.gov/library/working-papers/1999/demo/pop-twps0029/table22.xlsx",
+    "Census Bureau Working Paper 29, Table 22 (nativity of urban places, 1850-1990). Boundary: the consolidated five-borough city (from 1 January 1898). 1,944,357 of 4,766,883. The peak share for the consolidated city, at the crest of the Ellis Island era. Manhattan alone was 47.9 percent (1,116,477 of 2,331,542), slightly above the old city's 1860 peak."
+   ],
+   [
+    1920,
+    36.1,
+    "https://www2.census.gov/library/working-papers/1999/demo/pop-twps0029/table22.xlsx",
+    "Census Bureau Working Paper 29, Table 22 (nativity of urban places, 1850-1990). Boundary: the consolidated five-borough city (from 1 January 1898). 2,028,160 of 5,620,048. Manhattan 41.6 percent."
+   ],
+   [
+    1930,
+    34.0,
+    "https://www2.census.gov/library/working-papers/1999/demo/pop-twps0029/table22.xlsx",
+    "Census Bureau Working Paper 29, Table 22 (nativity of urban places, 1850-1990). Boundary: the consolidated five-borough city (from 1 January 1898). 2,358,686 of 6,930,446 foreign-born residents, a number not exceeded until the 2000 census, though the share was already falling after the 1924 quota law. Manhattan 36.9 percent."
+   ],
+   [
+    1940,
+    28.7,
+    "https://www2.census.gov/library/working-papers/1999/demo/pop-twps0029/table22.xlsx",
+    "Census Bureau Working Paper 29, Table 22 (nativity of urban places, 1850-1990). Boundary: the consolidated five-borough city (from 1 January 1898). 2,138,657 of 7,454,995. Manhattan 30.8 percent."
+   ],
+   [
+    1950,
+    23.6,
+    "https://www2.census.gov/library/working-papers/1999/demo/pop-twps0029/table22.xlsx",
+    "Census Bureau Working Paper 29, Table 22 (nativity of urban places, 1850-1990). Boundary: the consolidated five-borough city (from 1 January 1898). 1,860,930 of 7,891,957 (sample data, flagged in the table). NYC Planning's historical table gives 1,784,206 (22.6 percent) but its footnote says that figure covers foreign-born whites only, so the Census working paper is used."
+   ],
+   [
+    1960,
+    20.0,
+    "https://www2.census.gov/library/working-papers/1999/demo/pop-twps0029/table22.xlsx",
+    "Census Bureau Working Paper 29, Table 22 (nativity of urban places, 1850-1990). Boundary: the consolidated five-borough city (from 1 January 1898). 1,558,690 of 7,781,984 (sample data)."
+   ],
+   [
+    1970,
+    18.2,
+    "https://www2.census.gov/library/working-papers/1999/demo/pop-twps0029/table22.xlsx",
+    "Census Bureau Working Paper 29, Table 22 (nativity of urban places, 1850-1990). Boundary: the consolidated five-borough city (from 1 January 1898). 1,437,058 of 7,894,862 (sample data). The twentieth-century low, five years after the 1965 immigration act."
+   ],
+   [
+    1980,
+    23.6,
+    "https://www2.census.gov/library/working-papers/1999/demo/pop-twps0029/table22.xlsx",
+    "Census Bureau Working Paper 29, Table 22 (nativity of urban places, 1850-1990). Boundary: the consolidated five-borough city (from 1 January 1898). 1,670,199 of 7,071,639 (sample data)."
+   ],
+   [
+    1990,
+    28.4,
+    "https://www2.census.gov/library/working-papers/1999/demo/pop-twps0029/table22.xlsx",
+    "Census Bureau Working Paper 29, Table 22 (nativity of urban places, 1850-1990). Boundary: the consolidated five-borough city (from 1 January 1898). 2,082,931 of 7,322,564 (sample data)."
+   ],
+   [
+    2000,
+    35.9,
+    "https://data.census.gov/api/access/data/table?id=DECENNIALDPSF32000.DP2&g=1600000US3651000",
+    "Census 2000 SF3 profile DP-2: 2,871,032 foreign-born of 8,008,278."
+   ],
+   [
+    2010,
+    36.8,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2010.DP02&g=1600000US3651000",
+    "ACS 2006-2010 5-year (the 2010 census did not ask birthplace): 2,971,143 foreign-born. NYC Planning's Newest New Yorkers gives 3,066,599 (37.2 percent) for 2011."
+   ],
+   [
+    2020,
+    36.4,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2020.DP02&g=1600000US3651000",
+    "ACS 2016-2020 5-year: 3,052,279 foreign-born."
+   ],
+   [
+    2024,
+    36.6,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2024.DP02&g=1600000US3651000",
+    "ACS 2020-2024 5-year: 3,106,219 foreign-born. NYC Planning's 2026 Newest New Yorkers gives 3,093,845 (37.5 percent) for 2023."
+   ],
+   [
+    2025,
+    36.4,
+    "https://data.census.gov/api/access/data/table?id=ACSDP1Y2025.DP02&g=1600000US3651000",
+    "ACS 2025 1-year: 3,125,904 foreign-born of 8,584,629."
+   ]
+  ],
+  "median_age": [
+   [
+    1940,
+    null,
+    "https://archive.org/details/aah3435.1952.001.umich.edu/page/n507/mode/1up",
+    "Not found for the city in any source read."
+   ],
+   [
+    1950,
+    34.5,
+    "https://archive.org/details/aah3435.1952.001.umich.edu/page/n507/mode/1up",
+    "County and City Data Book 1952, Table 4, New York city row, printed pp. 474, 475 and 477 (scan leaves n507, n508, n510); read by eye from the page image. Manhattan borough 36.6."
+   ],
+   [
+    1960,
+    35.1,
+    "https://archive.org/details/dli.ernet.168689/page/n562/mode/1up",
+    "County and City Data Book 1967, Table 4, New York city row, printed pp. 524-526 (scan leaves n562-n564); read by eye from the page image. 27.8 percent under 18, 10.5 percent 65 and over."
+   ],
+   [
+    1970,
+    32.4,
+    "https://www2.census.gov/library/publications/decennial/1970/population-volume-1/1970a_ny1-02.pdf",
+    "1970 Census of Population, vol. 1 part 34 (New York), Table 24, PDF p. 36 (printed 34-97); scanned page read by eye. Male 30.6, female 34.0. Table 16: 28.3 percent under 18, 12.0 percent 65 and over."
+   ],
+   [
+    1980,
+    32.7,
+    "https://archive.org/details/countycitydatabo00unit/page/n820/mode/1up",
+    "County and City Data Book 1983, Table C, New York city row; read by eye from the page image. "
+   ],
+   [
+    1990,
+    33.6,
+    "https://www2.census.gov/library/publications/decennial/1990/cp-1/cp-1-34-1.pdf",
+    "1990 Census CP-1-34, Table 1."
+   ],
+   [
+    2000,
+    34.2,
+    "https://data.census.gov/api/access/data/table?id=DECENNIALSF12000.P013&g=1600000US3651000",
+    "Census 2000 SF1 P013."
+   ],
+   [
+    2010,
+    35.5,
+    "https://data.census.gov/api/access/data/table?id=DECENNIALSF12010.P13&g=1600000US3651000",
+    "2010 Census SF1 P13. ACS 2006-2010 gives 35.4."
+   ],
+   [
+    2020,
+    36.8,
+    "https://data.census.gov/api/access/data/table?id=DECENNIALDHC2020.P13&g=1600000US3651000",
+    "2020 Census DHC P13. ACS 2016-2020 gives 36.9."
+   ],
+   [
+    2024,
+    38.2,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2024.DP05&g=1600000US3651000",
+    "ACS 2020-2024 5-year."
+   ],
+   [
+    2025,
+    37.9,
+    "https://data.census.gov/api/access/data/table?id=ACSDP1Y2025.DP05&g=1600000US3651000",
+    "ACS 2025 1-year."
+   ]
+  ],
+  "household_size": [
+   [
+    1950,
+    null,
+    "https://archive.org/details/aah3435.1952.001.umich.edu/page/n507/mode/1up",
+    "County and City Data Book 1952, Table 4, New York city row, printed pp. 474, 475 and 477 (scan leaves n507, n508, n510); read by eye from the page image. Only the median number of persons per occupied dwelling unit is printed (3.0), not the mean, so no value is given."
+   ],
+   [
+    1960,
+    2.9,
+    "https://archive.org/details/dli.ernet.168689/page/n562/mode/1up",
+    "County and City Data Book 1967, Table 4, New York city row, printed pp. 524-526 (scan leaves n562-n564); read by eye from the page image. Printed as population per household, one decimal."
+   ],
+   [
+    1970,
+    2.74,
+    "https://www2.census.gov/library/publications/decennial/1970/population-volume-1/1970a_ny1-02.pdf",
+    "1970 Census of Population, vol. 1 part 34, Table 16, PDF p. 9 (printed 34-70); scanned page read by eye. 2,836,872 households."
+   ],
+   [
+    1980,
+    2.49,
+    "https://archive.org/details/countycitydatabo00unit/page/n821/mode/1up",
+    "County and City Data Book 1983, Table C, New York city row; read by eye from the page image. 2,788,530 households."
+   ],
+   [
+    1990,
+    2.54,
+    "https://www2.census.gov/library/publications/decennial/1990/cp-1/cp-1-34-1.pdf",
+    "1990 Census CP-1-34, Table 2: 2,819,401 households."
+   ],
+   [
+    2000,
+    2.59,
+    "https://data.census.gov/api/access/data/table?id=DECENNIALSF12000.P017&g=1600000US3651000",
+    "Census 2000 SF1 P017."
+   ],
+   [
+    2010,
+    2.57,
+    "https://data.census.gov/api/access/data/table?id=DECENNIALSF12010.P17&g=1600000US3651000",
+    "2010 Census SF1 P17. ACS 2006-2010 gives 2.59."
+   ],
+   [
+    2020,
+    2.55,
+    "https://data.census.gov/api/access/data/table?id=DECENNIALDHC2020.P17&g=1600000US3651000",
+    "Computed: 8,585,462 people in households (DHC P17) divided by 3,370,448 occupied units (H1) = 2.547. ACS 2016-2020 gives 2.57."
+   ],
+   [
+    2024,
+    2.48,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2024.DP02&g=1600000US3651000",
+    "ACS 2020-2024 5-year; 3,334,088 households."
+   ],
+   [
+    2025,
+    2.45,
+    "https://data.census.gov/api/access/data/table?id=ACSDP1Y2025.DP02&g=1600000US3651000",
+    "ACS 2025 1-year; 3,412,589 households."
+   ]
+  ],
+  "median_household_income_usd": [
+   [
+    1950,
+    null,
+    "https://archive.org/details/aah3435.1952.001.umich.edu/page/n507/mode/1up",
+    "County and City Data Book 1952, Table 4, New York city row, printed pp. 474, 475 and 477 (scan leaves n507, n508, n510); read by eye from the page image. No household median was published; median family income in 1949 was $3,526 (see median_family_income_usd)."
+   ],
+   [
+    1960,
+    null,
+    "https://archive.org/details/dli.ernet.168689/page/n562/mode/1up",
+    "County and City Data Book 1967, Table 4, New York city row, printed pp. 524-526 (scan leaves n562-n564); read by eye from the page image. No household median; median family income in 1959 was $6,091."
+   ],
+   [
+    1970,
+    null,
+    "https://www2.census.gov/library/publications/decennial/1970/population-volume-1/1970a_ny1-05.pdf",
+    "No household median was published in 1970; median family income in 1969 was $9,682 (Table 89)."
+   ],
+   [
+    1980,
+    13854,
+    "https://archive.org/details/countycitydatabo00unit/page/n825/mode/1up",
+    "County and City Data Book 1983, Table C, New York city row; read by eye from the page image. Income in 1979. Median family income $16,818; per capita $7,271."
+   ],
+   [
+    1990,
+    29823,
+    "https://www2.census.gov/library/publications/decennial/1990/cph-5/cph-5-34.pdf",
+    "1990 Census CPH-5-34, Table 10. Income in 1989. Median family income $34,360; per capita $16,281."
+   ],
+   [
+    2000,
+    38293,
+    "https://data.census.gov/api/access/data/table?id=DECENNIALDPSF32000.DP3&g=1600000US3651000",
+    "Census 2000 SF3 profile DP-3. Income in 1999."
+   ],
+   [
+    2010,
+    50285,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2010.DP03&g=1600000US3651000",
+    "ACS 2006-2010 5-year, in 2010 dollars."
+   ],
+   [
+    2020,
+    67046,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2020.DP03&g=1600000US3651000",
+    "ACS 2016-2020 5-year, in 2020 dollars."
+   ],
+   [
+    2024,
+    80483,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2024.DP03&g=1600000US3651000",
+    "ACS 2020-2024 5-year, in 2024 dollars."
+   ],
+   [
+    2025,
+    83778,
+    "https://data.census.gov/api/access/data/table?id=ACSDP1Y2025.DP03&g=1600000US3651000",
+    "ACS 2025 1-year. New York metro area $102,139; Manhattan $115,464."
+   ]
+  ],
+  "median_family_income_usd": [
+   [
+    1950,
+    3526,
+    "https://archive.org/details/aah3435.1952.001.umich.edu/page/n507/mode/1up",
+    "County and City Data Book 1952, Table 4, New York city row, printed pp. 474, 475 and 477 (scan leaves n507, n508, n510); read by eye from the page image. Income in 1949. 19.4 percent of families under $2,000; 28.0 percent at $5,000 or more."
+   ],
+   [
+    1960,
+    6091,
+    "https://archive.org/details/dli.ernet.168689/page/n562/mode/1up",
+    "County and City Data Book 1967, Table 4, New York city row, printed pp. 524-526 (scan leaves n562-n564); read by eye from the page image. Income in 1959; 2,079,832 families. 15.2 percent under $3,000; 18.5 percent at $10,000 or more."
+   ],
+   [
+    1970,
+    9682,
+    "https://www2.census.gov/library/publications/decennial/1970/population-volume-1/1970a_ny1-05.pdf",
+    "1970 Census of Population, vol. 1 part 34, Table 89, PDF p. 33; scanned page read by eye. Income in 1969; 2,058,943 families; mean $11,639."
+   ],
+   [
+    1980,
+    16818,
+    "https://archive.org/details/countycitydatabo00unit/page/n825/mode/1up",
+    "County and City Data Book 1983, Table C, New York city row; read by eye from the page image. Income in 1979."
+   ],
+   [
+    1990,
+    34360,
+    "https://www2.census.gov/library/publications/decennial/1990/cph-5/cph-5-34.pdf",
+    "1990 Census CPH-5-34, Table 10. Income in 1989."
+   ]
+  ],
+  "poverty_pct": [
+   [
+    1960,
+    null,
+    "https://archive.org/details/dli.ernet.168689/page/n562/mode/1up",
+    "County and City Data Book 1967, Table 4, New York city row, printed pp. 524-526 (scan leaves n562-n564); read by eye from the page image. No poverty measure existed yet. Proxy: 15.2 percent of families had incomes under $3,000 in 1959."
+   ],
+   [
+    1970,
+    14.9,
+    "https://www2.census.gov/library/publications/decennial/1970/population-volume-1/1970a_ny1-05.pdf",
+    "1970 Census of Population, vol. 1 part 34, Table 90, PDF p. 39; scanned page read by eye. 1,164,673 persons below the poverty level in 1969; families 236,507 (11.5 percent)."
+   ],
+   [
+    1980,
+    20.0,
+    "https://archive.org/details/countycitydatabo00unit/page/n826/mode/1up",
+    "County and City Data Book 1983, Table C, New York city row; read by eye from the page image. 1,392.0 thousand persons below poverty in 1979; families 17.2 percent (leaf n825)."
+   ],
+   [
+    1990,
+    19.3,
+    "https://www2.census.gov/library/publications/decennial/1990/cph-5/cph-5-34.pdf",
+    "1990 Census CPH-5-34, Table 10: 1,384,994 of 7,181,155 persons for whom poverty status was determined, 1989; families 16.3 percent."
+   ],
+   [
+    2000,
+    21.2,
+    "https://data.census.gov/api/access/data/table?id=DECENNIALDPSF32000.DP3&g=1600000US3651000",
+    "Census 2000 SF3 profile DP-3: 1,668,938 individuals below poverty in 1999; families 18.5 percent."
+   ],
+   [
+    2010,
+    19.1,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2010.DP03&g=1600000US3651000",
+    "ACS 2006-2010 5-year; families 16.2 percent."
+   ],
+   [
+    2020,
+    17.3,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2020.DP03&g=1600000US3651000",
+    "ACS 2016-2020 5-year; families 14.0 percent."
+   ],
+   [
+    2024,
+    17.9,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2024.DP03&g=1600000US3651000",
+    "ACS 2020-2024 5-year; families 14.1 percent."
+   ],
+   [
+    2025,
+    17.7,
+    "https://data.census.gov/api/access/data/table?id=ACSDP1Y2025.DP03&g=1600000US3651000",
+    "ACS 2025 1-year; families 13.4 percent. Metro area 12.3 percent; Manhattan 16.2 percent."
+   ]
+  ],
+  "bachelors_pct": [
+   [
+    1950,
+    null,
+    "https://archive.org/details/aah3435.1952.001.umich.edu/page/n507/mode/1up",
+    "County and City Data Book 1952, Table 4, New York city row, printed pp. 474, 475 and 477 (scan leaves n507, n508, n510); read by eye from the page image. No college-graduate share printed: median school years completed 9.1; 34.7 percent of adults 25 and over had finished high school."
+   ],
+   [
+    1960,
+    null,
+    "https://archive.org/details/dli.ernet.168689/page/n562/mode/1up",
+    "County and City Data Book 1967, Table 4, New York city row, printed pp. 524-526 (scan leaves n562-n564); read by eye from the page image. No college-graduate share printed: median school years completed 10.1; 37.4 percent had finished high school."
+   ],
+   [
+    1970,
+    10.6,
+    "https://www2.census.gov/library/publications/decennial/1970/population-volume-1/1970a_ny1-04.pdf",
+    "1970 Census of Population, vol. 1 part 34, Table 83, PDF p. 79 (printed 34-351); scanned page read by eye. Four or more years of college among 4,774,864 persons 25 and over (506,501 by adding the four printed cells); 46.9 percent had finished high school."
+   ],
+   [
+    1980,
+    17.3,
+    "https://archive.org/details/countycitydatabo00unit/page/n823/mode/1up",
+    "County and City Data Book 1983, Table C, New York city row; read by eye from the page image. 16 or more years of school among 4,485,849 persons 25 and over; 60.2 percent had 12 or more years."
+   ],
+   [
+    1990,
+    23.0,
+    "https://www2.census.gov/library/publications/decennial/1990/cph-5/cph-5-34.pdf",
+    "1990 Census CPH-5-34, Table 4: bachelor's degree or higher among 4,884,274 persons 25 and over; 68.3 percent high-school graduates."
+   ],
+   [
+    2000,
+    27.4,
+    "https://data.census.gov/api/access/data/table?id=DECENNIALDPSF32000.DP2&g=1600000US3651000",
+    "Census 2000 SF3 profile DP-2."
+   ],
+   [
+    2010,
+    33.3,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2010.DP02&g=1600000US3651000",
+    "ACS 2006-2010 5-year."
+   ],
+   [
+    2020,
+    39.1,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2020.DP02&g=1600000US3651000",
+    "ACS 2016-2020 5-year."
+   ],
+   [
+    2024,
+    41.6,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2024.DP02&g=1600000US3651000",
+    "ACS 2020-2024 5-year."
+   ],
+   [
+    2025,
+    44.4,
+    "https://data.census.gov/api/access/data/table?id=ACSDP1Y2025.DP02&g=1600000US3651000",
+    "ACS 2025 1-year."
+   ]
+  ],
+  "housing_units": [
+   [
+    1940,
+    2218372,
+    "https://archive.org/details/aah3435.1952.001.umich.edu/page/n507/mode/1up",
+    "County and City Data Book 1952, Table 4, New York city row, printed pp. 474, 475 and 477 (scan leaves n507, n508, n510); read by eye from the page image. Dwelling units in 1940, as reprinted in the 1952 Data Book (scan leaf n510)."
+   ],
+   [
+    1950,
+    2433465,
+    "https://archive.org/details/aah3435.1952.001.umich.edu/page/n507/mode/1up",
+    "County and City Data Book 1952, Table 4, New York city row, printed pp. 474, 475 and 477 (scan leaves n507, n508, n510); read by eye from the page image. Dwelling units; 2,357,919 occupied."
+   ],
+   [
+    1960,
+    2758573,
+    "https://archive.org/details/dli.ernet.168689/page/n562/mode/1up",
+    "County and City Data Book 1967, Table 4, New York city row, printed pp. 524-526 (scan leaves n562-n564); read by eye from the page image. 2,654,902 occupied."
+   ],
+   [
+    1970,
+    2924384,
+    "https://www2.census.gov/library/publications/decennial/1970/housing-volume-1/38133719v1p34ch1.pdf",
+    "1970 Census of Housing HC(1)-A34, Table 8, PDF p. 19; scanned page read by eye. Year-round units 2,917,521; occupied 2,836,872."
+   ],
+   [
+    1980,
+    2946410,
+    "https://archive.org/details/countycitydatabo00unit/page/n822/mode/1up",
+    "County and City Data Book 1983, Table C, New York city row; read by eye from the page image. Year-round units 2,940,837; occupied 2,788,530. Barely more than in 1970."
+   ],
+   [
+    1990,
+    2992169,
+    "https://www2.census.gov/library/publications/decennial/1990/ch-1/ch-1-34-1.pdf",
+    "1990 Census CH-1-34, Table 1; occupied 2,819,401."
+   ],
+   [
+    2000,
+    3200912,
+    "https://data.census.gov/api/access/data/table?id=DECENNIALSF12000.H001&g=1600000US3651000",
+    "Census 2000 SF1 H001; occupied 3,021,588."
+   ],
+   [
+    2010,
+    3371062,
+    "https://data.census.gov/api/access/data/table?id=DECENNIALSF12010.H1&g=1600000US3651000",
+    "2010 Census SF1 H1; occupied 3,109,784. ACS 2006-2010 estimate 3,343,424."
+   ],
+   [
+    2020,
+    3618635,
+    "https://data.census.gov/api/access/data/table?id=DECENNIALPL2020.H1&g=1600000US3651000",
+    "2020 Census H1; occupied 3,370,448, vacant 248,187. ACS 2016-2020 estimate 3,519,595."
+   ],
+   [
+    2024,
+    3678486,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2024.DP04&g=1600000US3651000",
+    "ACS 2020-2024 5-year estimate."
+   ],
+   [
+    2025,
+    3784378,
+    "https://data.census.gov/api/access/data/table?id=ACSDP1Y2025.DP04&g=1600000US3651000",
+    "ACS 2025 1-year estimate."
+   ]
+  ],
+  "homeownership_pct": [
+   [
+    1950,
+    19.1,
+    "https://archive.org/details/aah3435.1952.001.umich.edu/page/n507/mode/1up",
+    "County and City Data Book 1952, Table 4, New York city row, printed pp. 474, 475 and 477 (scan leaves n507, n508, n510); read by eye from the page image. Owner-occupied share of occupied dwelling units."
+   ],
+   [
+    1960,
+    21.7,
+    "https://archive.org/details/dli.ernet.168689/page/n562/mode/1up",
+    "County and City Data Book 1967, Table 4, New York city row, printed pp. 524-526 (scan leaves n562-n564); read by eye from the page image. "
+   ],
+   [
+    1970,
+    23.6,
+    "https://www2.census.gov/library/publications/decennial/1970/housing-volume-1/38133719v1p34ch1.pdf",
+    "1970 Census of Housing HC(1)-A34, Table 8, PDF p. 19; scanned page read by eye. 669,082 owner-occupied of 2,836,872 occupied; 2,167,790 renter-occupied."
+   ],
+   [
+    1980,
+    23.4,
+    "https://archive.org/details/countycitydatabo00unit/page/n823/mode/1up",
+    "County and City Data Book 1983, Table C, New York city row; read by eye from the page image. 2,136,425 renter-occupied units."
+   ],
+   [
+    1990,
+    28.6,
+    "https://www2.census.gov/library/publications/decennial/1990/ch-1/ch-1-34-1.pdf",
+    "1990 Census CH-1-34, Table 1."
+   ],
+   [
+    2000,
+    30.2,
+    "https://data.census.gov/api/access/data/table?id=DECENNIALSF12000.H004&g=1600000US3651000",
+    "Computed from Census 2000 SF1 H004: 912,296 owner-occupied of 3,021,588 occupied units."
+   ],
+   [
+    2010,
+    31.0,
+    "https://data.census.gov/api/access/data/table?id=DECENNIALSF12010.H4&g=1600000US3651000",
+    "Computed from 2010 Census SF1 H4: 962,892 owner-occupied (637,546 with a mortgage, 325,346 free and clear) of 3,109,784. ACS 2006-2010 gives 33.0."
+   ],
+   [
+    2020,
+    29.8,
+    "https://data.census.gov/api/access/data/table?id=DECENNIALDHC2020.H4&g=1600000US3651000",
+    "Computed from 2020 Census DHC H4: 1,005,102 owner-occupied (631,078 + 374,024) of 3,370,448; 2,365,346 renter-occupied. ACS 2016-2020 gives 32.8: the survey runs about three points above the count."
+   ],
+   [
+    2024,
+    32.8,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2024.DP04&g=1600000US3651000",
+    "ACS 2020-2024 5-year: 1,093,056 owner-occupied. Survey estimate, not comparable with the decennial rows."
+   ],
+   [
+    2025,
+    32.3,
+    "https://data.census.gov/api/access/data/table?id=ACSDP1Y2025.DP04&g=1600000US3651000",
+    "ACS 2025 1-year: 1,101,682 owner-occupied."
+   ]
+  ],
+  "median_home_value_usd": [
+   [
+    1950,
+    11919,
+    "https://archive.org/details/aah3435.1952.001.umich.edu/page/n507/mode/1up",
+    "County and City Data Book 1952, Table 4, New York city row, printed pp. 474, 475 and 477 (scan leaves n507, n508, n510); read by eye from the page image. Median value of owner-occupied one-dwelling-unit structures only, a narrow slice of a city of apartment houses."
+   ],
+   [
+    1960,
+    17000,
+    "https://archive.org/details/dli.ernet.168689/page/n562/mode/1up",
+    "County and City Data Book 1967, Table 4, New York city row, printed pp. 524-526 (scan leaves n562-n564); read by eye from the page image. "
+   ],
+   [
+    1970,
+    25700,
+    "https://www2.census.gov/library/publications/decennial/1970/housing-volume-1/38133719v1p34ch1.pdf",
+    "1970 Census of Housing HC(1)-A34, Table 10, PDF p. 29; scanned page read by eye. Specified owner-occupied units."
+   ],
+   [
+    1980,
+    53800,
+    "https://archive.org/details/countycitydatabo00unit/page/n823/mode/1up",
+    "County and City Data Book 1983, Table C, New York city row; read by eye from the page image. "
+   ],
+   [
+    1990,
+    189600,
+    "https://www2.census.gov/library/publications/decennial/1990/ch-1/ch-1-34-1.pdf",
+    "1990 Census CH-1-34, Table 1, specified owner-occupied units."
+   ],
+   [
+    2000,
+    211900,
+    "https://data.census.gov/api/access/data/table?id=DECENNIALDPSF32000.DP4&g=1600000US3651000",
+    "Census 2000 SF3 profile DP-4, specified owner-occupied units."
+   ],
+   [
+    2010,
+    513900,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2010.DP04&g=1600000US3651000",
+    "ACS 2006-2010 5-year, all owner-occupied units."
+   ],
+   [
+    2020,
+    635200,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2020.DP04&g=1600000US3651000",
+    "ACS 2016-2020 5-year."
+   ],
+   [
+    2024,
+    777600,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2024.DP04&g=1600000US3651000",
+    "ACS 2020-2024 5-year."
+   ],
+   [
+    2025,
+    810700,
+    "https://data.census.gov/api/access/data/table?id=ACSDP1Y2025.DP04&g=1600000US3651000",
+    "ACS 2025 1-year."
+   ]
+  ],
+  "median_gross_rent_usd": [
+   [
+    1950,
+    48.88,
+    "https://archive.org/details/aah3435.1952.001.umich.edu/page/n507/mode/1up",
+    "County and City Data Book 1952, Table 4, New York city row, printed pp. 474, 475 and 477 (scan leaves n507, n508, n510); read by eye from the page image. Median gross monthly rent; median contract rent $42.50."
+   ],
+   [
+    1960,
+    73,
+    "https://archive.org/details/dli.ernet.168689/page/n562/mode/1up",
+    "County and City Data Book 1967, Table 4, New York city row, printed pp. 524-526 (scan leaves n562-n564); read by eye from the page image. "
+   ],
+   [
+    1970,
+    null,
+    "https://www2.census.gov/library/publications/decennial/1970/housing-volume-1/38133719v1p34ch1.pdf",
+    "Median gross rent was not found in the 1970 volumes read. Found instead: median contract rent $95 (HC(1)-A34 Table 10, PDF p. 29) and mean gross rent $125 (Population vol. 1 Table 90 sample)."
+   ],
+   [
+    1980,
+    248,
+    "https://archive.org/details/countycitydatabo00unit/page/n823/mode/1up",
+    "County and City Data Book 1983, Table C, New York city row; read by eye from the page image. "
+   ],
+   [
+    1990,
+    496,
+    "https://www2.census.gov/library/publications/decennial/1990/cph-5/cph-5-34.pdf",
+    "1990 Census CPH-5-34, Table 16. Median contract rent $447 (CH-1-34)."
+   ],
+   [
+    2000,
+    705,
+    "https://data.census.gov/api/access/data/table?id=DECENNIALDPSF32000.DP4&g=1600000US3651000",
+    "Census 2000 SF3 profile DP-4."
+   ],
+   [
+    2010,
+    1071,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2010.DP04&g=1600000US3651000",
+    "ACS 2006-2010 5-year."
+   ],
+   [
+    2020,
+    1489,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2020.DP04&g=1600000US3651000",
+    "ACS 2016-2020 5-year."
+   ],
+   [
+    2024,
+    1821,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2024.DP04&g=1600000US3651000",
+    "ACS 2020-2024 5-year."
+   ],
+   [
+    2025,
+    1881,
+    "https://data.census.gov/api/access/data/table?id=ACSDP1Y2025.DP04&g=1600000US3651000",
+    "ACS 2025 1-year."
+   ]
+  ],
+  "mean_commute_minutes": [
+   [
+    1980,
+    null,
+    "https://rosap.ntl.bts.gov/view/dot/4357",
+    "The census first asked travel time in 1980, but no city figure was found. Found instead, for the New York metropolitan area: 33.1 minutes in 1980 and 31.1 in 1990 (FHWA, 'Journey-to-Work Trends in the United States and its Major Metropolitan Areas, 1960-1990', Table 4-13; the same report's text says 31.7 for 1990)."
+   ],
+   [
+    1990,
+    36.5,
+    "https://www2.census.gov/library/publications/decennial/1990/cp-2/cp-2-34-1.pdf",
+    "1990 Census CP-2-34 (Social and Economic Characteristics, New York), Table 2, New York city row, last column 'mean travel time to work (minutes)'; the same row gives 53.4 percent using public transportation and 8.5 percent in carpools, matching CPH-5-34."
+   ],
+   [
+    2000,
+    40.0,
+    "https://data.census.gov/api/access/data/table?id=DECENNIALDPSF32000.DP3&g=1600000US3651000",
+    "Census 2000 SF3 profile DP-3."
+   ],
+   [
+    2010,
+    39.2,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2010.DP03&g=1600000US3651000",
+    "ACS 2006-2010 5-year."
+   ],
+   [
+    2020,
+    41.4,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2020.DP03&g=1600000US3651000",
+    "ACS 2016-2020 5-year."
+   ],
+   [
+    2024,
+    40.3,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2024.DP03&g=1600000US3651000",
+    "ACS 2020-2024 5-year."
+   ],
+   [
+    2025,
+    40.8,
+    "https://data.census.gov/api/access/data/table?id=ACSDP1Y2025.DP03&g=1600000US3651000",
+    "ACS 2025 1-year. Metro area 36.8; Manhattan 30.8."
+   ]
+  ],
+  "vehicles_registered": [
+   [
+    1990,
+    null,
+    "https://www2.census.gov/library/publications/decennial/1990/cph-5/cph-5-34.pdf",
+    "No registration count before 1997 was found. Households without a vehicle in 1990: 55.9 percent (one vehicle 31.5, two or more 12.7; 1990 Census CPH-5-34, Table 14)."
+   ],
+   [
+    1997,
+    1906639,
+    "http://web.archive.org/web/20101011012100/http://www.dmv.ny.gov/Statistics/regin97.htm",
+    "New York State DMV, 'Vehicle Registrations in Force', New York City total (the five counties), all classes, via the Internet Archive. Standard (passenger) series 1,727,456."
+   ],
+   [
+    2000,
+    2044373,
+    "http://web.archive.org/web/20101011012020/http://www.dmv.ny.gov/Statistics/regin2k.htm",
+    "New York State DMV, 'Vehicle Registrations in Force', New York City total (the five counties), all classes, via the Internet Archive. Passenger 1,853,694. Households without a vehicle: 55.7 percent (1,682,946; Census 2000 SF3 DP-4)."
+   ],
+   [
+    2005,
+    1856524,
+    "http://web.archive.org/web/20101011011916/http://www.dmv.ny.gov/Statistics/regin05.htm",
+    "New York State DMV, 'Vehicle Registrations in Force', New York City total (the five counties), all classes, via the Internet Archive. Passenger 1,672,758."
+   ],
+   [
+    2010,
+    1962231,
+    "http://web.archive.org/web/20120109162900/http://www.dmv.ny.gov/Statistics/regin10.htm",
+    "New York State DMV, 'Vehicle Registrations in Force', New York City total (the five counties), all classes, via the Internet Archive. The city total row was not captured, so this is my sum of the five county totals printed on the page (248,600 + 447,265 + 247,965 + 753,743 + 264,658, in the page's order). Households without a vehicle: 54.6 percent (1,664,376; ACS 2006-2010)."
+   ],
+   [
+    2015,
+    2107321,
+    "http://web.archive.org/web/20161221042804/https://dmv.ny.gov/statistic/2015reginforce-web.pdf",
+    "New York State DMV, 'Vehicle Registrations in Force', New York City total (the five counties), all classes, via the Internet Archive. Standard series 1,879,464."
+   ],
+   [
+    2018,
+    2186273,
+    "http://web.archive.org/web/20200926045009/https://dmv.ny.gov/statistic/2018reginforce-web.pdf",
+    "New York State DMV, 'Vehicle Registrations in Force', New York City total (the five counties), all classes, via the Internet Archive. Standard series 1,912,468; Manhattan 250,270 in all classes."
+   ],
+   [
+    2020,
+    null,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2020.DP04&g=1600000US3651000",
+    "No registration table after 2018 was retrieved. Households without a vehicle: 54.8 percent (1,748,712; ACS 2016-2020)."
+   ],
+   [
+    2024,
+    null,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2024.DP04&g=1600000US3651000",
+    "No registration figure. Households without a vehicle: 55.3 percent (1,844,706; ACS 2020-2024)."
+   ],
+   [
+    2025,
+    null,
+    "https://data.census.gov/api/access/data/table?id=ACSDP1Y2025.DP04&g=1600000US3651000",
+    "No registration figure. Households without a vehicle: 58.9 percent (2,010,504; ACS 2025 1-year). Manhattan 81.9 percent (677,651); New York metro area 32.6 percent."
+   ]
+  ],
+  "households_without_vehicle_pct": [
+   [
+    1990,
+    55.9,
+    "https://www2.census.gov/library/publications/decennial/1990/cph-5/cph-5-34.pdf",
+    "1990 Census CPH-5-34, Table 14: of 2,819,401 occupied units, none 55.9, one 31.5, two or more 12.7 percent."
+   ],
+   [
+    2000,
+    55.7,
+    "https://data.census.gov/api/access/data/table?id=DECENNIALDPSF32000.DP4&g=1600000US3651000",
+    "Census 2000 SF3 DP-4: 1,682,946 households."
+   ],
+   [
+    2010,
+    54.6,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2010.DP04&g=1600000US3651000",
+    "ACS 2006-2010 5-year: 1,664,376 households."
+   ],
+   [
+    2020,
+    54.8,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2020.DP04&g=1600000US3651000",
+    "ACS 2016-2020 5-year: 1,748,712 households."
+   ],
+   [
+    2024,
+    55.3,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2024.DP04&g=1600000US3651000",
+    "ACS 2020-2024 5-year: 1,844,706 households."
+   ],
+   [
+    2025,
+    58.9,
+    "https://data.census.gov/api/access/data/table?id=ACSDP1Y2025.DP04&g=1600000US3651000",
+    "ACS 2025 1-year: 2,010,504 households. Manhattan 81.9 percent; metro area 32.6 percent."
+   ]
+  ],
+  "commute_mode_pct": [
+   {
+    "year": 1980,
+    "public_transit": 55.8,
+    "source": "https://archive.org/details/countycitydatabo00unit/page/n823/mode/1up",
+    "note": "County and City Data Book 1983, Table C, New York city row; read by eye from the page image. Share of workers using public transportation. Two neighbouring columns read 20.1 and 9.9 but their headings were not legible, so they are not given."
+   },
+   {
+    "year": 1990,
+    "car_truck_van": 32.6,
+    "carpool": 8.5,
+    "public_transit": 53.4,
+    "source": "https://www2.census.gov/library/publications/decennial/1990/cph-5/cph-5-34.pdf",
+    "note": "1990 Census CPH-5-34, Table 6; 3,183,088 workers. Car, truck or van includes the 8.5 percent in carpools."
+   },
+   {
+    "year": 2000,
+    "drove_alone": 24.9,
+    "carpool": 8.0,
+    "public_transit": 52.8,
+    "walked": 10.4,
+    "other": 1.0,
+    "worked_home": 2.9,
+    "source": "https://data.census.gov/api/access/data/table?id=DECENNIALDPSF32000.DP3&g=1600000US3651000",
+    "note": "Census 2000 SF3 DP-3; 3,192,070 workers. Public transit includes taxicab."
+   },
+   {
+    "year": 2010,
+    "drove_alone": 23.0,
+    "carpool": 5.4,
+    "public_transit": 55.2,
+    "walked": 10.2,
+    "other": 2.4,
+    "worked_home": 3.8,
+    "source": "https://data.census.gov/api/access/data/table?id=ACSDP5Y2010.DP03&g=1600000US3651000",
+    "note": "ACS 2006-2010 5-year."
+   },
+   {
+    "year": 2020,
+    "drove_alone": 22.3,
+    "carpool": 4.5,
+    "public_transit": 52.8,
+    "walked": 9.8,
+    "other": 3.2,
+    "worked_home": 7.4,
+    "source": "https://data.census.gov/api/access/data/table?id=ACSDP5Y2020.DP03&g=1600000US3651000",
+    "note": "ACS 2016-2020 5-year."
+   },
+   {
+    "year": 2024,
+    "drove_alone": 21.6,
+    "carpool": 4.3,
+    "public_transit": 44.0,
+    "walked": 9.2,
+    "other": 4.0,
+    "worked_home": 16.9,
+    "source": "https://data.census.gov/api/access/data/table?id=ACSDP5Y2024.DP03&g=1600000US3651000",
+    "note": "ACS 2020-2024 5-year: the pandemic years pull transit down and working from home up."
+   },
+   {
+    "year": 2025,
+    "drove_alone": 20.1,
+    "carpool": 3.9,
+    "public_transit": 50.3,
+    "walked": 9.6,
+    "other": 3.9,
+    "worked_home": 12.3,
+    "source": "https://data.census.gov/api/access/data/table?id=ACSDP1Y2025.DP03&g=1600000US3651000",
+    "note": "ACS 2025 1-year."
+   }
+  ],
+  "population_estimates": [
+   [
+    2020,
+    8751188,
+    "https://s-media.nyc.gov/agencies/dcp/assets/files/pdf/data-tools/population/population-estimates/new-york-city-population-estimates-and-trends-march-2026.pdf",
+    "Census Bureau Vintage 2025 estimate for 1 July, as tabulated by NYC Planning (March 2026). Earlier vintages differ; see the COVID wave."
+   ],
+   [
+    2021,
+    8447958,
+    "https://s-media.nyc.gov/agencies/dcp/assets/files/pdf/data-tools/population/population-estimates/new-york-city-population-estimates-and-trends-march-2026.pdf",
+    "Census Bureau Vintage 2025 estimate for 1 July, as tabulated by NYC Planning (March 2026). Earlier vintages differ; see the COVID wave."
+   ],
+   [
+    2022,
+    8362665,
+    "https://s-media.nyc.gov/agencies/dcp/assets/files/pdf/data-tools/population/population-estimates/new-york-city-population-estimates-and-trends-march-2026.pdf",
+    "Census Bureau Vintage 2025 estimate for 1 July, as tabulated by NYC Planning (March 2026). Earlier vintages differ; see the COVID wave."
+   ],
+   [
+    2023,
+    8433834,
+    "https://s-media.nyc.gov/agencies/dcp/assets/files/pdf/data-tools/population/population-estimates/new-york-city-population-estimates-and-trends-march-2026.pdf",
+    "Census Bureau Vintage 2025 estimate for 1 July, as tabulated by NYC Planning (March 2026). Earlier vintages differ; see the COVID wave."
+   ],
+   [
+    2024,
+    8596825,
+    "https://s-media.nyc.gov/agencies/dcp/assets/files/pdf/data-tools/population/population-estimates/new-york-city-population-estimates-and-trends-march-2026.pdf",
+    "Census Bureau Vintage 2025 estimate for 1 July, as tabulated by NYC Planning (March 2026). Earlier vintages differ; see the COVID wave."
+   ],
+   [
+    2025,
+    8584629,
+    "https://s-media.nyc.gov/agencies/dcp/assets/files/pdf/data-tools/population/population-estimates/new-york-city-population-estimates-and-trends-march-2026.pdf",
+    "Census Bureau Vintage 2025 estimate for 1 July, as tabulated by NYC Planning (March 2026). Earlier vintages differ; see the COVID wave."
+   ]
+  ],
+  "land_area_sq_mi": [
+   [
+    1950,
+    315.1,
+    "https://archive.org/details/aah3435.1952.001.umich.edu/page/n507/mode/1up",
+    "County and City Data Book 1952, Table 4, New York city row, printed pp. 474, 475 and 477 (scan leaves n507, n508, n510); read by eye from the page image. Land area in square miles."
+   ],
+   [
+    1960,
+    300,
+    "https://archive.org/details/dli.ernet.168689/page/n562/mode/1up",
+    "County and City Data Book 1967, Table 4, New York city row, printed pp. 524-526 (scan leaves n562-n564); read by eye from the page image. Land area in square miles (printed without a decimal)."
+   ],
+   [
+    1980,
+    301.5,
+    "https://archive.org/details/countycitydatabo00unit/page/n820/mode/1up",
+    "County and City Data Book 1983, Table C, New York city row; read by eye from the page image. Land area in square miles."
+   ]
+  ]
+ },
+ "migration_waves": [
+  {
+   "id": "lenape",
+   "years": "before 1624-1700s",
+   "title": "The Lenape of Lenapehoking",
+   "summary": "Before any European settled here the harbour, Manhattan and the surrounding shores were the homeland of Lenape-speaking bands such as the Canarsee and the Wecquaesgeek. The Dutch treated a 1626 exchange of trade goods as the purchase of Manhattan. Relations broke down under Director Willem Kieft, whose soldiers massacred people camped at Pavonia and Corlears Hook in February 1643 and set off two years of war. The war and the spread of the colony's farms pushed the Lenape off the land that became the city.",
+   "numbers": {
+    "Purchase of Manhattan reported in the Schagen letter (received in the Netherlands 7 November 1626)": "goods to the value of 60 guilders; the island reckoned at 11,000 morgens, about 22,000 acres [https://newnetherlandinstitute.org/content/peter-schagen-letter/]",
+    "Who took the goods (Wikipedia)": "a band of Canarsee from Brooklyn who used the southern tip; most of the island was Wecquaesgeek territory [https://en.wikipedia.org/wiki/New_Amsterdam]",
+    "Pavonia massacre, 25 February 1643": "120 killed, including women and children [https://en.wikipedia.org/wiki/Kieft%27s_War]",
+    "Corlears Hook attack, same night": "about 40 killed [https://en.wikipedia.org/wiki/Kieft%27s_War]",
+    "Counter-attack, late 1643": "a force of 1,500 invaded New Netherland [https://en.wikipedia.org/wiki/Kieft%27s_War]",
+    "Killed by John Underhill's militia in the war": "more than 1,000, including 500 to 700 at Pound Ridge [https://en.wikipedia.org/wiki/Kieft%27s_War]"
+   },
+   "sources": [
+    "https://newnetherlandinstitute.org/content/peter-schagen-letter/",
+    "https://en.wikipedia.org/wiki/Kieft%27s_War",
+    "https://en.wikipedia.org/wiki/New_Amsterdam",
+    "https://en.wikipedia.org/wiki/Lenape"
+   ],
+   "not_confirmed": "No population figure for the Lenape of the New York City area, before or after contact, was found on the pages read, so none is given. The Kieft's War casualty figures are from Wikipedia and were not checked against a primary source."
+  },
+  {
+   "id": "new_amsterdam",
+   "years": "1624-1664",
+   "title": "New Amsterdam: Dutch, Walloons and enslaved Africans",
+   "summary": "The Dutch West India Company's first settlers in 1624 were largely French-speaking Walloon and Huguenot Protestant refugees who had been living in Holland; the company moved them to the tip of Manhattan, where Fort Amsterdam was laid out. In 1626 the company brought its first enslaved Africans; in 1644 eleven of them petitioned for and won a conditional 'half-freedom'. The town received municipal rights in 1653 and stayed small and polyglot: a few thousand people of many nations and creeds when the English took it without a fight in 1664.",
+   "numbers": {
+    "First settler families, 1624": "30 families moved to Manhattan (Wikipedia) or 32 Walloon families on the ship Nieu Nederland (NYC Parks memorial text) [https://en.wikipedia.org/wiki/New_Amsterdam ; https://www.nycgovparks.org/parks/battery-park/monuments]",
+    "First ordained minister": "Jonas Michaelius arrived 7 April 1628 and held communion in French for the Walloons and French that year [https://stesprit.org/history/]",
+    "Early settlement size (Wikipedia, undated passage)": "approximately 270 people, including infants [https://en.wikipedia.org/wiki/New_Amsterdam]",
+    "First enslaved Africans": "eleven men brought by the West India Company in 1626; first slave auction 1655 [https://en.wikipedia.org/wiki/History_of_slavery_in_New_York_(state)]",
+    "Half-freedom": "granted 25 February 1644 to eleven named men and their wives after 18 or 19 years of service to the Company [https://newnetherlandinstitute.org/history-and-heritage/digital-exhibitions/slavery-in-new-netherland/half-freedom/]",
+    "Municipal rights": "2 February 1653 [https://en.wikipedia.org/wiki/New_Amsterdam]",
+    "Population, 1655": "New Netherland over 2,000, of whom 1,500 in New Amsterdam [https://en.wikipedia.org/wiki/New_Amsterdam]",
+    "Population, 1664": "New Netherland almost 9,000, of whom 2,500 in New Amsterdam [https://en.wikipedia.org/wiki/New_Amsterdam]",
+    "Price of an enslaved person in New Amsterdam by 1664": "up to 600 guilders [http://slavenorth.com/newyork.htm]"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/New_Amsterdam",
+    "https://www.nycgovparks.org/parks/battery-park/monuments",
+    "https://stesprit.org/history/",
+    "https://newnetherlandinstitute.org/history-and-heritage/digital-exhibitions/slavery-in-new-netherland/half-freedom/",
+    "https://en.wikipedia.org/wiki/History_of_slavery_in_New_York_(state)",
+    "http://slavenorth.com/newyork.htm"
+   ],
+   "not_confirmed": "The often-quoted remark that eighteen languages were spoken in New Amsterdam in 1643 (attributed to Father Isaac Jogues) was not found on any page read, so it is not given. The 1655 and 1664 populations are Wikipedia figures without a checked primary source; no census of New Amsterdam was read. The number of enslaved people in the town in 1664 was not found. The NYC Parks page is cited by its Battery monuments listing because the address of the Walloon Settlers Memorial entry itself was not recorded."
+  },
+  {
+   "id": "english_huguenots_jews",
+   "years": "1654-1776",
+   "title": "English rule, Huguenots and the first Jewish settlers",
+   "summary": "In September 1654 a party of about 23 Jewish refugees from Recife, in Dutch Brazil, landed in New Amsterdam; within a few years they had won the right to stand guard with the militia and to trade, and their congregation, Shearith Israel, remained the only synagogue in the city until 1825. After the English conquest of 1664 the town became New York, a garrison and trading port of English officials and merchants layered over a Dutch majority, joined by French Huguenots whose church traces its worship in French back to 1628. The colonial censuses show a town that grew from under 5,000 people in 1698 to nearly 22,000 on the eve of the Revolution.",
+   "numbers": {
+    "Jewish arrivals, September 1654": "some 23 Sephardi and Ashkenazi Jews from Recife on the French privateer St. Catherine; Jacob Barsimson had come in August [https://jewishvirtuallibrary.org/new-york-city]",
+    "Militia rights": "court action begun November 1655 by Asser Levy and Jacob Barsimson [https://jewishvirtuallibrary.org/new-york-city]",
+    "Congregation Shearith Israel": "established 1654; the only Jewish congregation in the city until 1825 [https://en.wikipedia.org/wiki/Congregation_Shearith_Israel]",
+    "City and County of New York, census of 1698": "4,937 people, 700 of them Black [https://archive.org/details/centuryofpopula000unit/page/n199/mode/1up]",
+    "Census of 1737": "10,664 [https://archive.org/details/centuryofpopula000unit/page/n211/mode/1up]",
+    "Census of 1771": "21,863 [https://archive.org/details/centuryofpopula000unit/page/n212/mode/1up]"
+   },
+   "sources": [
+    "https://jewishvirtuallibrary.org/new-york-city",
+    "https://en.wikipedia.org/wiki/Congregation_Shearith_Israel",
+    "https://stesprit.org/history/",
+    "https://archive.org/details/centuryofpopula000unit/page/n199/mode/1up",
+    "https://archive.org/details/centuryofpopula000unit/page/n211/mode/1up",
+    "https://archive.org/details/centuryofpopula000unit/page/n212/mode/1up"
+   ],
+   "not_confirmed": "No count of Huguenot or English arrivals was found. The founding date of the French church as a separate congregation was not confirmed: its own history calls the 1628 date symbolic. The colonial census figures were read by eye from scanned tables (see the race_ethnicity notes)."
+  },
+  {
+   "id": "enslaved_and_free_black_new_york",
+   "years": "1626-1827",
+   "title": "Enslaved Africans and the long road to emancipation",
+   "summary": "Slavery came with the Dutch and expanded under the English, who made the port a slave market: by 1703 more than two in five households held someone in bondage, a rate second only to Charleston among colonial cities, and in the 1746 census one resident in five was Black. Fear of revolt ran through the town; in 1741 a wave of fires led to mass arrests, burnings at the stake and deportations. After the Revolution the state chose gradual abolition: children born to enslaved mothers after 4 July 1799 would be freed as adults, and an 1817 law set 4 July 1827 as the end of slavery. The census traces the change, from 2,369 enslaved and 1,101 free Black New Yorkers in 1790 to 518 enslaved and 10,368 free in 1820. The burial ground where colonial Africans laid their dead was rediscovered under lower Broadway in 1991.",
+   "numbers": {
+    "Households holding enslaved people, 1703": "more than 42 percent, second only to Charleston [https://en.wikipedia.org/wiki/History_of_slavery_in_New_York_(state)]",
+    "Black residents in colonial censuses (City and County of New York)": "1698: 700 of 4,937 (14.2%); 1703: 630 of 4,375 (14.4%); 1737: 1,719 of 10,664 (16.1%); 1746: 2,444 of 11,717 (20.9%); 1749: 2,368 of 13,294 (17.8%); 1756: 2,278 of 13,046 (17.5%); 1771: 3,137 of 21,863 (14.3%); percentages computed [https://archive.org/details/centuryofpopula000unit/page/n199/mode/1up ; https://archive.org/details/centuryofpopula000unit/page/n211/mode/1up ; https://archive.org/details/centuryofpopula000unit/page/n212/mode/1up]",
+    "Colony-wide enslaved population (Slavery in the North)": "about 2,000 in 1698, more than 9,000 adults by 1746, 13,000 by 1756 [http://slavenorth.com/newyork.htm]",
+    "1741 'conspiracy'": "more than a hundred enslaved people jailed; 13 burned at the stake, 70 sold to the Caribbean; two white men and two white women hanged, seven whites expelled (BlackPast). Wikipedia's summary is 'over 100 hanged, burned at the stake, or exiled' [https://blackpast.org/african-american-history/new-york-slave-conspiracy-1741/ ; https://en.wikipedia.org/wiki/New_York_Conspiracy_of_1741]",
+    "Enslaved / free Black residents, federal censuses (city as then bounded)": "1790: 2,369 / 1,101; 1800: 2,876 / 3,506; 1810: 1,686 / 8,137; 1820: 518 / 10,368; 1830: 17 / 13,959; 1840: 0 / 16,358 [https://www2.census.gov/library/working-papers/2005/demo/pop-twps0076/nytab.xls]",
+    "Gradual abolition act": "1799: children born to enslaved mothers after 4 July 1799 free at 28 (men) or 25 (women) [http://slavenorth.com/nyemancip.htm]",
+    "Final abolition": "1817 statute freed those born before 4 July 1799, effective 4 July 1827 [http://slavenorth.com/nyemancip.htm]",
+    "African Burial Ground": "about 6 acres, in use from the mid-1630s to 1795, holding upwards of 15,000 burials; uncovered in 1991 during construction at 290 Broadway [https://www.nps.gov/afbg/learn/historyculture/index.htm]"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/History_of_slavery_in_New_York_(state)",
+    "http://slavenorth.com/newyork.htm",
+    "http://slavenorth.com/nyemancip.htm",
+    "https://blackpast.org/african-american-history/new-york-slave-conspiracy-1741/",
+    "https://en.wikipedia.org/wiki/New_York_Conspiracy_of_1741",
+    "https://www.nps.gov/afbg/learn/historyculture/index.htm",
+    "https://www2.census.gov/library/working-papers/2005/demo/pop-twps0076/nytab.xls",
+    "https://archive.org/details/centuryofpopula000unit/page/n199/mode/1up",
+    "https://archive.org/details/centuryofpopula000unit/page/n211/mode/1up",
+    "https://archive.org/details/centuryofpopula000unit/page/n212/mode/1up"
+   ],
+   "not_confirmed": "Colonial censuses did not separate enslaved from free Black residents, so no enslaved count exists for 1703, 1746 or 1771; the totals above are all Black residents. Figures for the 1712 revolt were not read. Sources disagree on 1741: BlackPast lists 13 burned and 70 transported and does not give a number of Black people hanged, while Wikipedia's infobox says over 100 were hanged, burned or exiled. A second 1703 figure (799 Black residents in a household list of the city) is given in the race_ethnicity note."
+  },
+  {
+   "id": "irish_and_germans",
+   "years": "1815-1870",
+   "title": "The Irish and the Germans",
+   "summary": "Irish immigration was already heavy after the Napoleonic wars and became a flood with the potato famine of the late 1840s, while political upheaval and hard times sent Germans in almost equal force. By the 1850 census nearly 46 percent of the city was foreign-born and by 1860 just over 47 percent, the highest share ever recorded. The Irish dug the Croton Aqueduct, filled the ranks of labourers and domestic servants, crowded the Five Points and built the Catholic Church and Tammany's voting base; the Germans made the Lower East Side's Kleindeutschland one of the largest German-speaking communities in the world. From 1855 newcomers were landed and registered at Castle Garden at the Battery. Competition for work and the Civil War draft fed the riots of July 1863, when mobs turned on Black New Yorkers.",
+   "numbers": {
+    "Foreign-born share of the city (Manhattan)": "1850: 45.7% (235,733 of 515,547); 1860: 47.2% (383,717 of 813,669); 1870: 44.5% (419,094 of 942,292) [https://www2.census.gov/library/working-papers/1999/demo/pop-twps0029/table22.xlsx]",
+    "Aliens counted before birthplace was asked": "5,390 'foreigners not naturalized' in 1820; 17,773 in 1830 [https://www.nyc.gov/assets/planning/download/pdf/planning-level/nyc-population/historical-population/1790-2000_nyc_total_foreign_birth.pdf]",
+    "Irish in the city, 1816": "twelve thousand [https://virtualny.ashp.cuny.edu/EncyNYC/Irish.html]",
+    "Irish arrivals at the Port of New York, 1830s": "about 200,000 [https://virtualny.ashp.cuny.edu/EncyNYC/Irish.html]",
+    "Irish-born share, 1855": "more than one quarter of the population of both Manhattan and Brooklyn; a quarter to a half of the residents in 16 of the city's 22 wards were Irish [https://virtualny.ashp.cuny.edu/EncyNYC/Irish.html]",
+    "Irish-born share of occupations, 1855": "about 86% of labourers and 74% of domestic servants [https://virtualny.ashp.cuny.edu/EncyNYC/Irish.html]",
+    "Croton Aqueduct and High Bridge": "as many as twelve thousand Irish labourers employed [https://virtualny.ashp.cuny.edu/EncyNYC/Irish.html]",
+    "Germans passing through New York in the 1850s": "800,000 [https://en.wikipedia.org/wiki/Little_Germany,_Manhattan]",
+    "Rank among German cities, 1855": "third-largest German population of any city, after Berlin and Vienna [https://en.wikipedia.org/wiki/Little_Germany,_Manhattan]",
+    "Castle Garden immigrant depot, 1855-1890": "over 8 million arrivals, two of every three immigrants to the United States in those years (National Park Service); Wikipedia says more than 7.5 million [https://www.nps.gov/cacl/learn/historyculture/index.htm ; https://en.wikipedia.org/wiki/Castle_Clinton]",
+    "Draft riots, July 1863": "official death toll 119 or 120; the Black population fell below 11,000 by 1865 [https://en.wikipedia.org/wiki/New_York_City_draft_riots]",
+    "Black population at the censuses either side": "12,574 in 1860; 13,072 in 1870 [https://www2.census.gov/library/working-papers/2005/demo/pop-twps0076/nytab.xls]",
+    "General Slocum fire, 15 June 1904": "an estimated 1,021 dead of 1,342 aboard, mostly from Little Germany's St. Mark's Lutheran parish [https://en.wikipedia.org/wiki/PS_General_Slocum]"
+   },
+   "sources": [
+    "https://www2.census.gov/library/working-papers/1999/demo/pop-twps0029/table22.xlsx",
+    "https://www.nyc.gov/assets/planning/download/pdf/planning-level/nyc-population/historical-population/1790-2000_nyc_total_foreign_birth.pdf",
+    "https://virtualny.ashp.cuny.edu/EncyNYC/Irish.html",
+    "https://en.wikipedia.org/wiki/Little_Germany,_Manhattan",
+    "https://www.nps.gov/cacl/learn/historyculture/index.htm",
+    "https://en.wikipedia.org/wiki/Castle_Clinton",
+    "https://en.wikipedia.org/wiki/New_York_City_draft_riots",
+    "https://en.wikipedia.org/wiki/PS_General_Slocum",
+    "https://www2.census.gov/library/working-papers/2005/demo/pop-twps0076/nytab.xls"
+   ],
+   "not_confirmed": "Census counts of Irish-born and German-born residents for 1850, 1860 and 1870 were not retrieved (the Census working papers give nativity for cities but not country of birth), so only the Encyclopedia of New York City's 'more than one quarter' for 1855 is given. The 1865 Black population figure is Wikipedia's and comes from a state census that was not read. The Castle Garden total differs by source (8 million or 7.5 million)."
+  },
+  {
+   "id": "italians_and_eastern_european_jews",
+   "years": "1880-1924",
+   "title": "Italians and Eastern European Jews: the Ellis Island era",
+   "summary": "From the 1880s the sources of immigration shifted to southern and eastern Europe. Jews fleeing the Russian Empire's pogroms and poverty and Italians leaving the rural south arrived in very large numbers, inspected after 1892 at Ellis Island, and packed the tenement wards of the Lower East Side, Little Italy, East Harlem, Brownsville and Williamsburg. In 1910 two of every five New Yorkers, and nearly half of Manhattan, had been born abroad, and the city had become the largest Jewish city in the world. The garment trades, pushcart markets, Yiddish theatre and the building of the subways all belong to this generation. Congress closed the door with the quota laws of the 1920s; the 1924 act tied admissions to the national origins recorded in the 1890 census.",
+   "numbers": {
+    "Foreign-born share of the consolidated city": "1900: 37.0% (1,270,080); 1910: 40.8% (1,944,357 of 4,766,883), the peak; 1920: 36.1% (2,028,160); 1930: 34.0% (2,358,686) [https://www2.census.gov/library/working-papers/1999/demo/pop-twps0029/table22.xlsx]",
+    "Manhattan alone": "1900: 42.7%; 1910: 47.9% (1,116,477 of 2,331,542); 1920: 41.6% [https://www2.census.gov/library/working-papers/1999/demo/pop-twps0029/table22.xlsx]",
+    "Ellis Island": "about 12 million immigrants processed 1892-1954 (Wikipedia); the National Park Service says over 12 million between 1892 and 1924 [https://en.wikipedia.org/wiki/Ellis_Island ; https://www.nps.gov/elis/learn/historyculture/index.htm]",
+    "Jewish population of the city (Wikipedia)": "about 80,000 in 1880; more than 1 million by 1910, 25% of the city; 1.5 million in 1920 in the article text, 1,600,000 (28.5%) in its table [https://en.wikipedia.org/wiki/History_of_the_Jews_in_New_York_City]",
+    "Tenth Ward, Lower East Side, 1903": "665 people per acre on average; one block held 2,223 residents on two acres [https://www.skyscraper.org/housing-density/crowding/]",
+    "Italian Harlem at its peak, 1930s": "over 100,000 Italian-Americans; 81% first or second generation Italian in the 1930 census [https://en.wikipedia.org/wiki/Italians_in_New_York_City]",
+    "Immigration Act of 1924": "visas limited to 2% of each nationality's numbers in the 1890 census; Asians excluded entirely [https://history.state.gov/milestones/1921-1936/immigration-act]",
+    "Still visible in 1970": "Italy was the leading birthplace of the city's foreign-born (212,160) and the USSR third (117,363) [https://www.nyc.gov/assets/planning/download/pdf/data-maps/nyc-population/nny2013/nny_2013.pdf]"
+   },
+   "sources": [
+    "https://www2.census.gov/library/working-papers/1999/demo/pop-twps0029/table22.xlsx",
+    "https://en.wikipedia.org/wiki/Ellis_Island",
+    "https://www.nps.gov/elis/learn/historyculture/index.htm",
+    "https://en.wikipedia.org/wiki/History_of_the_Jews_in_New_York_City",
+    "https://www.skyscraper.org/housing-density/crowding/",
+    "https://en.wikipedia.org/wiki/Italians_in_New_York_City",
+    "https://history.state.gov/milestones/1921-1936/immigration-act",
+    "https://www.nyc.gov/assets/planning/download/pdf/data-maps/nyc-population/nny2013/nny_2013.pdf"
+   ],
+   "not_confirmed": "Census counts of Italy-born and Russia-born New Yorkers for 1890-1930 were not retrieved, and no annual arrival figure for the port was read. The Jewish population figures are community estimates quoted by Wikipedia, not census counts (the census has never asked religion), and the article gives two different figures for 1920. The Ellis Island total is worded differently by Wikipedia (1892-1954) and the National Park Service (1892-1924)."
+  },
+  {
+   "id": "chinatown_and_exclusion",
+   "years": "1870-1943",
+   "title": "Chinatown under the Exclusion Act",
+   "summary": "A small Chinese settlement formed around Mott, Pell and Doyers Streets in the 1870s. The Chinese Exclusion Act of 1882 barred Chinese labourers from entering, was renewed in 1892 and made permanent in 1902, so Chinatown stayed a small and overwhelmingly male community for sixty years. Repeal came in 1943, with a token quota; real growth waited for the 1965 immigration act.",
+   "numbers": {
+    "Chinatown's Chinese population (Wikipedia)": "200 by 1870; 2,000 by 1882 [https://en.wikipedia.org/wiki/Chinatown,_Manhattan]",
+    "Asian and Pacific Islander residents at the census (city as bounded at the time; five boroughs from 1900)": "1870: 12; 1880: 747; 1890: 2,021; 1900: 6,607; 1910: 5,669; 1920: 7,969; 1930: 12,972; 1940: 17,986; 1950: 21,441; 1960: 43,103; 1970: 94,499 [https://www2.census.gov/library/working-papers/2005/demo/pop-twps0076/nytab.xls]",
+    "Exclusion law": "passed 1882; extended ten years by the Geary Act in 1892; made permanent 1902; repealed 1943 with a yearly limit of 105 Chinese immigrants [https://www.archives.gov/milestone-documents/chinese-exclusion-act]"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Chinatown,_Manhattan",
+    "https://www2.census.gov/library/working-papers/2005/demo/pop-twps0076/nytab.xls",
+    "https://www.archives.gov/milestone-documents/chinese-exclusion-act"
+   ],
+   "not_confirmed": "Wikipedia's Chinatown article says the 1900 census reported 7,028 Chinese males and 142 Chinese women; that total (7,170) is larger than the 6,607 Asian and Pacific Islander residents the Census Bureau's working paper gives for the whole five-borough city in 1900, so the Wikipedia figure is not used. The census column is all Asian and Pacific Islander groups, not Chinese alone."
+  },
+  {
+   "id": "great_migration_harlem",
+   "years": "1910-1970",
+   "title": "The Great Migration and Black Harlem",
+   "summary": "In the early 1900s Black realtors such as Philip Payton Jr. and his Afro-American Realty Company bought buildings in Harlem and rented them to Black tenants. Wartime labour demand and the cutting-off of European immigration then drew Black Southerners north, joined by immigrants from the British West Indies, and central Harlem went from about a tenth Black in 1910 to seven tenths in 1930. The city's Black population multiplied five times between 1910 and 1940 and more than three and a half times again by 1970 as the second wave of migration spread into Bedford-Stuyvesant, the South Bronx and southeast Queens. Harlem became the capital of Black America in the 1920s; the Depression hit it hard, and riots broke out in March 1935 and August 1943.",
+   "numbers": {
+    "Black population of the five boroughs": "1900: 60,666; 1910: 91,709; 1920: 152,467; 1930: 327,706; 1940: 458,444; 1950: 747,608; 1960: 1,087,931; 1970: 1,668,115 [https://www2.census.gov/library/working-papers/2005/demo/pop-twps0076/nytab.xls]",
+    "Black share of the city (computed from the same table)": "1910: 1.9%; 1930: 4.7%; 1940: 6.1%; 1950: 9.5%; 1960: 14.0%; 1970: 21.1% [https://www2.census.gov/library/working-papers/2005/demo/pop-twps0076/nytab.xls]",
+    "Central Harlem's Black share (Wikipedia)": "about 10% in 1910; 32.4% in 1920; 70% in 1930 [https://en.wikipedia.org/wiki/Harlem]",
+    "Harlem's Black population at its peak (Wikipedia)": "1950: 98% of 233,000 [https://en.wikipedia.org/wiki/Harlem]",
+    "Caribbean immigrants in the 1920s": "40,000 Caribbean people in Manhattan alongside 200,000 African Americans; nearly a quarter of Harlem's residents (Amsterdam News, citing Irma Watkins-Owens) [https://amsterdamnews.com/news/2026/02/26/who-made-harlem-a-black-metropolis/]",
+    "Unemployment in Harlem, early 1930s": "25% [https://en.wikipedia.org/wiki/Harlem]",
+    "Harlem riots": "19 March 1935, set off by reports that a Black teenager had been beaten by a store owner; 1-2 August 1943, set off by rumours that a policeman had killed a Black soldier, with 400 injuries and 600 arrests [https://en.wikipedia.org/wiki/Harlem_riot_of_1935 ; https://en.wikipedia.org/wiki/Harlem_riot_of_1943]"
+   },
+   "sources": [
+    "https://www2.census.gov/library/working-papers/2005/demo/pop-twps0076/nytab.xls",
+    "https://en.wikipedia.org/wiki/Harlem",
+    "https://amsterdamnews.com/news/2026/02/26/who-made-harlem-a-black-metropolis/",
+    "https://en.wikipedia.org/wiki/Harlem_riot_of_1935",
+    "https://en.wikipedia.org/wiki/Harlem_riot_of_1943"
+   ],
+   "not_confirmed": "No count of Southern-born migrants arriving in each decade was found, nor the states they came from. Harlem's neighbourhood shares and its 1950 peak are Wikipedia figures without a checked primary source. The riot details are from Wikipedia's summaries only; deaths were not read."
+  },
+  {
+   "id": "little_syria",
+   "years": "1880s-1940s",
+   "title": "Little Syria on Washington Street",
+   "summary": "From the late 1880s Arabic-speaking Christians from Ottoman Syria (an area covering today's Lebanon, Syria, Jordan, Israel and Palestine) settled on lower Washington Street near the Battery. Families moved on to Brooklyn Heights, Sunset Park and Bay Ridge, the shops to Atlantic Avenue, and most of the old quarter was demolished for the approaches to the Brooklyn-Battery Tunnel in the 1940s.",
+   "numbers": {
+    "Lifespan of the quarter": "late 1880s to the 1940s [https://en.wikipedia.org/wiki/Little_Syria,_Manhattan]"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Little_Syria,_Manhattan"
+   ],
+   "not_confirmed": "No population figure for Little Syria or for Syrian-born New Yorkers was found; this wave rests on Wikipedia's narrative alone."
+  },
+  {
+   "id": "refugees_from_nazi_europe_and_hasidic_brooklyn",
+   "years": "1933-1960",
+   "title": "Refugees from Nazi Europe, displaced persons and Hasidic Brooklyn",
+   "summary": "Two refugee streams bracket the Second World War. German and Austrian Jews who got out in the 1930s gathered in Washington Heights, which was nicknamed Frankfurt-on-the-Hudson after the home city of many of them. After the war the Displaced Persons Act admitted nearly 400,000 Europeans from the camps between 1948 and 1952, and the first shipload landed in New York in October 1948. Among them were Holocaust survivors, including Hasidic leaders and followers who rebuilt their communities in Williamsburg, Crown Heights and Borough Park, and Ukrainians who swelled the East Village's Little Ukraine. No count of how many refugees or displaced persons settled in the five boroughs was found.",
+   "numbers": {
+    "Jews in Germany and Austria when Hitler took power, 1933": "more than 500,000 in Germany and 200,000 in Austria [https://www.lbi.org/exhibitions/virtual-refuge-heights/]",
+    "Left Germany by the end of 1937": "one third of German Jews (135,000); some 100,000 left Austria in 1938 [https://www.lbi.org/exhibitions/virtual-refuge-heights/]",
+    "Displaced Persons Act": "393,542 European displaced persons admitted to the United States between 1948 and 1952; 16% were Jewish [https://en.wikipedia.org/wiki/Displaced_Persons_Act]",
+    "First displaced persons under the Act arrived in New York City on October 30, 1948 aboard the General Black": "813 people [https://en.wikipedia.org/wiki/Displaced_Persons_Act]",
+    "Little Ukraine (East Village)": "Ukrainian population topped around 60,000 after World War II [https://en.wikipedia.org/wiki/Ukrainian_Americans_in_New_York_City]",
+    "Foreign-born population still falling in this period": "2,138,657 (1940), 1,784,206 (1950), 1,558,690 (1960) [https://www.nyc.gov/assets/planning/download/pdf/data-maps/nyc-population/nny2013/nny_2013.pdf]",
+    "Later measure of the community": "Brooklyn had 561,000 Jewish residents, about one in four inhabitants (2012 study) [https://en.wikipedia.org/wiki/History_of_the_Jews_in_New_York_City]"
+   },
+   "sources": [
+    "https://www.lbi.org/exhibitions/virtual-refuge-heights/",
+    "https://en.wikipedia.org/wiki/Washington_Heights,_Manhattan",
+    "https://en.wikipedia.org/wiki/Displaced_Persons_Act",
+    "https://en.wikipedia.org/wiki/Ukrainian_Americans_in_New_York_City",
+    "https://www.nyc.gov/assets/planning/download/pdf/data-maps/nyc-population/nny2013/nny_2013.pdf",
+    "https://en.wikipedia.org/wiki/History_of_the_Jews_in_New_York_City"
+   ],
+   "not_confirmed": "The number of German-Jewish refugees who settled in Washington Heights was not found on the Leo Baeck Institute page read. Number of displaced persons or Holocaust survivors who settled in New York City: not found. Size or growth rate of the Hasidic population in Williamsburg, Crown Heights or Borough Park: not found (Wikipedia gives narrative only). All facts here except the foreign-born totals are from Wikipedia and should be treated as leads."
+  },
+  {
+   "id": "puerto_rican_great_migration",
+   "years": "1946-1970",
+   "title": "Puerto Ricans: the airborne Great Migration",
+   "summary": "After World War II, cheap air travel and the pull of factory and service jobs brought Puerto Ricans, who were US citizens, to New York in numbers no earlier group from the island had reached. A 1957 City Planning bulletin put net departures from the island at about 40,000 in 1946 and a peak of about 69,000 in 1953, with roughly three quarters of the 1953 flow heading for New York City. The census counted 612,574 people of Puerto Rican birth or parentage in the city in 1960, and the community is generally described as peaking around 1970 before return migration and moves to the suburbs and other states set in. East Harlem (El Barrio), the South Bronx, the Lower East Side (Loisaida) and Williamsburg are named as the main settlement areas in the secondary sources read, but no neighbourhood-level Puerto Rican counts were confirmed.",
+   "numbers": {
+    "Net out-migration from Puerto Rico in 1946": "39,911, of which an estimated 37,900 (95%) went to New York City [https://rcm1.rcm.upr.edu/wp-content/uploads/sites/30/2020/04/Bulletin-1957-Puerto-Rican-migration-to-New-York-city.pdf]",
+    "Net out-migration from Puerto Rico in 1953 (the peak year in the table)": "69,124, of which an estimated 51,800 (75%) went to New York City [https://rcm1.rcm.upr.edu/wp-content/uploads/sites/30/2020/04/Bulletin-1957-Puerto-Rican-migration-to-New-York-city.pdf]",
+    "Note 1": "Net migration from Puerto Rico fell from 69,124 in 1953 to 21,531 in 1954 (recession year) [https://rcm1.rcm.upr.edu/wp-content/uploads/sites/30/2020/04/Bulletin-1957-Puerto-Rican-migration-to-New-York-city.pdf]",
+    "Net out-migration from Puerto Rico 1950": "34,703 (29,500 to NYC); 1951: 52,899 (42,300); 1952: 59,103 (45,500); 1955: 45,464 (31,600); 1956: 52,315 (33,900) [https://rcm1.rcm.upr.edu/wp-content/uploads/sites/30/2020/04/Bulletin-1957-Puerto-Rican-migration-to-New-York-city.pdf]",
+    "Puerto Rican population of New York City": "245,880 (1950 census estimate) and 550,000 (1956 estimate), per the NYC Department of City Planning in 1957 [https://rcm1.rcm.upr.edu/wp-content/uploads/sites/30/2020/04/Bulletin-1957-Puerto-Rican-migration-to-New-York-city.pdf]",
+    "1960 Census": "612,574 people of Puerto Rican birth or parentage in New York City, 68.6% of the 892,513 in the United States [https://www.census.gov/about/history/stories/monthly/2026/october-2026.html]",
+    "Puerto Rican population of NYC, 1940": "61,463 (0.9% of the city) [https://en.wikipedia.org/wiki/Puerto_Ricans_in_New_York_City]",
+    "Puerto Rican population of NYC, 1950": "187,420 (2.3%) [https://en.wikipedia.org/wiki/Puerto_Ricans_in_New_York_City]",
+    "Puerto Rican population of NYC, 1970": "917,712 (11.6%) [https://en.wikipedia.org/wiki/Puerto_Ricans_in_New_York_City]",
+    "Puerto Rican population of NYC, 1980": "860,552 (12.1%) [https://en.wikipedia.org/wiki/Puerto_Ricans_in_New_York_City]",
+    "Puerto Rican population of NYC, 1990": "896,763 (12.2%) [https://en.wikipedia.org/wiki/Puerto_Ricans_in_New_York_City]",
+    "Puerto Rican population of NYC, 2000": "789,172 (9.8%) [https://en.wikipedia.org/wiki/Puerto_Ricans_in_New_York_City]",
+    "Puerto Rican population of NYC, 2010": "723,621 (8.9%) [https://en.wikipedia.org/wiki/Puerto_Ricans_in_New_York_City]",
+    "Puerto Rican population of NYC, 2020": "595,535 (6.7%) [https://en.wikipedia.org/wiki/Puerto_Ricans_in_New_York_City]",
+    "Note 2": "2020: 596,000 New Yorkers identified as Puerto Rican; Dominicans, at 702,000, had become the largest Hispanic group [https://www.nyc.gov/assets/planning/newest-new-yorkers-2026/Ch7.html]",
+    "2024 Census Bureau estimate": "585,977 Puerto Ricans in New York City [https://www.census.gov/about/history/stories/monthly/2026/october-2026.html]",
+    "Secondary account": "nearly 40,000 Puerto Ricans settled in NYC in 1946 and 58,500 in 1952-53; 75,000 people left the island in the 1953 peak [https://en.wikipedia.org/wiki/Puerto_Ricans_in_New_York_City]",
+    "Note 3": "By 1964 Puerto Ricans were 9.3 percent of New York City's population [https://en.wikipedia.org/wiki/Puerto_Ricans_in_New_York_City]",
+    "CUNY study abstract": "the city's Puerto Rican population peaked in 1970 at close to 900,000 and declined to about 666,000 in 2020 [https://academicworks.cuny.edu/clacls_pubs/112/]"
+   },
+   "sources": [
+    "https://rcm1.rcm.upr.edu/wp-content/uploads/sites/30/2020/04/Bulletin-1957-Puerto-Rican-migration-to-New-York-city.pdf",
+    "https://www.census.gov/about/history/stories/monthly/2026/october-2026.html",
+    "https://en.wikipedia.org/wiki/Puerto_Ricans_in_New_York_City",
+    "https://www.nyc.gov/assets/planning/newest-new-yorkers-2026/Ch7.html",
+    "https://academicworks.cuny.edu/clacls_pubs/112/"
+   ],
+   "not_confirmed": "246,306 for 1950 was not found on any page read; the closest is 245,880 (1950 census estimate in the 1957 City Planning bulletin), and Wikipedia's table gives 187,420 (apparently Puerto Rico-born only). 811,843 for 1970 was not found; Wikipedia gives 917,712 and the CUNY abstract says 'close to 900,000' (a search snippet mentioned 817,712 but I did not read that page). The 1953 peak is 69,124 in the 1957 bulletin (net out-migration from the island) versus 75,000 'left the island' on Wikipedia; these may measure different things. 2020 figures disagree: 595,535 (Wikipedia/Census detailed race), 596,000 (NYC Planning 2026), about 666,000 (CUNY abstract, different method). No Puerto Rican counts for El Barrio, the South Bronx, Loisaida or Williamsburg were confirmed; Wikipedia only names them as settlement areas. Centro (centropr.hunter.cuny.edu) pages returned 404 and the CUNY PDF returned 403."
+  },
+  {
+   "id": "suburbanization_white_flight",
+   "years": "1950-1980",
+   "title": "The move to the suburbs, the fiscal crisis and the Bronx burning",
+   "summary": "From 1950 the city's white population fell every decade as families left for new suburbs such as Levittown, and Nassau and Suffolk counties grew several-fold. Through 1970 the losses were roughly balanced by births and by Black and Puerto Rican arrivals, so the total barely moved. In the 1970s the balance broke: the census total dropped from 7,894,862 to 7,071,639, and NYC Planning estimates net domestic outflows of about 2 million against 783,000 immigrants. The decade included the 1975 fiscal crisis and the abandonment and arson that emptied large parts of the South Bronx, where three community districts lost between 43% and 65% of their residents by the city's own tables. Manufacturing employment, about 1 million jobs in 1950, was down to 286,000 by 1994.",
+   "numbers": {
+    "NYC total population": "7,891,957 (1950), 7,781,984 (1960), 7,894,862 (1970), 7,071,639 (1980), 7,322,564 (1990) [https://www.nyc.gov/assets/planning/download/pdf/planning-level/nyc-population/historical-population/nyc_total_pop_1900-2010.pdf]",
+    "NYC total population 1980": "7,071,639; Bronx fell from 1,471,701 (1970) to 1,168,972 (1980) [https://www.nyc.gov/assets/planning/download/pdf/planning-level/nyc-population/historical-population/nyc_total_pop_1900-2010.pdf]",
+    "White population (race, includes white Hispanics) 1950": "7,116,441 (90.2%) [https://www.census.gov/content/dam/Census/library/working-papers/2005/demo/POP-twps0076.pdf]",
+    "White population 1960": "6,640,662 (85.3%) [https://www.census.gov/content/dam/Census/library/working-papers/2005/demo/POP-twps0076.pdf]",
+    "White population 1970": "6,048,841 (76.6%); non-Hispanic white 1970 (15% sample): 4,969,749 (62.9%) [https://www.census.gov/content/dam/Census/library/working-papers/2005/demo/POP-twps0076.pdf]",
+    "White population 1980": "4,294,075 (60.7%); non-Hispanic white 1980: 3,668,945 (51.9%) [https://www.census.gov/content/dam/Census/library/working-papers/2005/demo/POP-twps0076.pdf]",
+    "White population 1990": "3,827,088 (52.3%); non-Hispanic white 1990: 3,163,125 (43.2%); non-Hispanic white 1940: 6,856,586 (92.0%) [https://www.census.gov/content/dam/Census/library/working-papers/2005/demo/POP-twps0076.pdf]",
+    "Black population 1950": "747,608 (9.5%); 1960: 1,087,931 (14.0%); 1970: 1,668,115 (21.1%); 1980: 1,784,337 (25.2%) [https://www.census.gov/content/dam/Census/library/working-papers/2005/demo/POP-twps0076.pdf]",
+    "Non-Hispanic white population": "3,163,125 (1990), 2,801,267 (2000), 2,722,904 (2010); change 1990-2000 -361,858 (-11.4%), 2000-2010 -78,363 (-2.8%) [https://www.nyc.gov/assets/planning/download/pdf/data-maps/nyc-population/census2010/t_pl_p2a_nyc.pdf]",
+    "1970s components": "783,000 immigrants arrived; net migration losses nearly 1.15 million; net domestic outflows approximately 2 million; natural increase 339,000; population fell by roughly 800,000 [https://www.nyc.gov/assets/planning/newest-new-yorkers-2026/Ch7.html]",
+    "Note 1": "1980s: population grew 336,000; 856,000 immigrants; net migration loss about 72,000; natural increase 408,000 [https://www.nyc.gov/assets/planning/newest-new-yorkers-2026/Ch7.html]",
+    "1970-1980 percent change": "total population -10.4%, native-born -16.4%, foreign-born +16.2% [https://www.nyc.gov/assets/planning/download/pdf/data-maps/nyc-population/nny2013/nny_2013.pdf]",
+    "Levittown": "built by Levitt & Sons 1947-1951; by 1951 it and surrounding areas had 17,447 Levitt-built homes [https://en.wikipedia.org/wiki/Levittown,_New_York]",
+    "Nassau County population": "672,765 (1950), 1,300,171 (1960), 1,428,080 (1970), 1,321,582 (1980) [https://en.wikipedia.org/wiki/Nassau_County,_New_York]",
+    "Suffolk County population": "276,129 (1950), 666,784 (1960), 1,124,950 (1970), 1,284,231 (1980) [https://en.wikipedia.org/wiki/Suffolk_County,_New_York]",
+    "1975 fiscal crisis": "the city had accumulated $14 billion of debt, $6 billion of it short-term, with an operating deficit of more than $600 million [https://en.wikipedia.org/wiki/1975_New_York_City_fiscal_crisis]",
+    "Secondary account": "800,000 people moved out of the city during the 1970s; a million white people had moved out during the 1960s [https://en.wikipedia.org/wiki/1975_New_York_City_fiscal_crisis]",
+    "Note 2": "Federal Seasonal Financing Act of 1975 extended $2.3 billion of federal loans to the city for three years [https://en.wikipedia.org/wiki/1975_New_York_City_fiscal_crisis]",
+    "South Bronx in the 1970s": "lost 36 percent of its housing stock and 40 percent of its population; more than 90,000 housing units no longer officially occupied [https://ueaeprints.uea.ac.uk/58577/1/The_Rebuilding_of_the_South_Bronx_2016_.pdf]",
+    "Bronx Community District 1 (Melrose, Mott Haven, Port Morris)": "138,557 (1970) to 78,441 (1980) [https://www.nyc.gov/assets/planning/download/pdf/data-maps/nyc-population/census2000/cdsnar.pdf]",
+    "Bronx Community District 2 (Hunts Point, Longwood)": "99,493 (1970) to 34,399 (1980) [https://www.nyc.gov/assets/planning/download/pdf/data-maps/nyc-population/census2000/cdsnar.pdf]",
+    "Bronx Community District 3 (Morrisania, Crotona Park East)": "150,636 (1970) to 53,635 (1980) [https://www.nyc.gov/assets/planning/download/pdf/data-maps/nyc-population/census2000/cdsnar.pdf]",
+    "Bronx Community District 6 (East Tremont, Belmont)": "114,137 (1970) to 65,016 (1980) [https://www.nyc.gov/assets/planning/download/pdf/data-maps/nyc-population/census2000/cdsnar.pdf]",
+    "Other 1970 to 1980 district losses": "Bushwick 137,902 to 92,497; Brownsville-Ocean Hill 122,589 to 73,801; Bedford Stuyvesant 203,380 to 133,379; Central Harlem 159,267 to 105,641; East Harlem 154,662 to 114,569 [https://www.nyc.gov/assets/planning/download/pdf/data-maps/nyc-population/census2000/cdsnar.pdf]",
+    "Secondary claim": "over 80% of the South Bronx was burned or abandoned between 1970 and 1980; 44 census tracts lost more than 50% and seven more than 97% of their buildings [https://en.wikipedia.org/wiki/South_Bronx]",
+    "Manufacturing jobs in NYC": "about 1 million in 1950; 286,000 in June 1994; down more than 50 percent between 1974 and 1994 [https://www.newyorkfed.org/medialibrary/media/research/epr/97v03n1/9702moss.pdf]"
+   },
+   "sources": [
+    "https://www.nyc.gov/assets/planning/download/pdf/planning-level/nyc-population/historical-population/nyc_total_pop_1900-2010.pdf",
+    "https://www.census.gov/content/dam/Census/library/working-papers/2005/demo/POP-twps0076.pdf",
+    "https://www.nyc.gov/assets/planning/download/pdf/data-maps/nyc-population/census2010/t_pl_p2a_nyc.pdf",
+    "https://www.nyc.gov/assets/planning/newest-new-yorkers-2026/Ch7.html",
+    "https://www.nyc.gov/assets/planning/download/pdf/data-maps/nyc-population/nny2013/nny_2013.pdf",
+    "https://en.wikipedia.org/wiki/Levittown,_New_York",
+    "https://en.wikipedia.org/wiki/Nassau_County,_New_York",
+    "https://en.wikipedia.org/wiki/Suffolk_County,_New_York",
+    "https://en.wikipedia.org/wiki/1975_New_York_City_fiscal_crisis",
+    "https://ueaeprints.uea.ac.uk/58577/1/The_Rebuilding_of_the_South_Bronx_2016_.pdf",
+    "https://www.nyc.gov/assets/planning/download/pdf/data-maps/nyc-population/census2000/cdsnar.pdf",
+    "https://en.wikipedia.org/wiki/South_Bronx",
+    "https://www.newyorkfed.org/medialibrary/media/research/epr/97v03n1/9702moss.pdf"
+   ],
+   "not_confirmed": "The '~823,000' 1970s loss is the difference between the two census counts (7,894,862 and 7,071,639) and was not printed as a single figure on any page read; NYC Planning words it as 'roughly 800,000' and 'more than 10 percent'. A decade-by-decade non-Hispanic white series before 1970 does not exist in the Census working paper (only 1940, then 1970 onward), so 1950 and 1960 are given as white by race. Manufacturing jobs lost specifically during 1950-1975 or 1969-1977 were not confirmed (bls.gov refused the fetch). South Bronx sources disagree: 36% of housing and 40% of population lost (UEA paper) versus 'over 80% burned or abandoned' (Wikipedia); the city's own community-district counts above show losses of 43% to 65% in CDs 1, 2, 3 and 6 if computed, but those percentages are my arithmetic, not printed. NYC Planning's Newest New Yorkers table gives 7,894,798 (1970) and 7,783,314 (1960) as totals, slightly different from the decennial counts 7,894,862 and 7,781,984."
+  },
+  {
+   "id": "post_1965_immigration",
+   "years": "1965-2023",
+   "title": "The new immigration after the Hart-Celler Act",
+   "summary": "The 1965 immigration law ended the national-origin quotas, and New York's foreign-born population, which had sunk to a twentieth-century low of 1.44 million (18.2%) in 1970, doubled to 2.87 million by 2000 and about 3.1 million by 2011 and 2023. Europe supplied nearly two thirds of the city's immigrants in 1970; by 2011 Dominicans, Chinese, Mexicans, Jamaicans and Guyanese led the list, and by 2023 China had drawn level with the Dominican Republic at the top. Bangladeshis rose from about 1,300 in 1980 to more than 110,000 in 2023, Mexicans from about 3,500 in 1970 to a 2011 peak near 186,000, and Ghana became the first African country in the city's top 20. Arrivals from the former Soviet Union, concentrated in southern Brooklyn around Brighton Beach, numbered roughly 164,000 to 179,000 in 2000 and 2011. All figures below are foreign-born residents by country of birth from the NYC Department of City Planning's Newest New Yorkers reports.",
+   "numbers": {
+    "Foreign-born population and share, 1950": "1,784,206 (22.6%); 1960: 1,558,690 (20.0%) [https://www.nyc.gov/assets/planning/download/pdf/data-maps/nyc-population/nny2013/nny_2013.pdf]",
+    "Foreign-born 1970": "1,437,058 (18.2%) [https://www.nyc.gov/assets/planning/download/pdf/data-maps/nyc-population/nny2013/nny_2013.pdf]",
+    "Foreign-born 1980": "1,670,199 (23.6%) [https://www.nyc.gov/assets/planning/download/pdf/data-maps/nyc-population/nny2013/nny_2013.pdf]",
+    "Foreign-born 1990": "2,082,931 (28.4%) [https://www.nyc.gov/assets/planning/download/pdf/data-maps/nyc-population/nny2013/nny_2013.pdf]",
+    "Foreign-born 2000": "2,871,032 (35.9%) [https://www.nyc.gov/assets/planning/download/pdf/data-maps/nyc-population/nny2013/nny_2013.pdf]",
+    "Foreign-born 2011": "3,066,599 (37.2%); growth 2000-2011 of 195,567 (6.8%) [https://www.nyc.gov/assets/planning/download/pdf/data-maps/nyc-population/nny2013/nny_2013.pdf]",
+    "Foreign-born 2023": "3,093,845 (37.5% of the city); 32.8% of them arrived in 2010 or later [https://www.nyc.gov/assets/planning/newest-new-yorkers-2026/Ch2.html]",
+    "Note 1": "2000 edition also gives 2000 total 2,871,032 and 1990 total 2,082,931, growth 788,101 (37.8%) [https://www.nyc.gov/assets/planning/download/pdf/planning-level/nyc-population/new-population/newest-new-yorkers-2000-briefing-booklet.pdf]",
+    "TOP 10, 2011 vs 2000 (2013 edition Table 2-2). Rank 1 Dominican Republic": "380,160 in 2011 (12.4%); rank 1 in 2000 with 369,186 (12.9%); +3.0% [https://www.nyc.gov/assets/planning/download/pdf/data-maps/nyc-population/nny2013/nny_2013.pdf]",
+    "Rank 2 China (mainland, Hong Kong, Taiwan)": "350,231 in 2011 (11.4%); rank 2 in 2000 with 261,551 (9.1%); +33.9% [https://www.nyc.gov/assets/planning/download/pdf/data-maps/nyc-population/nny2013/nny_2013.pdf]",
+    "Rank 3 Mexico": "186,298 in 2011 (6.1%); rank 5 in 2000 with 122,550 (4.3%); +52.0% [https://www.nyc.gov/assets/planning/download/pdf/data-maps/nyc-population/nny2013/nny_2013.pdf]",
+    "Rank 4 Jamaica": "169,235 in 2011 (5.5%); rank 3 in 2000 with 178,922 (6.2%); -5.4% [https://www.nyc.gov/assets/planning/download/pdf/data-maps/nyc-population/nny2013/nny_2013.pdf]",
+    "Rank 5 Guyana": "139,947 in 2011 (4.6%); rank 4 in 2000 with 130,647 (4.6%); +7.1% [https://www.nyc.gov/assets/planning/download/pdf/data-maps/nyc-population/nny2013/nny_2013.pdf]",
+    "Rank 6 Ecuador": "137,791 in 2011 (4.5%); rank 6 in 2000 with 114,944 (4.0%); +19.9% [https://www.nyc.gov/assets/planning/download/pdf/data-maps/nyc-population/nny2013/nny_2013.pdf]",
+    "Rank 7 Haiti": "94,171 in 2011 (3.1%); rank 7 in 2000 with 95,580 (3.3%); -1.5% [https://www.nyc.gov/assets/planning/download/pdf/data-maps/nyc-population/nny2013/nny_2013.pdf]",
+    "Rank 8 Trinidad and Tobago": "87,635 in 2011 (2.9%); rank 8 in 2000 with 88,794 (3.1%); -1.3% [https://www.nyc.gov/assets/planning/download/pdf/data-maps/nyc-population/nny2013/nny_2013.pdf]",
+    "Rank 9 India": "76,493 in 2011 (2.5%); rank 14 in 2000 with 68,263 (2.4%); +12.1% [https://www.nyc.gov/assets/planning/download/pdf/data-maps/nyc-population/nny2013/nny_2013.pdf]",
+    "Rank 10 Russia": "76,264 in 2011 (2.5%); rank 10 in 2000 with 81,408 (2.8%); -6.3% [https://www.nyc.gov/assets/planning/download/pdf/data-maps/nyc-population/nny2013/nny_2013.pdf]",
+    "Colombia": "rank 13 in 2011 with 65,678; rank 9 in 2000 with 84,404 (so the 2000 top 10 was DR, China, Jamaica, Guyana, Mexico, Ecuador, Haiti, Trinidad and Tobago, Colombia, Russia); -22.2% [https://www.nyc.gov/assets/planning/download/pdf/data-maps/nyc-population/nny2013/nny_2013.pdf]",
+    "Ranks 11-18 in 2011": "Bangladesh 74,692 (rank 17 in 2000 with 42,865; +74.2%); Korea 72,822; Ukraine 59,820; Poland 57,726; Philippines 50,925; Italy 49,075; Pakistan 39,794 [https://www.nyc.gov/assets/planning/download/pdf/data-maps/nyc-population/nny2013/nny_2013.pdf]",
+    "TOP 10, 2000 vs 1990 (2000 edition)": "1 Dominican Republic 369,186 (1990: 225,017); 2 China 261,551 (160,399); 3 Jamaica 178,922 (116,128); 4 Guyana 130,647 (76,150); 5 Mexico 122,550 (32,689; +274.9%); 6 Ecuador 114,944 (60,451); 7 Haiti 95,580 (71,892); 8 Trinidad & Tobago 88,794 (56,478); 9 Colombia 84,404 (65,731); 10 Russia 81,408 [https://www.nyc.gov/assets/planning/download/pdf/planning-level/nyc-population/new-population/newest-new-yorkers-2000-briefing-booklet.pdf]",
+    "2000 edition note": "the USSR ranked 5th in 1990 with 80,815; as a single entity in 2000 it would have ranked 4th with approximately 164,000 [https://www.nyc.gov/assets/planning/download/pdf/planning-level/nyc-population/new-population/newest-new-yorkers-2000-briefing-booklet.pdf]",
+    "2000 edition": "Bangladesh 42,865 in 2000 (rank 17) vs 8,695 in 1990 (rank 42), +393.0%; Pakistan 39,165 vs 14,911, +162.7% [https://www.nyc.gov/assets/planning/download/pdf/planning-level/nyc-population/new-population/newest-new-yorkers-2000-briefing-booklet.pdf]",
+    "TOP GROUPS, 2023 (2026 edition Table 2.5; tied ranks are the report's own)": "1 China 397,249; 1 Dominican Republic 389,779; 3 Jamaica 162,490; 3 Mexico 148,405; 5 Ecuador 136,828; 5 Guyana 129,004; 7 Bangladesh 110,793; 8 Colombia 86,318; 8 Haiti 84,120; 10 Trinidad and Tobago 69,332; 10 Ukraine 68,093; 10 India 64,154 [https://www.nyc.gov/assets/planning/newest-new-yorkers-2026/Ch2.html]",
+    "2023 ranks 13-16": "Korea 54,889; Philippines 51,927; Russia 48,149; Italy 36,975; Ghana 36,295; Pakistan 34,212; El Salvador 33,817; United Kingdom 33,460 [https://www.nyc.gov/assets/planning/newest-new-yorkers-2026/Ch2.html]",
+    "2013-2023": "Chinese foreign-born up over 5% to 397,200; Dominicans (389,800) down 6%; Jamaica (162,500) down 6%; Mexico (148,400) down 19%; total foreign-born down 12,800 (0.4%, not significant) [https://www.nyc.gov/assets/planning/newest-new-yorkers-2026/Ch2.html]",
+    "Note 2": "2023: Bangladesh 110,800, up 45% since 2013, now the largest South Asian group; Colombians up one third to 86,300 [https://www.nyc.gov/assets/planning/newest-new-yorkers-2026/Ch2.html]",
+    "Dominican Republic-born": "51,231 (1970), 120,600 (1980), 225,017 (1990), 369,186 (2000), 380,160 (2011); rank 7, 2, 1, 1, 1 [https://www.nyc.gov/assets/planning/download/pdf/data-maps/nyc-population/nny2013/nny_2013.pdf]",
+    "China-born": "37,348 (1970), 85,100 (1980), 160,399 (1990), 261,551 (2000), 350,231 (2011) [https://www.nyc.gov/assets/planning/download/pdf/data-maps/nyc-population/nny2013/nny_2013.pdf]",
+    "Mexico-born": "3,541 (1970), 7,380 (1980), 32,689 (1990), 122,550 (2000), 186,298 (2011) [https://www.nyc.gov/assets/planning/download/pdf/data-maps/nyc-population/nny2013/nny_2013.pdf]",
+    "Jamaica-born": "40,672 (1970), 93,100 (1980), 116,128 (1990), 178,922 (2000), 169,235 (2011) [https://www.nyc.gov/assets/planning/download/pdf/data-maps/nyc-population/nny2013/nny_2013.pdf]",
+    "Guyana-born": "no 1970 figure, 31,960 (1980), 76,150 (1990), 130,647 (2000), 139,947 (2011) [https://www.nyc.gov/assets/planning/download/pdf/data-maps/nyc-population/nny2013/nny_2013.pdf]",
+    "Haiti-born": "20,245 (1970), 50,160 (1980), 71,892 (1990), 95,580 (2000), 94,171 (2011) [https://www.nyc.gov/assets/planning/download/pdf/data-maps/nyc-population/nny2013/nny_2013.pdf]",
+    "Trinidad and Tobago-born": "13,773 (1970), 39,160 (1980), 56,478 (1990), 88,794 (2000), 87,635 (2011) [https://www.nyc.gov/assets/planning/download/pdf/data-maps/nyc-population/nny2013/nny_2013.pdf]",
+    "Non-Hispanic Caribbean-born total": "113,892 (1970), 282,980 (1980), 410,532 (1990), 591,660 (2000), 595,740 (2011) [https://www.nyc.gov/assets/planning/download/pdf/data-maps/nyc-population/nny2013/nny_2013.pdf]",
+    "India-born": "5,032 (1970), 21,500 (1980), 40,419 (1990), 68,263 (2000), 76,493 (2011) [https://www.nyc.gov/assets/planning/download/pdf/data-maps/nyc-population/nny2013/nny_2013.pdf]",
+    "Bangladesh-born": "no 1970 figure, 1,280 (1980), 8,695 (1990), 42,865 (2000), 74,692 (2011) [https://www.nyc.gov/assets/planning/download/pdf/data-maps/nyc-population/nny2013/nny_2013.pdf]",
+    "Pakistan-born": "932 (1970), 4,440 (1980), 14,911 (1990), 39,165 (2000), 39,794 (2011) [https://www.nyc.gov/assets/planning/download/pdf/data-maps/nyc-population/nny2013/nny_2013.pdf]",
+    "Korea-born": "2,665 (1970), 20,380 (1980), 56,949 (1990), 70,990 (2000), 72,822 (2011) [https://www.nyc.gov/assets/planning/download/pdf/data-maps/nyc-population/nny2013/nny_2013.pdf]",
+    "Philippines-born": "8,275 (1970), 21,260 (1980), 36,463 (1990), 49,644 (2000), 50,925 (2011) [https://www.nyc.gov/assets/planning/download/pdf/data-maps/nyc-population/nny2013/nny_2013.pdf]",
+    "Ecuador-born": "16,075 (1970), 39,000 (1980), 60,451 (1990), 114,944 (2000), 137,791 (2011) [https://www.nyc.gov/assets/planning/download/pdf/data-maps/nyc-population/nny2013/nny_2013.pdf]",
+    "Colombia-born": "22,581 (1970), 41,020 (1980), 65,731 (1990), 84,404 (2000), 65,678 (2011) [https://www.nyc.gov/assets/planning/download/pdf/data-maps/nyc-population/nny2013/nny_2013.pdf]",
+    "USSR-born": "117,363 (1970, rank 3), 78,340 (1980), 80,815 (1990); then Russia 81,408 (2000), 76,264 (2011) and Ukraine 69,727 (2000), 59,820 (2011) [https://www.nyc.gov/assets/planning/download/pdf/data-maps/nyc-population/nny2013/nny_2013.pdf]",
+    "Former Soviet republics combined, 2011": "179,226 (Russia 76,264, Ukraine 59,820, Uzbekistan 21,065, Belarus 12,639, Moldova 4,848, Armenia 2,698, Kazakhstan 1,892), which would rank 5th; at least 163,829 in 2000 (would rank 4th) [https://www.nyc.gov/assets/planning/download/pdf/data-maps/nyc-population/nny2013/nny_2013.pdf]",
+    "Same report, four republics only (Belarus, Russia, Ukraine, Uzbekistan)": "169,800 in 2011, slightly below 175,200 in 2000 [https://www.nyc.gov/assets/planning/download/pdf/data-maps/nyc-population/nny2013/nny_2013.pdf]",
+    "Brighton Beach, 2007-2011": "total population 30,693, of whom 21,261 foreign-born (69.3%) [https://www.nyc.gov/assets/planning/download/pdf/data-maps/nyc-population/nny2013/nny_2013.pdf]",
+    "Russia-born New Yorkers 2007-2011": "73,252 citywide; Bensonhurst 6,071; Sheepshead Bay-Gerritsen Beach-Manhattan Beach 4,909; Brighton Beach 4,663 (6.4%) [https://www.nyc.gov/assets/planning/download/pdf/data-maps/nyc-population/nny2013/nny_2013.pdf]",
+    "Africa-born total": "13,029 (1970), 23,360 (1980), 42,481 (1990), 92,435 (2000), 128,176 (2011) [https://www.nyc.gov/assets/planning/download/pdf/data-maps/nyc-population/nny2013/nny_2013.pdf]",
+    "Note 3": "Ghana: 14,670 Ghana-born residents had arrived in 2000 or later (rank 18 among recent entrants, 2011) [https://www.nyc.gov/assets/planning/download/pdf/data-maps/nyc-population/nny2013/nny_2013.pdf]",
+    "Ghana-born 2023": "36,300, up 36%, the first African country in the city's top 20 in the post-1965 period [https://www.nyc.gov/assets/planning/newest-new-yorkers-2026/Ch2.html]",
+    "Le Petit Senegal (West 116th Street, Harlem)": "grew from nonexistent in 1985 to 6,500 by 2005 [https://en.wikipedia.org/wiki/Le_Petit_S%C3%A9n%C3%A9gal]",
+    "Dominican-born residents 2007-2011": "361,700 citywide, of whom 48,371 (13.4%) in Washington Heights [https://www.nyc.gov/assets/planning/download/pdf/data-maps/nyc-population/nny2013/nny_2013.pdf]",
+    "Mainland China-born residents 2007-2011": "276,370 citywide; Bensonhurst 27,322, Sunset Park 26,846, Flushing 26,461 [https://www.nyc.gov/assets/planning/download/pdf/data-maps/nyc-population/nny2013/nny_2013.pdf]",
+    "Europe-born total": "922,849 (1970), 667,200 (1980), 495,785 (1990), 557,492 (2000), 486,806 (2011); Italy-born 212,160 (1970, rank 1) to 49,075 (2011) [https://www.nyc.gov/assets/planning/download/pdf/data-maps/nyc-population/nny2013/nny_2013.pdf]"
+   },
+   "sources": [
+    "https://www.nyc.gov/assets/planning/download/pdf/data-maps/nyc-population/nny2013/nny_2013.pdf",
+    "https://www.nyc.gov/assets/planning/newest-new-yorkers-2026/Ch2.html",
+    "https://www.nyc.gov/assets/planning/download/pdf/planning-level/nyc-population/new-population/newest-new-yorkers-2000-briefing-booklet.pdf",
+    "https://en.wikipedia.org/wiki/Le_Petit_S%C3%A9n%C3%A9gal"
+   ],
+   "not_confirmed": "Citywide 2000 and 2011 totals for Ghana-, Nigeria- and Senegal-born residents were not found in the reports read (only borough and neighbourhood counts, recent-entrant counts and the Africa total); no official count for Little Senegal was found, only Wikipedia's 6,500 by 2005. The standalone 2000-edition page and its original PDF URL returned 404; the 2000 briefing booklet at a different nyc.gov path was read instead. The 2026 edition's Table 2.2 (2013 vs 2023) did not extract cleanly, so 2023 counts come from its Table 2.5 and the chapter text; 2013 country counts were not captured. Mayor's Office of Immigrant Affairs annual reports were not opened. Differences within NYC Planning's own work: former-USSR 2000 total is 'approximately 164,000' / 'at least 163,829' (Russia, Ukraine, Belarus, Armenia) versus 175,200 (Belarus, Russia, Ukraine, Uzbekistan); 2011 is 179,226 (seven republics) versus 169,800 (four). Russia-born 2011 is 76,264 (1-year ACS) versus 73,252 (2007-2011 5-year ACS); Dominican-born 380,160 versus 361,700 and China-born 350,231 (incl. Hong Kong and Taiwan) versus 276,370 mainland on the same two bases."
+  },
+  {
+   "id": "cubans_greeks_koreans",
+   "years": "1960-2011",
+   "title": "Smaller post-war streams: Cubans, Greeks in Astoria, Koreans",
+   "summary": "Several mid-sized groups left a strong mark on particular neighbourhoods. Cubans who came after the 1959 revolution were the city's sixth-largest foreign-born group in 1970 but dwindled as later Cuban migration went elsewhere. Greek immigration rose in the 1960s and 1970s and made Astoria a Greek town before numbers eased. Korean immigration began almost from nothing in 1970 and reached about 70,000 by 2000, centred on Queens.",
+   "numbers": {
+    "Cuba-born": "63,043 (1970, rank 6), 49,720 (1980), 41,039 (1990), 26,030 (2000), 17,687 (2011, rank 32) [https://www.nyc.gov/assets/planning/download/pdf/data-maps/nyc-population/nny2013/nny_2013.pdf]",
+    "Note 1": "Cubans were the 6th largest foreign-born group in 1970 and ranked 42nd in 2023; the city held 14 percent of the nation's Cuban-born in 1970 and under 1 percent in 2023 [https://www.nyc.gov/assets/planning/newest-new-yorkers-2026/Ch2.html]",
+    "Greece-born": "35,000 (1970), 41,760 (1980), 31,894 (1990), 29,805 (2000), 22,915 (2011) [https://www.nyc.gov/assets/planning/download/pdf/data-maps/nyc-population/nny2013/nny_2013.pdf]",
+    "Greeks in Astoria": "22,579 in 1980, falling to 18,127 by 1990 [https://en.wikipedia.org/wiki/Astoria,_Queens]",
+    "Korea-born": "2,665 (1970, rank 47), 20,380 (1980), 56,949 (1990), 70,990 (2000), 72,822 (2011); 54,889 in 2023 [https://www.nyc.gov/assets/planning/download/pdf/data-maps/nyc-population/nny2013/nny_2013.pdf]",
+    "Flushing, 2007-2011": "total population 94,418, of whom 63,920 foreign-born (67.7%) [https://www.nyc.gov/assets/planning/download/pdf/data-maps/nyc-population/nny2013/nny_2013.pdf]"
+   },
+   "sources": [
+    "https://www.nyc.gov/assets/planning/download/pdf/data-maps/nyc-population/nny2013/nny_2013.pdf",
+    "https://www.nyc.gov/assets/planning/newest-new-yorkers-2026/Ch2.html",
+    "https://en.wikipedia.org/wiki/Astoria,_Queens"
+   ],
+   "not_confirmed": "Korean-born population of Flushing specifically was not captured (only Flushing's total foreign-born and its mainland-China-born count of 26,461). The Astoria Greek figures are from Wikipedia without a checked primary source."
+  },
+  {
+   "id": "domestic_newcomers_and_churn",
+   "years": "2000-2023",
+   "title": "Young domestic in-movers and the churn of the gentrification era",
+   "summary": "Alongside immigration, large numbers of Americans from elsewhere in the country moved into the city each decade, even though more left than came. NYC Planning estimates that in the 2010s about 1.64 million people moved in from the rest of the United States while 2.21 million moved out, with international arrivals nearly closing the gap. The domestic in-movers were notably well educated and well paid compared with both leavers and existing residents, a pattern consistent with the gentrification of neighbourhoods such as Bedford-Stuyvesant. Natural increase, not migration, produced the decade's growth.",
+   "numbers": {
+    "2010-2020": "1.64 million people moved to NYC from the rest of the nation and 2.21 million left for the 50 states; net domestic outflow 564,000 [https://www.nyc.gov/assets/planning/newest-new-yorkers-2026/Ch7.html]",
+    "2010-2020 (2)": "928,000 immigrants arrived from abroad and 415,000 residents left the country; net international inflow 513,000; overall net migration loss 51,000; natural increase 613,000; population gain 562,000 [https://www.nyc.gov/assets/planning/newest-new-yorkers-2026/Ch7.html]",
+    "2000-2010": "net migration loss 445,000 despite lawful immigration of 968,000; natural increase 643,000; population grew by 199,000 [https://www.nyc.gov/assets/planning/newest-new-yorkers-2026/Ch7.html]",
+    "Note 1": "1990s: immigration crossed 1 million; net migration losses 107,000; natural increase 584,000; growth of 477,000 [https://www.nyc.gov/assets/planning/newest-new-yorkers-2026/Ch7.html]",
+    "2019-2023": "71 percent of domestic in-migrants aged 25 and over had a college degree versus 58 percent of domestic out-migrants; median earnings $70,500 versus $66,300 [https://www.nyc.gov/assets/planning/newest-new-yorkers-2026/Ch7.html]",
+    "Note 2": "Non-Hispanic white population in Brooklyn rose from 854,532 (2000) to 893,306 (2010), +4.5%, and in Manhattan from 703,873 to 761,493, +8.2% [https://www.nyc.gov/assets/planning/download/pdf/data-maps/nyc-population/census2010/t_pl_p2a_nyc.pdf]",
+    "Non-Hispanic white population citywide 2020": "2,719,856 (30.9%), down 3,048 (-0.1%) from 2010 [https://www.nyc.gov/assets/planning/download/pdf/planning-level/nyc-population/census2020/dcp_2020-census-briefing-booklet-1.pdf]"
+   },
+   "sources": [
+    "https://www.nyc.gov/assets/planning/newest-new-yorkers-2026/Ch7.html",
+    "https://www.nyc.gov/assets/planning/download/pdf/data-maps/nyc-population/census2010/t_pl_p2a_nyc.pdf",
+    "https://www.nyc.gov/assets/planning/download/pdf/planning-level/nyc-population/census2020/dcp_2020-census-briefing-booklet-1.pdf"
+   ],
+   "not_confirmed": "No count of 'young college graduates' moving in by year or by neighbourhood was found; the education shares above cover all domestic in-migrants aged 25 and over. Furman Center data were not read."
+  },
+  {
+   "id": "black_out_migration",
+   "years": "2000-2020",
+   "title": "Black out-migration, the 'reverse Great Migration'",
+   "summary": "The city's Black population grew through the 1990s and then turned down: NYC Planning's census tables show the non-Hispanic Black count falling by about 101,000 in the 2000s and another 84,000 in the 2010s, to 1.78 million in 2020. Planners attribute the decline to migration losses outpacing a shrinking natural increase. Brooklyn took most of the 2010s loss, with Bedford-Stuyvesant and Crown Heights the largest neighbourhood declines, while the Bronx and Staten Island gained slightly. Reporting links the departures to housing costs and describes many movers heading to the South. Press figures for the twenty-year loss range from 'more than 125,000' to 'nearly 200,000' depending on the definition used.",
+   "numbers": {
+    "Non-Hispanic Black population": "1,847,049 (1990), 1,962,154 (2000), 1,861,295 (2010); change 1990-2000 +115,105 (+6.2%), 2000-2010 -100,859 (-5.1%) [https://www.nyc.gov/assets/planning/download/pdf/data-maps/nyc-population/census2010/t_pl_p2a_nyc.pdf]",
+    "Non-Hispanic Black population 2020": "1,776,891 (20.2%), down 84,404 (-4.5%) from 1,861,295 (22.8%) in 2010 [https://www.nyc.gov/assets/planning/download/pdf/planning-level/nyc-population/census2020/dcp_2020-census-briefing-booklet-1.pdf]",
+    "The 2010s decline (-84,404) was lower than the 2000s decline (-100,859); by borough 2010-2020": "Brooklyn -69,370, Queens -14,506, Manhattan -5,748, Bronx +2,698, Staten Island +2,522 [https://www.nyc.gov/assets/planning/download/pdf/planning-level/nyc-population/census2020/dcp_2020-census-briefing-booklet-1.pdf]",
+    "Brooklyn non-Hispanic Black population": "799,066 (2010) to 729,696 (2020), -8.7% [https://www.nyc.gov/assets/planning/download/pdf/planning-level/nyc-population/census2020/dcp_2020-census-briefing-booklet-1.pdf]",
+    "Manhattan non-Hispanic Black population": "261,120 (1990), 234,698 (2000), 205,340 (2010) [https://www.nyc.gov/assets/planning/download/pdf/data-maps/nyc-population/census2010/t_pl_p2a_nyc.pdf]",
+    "Gothamist analysis": "non-Hispanic Black residents declined by more than 125,000 in 20 years (2000-2020), a more than 6% decline [https://gothamist.com/news/the-african-american-exodus-from-new-york-city]",
+    "New York Times (2023), as quoted by Vital City": "the city's Black population declined by nearly 200,000 in two decades, about 9 percent; about one in five residents non-Hispanic Black versus one in four in 2000 [https://www.vitalcitynyc.org/whither-the-black-exodus.md]",
+    "Wikipedia": "Black population of the city declined by 176,062 between 2000 and 2020, third largest decrease among US municipalities after Chicago and Detroit [https://en.wikipedia.org/wiki/African_Americans_in_New_York_City]",
+    "Note 1": "Bedford-Stuyvesant lost over 22,000 non-Hispanic Black residents in the 2010s, the most of any neighbourhood [https://gothamist.com/news/the-african-american-exodus-from-new-york-city]",
+    "Note 2": "Bedford-Stuyvesant gained 30,000 white residents between 2010 and 2020 while its Black population fell by 22,000 [https://www.vitalcitynyc.org/whither-the-black-exodus.md]",
+    "2020 detailed groups among Black New Yorkers": "African American 848,000; Jamaican 194,000; Haitian 117,000 [https://www.nyc.gov/assets/planning/newest-new-yorkers-2026/Ch7.html]"
+   },
+   "sources": [
+    "https://www.nyc.gov/assets/planning/download/pdf/data-maps/nyc-population/census2010/t_pl_p2a_nyc.pdf",
+    "https://www.nyc.gov/assets/planning/download/pdf/planning-level/nyc-population/census2020/dcp_2020-census-briefing-booklet-1.pdf",
+    "https://gothamist.com/news/the-african-american-exodus-from-new-york-city",
+    "https://www.vitalcitynyc.org/whither-the-black-exodus.md",
+    "https://en.wikipedia.org/wiki/African_Americans_in_New_York_City",
+    "https://www.nyc.gov/assets/planning/newest-new-yorkers-2026/Ch7.html"
+   ],
+   "not_confirmed": "The New York Times article itself was not fetched; its 'nearly 200,000 / about 9 percent' is read only as quoted by Vital City and Wikipedia. Sources disagree on the 2000-2020 loss: NYC Planning's two tables imply 1,962,154 to 1,776,891 for non-Hispanic Black (a difference of 185,263, my subtraction, not printed), Gothamist says 'more than 125,000' (over 6%), the NYT says 'nearly 200,000' (about 9%), and Wikipedia says 176,062; the gaps reflect different race definitions (Black alone vs in combination, Hispanic included or not). No figure for destinations (for example number moving to the South) was confirmed. Center for NYC Affairs and City Limits were not read."
+  },
+  {
+   "id": "covid_outflow_and_return",
+   "years": "2020-2025",
+   "title": "The pandemic exodus and partial return",
+   "summary": "When COVID-19 struck in spring 2020, change-of-address filings showed New Yorkers leaving at more than triple the usual net rate, most heavily from the wealthiest Manhattan neighbourhoods, and many of the first moves were marked temporary. Census estimates put the low point at July 2022. The size of the loss depends on the vintage: the estimate published in 2023 showed a drop of 468,293 from the April 2020 count, while the revised 2025 vintage shows a smaller fall to 8,362,665 and a recovery to about 8.6 million by 2024 as international arrivals, including asylum seekers, surged. From April 2020 to July 2025 the city is estimated to have lost about 911,000 people to the rest of the country and gained about 545,000 from abroad. The population in July 2025 was still below the 2020 census count.",
+   "numbers": {
+    "Vintage 2025 estimates": "April 2020 census 8,804,190; July 2020 8,751,188; July 2021 8,447,958; July 2022 8,362,665; July 2023 8,433,834; July 2024 8,596,825; July 2025 8,584,629 [https://s-media.nyc.gov/agencies/dcp/assets/files/pdf/data-tools/population/population-estimates/new-york-city-population-estimates-and-trends-march-2026.pdf]",
+    "Vintage 2025, April 2020 to July 2025": "total change -219,561; natural increase +159,859; net domestic migration -911,363; net international migration +545,075 [https://s-media.nyc.gov/agencies/dcp/assets/files/pdf/data-tools/population/population-estimates/new-york-city-population-estimates-and-trends-march-2026.pdf]",
+    "Vintage 2025, July 2023 to July 2024": "total change +162,991; net domestic -93,867; net international +219,578 [https://s-media.nyc.gov/agencies/dcp/assets/files/pdf/data-tools/population/population-estimates/new-york-city-population-estimates-and-trends-march-2026.pdf]",
+    "Vintage 2025, July 2024 to July 2025": "total change -12,196; net domestic -113,718; net international +65,824 [https://s-media.nyc.gov/agencies/dcp/assets/files/pdf/data-tools/population/population-estimates/new-york-city-population-estimates-and-trends-march-2026.pdf]",
+    "Note 1": "The Census Bureau's method change raised the July 2024 estimate from 8,478,000 to 8,597,000 [https://s-media.nyc.gov/agencies/dcp/assets/files/pdf/data-tools/population/population-estimates/new-york-city-population-estimates-and-trends-march-2026.pdf]",
+    "Manhattan (Vintage 2025)": "1,694,251 (April 2020), 1,569,781 (July 2021), 1,664,862 (July 2025) [https://s-media.nyc.gov/agencies/dcp/assets/files/pdf/data-tools/population/population-estimates/new-york-city-population-estimates-and-trends-march-2026.pdf]",
+    "Vintage 2022 estimates": "July 2020 8,740,647; July 2021 8,459,001; July 2022 8,335,897; a decline of 468,293 from the 2020 census [https://www.nyc.gov/assets/planning/download/pdf/planning-level/nyc-population/population-estimates/current-population-estimates-2022.pdf]",
+    "Vintage 2022, April 2020 to July 2022": "net domestic migration -577,886; net international +75,285; natural increase +48,464 [https://www.nyc.gov/assets/planning/download/pdf/planning-level/nyc-population/population-estimates/current-population-estimates-2022.pdf]",
+    "Vintage 2024 estimates": "July 2020 8,740,306; July 2021 8,453,772; July 2022 8,356,179; July 2023 8,390,888; July 2024 8,478,072 [https://www.nyc.gov/assets/planning/downloads/pdf/our-work/reports/current-population-estimates-march-2025-release.pdf]",
+    "Vintage 2024": "city grew by 87,000 between July 2023 and July 2024 (net domestic -91,239; net international +144,098); April 2020 to July 2024 net domestic -793,880 [https://www.nyc.gov/assets/planning/downloads/pdf/our-work/reports/current-population-estimates-march-2025-release.pdf]",
+    "NYC Planning (2026)": "the city's population decreased by 287,000 between mid-2020 and mid-2021 [https://www.nyc.gov/assets/planning/newest-new-yorkers-2026/Ch7.html]",
+    "USPS change-of-address, Comptroller analysis": "estimated additional net out-migration of 130,837 permanent residential movers, March 2020 through June 2021, compared with pre-pandemic trends [https://comptroller.nyc.gov/reports/the-pandemics-impact-on-nyc-migration-patterns/]",
+    "USPS forms 2019": "616,091 moves out of NYC addresses and 525,559 in (net loss 90,532); 2020: move-outs up 36 percent to 837,404, move-ins 534,142 [https://comptroller.nyc.gov/reports/the-pandemics-impact-on-nyc-migration-patterns/]",
+    "March 2020": "New Yorkers filed 79,793 move-out forms, 65 percent more than March 2019; Manhattan net residential move-outs 21,547 that month versus 2,008 in March 2019 [https://comptroller.nyc.gov/reports/the-pandemics-impact-on-nyc-migration-patterns/]",
+    "March-May 2020": "more than 60 percent of net moves were marked temporary; June 2020 to September 2021: 79 percent of net move-outs marked permanent [https://comptroller.nyc.gov/reports/the-pandemics-impact-on-nyc-migration-patterns/]",
+    "Wealthiest 10 percent of neighbourhoods": "109 net move-outs per 1,000 residents in 2020 versus 24 elsewhere (4.6 times as likely to leave) [https://comptroller.nyc.gov/reports/the-pandemics-impact-on-nyc-migration-patterns/]",
+    "Note 2": "Return: since July 2021 an estimated net gain of 6,332 permanent movers versus the same months of 2019 [https://comptroller.nyc.gov/reports/the-pandemics-impact-on-nyc-migration-patterns/]",
+    "Florida gained the most movers in 2020": "net in-migration up by 93,601 [https://comptroller.nyc.gov/reports/the-pandemics-impact-on-nyc-migration-patterns/]"
+   },
+   "sources": [
+    "https://s-media.nyc.gov/agencies/dcp/assets/files/pdf/data-tools/population/population-estimates/new-york-city-population-estimates-and-trends-march-2026.pdf",
+    "https://www.nyc.gov/assets/planning/download/pdf/planning-level/nyc-population/population-estimates/current-population-estimates-2022.pdf",
+    "https://www.nyc.gov/assets/planning/downloads/pdf/our-work/reports/current-population-estimates-march-2025-release.pdf",
+    "https://www.nyc.gov/assets/planning/newest-new-yorkers-2026/Ch7.html",
+    "https://comptroller.nyc.gov/reports/the-pandemics-impact-on-nyc-migration-patterns/"
+   ],
+   "not_confirmed": "The size of the April 2020 to July 2022 loss differs by vintage: 468,293 (Vintage 2022, printed), and by subtraction 448,011 (Vintage 2024: 8,804,190 minus 8,356,179) and 441,525 (Vintage 2025: 8,804,190 minus 8,362,665); the last two are my arithmetic, not printed figures. July 2020 itself differs: 8,740,647 (V2022), 8,740,306 (V2024), 8,751,188 (V2025). NYC Planning's 2026 text says the mid-2020 to mid-2021 drop was 287,000 (matches Vintage 2024), while Vintage 2025 numbers imply a larger drop. The publication date of the Comptroller's USPS report was not read off the page (its text runs through September 2021). The old nyc.gov 'population-estimates.page' URL returned 404."
+  },
+  {
+   "id": "asylum_seekers",
+   "years": "2022-2025",
+   "title": "Asylum seekers and the right-to-shelter emergency",
+   "summary": "From spring 2022, migrants who had crossed the southern border, many bused north from Texas, arrived in a city legally bound to shelter anyone who asks. Arrivals peaked at about 4,000 a week around May 2023, when the Roosevelt Hotel opened as the central intake point, and the number in city-funded shelter peaked at nearly 70,000 in January 2024. The city imposed 30- and 60-day limits on stays, first for single adults and then for families, and spent about $8 billion over fiscal years 2023 to 2025. After federal border restrictions in mid-2024 and the change of administration in 2025, arrivals fell to a few hundred a month; the Roosevelt intake centre closed in mid-2025. By September 2025 more than 239,000 people had passed through the system and about 33,300 remained in shelter.",
+   "numbers": {
+    "As of September 28, 2025": "about 33,300 asylum seekers in city-funded shelter, down 51 percent from the peak of nearly 70,000 in January 2024 [https://comptroller.nyc.gov/services/for-the-public/accounting-for-asylum-seeker-services/asylum-seeker-census/]",
+    "Note 1": "Since spring 2022, more than 239,200 asylum seekers have entered the city's shelter system (as of September 2025) [https://comptroller.nyc.gov/services/for-the-public/accounting-for-asylum-seeker-services/asylum-seeker-census/]",
+    "February 24, 2025": "over 232,000 migrants had entered the city asking for shelter; over 173,000 processed at the Roosevelt Hotel since May 2023 [https://www.nyc.gov/mayors-office/news/2025/02/mayor-adams-forthcoming-closure-roosevelt-hotel-asylum-seeker-humanitarian-relief-and]",
+    "July 2025 (closure of the Roosevelt arrival centre)": "more than 237,000 asylum seekers had come through the city's care since spring 2022 [https://www.nyc.gov/mayors-office/news/2025/07/mayor-adams-marks-closure-nyc-asylum-arrival-center-recognizes-city-s-historic-accomplishments]",
+    "Note 2": "Average weekly arrivals fell from a peak of 4,000 in May 2023 to fewer than 100 by late June 2025 [https://www.nyc.gov/mayors-office/news/2025/07/mayor-adams-marks-closure-nyc-asylum-arrival-center-recognizes-city-s-historic-accomplishments]",
+    "Note 3": "50,000 children enrolled in NYC public schools; over 111,000 applications for work authorization, TPS and asylum completed at the city's help centre; 62 emergency migrant shelters closed June 2024 to June 2025 [https://www.nyc.gov/mayors-office/news/2025/07/mayor-adams-marks-closure-nyc-asylum-arrival-center-recognizes-city-s-historic-accomplishments]",
+    "Note 4": "Migrants entering city shelter fell from nearly 1,970 in January 2025 to approximately 360 in June 2025 [https://comptroller.nyc.gov/services/for-the-public/accounting-for-asylum-seeker-services/asylum-seeker-census/]",
+    "City spending on asylum seeker shelter and services": "$1.41 billion (FY 2023), $3.70 billion (FY 2024), $3.02 billion (FY 2025) [https://comptroller.nyc.gov/services/for-the-public/accounting-for-asylum-seeker-services/fiscal-impacts/]",
+    "Note 5": "Total actual and budgeted spending FY 2023-FY 2029 fell from $17.86 billion (June 2024 plan) to $11.82 billion (June 2025 plan); same page says annual spending peaked in FY 2024 at $3.75 billion [https://comptroller.nyc.gov/services/for-the-public/accounting-for-asylum-seeker-services/fiscal-impacts/]",
+    "Note 6": "State aid budgeted at $3.25 billion (FY 2023-FY 2026), of which $1.26 billion received by July 31, 2025; federal aid anticipated about $245 million in total [https://comptroller.nyc.gov/services/for-the-public/accounting-for-asylum-seeker-services/fiscal-impacts/]",
+    "Note 7": "60-day rule for families with children announced October 2023; evictions began January 9, 2024; by April 14, 2024, 9,873 families (37,118 people: 19,192 adults, 17,926 children) had received 60-day notices [https://comptroller.nyc.gov/reports/report-on-the-investigation-of-the-implementation-of-the-60-day-rule-for-asylum-seeker-families/]",
+    "Single adult migrants": "shelter placements cut to 60 days and then, in September 2023, to 30 days [https://comptroller.nyc.gov/newsroom/statement-by-new-york-city-comptroller-on-mayors-announcement-to-arbitrarily-end-the-right-to-shelter-for-single-adults/]",
+    "Note 8": "The Roosevelt Hotel and Randall's Island sites closed earlier in 2025; only three HERRCs remained open (September 2025), down from a peak of 18; The Row (capacity over 3,000) closure announced August 2025 [https://comptroller.nyc.gov/services/for-the-public/accounting-for-asylum-seeker-services/asylum-seeker-census/]",
+    "Note 9": "Families with children were 77% of the in-shelter asylum seeker population in FY 2024, 79% in FY 2025 and 84% in FY 2026 [https://comptroller.nyc.gov/services/for-the-public/accounting-for-asylum-seeker-services/asylum-seeker-census/]",
+    "Note 10": "By late 2023 the Roosevelt Hotel processed 300 to 500 migrants a day and housed about 3,000 [https://en.wikipedia.org/wiki/Roosevelt_Hotel_(Manhattan)]",
+    "Recent arrivals in census data": "19,007 Venezuela-born residents in 2023 had entered the US in 2010 or later (rank 13 among recent-arrival groups) [https://www.nyc.gov/assets/planning/newest-new-yorkers-2026/Ch2.html]"
+   },
+   "sources": [
+    "https://comptroller.nyc.gov/services/for-the-public/accounting-for-asylum-seeker-services/asylum-seeker-census/",
+    "https://www.nyc.gov/mayors-office/news/2025/02/mayor-adams-forthcoming-closure-roosevelt-hotel-asylum-seeker-humanitarian-relief-and",
+    "https://www.nyc.gov/mayors-office/news/2025/07/mayor-adams-marks-closure-nyc-asylum-arrival-center-recognizes-city-s-historic-accomplishments",
+    "https://comptroller.nyc.gov/services/for-the-public/accounting-for-asylum-seeker-services/fiscal-impacts/",
+    "https://comptroller.nyc.gov/reports/report-on-the-investigation-of-the-implementation-of-the-60-day-rule-for-asylum-seeker-families/",
+    "https://comptroller.nyc.gov/newsroom/statement-by-new-york-city-comptroller-on-mayors-announcement-to-arbitrarily-end-the-right-to-shelter-for-single-adults/",
+    "https://en.wikipedia.org/wiki/Roosevelt_Hotel_(Manhattan)",
+    "https://www.nyc.gov/assets/planning/newest-new-yorkers-2026/Ch2.html"
+   ],
+   "not_confirmed": "'More than 210,000 by mid-2024' was not checked (no mid-2024 page was read). The '~69,000' peak is given by the Comptroller only as 'nearly 70,000 in January 2024'; no exact peak count was read. The exact closing date of the Roosevelt Hotel arrival centre in June 2025 was not read on a city page (the city's July 2025 release 'marked the closure'; Wikipedia says the February 2025 announcement set June). Details of the March 2024 Callahan settlement (30 days for adults, 60 for those under 23) were not confirmed: the nyc.gov URL tried returned a different page. Within the Comptroller's fiscal page FY 2024 spending appears as both $3.70 billion and $3.75 billion. Independent Budget Office, Gothamist and The City were not read on this topic. Totals differ by date and wording: 232,000 (Feb 2025), 237,000 (July 2025), 239,200 (Sept 2025)."
+  },
+  {
+   "id": "ukrainians_since_2022",
+   "years": "2022-2023",
+   "title": "Ukrainians after the 2022 invasion",
+   "summary": "New York already had one of the country's largest Ukrainian-born communities, mostly Soviet-era and 1990s arrivals in southern Brooklyn. NYC Planning's 2026 report shows the Ukraine-born population rising by a double-digit percentage between 2013 and 2023 and entering the top ten for the first time. The report does not separate people who arrived after the February 2022 invasion.",
+   "numbers": {
+    "Ukraine-born": "69,727 (2000), 59,820 (2011) [https://www.nyc.gov/assets/planning/download/pdf/data-maps/nyc-population/nny2013/nny_2013.pdf]",
+    "Ukraine-born 2023": "68,093 (tied rank 10); 29.7% arrived in 2010 or later (19,898 people) [https://www.nyc.gov/assets/planning/newest-new-yorkers-2026/Ch2.html]",
+    "Ukraine-born residents in Brighton Beach, 2007-2011": "6,273 (11.2% of the city's Ukraine-born) [https://www.nyc.gov/assets/planning/download/pdf/data-maps/nyc-population/nny2013/nny_2013.pdf]"
+   },
+   "sources": [
+    "https://www.nyc.gov/assets/planning/download/pdf/data-maps/nyc-population/nny2013/nny_2013.pdf",
+    "https://www.nyc.gov/assets/planning/newest-new-yorkers-2026/Ch2.html"
+   ],
+   "not_confirmed": "The number of Ukrainians who arrived in New York City after February 2022 (for example under Uniting for Ukraine) was not found on any page read."
+  }
+ ],
+ "generic_sources": [
+  {
+   "item": "all series, 2000-latest",
+   "source": "data.census.gov table backend (the site's own JSON service; unofficial but public)",
+   "url_pattern": "https://data.census.gov/api/access/data/table?id={TABLEID}&g={GEOID}  (labels: https://data.census.gov/api/search/metadata/table?id={TABLEID}&g={GEOID})",
+   "works_without_key": true,
+   "coverage_years": "2000-2025",
+   "notes": "GEOIDs used: city 1600000US3651000, Manhattan 0500000US36061, metro 310XX00US35620. Table ids used: DECENNIALSF12000.P003/P004/P013/P017/H001/H004, DECENNIALDPSF32000.DP2/DP3/DP4, DECENNIALSF12010.P3/P5/P13/P17/H1/H4, DECENNIALPL2020.P1/P2/H1, DECENNIALDHC2020.P13/P17/H4, ACSDP5Y2010/2020/2024.DP02-DP05, ACSDP1Y2025.DP02-DP05."
+  },
+  {
+   "item": "all series, 2000-latest (official alternative)",
+   "source": "Census Data API",
+   "url_pattern": "https://api.census.gov/data/{year}/{dataset}?get=group({TABLE})&ucgid={GEOID}&key={KEY}",
+   "works_without_key": false,
+   "coverage_years": "2000-2025",
+   "notes": "Needs a free key for more than a few calls; not used here."
+  },
+  {
+   "item": "race and Hispanic origin 1790-1990",
+   "source": "Census Working Paper 76 (Gibson and Jung 2005), one file per state",
+   "url_pattern": "https://www2.census.gov/library/working-papers/2005/demo/pop-twps0076/{st}tab.xls  (nytab.xls; Table 33 has New York city, the boroughs from 1900 and Brooklyn city 1820-1890)",
+   "works_without_key": true,
+   "coverage_years": "1790-1990",
+   "notes": "City rows follow the boundary of each census: Manhattan to 1870, Manhattan plus the west Bronx 1880-1890, five boroughs from 1900. Free and slave columns for 1790-1860."
+  },
+  {
+   "item": "foreign-born share 1850-1990",
+   "source": "Census Working Paper 29 (Gibson and Lennon 1999)",
+   "url_pattern": "https://www2.census.gov/library/working-papers/1999/demo/pop-twps0029/table{NN}.xlsx  (table22 = places ever among the 50 largest, 1850-1990; table19 = 50 largest 1870-1990; table20 = 1860; table21 = 1850)",
+   "works_without_key": true,
+   "coverage_years": "1850-1990",
+   "notes": "Gives nativity only; country of birth by city is not in these tables."
+  },
+  {
+   "item": "total and foreign-born 1790-2000; borough totals",
+   "source": "NYC Department of City Planning historical population tables",
+   "url_pattern": "https://www.nyc.gov/assets/planning/download/pdf/planning-level/nyc-population/historical-population/1790-2000_nyc_total_foreign_birth.pdf ; https://www.nyc.gov/assets/planning/download/pdf/planning-level/nyc-population/historical-population/nyc_total_pop_1900-2010.pdf",
+   "works_without_key": true,
+   "coverage_years": "1790-2010",
+   "notes": "The 1820 and 1830 'foreign-born' entries are aliens not naturalized; the 1950 entry is foreign-born whites only."
+  },
+  {
+   "item": "colonial censuses 1698-1771",
+   "source": "U.S. Census Bureau, 'A Century of Population Growth' (1909), tables 88-98, scanned at the Internet Archive",
+   "url_pattern": "https://archive.org/details/centuryofpopula000unit/page/n{leaf}/mode/1up  (1698 and 1703: n199; 1737, 1746, 1749: n211; 1756, 1771: n212)",
+   "works_without_key": true,
+   "coverage_years": "1698-1771",
+   "notes": "No usable text layer for the tables: figures were read from the page images. Counts 'negroes' or 'blacks' without separating enslaved from free."
+  },
+  {
+   "item": "consolidated five-borough totals before 1898",
+   "source": "Wikipedia, 'Demographics of New York City', historical table (December 2016 revision)",
+   "url_pattern": "https://en.wikipedia.org/w/index.php?title=Demographics_of_New_York_City&oldid=755933040",
+   "works_without_key": true,
+   "coverage_years": "1790-1890",
+   "notes": "Secondary; cites Forstall's Census county compilation. Totals only."
+  },
+  {
+   "item": "median age, household size, income, education, housing 1950-1980",
+   "source": "County and City Data Book editions scanned at the Internet Archive",
+   "url_pattern": "1952: https://archive.org/details/aah3435.1952.001.umich.edu/page/n507/mode/1up (also n508, n510) ; 1967: https://archive.org/details/dli.ernet.168689/page/n562/mode/1up (to n564) ; 1983: https://archive.org/details/countycitydatabo00unit/page/n820/mode/1up (to n826)",
+   "works_without_key": true,
+   "coverage_years": "1950, 1960, 1980 (and 1940 dwelling units)",
+   "notes": "Page images only. New York city sorts before Newburgh, at the foot of the block before the alphabetical run of New York State cities."
+  },
+  {
+   "item": "1970 census detail",
+   "source": "1970 Census of Population vol. 1 part 34 and Census of Housing HC(1)-A34 (scanned PDFs without text)",
+   "url_pattern": "https://www2.census.gov/library/publications/decennial/1970/population-volume-1/1970a_ny1-{02,04,05}.pdf ; https://www2.census.gov/library/publications/decennial/1970/housing-volume-1/38133719v1p34ch1.pdf",
+   "works_without_key": true,
+   "coverage_years": "1970",
+   "notes": "Tables 16 and 24 (age, households), 83 (education), 89-90 (income, poverty); housing tables 8 and 10."
+  },
+  {
+   "item": "1990 census detail",
+   "source": "1990 Census CPH-5-34, CH-1-34, CP-1-34, CP-2-34 (text PDFs)",
+   "url_pattern": "https://www2.census.gov/library/publications/decennial/1990/{cph-5/cph-5-34|ch-1/ch-1-34-1|cp-1/cp-1-34-1|cp-2/cp-2-34-1}.pdf",
+   "works_without_key": true,
+   "coverage_years": "1990",
+   "notes": "Mean travel time is in CP-2-34 Table 2."
+  },
+  {
+   "item": "metropolitan commuting 1960-1990",
+   "source": "FHWA, 'Journey-to-Work Trends in the United States and its Major Metropolitan Areas, 1960-1990'",
+   "url_pattern": "https://rosap.ntl.bts.gov/view/dot/4357",
+   "works_without_key": true,
+   "coverage_years": "1960-1990",
+   "notes": "Metropolitan area only, not the city."
+  },
+  {
+   "item": "vehicles registered",
+   "source": "New York State DMV 'Vehicle Registrations in Force' by county, archived copies",
+   "url_pattern": "http://web.archive.org/web/2010*/http://www.dmv.ny.gov/Statistics/regin{97,98,99,2k,01..11}.htm ; https://dmv.ny.gov/statistic/{year}reginforce-web.pdf (2012-2018, via web.archive.org)",
+   "works_without_key": true,
+   "coverage_years": "1997-2018",
+   "notes": "Only 1997, 2000, 2005, 2010, 2015 and 2018 were read. Nothing found before 1997 or after 2018."
+  },
+  {
+   "item": "immigrant origins since 1970",
+   "source": "NYC Department of City Planning, 'The Newest New Yorkers' (2000, 2013 and 2026 editions)",
+   "url_pattern": "https://www.nyc.gov/assets/planning/download/pdf/data-maps/nyc-population/nny2013/nny_2013.pdf ; https://www.nyc.gov/assets/planning/newest-new-yorkers-2026/Ch2.html ; https://www.nyc.gov/assets/planning/newest-new-yorkers-2026/Ch7.html",
+   "works_without_key": true,
+   "coverage_years": "1970-2023",
+   "notes": "Foreign-born by country of birth; components of population change by decade."
+  },
+  {
+   "item": "population estimates and components of change",
+   "source": "NYC Department of City Planning summaries of Census Bureau vintage estimates",
+   "url_pattern": "https://s-media.nyc.gov/agencies/dcp/assets/files/pdf/data-tools/population/population-estimates/new-york-city-population-estimates-and-trends-march-2026.pdf",
+   "works_without_key": true,
+   "coverage_years": "2020-2025",
+   "notes": "Vintages differ; the 2025 vintage revised 2024 upward by about 119,000."
+  },
+  {
+   "item": "asylum seekers",
+   "source": "NYC Comptroller, 'Accounting for Asylum Seeker Services'",
+   "url_pattern": "https://comptroller.nyc.gov/services/for-the-public/accounting-for-asylum-seeker-services/",
+   "works_without_key": true,
+   "coverage_years": "2022-2025",
+   "notes": "Shelter census, spending by fiscal year."
+  }
+ ]
+}

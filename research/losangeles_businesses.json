@@ -1,0 +1,4600 @@
+{
+  "businesses": [
+    {
+      "id": "vignes_el_aliso",
+      "name": "El Aliso vineyard and winery (Jean-Louis Vignes)",
+      "category": "manufacturing",
+      "tile_use": "industrial",
+      "founded_year": 1831,
+      "local_from_year": 1831,
+      "local_until_year": null,
+      "founders": "Jean-Louis Vignes, a cooper from the Bordeaux region of France",
+      "what": "Vineyard and winery on the river flats east of the pueblo, run by a French cooper who was among the first commercial winemakers in California and among the first to plant European wine grapes there.",
+      "origin_place": "104 acres between the original pueblo and the Los Angeles River, bought on his arrival in 1831",
+      "lat": null,
+      "lon": null,
+      "scale": [],
+      "fate": "By 1855 the vineyard was the largest in California. Vignes died in 1862. The year the winery itself stopped trading was not confirmed in the page read, so local_until_year is null for lack of a date; founded_year is the year of the land purchase, not of a first vintage.",
+      "precondition": "Needed the pueblo's irrigation ditches off the river, mission-era grape growing and a hide-and-tallow port trade that brought foreign settlers.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Jean-Louis_Vignes"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "bella_union_hotel",
+      "name": "Bella Union Hotel",
+      "category": "hotel",
+      "tile_use": "commercial",
+      "founded_year": 1835,
+      "local_from_year": 1835,
+      "local_until_year": 1940,
+      "founders": "Built by William Wolfskill, Joseph Paulding and Richard Laughlin as a house for the merchant Isaac Williams",
+      "what": "One-storey adobe on Main Street that served as Governor Pio Pico's office, the last capitol of Mexican California, in 1845-47, then as an American barracks and saloon, and became the town's main hotel and social centre.",
+      "origin_place": "East side of North Main Street a few doors north of Commercial Street (Fletcher Bowron Square today)",
+      "lat": 34.0541917,
+      "lon": -118.2412028,
+      "scale": [],
+      "fate": "Later traded as the Clarendon and then the St. Charles. The building was demolished in 1940 and the site is California Historical Landmark 656. The year it first took paying guests was not found; 1835 is the year the adobe was built.",
+      "precondition": "Needed the plaza-and-Main-Street core of the Mexican pueblo, where government, trade and travellers met.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bella_Union_Hotel"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "los_angeles_star",
+      "name": "Los Angeles Star (La Estrella de Los Angeles)",
+      "category": "media",
+      "tile_use": "commercial",
+      "founded_year": 1851,
+      "local_from_year": 1851,
+      "local_until_year": 1879,
+      "founders": "John Allen Lewis and John McElroy",
+      "what": "The first newspaper in Southern California, a four-page weekly printed in English and Spanish from 17 May 1851.",
+      "origin_place": "300 block of North Main Street",
+      "lat": 34.05444,
+      "lon": -118.24111,
+      "scale": [],
+      "fate": "Published until 1879. Wikipedia's 2026 text says the title was revived as an e-mail newsletter in 2025 and relaunched online in November 2026; that revival is unrelated to the original firm and was not checked against a second source.",
+      "precondition": "Needed American rule, a new county government with notices to print and a bilingual town.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Los_Angeles_Star"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "st_vincent_medical_center",
+      "name": "St. Vincent Medical Center (Los Angeles Infirmary)",
+      "category": "hospital",
+      "tile_use": "institution",
+      "founded_year": 1856,
+      "local_from_year": 1856,
+      "local_until_year": 2020,
+      "founders": "Daughters of Charity of St. Vincent de Paul, six sisters who reached Los Angeles on 6 January 1856",
+      "what": "Hospital begun by Catholic sisters in 1856 and run in the Westlake district for most of its life.",
+      "origin_place": "Coordinates are for the last campus at 2131 West 3rd Street, Westlake, not the 1856 site",
+      "lat": 34.063802,
+      "lon": -118.273689,
+      "scale": [],
+      "fate": "Sold to Catholic Healthcare West in 1995 and back to a Daughters of Charity system in 2002. It closed on 24 January 2020 in the bankruptcy of Verity Health System and reopened briefly in April 2020 as a state-leased COVID-19 surge hospital.",
+      "precondition": "Needed a growing frontier town with no hospital and a Catholic diocese able to bring in a nursing order.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/St._Vincent_Medical_Center_(Los_Angeles)"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "desmonds",
+      "name": "Desmond's",
+      "category": "retail",
+      "tile_use": "commercial",
+      "founded_year": 1862,
+      "local_from_year": 1862,
+      "local_until_year": 1981,
+      "founders": "Daniel Desmond",
+      "what": "Hat shop opened at Los Angeles and Commercial streets that grew into a men's and women's clothing chain across Southern California.",
+      "origin_place": "Los Angeles and Commercial streets; last downtown store at 616 South Broadway",
+      "lat": null,
+      "lon": null,
+      "scale": [],
+      "fate": "Opened branch stores from 1927 and anchored many post-war shopping centres. The chain went out of business in 1981, though Desmond's, Inc. carried on as a liquidator of other chains. Sources differ on the year Daniel Desmond arrived and where his first shop stood; 1862 is the date the company itself used.",
+      "precondition": "Needed the small Civil War-era town's main street trade.",
+      "is_chain": true,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Desmond's_(department_store)"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "los_angeles_and_san_pedro_railroad",
+      "name": "Los Angeles & San Pedro Railroad",
+      "category": "rail",
+      "tile_use": "industrial",
+      "founded_year": 1869,
+      "local_from_year": 1869,
+      "local_until_year": 1873,
+      "founders": "Phineas Banning, the Wilmington freighter and stage operator who had landed at San Pedro in 1851",
+      "what": "Southern California's first railroad, 21 miles from San Pedro Bay to Los Angeles, built in 1868-69 to carry freight between the harbour and the town.",
+      "origin_place": "San Pedro Bay to Los Angeles",
+      "lat": null,
+      "lon": null,
+      "scale": [],
+      "fate": "Began running on 26 October 1869 and was bought by the Southern Pacific in 1873; the route is now part of the Alameda Corridor freight line.",
+      "precondition": "Needed the shallow harbour at San Pedro and Wilmington, Banning's wagon freight business and a county bond issue.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Los_Angeles_and_San_Pedro_Railroad",
+        "https://en.wikipedia.org/wiki/Phineas_Banning"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "pico_house",
+      "name": "Pico House",
+      "category": "hotel",
+      "tile_use": "commercial",
+      "founded_year": 1870,
+      "local_from_year": 1870,
+      "local_until_year": null,
+      "founders": "Pio Pico, last Mexican governor of Alta California; architect Ezra F. Kysor",
+      "what": "Three-storey Italianate hotel on the Plaza, the most lavish in Southern California when it opened to a town of about 5,700 people.",
+      "origin_place": "430 North Main Street, facing the Los Angeles Plaza",
+      "lat": 34.0560417,
+      "lon": -118.23944,
+      "scale": [],
+      "fate": "Built 1869-70. The building survives in El Pueblo de Los Angeles Historical Monument. The year it stopped taking guests was not found, so local_until_year is null for lack of a date. The page read gives its size both as 33 rooms and as nearly 80, so no room count is recorded.",
+      "precondition": "Needed the Plaza as the town's centre and the trade the new harbour railroad was bringing.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Pico_House"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "farmers_and_merchants_bank",
+      "name": "Farmers and Merchants Bank of Los Angeles",
+      "category": "bank",
+      "tile_use": "office",
+      "founded_year": 1871,
+      "local_from_year": 1871,
+      "local_until_year": 1956,
+      "founders": "23 Los Angeles businessmen led by Isaias W. Hellman, former governor John G. Downey and Ozro W. Childs",
+      "what": "The first incorporated bank in Los Angeles, started with $500,000 of capital, which financed much of the early city under Isaias Hellman.",
+      "origin_place": "First office in the Pico Building on Main Street; coordinates are for the 1905 banking hall at 401 South Main Street",
+      "lat": 34.0483,
+      "lon": -118.2476,
+      "scale": [],
+      "fate": "Grew out of Hellman, Temple & Co. (1868). Moved in 1874, 1883 and to Fourth and Main in 1905. Two Wikipedia articles disagree on the end: the bank's own article gives its life as 1871-1952, the Security Pacific article says Security-First National acquired it in 1956; 1956 is used here.",
+      "precondition": "Needed a cattle-and-vineyard county short of coin, where merchants had been acting as informal bankers.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Farmers_and_Merchants_Bank_of_Los_Angeles",
+        "https://en.wikipedia.org/wiki/Security_Pacific_Bank"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "smart_and_final",
+      "name": "Smart & Final (Hellman, Haas & Co.)",
+      "category": "grocery",
+      "tile_use": "commercial",
+      "founded_year": 1871,
+      "local_from_year": 1871,
+      "local_until_year": null,
+      "founders": "Herman W. Hellman, Jacob Haas and a partner (1871); J. S. 'Jim' Smart and H. D. 'Hildane' Final (name, 1914)",
+      "what": "Wholesale grocer founded in Los Angeles in 1871 that merged in 1953 with the Smart & Final grocery of Santa Ana and became a chain of warehouse-style food stores.",
+      "origin_place": "Los Angeles (Hellman, Haas & Co.)",
+      "lat": null,
+      "lon": null,
+      "scale": [
+        {
+          "year": 2022,
+          "metric": "locations",
+          "value": 253,
+          "source": "https://en.wikipedia.org/wiki/Smart_%26_Final"
+        },
+        {
+          "year": 2022,
+          "metric": "revenue_usd",
+          "value": 3100000000,
+          "source": "https://en.wikipedia.org/wiki/Smart_%26_Final"
+        }
+      ],
+      "fate": "Hellman, Haas became Haas, Baruch & Co. in 1889. Smart and Final bought the Santa Ana Grocery Company in 1914 and renamed it; the two firms merged in 1953. Now based in the City of Commerce and owned by Chedraui USA. Null local_until_year means still operating.",
+      "precondition": "Needed a farm county whose stores, ranches and boarding houses bought staples in bulk.",
+      "is_chain": true,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Smart_%26_Final"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "ralphs",
+      "name": "Ralphs Grocery Company",
+      "category": "grocery",
+      "tile_use": "commercial",
+      "founded_year": 1873,
+      "local_from_year": 1873,
+      "local_until_year": null,
+      "founders": "George A. Ralphs with S. A. Francis; brother Walter B. Ralphs from 1875",
+      "what": "Grocery opened at Fifth and Hill that became Southern California's largest supermarket chain and the oldest such chain west of the Mississippi.",
+      "origin_place": "Fifth and Hill streets; from 1876 a two-storey building at Sixth and Spring",
+      "lat": null,
+      "lon": null,
+      "scale": [
+        {
+          "year": 2026,
+          "metric": "locations",
+          "value": 182,
+          "source": "https://en.wikipedia.org/wiki/Ralphs"
+        },
+        {
+          "year": 2021,
+          "metric": "employees",
+          "value": 27000,
+          "source": "https://en.wikipedia.org/wiki/Ralphs"
+        },
+        {
+          "year": 2023,
+          "metric": "revenue_usd",
+          "value": 6000000000,
+          "source": "https://en.wikipedia.org/wiki/Ralphs"
+        }
+      ],
+      "fate": "A pioneer of self-service markets in the 1920s. The Ralphs family sold to Federated Department Stores in 1968; Yucaipa bought it in 1994, Fred Meyer in 1997 and Kroger in 1998. Head office is in Compton. Null local_until_year means still operating.",
+      "precondition": "Needed a town spreading south from the Plaza into new residential streets.",
+      "is_chain": true,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ralphs"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "hamburgers_may_company",
+      "name": "A. Hamburger & Sons (The People's Store), later May Company California",
+      "category": "retail",
+      "tile_use": "commercial",
+      "founded_year": 1881,
+      "local_from_year": 1881,
+      "local_until_year": 1993,
+      "founders": "Asher Hamburger and his sons Moses, David and Solomon",
+      "what": "One-price dry-goods store opened on Main Street on 29 October 1881 that built the largest department store in the West at Broadway and Eighth and became the May Company in 1923.",
+      "origin_place": "Main Street near Requena Street; from 1908 the block at Broadway and Eighth",
+      "lat": null,
+      "lon": null,
+      "scale": [
+        {
+          "year": 1908,
+          "metric": "employees",
+          "value": 1200,
+          "source": "https://en.wikipedia.org/wiki/May_Company_California"
+        }
+      ],
+      "fate": "The 1908 store had about 482,000 square feet and housed the public library for a time. The May Department Stores Company of St. Louis bought it in 1923 and built the Wilshire and Fairfax branch. On 31 January 1993 May Company California and J. W. Robinson's were merged into Robinsons-May.",
+      "precondition": "Needed the railroad-era boom and a shopping district moving south down Broadway.",
+      "is_chain": true,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/May_Company_California"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "los_angeles_times",
+      "name": "Los Angeles Times",
+      "category": "media",
+      "tile_use": "office",
+      "founded_year": 1881,
+      "local_from_year": 1881,
+      "local_until_year": null,
+      "founders": "Nathan Cole Jr. and Thomas Gardiner; built up by Harrison Gray Otis and, from 1917, the Chandler family",
+      "what": "Daily newspaper first published on 4 December 1881 as the Los Angeles Daily Times, long the dominant paper and a force in the city's growth and politics.",
+      "origin_place": "Downtown Los Angeles; since 2018 at 2300 East Imperial Highway, El Segundo",
+      "lat": null,
+      "lon": null,
+      "scale": [],
+      "fate": "Its building was bombed in 1910. Otis's son-in-law Harry Chandler took over in 1917 and the Chandlers ran it into the 1980s. Patrick Soon-Shiong bought the paper in 2018 and moved it from downtown to El Segundo. Null local_until_year means still publishing.",
+      "precondition": "Needed a town on the eve of its first railroad boom, with land to advertise.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Los_Angeles_Times"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "j_w_robinsons",
+      "name": "J. W. Robinson Co. (Boston Dry Goods Store)",
+      "category": "retail",
+      "tile_use": "commercial",
+      "founded_year": 1883,
+      "local_from_year": 1883,
+      "local_until_year": 1993,
+      "founders": "Joseph Winchester Robinson",
+      "what": "Dry-goods shop opened by a Massachusetts merchant at Spring and Temple that became the carriage-trade department store of Los Angeles.",
+      "origin_place": "Allen Block, Spring and Temple streets; from 1915 the flagship at 600 West Seventh Street",
+      "lat": null,
+      "lon": null,
+      "scale": [],
+      "fate": "Renamed for its founder after his death in 1891. The seven-storey Seventh Street store opened on 7 September 1915 and pulled fashionable shopping west of Broadway. Owned by Associated Dry Goods from 1957 and May from 1986, it was merged with May Company California into Robinsons-May on 31 January 1993.",
+      "precondition": "Needed newcomers from the East with money and Eastern tastes.",
+      "is_chain": true,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/J._W._Robinson's"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "union_oil_company",
+      "name": "Union Oil Company of California (Unocal)",
+      "category": "oil",
+      "tile_use": "office",
+      "founded_year": 1890,
+      "local_from_year": 1901,
+      "local_until_year": 2005,
+      "founders": "Lyman Stewart, Thomas Bard and Wallace Hardison",
+      "what": "Oil producer, refiner and gasoline marketer formed at Santa Paula in 1890 from three local companies and run from Los Angeles from 1901.",
+      "origin_place": "Santa Paula, Ventura County (1890); Los Angeles head office from 1901",
+      "lat": null,
+      "lon": null,
+      "scale": [
+        {
+          "year": 2005,
+          "metric": "employees",
+          "value": 6400,
+          "source": "https://en.wikipedia.org/wiki/Unocal_Corporation"
+        }
+      ],
+      "fate": "For more than a century the largest oil company based in Los Angeles, never part of Standard Oil. Chevron acquired it on 11 August 2005. Its Santa Paula office is a state landmark and museum.",
+      "precondition": "Needed the Ventura and Los Angeles basin oil fields and a city big enough to bank and manage them.",
+      "is_chain": true,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Unocal_Corporation"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "sunkist_growers",
+      "name": "Southern California Fruit Exchange (Sunkist Growers)",
+      "category": "services",
+      "tile_use": "office",
+      "founded_year": 1893,
+      "local_from_year": 1893,
+      "local_until_year": null,
+      "founders": "P. J. Dreher, his son Edward L. Dreher and other citrus growers",
+      "what": "Growers' cooperative formed in the 1893 depression to pack and sell oranges together, which made 'Sunkist' the name of California citrus.",
+      "origin_place": "Claremont, about 30 miles east of downtown Los Angeles",
+      "lat": null,
+      "lon": null,
+      "scale": [
+        {
+          "year": 1991,
+          "metric": "revenue_usd",
+          "value": 956000000,
+          "source": "https://en.wikipedia.org/wiki/Sunkist_Growers,_Incorporated"
+        }
+      ],
+      "fate": "Lemon growers joined in 1896. It became the California Fruit Growers Exchange in 1905, with 5,000 members and 45 percent of the state's citrus, adopted the Sunkist brand in 1909 and the name Sunkist Growers in 1952. Now headquartered in Valencia. Null local_until_year means still operating in the region. The federal registration claims first use of SUNKIST on oranges in October 1907, a little earlier than the 1909 date Wikipedia gives for the brand.",
+      "precondition": "Needed the citrus belt along the Santa Fe and Southern Pacific lines and refrigerated rail cars to Eastern markets.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [
+        {
+          "text": "SUNKIST",
+          "years": "name mark; first use on oranges 10 Oct 1907 per the registration",
+          "trademark": {
+            "registration_or_serial": "72087",
+            "owner": "Sunkist Growers, LLC",
+            "status": "LIVE - registered 5 Jan 1909, renewed (status date 16 Jan 2018); oranges; serial 71035175",
+            "url": "https://tsdr.uspto.gov/statusview/rn72087"
+          },
+          "source": "https://tsdr.uspto.gov/statusview/rn72087"
+        }
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Sunkist_Growers,_Incorporated",
+        "https://tsdr.uspto.gov/statusview/rn72087"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "los_angeles_railway",
+      "name": "Los Angeles Railway (Yellow Cars)",
+      "category": "rail",
+      "tile_use": "industrial",
+      "founded_year": 1895,
+      "local_from_year": 1895,
+      "local_until_year": 1963,
+      "founders": "Bought in 1898 by a syndicate led by Henry E. Huntington",
+      "what": "The city's narrow-gauge streetcar system, which carried far more riders than the interurban Red Cars on more than 20 lines through central Los Angeles.",
+      "origin_place": "Central Los Angeles",
+      "lat": null,
+      "lon": null,
+      "scale": [],
+      "fate": "At its height it ran about 1,250 streetcars. Later known as Los Angeles Transit Lines, it ran its last streetcars in 1963.",
+      "precondition": "Needed a compact, fast-growing city before the automobile, and Huntington's real-estate money.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": "yellow streetcars, the 'Yellow Cars'",
+        "hex": [],
+        "source": "https://en.wikipedia.org/wiki/Los_Angeles_Railway"
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Los_Angeles_Railway"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "janss_investment_company",
+      "name": "Janss Investment Company",
+      "category": "developer",
+      "tile_use": "office",
+      "founded_year": 1895,
+      "local_from_year": 1895,
+      "local_until_year": 1995,
+      "founders": "Peter Janss, a Danish-born doctor who came to Los Angeles in 1893; later his sons",
+      "what": "Family real-estate firm that subdivided large parts of the city and built Westwood Village and the neighbourhoods around the new UCLA campus.",
+      "origin_place": "Los Angeles; Janss Dome headquarters in Westwood Village from 1929",
+      "lat": null,
+      "lon": null,
+      "scale": [],
+      "fate": "Developed Westwood Village as the university was being built in the late 1920s; its deeds carried racial covenants. The family firm operated until 1995.",
+      "precondition": "Needed cheap ranch land ahead of streetcar and automobile growth and the state's choice of Westwood for a university.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Janss_Investment_Company"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "the_broadway",
+      "name": "The Broadway",
+      "category": "retail",
+      "tile_use": "commercial",
+      "founded_year": 1896,
+      "local_from_year": 1896,
+      "local_until_year": 1996,
+      "founders": "Arthur Letts Sr.",
+      "what": "Department store begun when an English immigrant bought a bankrupt dry-goods shop on Broadway for $8,377; it became the mid-priced department store chain of Southern California and the Southwest.",
+      "origin_place": "Hallett & Pirtle Building on Broadway",
+      "lat": null,
+      "lon": null,
+      "scale": [],
+      "fate": "Started trading under Letts on 24 February 1896. Federated Department Stores bought the chain in 1995 and in 1996 its stores were closed or converted to Macy's and Bloomingdale's.",
+      "precondition": "Needed Broadway's rise as the main shopping street.",
+      "is_chain": true,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Broadway"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "los_angeles_brewing_company",
+      "name": "Los Angeles Brewing Company (Eastside beer)",
+      "category": "brewery",
+      "tile_use": "industrial",
+      "founded_year": 1897,
+      "local_from_year": 1897,
+      "local_until_year": 1979,
+      "founders": "Not named in the source; bought in 1907 by George Zobelein, formerly of Maier & Zobelein",
+      "what": "Brewery on the Los Angeles River near Lincoln Park whose Eastside lager was a leading local beer; a Pabst plant after 1948.",
+      "origin_place": "2100 North Main Street (today's Brewery Arts Complex)",
+      "lat": null,
+      "lon": null,
+      "scale": [],
+      "fate": "The source calls the company ten years old when Zobelein bought it in 1907, which gives 1897; no page read states the founding year directly. Zobelein's family sold the company and the Eastside brand to Pabst in 1948, and Pabst brewed there until it shut its Los Angeles operations in 1979. The buildings became artist lofts, the Brewery Arts Complex, from 1982.",
+      "precondition": "Needed river-side industrial land beside the railroads and a German-American brewing trade.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://www.pbssocal.org/shows/lost-la/from-eastside-lager-to-maiers-select-malt-tonic-a-brief-history-of-l-a-beer",
+        "https://en.wikipedia.org/wiki/The_Brewery_Art_Colony"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "maier_brewing_company",
+      "name": "Maier Brewing Company (Philadelphia Brewery; Brew 102)",
+      "category": "brewery",
+      "tile_use": "industrial",
+      "founded_year": 1874,
+      "local_from_year": 1874,
+      "local_until_year": 1972,
+      "founders": "Opened as the Philadelphia Brewery (1874); bought in 1882 by Joseph Maier and George Zobelein",
+      "what": "One of the city's first breweries, on Aliso Street near today's Union Station, known after the Second World War for the cheap local beer Brew 102.",
+      "origin_place": "95 Aliso Street, downtown (address from the Pacific Coast Architecture Database)",
+      "lat": null,
+      "lon": null,
+      "scale": [],
+      "fate": "Traded as Maier & Zobelein from 1882; Zobelein left in 1907 and it became the Maier Brewing Company. Raided in 1932 during Prohibition. Sold in 1958 (one source says to a San Francisco businessman, another names Paul Kalmanovitz as buyer of the plant), merged into General Brewing in 1971 according to Wikipedia, and stopped brewing in 1972; the plant was demolished in 1985 for the El Monte Busway. A search summary also turned up a claim of 1974 for the closure; 1972, given by both pages read, is used.",
+      "precondition": "Needed a large working-class beer market and rail-served land beside the river.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://www.pbssocal.org/shows/lost-la/from-eastside-lager-to-maiers-select-malt-tonic-a-brief-history-of-l-a-beer",
+        "https://pcad.lib.washington.edu/building/14826",
+        "https://en.wikipedia.org/wiki/Lucky_Lager"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "pacific_electric",
+      "name": "Pacific Electric Railway (Red Cars)",
+      "category": "rail",
+      "tile_use": "industrial",
+      "founded_year": 1901,
+      "local_from_year": 1901,
+      "local_until_year": null,
+      "founders": "Henry E. Huntington and banker Isaias W. Hellman",
+      "what": "Electric interurban railway linking Los Angeles with towns across four counties, the largest electric railway system in the world in the 1920s.",
+      "origin_place": "Main terminal at Sixth and Main streets, downtown",
+      "lat": null,
+      "lon": null,
+      "scale": [],
+      "fate": "In the 'Great Merger' of 1 September 1911 the Southern Pacific folded its electric lines into a new Pacific Electric. Lines were cut back from the 1930s and several ended in 1950-51; freight passed to the Southern Pacific and the last passenger service to the public transit authority. The year of the final Red Car run was not confirmed in the text read, so local_until_year is null for lack of a date.",
+      "precondition": "Needed cheap land in every direction that would sell once a trolley reached it; Huntington made his money on the lots.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": "red interurban cars, the 'Red Cars'",
+        "hex": [],
+        "source": "https://en.wikipedia.org/wiki/Pacific_Electric"
+      },
+      "slogans": [
+        {
+          "text": "From the mountains to the sea",
+          "years": "used by the predecessor Pasadena & Pacific Railway, 1890s",
+          "trademark": null,
+          "source": "https://en.wikipedia.org/wiki/Pacific_Electric"
+        }
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Pacific_Electric"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "huntington_land_and_improvement",
+      "name": "Huntington Land and Improvement Company",
+      "category": "developer",
+      "tile_use": "office",
+      "founded_year": 1902,
+      "local_from_year": 1902,
+      "local_until_year": null,
+      "founders": "Henry E. Huntington",
+      "what": "Huntington's real-estate arm, which bought and subdivided land ahead of his Pacific Electric and Los Angeles Railway lines.",
+      "origin_place": null,
+      "lat": null,
+      "lon": null,
+      "scale": [],
+      "fate": "Established in 1902, the year Huntington moved his headquarters from San Francisco to Los Angeles and bought the Shorb ranch (today's Huntington Library grounds). It held land in San Marino, Pasadena, Redondo Beach, Alhambra and Highland Park and went on buying and selling property into the 1960s; no dissolution year was found, so local_until_year is null for lack of a date. These facts come from the Huntington Library finding aid as quoted in search results; the finding-aid page itself returned an error when fetched, so they were not read first-hand.",
+      "precondition": "Needed streetcar and interurban lines under the same owner as the land.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://oac.cdlib.org/findaid/ark:/13030/kt4v19r0cw/",
+        "https://snaccooperative.org/view/28199309",
+        "https://en.wikipedia.org/wiki/Henry_E._Huntington"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "gilmore_oil_company",
+      "name": "Gilmore Oil Company",
+      "category": "oil",
+      "tile_use": "commercial",
+      "founded_year": 1903,
+      "local_from_year": 1903,
+      "local_until_year": null,
+      "founders": "Arthur Fremont Gilmore; expanded by his son Earl Bell Gilmore",
+      "what": "Independent oil company begun when a dairy farmer struck oil on his Fairfax ranch; at its peak it ran more than three thousand gas stations on the West Coast.",
+      "origin_place": "Gilmore ranch, Fairfax district (the land that later held the Farmers Market)",
+      "lat": null,
+      "lon": null,
+      "scale": [],
+      "fate": "Known for racing sponsorships and the Red Lion brand. In the 1940s Socony-Vacuum (later Mobil) took 75 percent of the shares and absorbed the company; the exact year was not found, so local_until_year is null for lack of a date. The source gives the oil strike as 'around 1903'.",
+      "precondition": "Needed the Salt Lake oil field under the Gilmore dairy and the West's new car culture.",
+      "is_chain": true,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [
+        {
+          "text": "Roar with Gilmore",
+          "years": "1930s (years not given in the source)",
+          "trademark": null,
+          "source": "https://en.wikipedia.org/wiki/Gilmore_Oil_Company"
+        }
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Gilmore_Oil_Company",
+        "https://en.wikipedia.org/wiki/Farmers_Market_(Los_Angeles)"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "vons",
+      "name": "Vons (Von's Groceteria)",
+      "category": "grocery",
+      "tile_use": "commercial",
+      "founded_year": 1906,
+      "local_from_year": 1906,
+      "local_until_year": null,
+      "founders": "Charles Von der Ahe",
+      "what": "Grocery opened in a 20-foot-wide downtown shop that became one of the two big supermarket chains of Southern California.",
+      "origin_place": "Downtown Los Angeles",
+      "lat": null,
+      "lon": null,
+      "scale": [
+        {
+          "year": 1928,
+          "metric": "locations",
+          "value": 87,
+          "source": "https://en.wikipedia.org/wiki/Vons"
+        },
+        {
+          "year": 1970,
+          "metric": "locations",
+          "value": 128,
+          "source": "https://en.wikipedia.org/wiki/Vons"
+        },
+        {
+          "year": 2021,
+          "metric": "employees",
+          "value": 44000,
+          "source": "https://en.wikipedia.org/wiki/Vons"
+        }
+      ],
+      "fate": "Von der Ahe sold his 87 stores to MacMarr in 1928; his sons restarted the business in 1932. The family sold to Household Finance in 1969; Safeway owned it from 1997 and Albertsons since 2015. Head office moved from Arcadia to Fullerton. Null local_until_year means still operating.",
+      "precondition": "Needed streetcar neighbourhoods full of new households.",
+      "is_chain": true,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Vons"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "pacific_mutual_life",
+      "name": "Pacific Mutual Life Insurance Company",
+      "category": "insurance",
+      "tile_use": "office",
+      "founded_year": 1868,
+      "local_from_year": 1906,
+      "local_until_year": 1972,
+      "founders": "Simon Schreiber and Josiah Howell, with Leland Stanford as first president",
+      "what": "Life insurer founded in Sacramento that moved its head office to Los Angeles after the 1906 San Francisco earthquake and was a pillar of the downtown financial district.",
+      "origin_place": "Downtown Los Angeles",
+      "lat": null,
+      "lon": null,
+      "scale": [],
+      "fate": "Moved its headquarters to Newport Beach in 1972 and now trades as Pacific Life.",
+      "precondition": "Needed a safe, growing city to move to after San Francisco burned.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Pacific_Life"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "bullocks",
+      "name": "Bullock's",
+      "category": "retail",
+      "tile_use": "commercial",
+      "founded_year": 1907,
+      "local_from_year": 1907,
+      "local_until_year": 1995,
+      "founders": "John G. Bullock, backed by Arthur Letts of The Broadway",
+      "what": "Full-line department store opened at Seventh and Broadway that grew into an upscale chain and built the Art Deco Bullock's Wilshire in 1929.",
+      "origin_place": "Seventh Street and Broadway",
+      "lat": null,
+      "lon": null,
+      "scale": [],
+      "fate": "Bullock and P. G. Winnett bought out the Letts interest in 1923. Federated Department Stores owned it from 1964, Macy's from 1988; the name was merged into Macy's in 1995.",
+      "precondition": "Needed the retail district's move south along Broadway and a wealthy clientele.",
+      "is_chain": true,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bullock's"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "philippes",
+      "name": "Philippe the Original",
+      "category": "restaurant",
+      "tile_use": "commercial",
+      "founded_year": 1908,
+      "local_from_year": 1908,
+      "local_until_year": null,
+      "founders": "Philippe Mathieu, a French immigrant who reached Los Angeles in 1903",
+      "what": "Sandwich counter that claims to have invented the French dip sandwich and is one of the oldest restaurants in the city.",
+      "origin_place": "Old Frenchtown near Alameda Street; since 1951 at 1001 North Alameda Street beside Chinatown",
+      "lat": 34.059588,
+      "lon": -118.236896,
+      "scale": [],
+      "fate": "Owned by the Martin and Binder families. It moved to its present building in 1951. Null local_until_year means still open.",
+      "precondition": "Needed the French quarter and the railroad and produce workers around the Plaza.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Philippe's"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "coles_pe_buffet",
+      "name": "Cole's Pacific Electric Buffet",
+      "category": "restaurant",
+      "tile_use": "commercial",
+      "founded_year": 1908,
+      "local_from_year": 1908,
+      "local_until_year": null,
+      "founders": "Henry Cole",
+      "what": "Saloon and lunch counter on the ground floor of the Pacific Electric Building, the Red Car terminal, and the rival claimant to the French dip.",
+      "origin_place": "118 East 6th Street",
+      "lat": 34.04478,
+      "lon": -118.24943,
+      "scale": [],
+      "fate": "The oldest restaurant in the city still in its original location. The owners announced a closure in July 2025; after several postponements it shut on 29 March 2026 and, according to Wikipedia's 2026 text, reopened on 18 November 2026. Null local_until_year means open at the time of writing; the 2026 closure and reopening rest on one source.",
+      "precondition": "Needed thousands of commuters passing through the Pacific Electric terminal.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Cole's_Pacific_Electric_Buffet"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "max_factor",
+      "name": "Max Factor & Company",
+      "category": "manufacturing",
+      "tile_use": "commercial",
+      "founded_year": 1909,
+      "local_from_year": 1909,
+      "local_until_year": null,
+      "founders": "Max Factor (Maksymilian Faktorowicz)",
+      "what": "Wig and theatrical make-up business that became the film industry's cosmetics house and then a worldwide consumer brand.",
+      "origin_place": "Los Angeles; Max Factor Salon in Hollywood from 1935",
+      "lat": null,
+      "lon": null,
+      "scale": [],
+      "fate": "Family-owned until sold in 1973 for $500 million; Procter & Gamble bought it in 1991 and Coty owns the brand now. The Hollywood salon building is a museum. The year the company's operations left Los Angeles was not found, so local_until_year is null for lack of a date.",
+      "precondition": "Needed the film studios, whose cameras and lights demanded new kinds of make-up.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Max_Factor"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "nestor_film_company",
+      "name": "Nestor Film Company",
+      "category": "media",
+      "tile_use": "industrial",
+      "founded_year": 1909,
+      "local_from_year": 1911,
+      "local_until_year": 1917,
+      "founders": "David Horsley and William Horsley",
+      "what": "West Coast unit of a New Jersey film company that on 27 October 1911 opened the first permanent motion picture studio in Hollywood.",
+      "origin_place": "Blondeau Tavern building, northwest corner of Sunset Boulevard and Gower Street",
+      "lat": 34.09828,
+      "lon": -118.322558,
+      "scale": [],
+      "fate": "Merged with its distributor, the Universal Film Manufacturing Company, on 20 May 1912; the Nestor name stayed in use as a Universal brand until 1917, the end date used here.",
+      "precondition": "Needed year-round sunshine, varied scenery and distance from the Edison patent trust.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Nestor_Film_Company"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "standard_oil_el_segundo_refinery",
+      "name": "Standard Oil El Segundo Refinery (Chevron)",
+      "category": "oil",
+      "tile_use": "industrial",
+      "founded_year": 1911,
+      "local_from_year": 1911,
+      "local_until_year": null,
+      "founders": "Standard Oil Company of California",
+      "what": "Refinery built on 840 acres of coastal dunes bought in 1911; it was the company's second on the West Coast, which gave the town its name.",
+      "origin_place": "El Segundo",
+      "lat": null,
+      "lon": null,
+      "scale": [],
+      "fate": "The city of El Segundo incorporated around it in 1917. Standard Oil of California became Chevron in 1984 and the refinery, which covers more than a quarter of the city, entered its second century in 2011. Null local_until_year means still operating.",
+      "precondition": "Needed Los Angeles basin crude, a tanker anchorage on Santa Monica Bay and empty land.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/El_Segundo,_California"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "richfield_oil",
+      "name": "Richfield Oil Corporation",
+      "category": "oil",
+      "tile_use": "office",
+      "founded_year": 1911,
+      "local_from_year": 1911,
+      "local_until_year": 1966,
+      "founders": "Not confirmed in the page read",
+      "what": "California oil company that opened its first service station in Los Angeles in 1917 and built the black-and-gold Richfield Tower downtown.",
+      "origin_place": "Richfield Tower, Fifth and Flower streets (1929)",
+      "lat": null,
+      "lon": null,
+      "scale": [],
+      "fate": "Merged with Atlantic Refining on 3 January 1966 to form Atlantic Richfield; the tower was later pulled down for ARCO Plaza. The brief for this file gave 1905 as the founding year; the source read gives 29 November 1911, used here.",
+      "precondition": "Needed the basin's oil fields and the fastest-growing car market in the country.",
+      "is_chain": true,
+      "sign_colors": {
+        "words": "black and gold, the colours of the 1929 Richfield Tower",
+        "hex": [],
+        "source": "https://en.wikipedia.org/wiki/Richfield_Oil_Corporation"
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Richfield_Oil_Corporation",
+        "https://en.wikipedia.org/wiki/ARCO"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "beverly_hills_hotel",
+      "name": "The Beverly Hills Hotel",
+      "category": "hotel",
+      "tile_use": "commercial",
+      "founded_year": 1912,
+      "local_from_year": 1912,
+      "local_until_year": null,
+      "founders": "Margaret J. Anderson and her son Stanley S. Anderson, formerly of the Hollywood Hotel",
+      "what": "Resort hotel opened on 12 May 1912 to sell lots in a new subdivision, before the city of Beverly Hills existed.",
+      "origin_place": "9641 Sunset Boulevard, Beverly Hills",
+      "lat": 34.0814361,
+      "lon": -118.4136917,
+      "scale": [],
+      "fate": "Has 210 rooms and suites and 23 bungalows and is owned by the Dorchester Collection. Null local_until_year means still open.",
+      "precondition": "Needed the Rodeo Land and Water Company's subdivision and the Pacific Electric line to the sea.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": "pink and green; first painted pink in a 1948 renovation",
+        "hex": [],
+        "source": "https://en.wikipedia.org/wiki/The_Beverly_Hills_Hotel"
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Beverly_Hills_Hotel"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "fluor_corporation",
+      "name": "Fluor Corporation",
+      "category": "services",
+      "tile_use": "office",
+      "founded_year": 1912,
+      "local_from_year": 1940,
+      "local_until_year": null,
+      "founders": "John Simon Fluor",
+      "what": "Construction firm founded in Santa Ana that became a builder of refineries and gas plants and moved its head office to Alhambra in 1940 to be near its oil clients.",
+      "origin_place": "Santa Ana (1912); Alhambra from 1940",
+      "lat": null,
+      "lon": null,
+      "scale": [],
+      "fate": "Bought land in Irvine in 1972 and built a new headquarters there, then sold it in the 1980s; the company is now based in Irving, Texas. The exact year the head office left Alhambra was not found, so local_until_year is null for lack of a date.",
+      "precondition": "Needed the refineries and oil companies of the Los Angeles basin as customers.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Fluor_Corporation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "culver_investment_company",
+      "name": "Culver Investment Company (Harry Culver)",
+      "category": "developer",
+      "tile_use": "office",
+      "founded_year": 1914,
+      "local_from_year": 1914,
+      "local_until_year": null,
+      "founders": "Harry H. Culver",
+      "what": "Promoter's company that laid out Culver City halfway between downtown and the beach and lured film studios to it.",
+      "origin_place": "Culver City",
+      "lat": null,
+      "lon": null,
+      "scale": [],
+      "fate": "Culver announced his town in a 1913 speech and formed the company after voters rejected annexation to Los Angeles in 1914. Culver City incorporated on 20 September 1917 with 530 residents. The year the company wound up was not found, so local_until_year is null for lack of a date.",
+      "precondition": "Needed the Pacific Electric's Venice Short Line and open barley fields.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Harry_Culver"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "universal_city",
+      "name": "Universal Pictures (Universal City)",
+      "category": "media",
+      "tile_use": "industrial",
+      "founded_year": 1912,
+      "local_from_year": 1915,
+      "local_until_year": null,
+      "founders": "Carl Laemmle and partners",
+      "what": "Film company that opened its own studio town on a 230-acre ranch in the San Fernando Valley on 15 March 1915.",
+      "origin_place": "100 Universal City Plaza, Universal City",
+      "lat": null,
+      "lon": null,
+      "scale": [
+        {
+          "year": 2022,
+          "metric": "revenue_usd",
+          "value": 11622000000,
+          "source": "https://en.wikipedia.org/wiki/Universal_Pictures"
+        }
+      ],
+      "fate": "The company was formed in 1912 and absorbed the Hollywood studio of Nestor that year; 1915 is used as the arrival year because that is when Universal City opened. Owned by MCA from 1962 and now by Comcast's NBCUniversal; the lot covers about 400 acres and its studio tour, begun in 1964, became a theme park. Null local_until_year means still operating.",
+      "precondition": "Needed cheap valley land just over the Cahuenga Pass from Hollywood.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Universal_Pictures",
+        "https://en.wikipedia.org/wiki/Universal_Studios_Lot"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "van_de_kamps",
+      "name": "Van de Kamp's Holland Dutch Bakeries",
+      "category": "food_chain",
+      "tile_use": "commercial",
+      "founded_year": 1915,
+      "local_from_year": 1915,
+      "local_until_year": 1990,
+      "founders": "Theodore J. Van de Kamp, his sisters Marian and Henrietta, and Henrietta's husband Lawrence L. Frank",
+      "what": "Potato-chip stand on Spring Street that grew into a chain of bakery shops and coffee shops under windmill signs.",
+      "origin_place": "236 1/2 South Spring Street; main bakery in Glassell Park from 1930",
+      "lat": null,
+      "lon": null,
+      "scale": [],
+      "fate": "At its height about 320 Van de Kamp's bakery outlets ran from California to Washington. General Baking bought the bakery in 1956 after Theodore's death; it was sold to private investors in 1979 and closed in bankruptcy in 1990.",
+      "precondition": "Needed downtown foot traffic and, later, supermarkets that hosted its counters.",
+      "is_chain": true,
+      "sign_colors": {
+        "words": "blue windmills on shop signs and restaurant roofs",
+        "hex": [],
+        "source": "https://en.wikipedia.org/wiki/Van_de_Kamp's_Holland_Dutch_Bakeries"
+      },
+      "slogans": [
+        {
+          "text": "Made Clean, Kept Clean, Sold Clean",
+          "years": "years not given in the source",
+          "trademark": null,
+          "source": "https://en.wikipedia.org/wiki/Van_de_Kamp's_Holland_Dutch_Bakeries"
+        }
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Van_de_Kamp's_Holland_Dutch_Bakeries"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "san_antonio_winery",
+      "name": "San Antonio Winery",
+      "category": "manufacturing",
+      "tile_use": "industrial",
+      "founded_year": 1917,
+      "local_from_year": 1917,
+      "local_until_year": null,
+      "founders": "Santo Cambianica, an immigrant from Lombardy",
+      "what": "The last of the old city wineries, founded in the Italian district east of downtown and kept alive through Prohibition by making sacramental wine.",
+      "origin_place": "737 Lamar Street, Lincoln Heights",
+      "lat": 34.0637,
+      "lon": -118.2239,
+      "scale": [],
+      "fate": "Still run by the Riboli family, with vineyards in Monterey and Napa and a winery in Paso Robles; a city historic-cultural monument. Null local_until_year means still operating.",
+      "precondition": "Needed the river-side Italian colony and the Catholic Church's custom during Prohibition.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/San_Antonio_Winery"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "musso_and_frank",
+      "name": "Musso & Frank Grill",
+      "category": "restaurant",
+      "tile_use": "commercial",
+      "founded_year": 1919,
+      "local_from_year": 1919,
+      "local_until_year": null,
+      "founders": "Firmin 'Frank' Toulet; Joseph Musso joined as partner by 1923",
+      "what": "The oldest restaurant in Hollywood, a grill on the boulevard that became the writers' and actors' canteen.",
+      "origin_place": "6667-9 Hollywood Boulevard",
+      "lat": 34.10171,
+      "lon": -118.3354,
+      "scale": [],
+      "fate": "Opened as Frank's Francois Cafe and took its present name in 1923. Null local_until_year means still open.",
+      "precondition": "Needed Hollywood Boulevard's rise as the film colony's main street.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Musso_%26_Frank_Grill"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "thrifty_drug_stores",
+      "name": "Thrifty Drug Stores (Borun Brothers)",
+      "category": "retail",
+      "tile_use": "commercial",
+      "founded_year": 1919,
+      "local_from_year": 1919,
+      "local_until_year": 1996,
+      "founders": "Harry and Robert Borun with their brother-in-law Norman Levin",
+      "what": "Drug wholesaler that opened its first Thrifty Cut Rate Drug Store in 1929 and became the West's big drugstore chain, famous for cheap ice-cream cones.",
+      "origin_place": "First store at 412 South Broadway (1929)",
+      "lat": null,
+      "lon": null,
+      "scale": [
+        {
+          "year": 1994,
+          "metric": "locations",
+          "value": 495,
+          "source": "https://en.wikipedia.org/wiki/Thrifty_PayLess"
+        }
+      ],
+      "fate": "Made its own ice cream from 1940 as a loss leader. Merged with PayLess in 1994, when Thrifty had 495 stores; Rite Aid bought the combined company in 1996 and rebranded the stores. 1996 is the acquisition year; the year the last Thrifty sign came down was not found.",
+      "precondition": "Needed the Broadway shopping crowds and, later, suburban shopping centres.",
+      "is_chain": true,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Thrifty_PayLess"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "occidental_petroleum",
+      "name": "Occidental Petroleum",
+      "category": "oil",
+      "tile_use": "office",
+      "founded_year": 1920,
+      "local_from_year": 1920,
+      "local_until_year": 2014,
+      "founders": "Not confirmed in the page read; led from 1957 by Armand Hammer",
+      "what": "Small Los Angeles oil producer that Armand Hammer turned into an international oil and chemicals company after 1957.",
+      "origin_place": "Los Angeles",
+      "lat": null,
+      "lon": null,
+      "scale": [],
+      "fate": "Moved its headquarters to Houston in September 2014 and spun off its California fields as California Resources Corporation that December.",
+      "precondition": "Needed the basin's oil fields and, under Hammer, the city's capital markets.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Occidental_Petroleum_Corporation"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "knotts_berry_farm",
+      "name": "Knott's Berry Farm",
+      "category": "restaurant",
+      "tile_use": "commercial",
+      "founded_year": 1920,
+      "local_from_year": 1920,
+      "local_until_year": null,
+      "founders": "Walter and Cordelia Knott",
+      "what": "Berry farm and roadside stand in Buena Park that added chicken dinners in 1934 and a replica ghost town in 1941, and grew into an amusement park.",
+      "origin_place": "8039 Beach Boulevard, Buena Park, Orange County",
+      "lat": 33.844178,
+      "lon": -118.000267,
+      "scale": [],
+      "fate": "The Knotts settled in Buena Park on 15 December 1920 and began selling berries from a stand in 1923. Admission was first charged in 1968. The family sold to Cedar Fair in 1997 for $300 million; Cedar Fair merged with Six Flags in 2024. Null local_until_year means still open.",
+      "precondition": "Needed cheap farm land on the highway to the beach and weekend motorists from the city.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [
+        {
+          "text": "America's 1st Theme Park",
+          "years": "years not given in the source",
+          "trademark": null,
+          "source": "https://en.wikipedia.org/wiki/Knott's_Berry_Farm"
+        }
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Knott's_Berry_Farm"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "ambassador_hotel",
+      "name": "Ambassador Hotel",
+      "category": "hotel",
+      "tile_use": "commercial",
+      "founded_year": 1921,
+      "local_from_year": 1921,
+      "local_until_year": 1989,
+      "founders": "Designed by Myron Hunt; later owned by the Schine family",
+      "what": "Luxury hotel on Wilshire Boulevard, home of the Cocoanut Grove nightclub and six Academy Awards ceremonies.",
+      "origin_place": "3400 Wilshire Boulevard",
+      "lat": 34.05972,
+      "lon": -118.29722,
+      "scale": [],
+      "fate": "Opened on 1 January 1921. Senator Robert F. Kennedy was shot there on 5 June 1968. It closed to guests in 1989; the school district bought it in 2001 and demolished it in 2005-06 for a school campus.",
+      "precondition": "Needed Wilshire Boulevard's opening as the motor-age route west from downtown.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ambassador_Hotel_(Los_Angeles)"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "douglas_aircraft",
+      "name": "Douglas Aircraft Company",
+      "category": "manufacturing",
+      "tile_use": "industrial",
+      "founded_year": 1921,
+      "local_from_year": 1921,
+      "local_until_year": 1967,
+      "founders": "Donald Wills Douglas Sr.",
+      "what": "Aircraft builder founded in Santa Monica on 22 July 1921, whose planes made the first flight around the world in 1924 and whose plants made the region an aviation centre.",
+      "origin_place": "25th Street and Wilshire Boulevard, Santa Monica; later Clover Field, Santa Monica, with plants in El Segundo and Long Beach",
+      "lat": null,
+      "lon": null,
+      "scale": [],
+      "fate": "Merged with McDonnell Aircraft on 28 April 1967 to form McDonnell Douglas, where it carried on as a division; 1967 is the year the independent company ended.",
+      "precondition": "Needed flying weather all year, open land, and Army and Navy orders.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Douglas_Aircraft_Company"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "superior_oil",
+      "name": "Superior Oil Company",
+      "category": "oil",
+      "tile_use": "office",
+      "founded_year": 1921,
+      "local_from_year": null,
+      "local_until_year": 1984,
+      "founders": "William Myron Keck",
+      "what": "Drilling contractor founded at Coalinga that grew into a major independent oil producer, with its head office for many years in Los Angeles.",
+      "origin_place": "The Superior Oil Company Building, downtown Los Angeles",
+      "lat": null,
+      "lon": null,
+      "scale": [],
+      "fate": "Pioneered directional drilling in California in 1930 and offshore platforms in 1938. It was based in Houston by the time Mobil bought it in 1984. The years its headquarters were in Los Angeles were not found, so local_from_year is null and the importer will fall back on the 1921 founding year.",
+      "precondition": "Needed the oil boom of the 1920s Los Angeles basin, where Keck made his name as a wildcatter.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Superior_Oil_Company"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "sees_candies",
+      "name": "See's Candies",
+      "category": "retail",
+      "tile_use": "commercial",
+      "founded_year": 1921,
+      "local_from_year": 1921,
+      "local_until_year": null,
+      "founders": "Charles See, his wife Florence and his mother Mary See",
+      "what": "Candy shop and kitchen opened by a Canadian family in November 1921, which became a West Coast chain of candy shops.",
+      "origin_place": "135 North Western Avenue",
+      "lat": null,
+      "lon": null,
+      "scale": [
+        {
+          "year": 2016,
+          "metric": "revenue_usd",
+          "value": 410000000,
+          "source": "https://en.wikipedia.org/wiki/See's_Candies"
+        }
+      ],
+      "fate": "Had 12 shops by the mid-1920s. Berkshire Hathaway has owned it since 1972; headquarters are in South San Francisco but a kitchen and shops remain in Los Angeles. Null local_until_year means still operating. The trademark owner of record, Columbia Insurance Company, is described here as a Berkshire Hathaway company from general knowledge, not from the registry page.",
+      "precondition": "Needed bungalow neighbourhoods with streetcar-corner shopping.",
+      "is_chain": true,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [
+        {
+          "text": "Quality Without Compromise",
+          "years": "1946-present (first use 1 Jan 1946 per the registration)",
+          "trademark": {
+            "registration_or_serial": "987010",
+            "owner": "Columbia Insurance Company (a Berkshire Hathaway company)",
+            "status": "LIVE - registered 25 Jun 1974, renewed (status date 14 Aug 2024); candy",
+            "url": "https://tsdr.uspto.gov/statusview/sn72435971"
+          },
+          "source": "https://tsdr.uspto.gov/statusview/sn72435971"
+        }
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/See's_Candies",
+        "https://tsdr.uspto.gov/statusview/sn72435971"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "knx_radio",
+      "name": "KNX (AM 1070)",
+      "category": "media",
+      "tile_use": "office",
+      "founded_year": 1920,
+      "local_from_year": 1920,
+      "local_until_year": null,
+      "founders": "Not confirmed in the page read",
+      "what": "One of the oldest radio stations in the country, licensed in December 1921 and CBS's West Coast flagship from 1936.",
+      "origin_place": "Studios on Wilshire Boulevard, Miracle Mile",
+      "lat": null,
+      "lon": null,
+      "scale": [],
+      "fate": "First licensed as KGC on 8 December 1921, tracing its start to an amateur station of September 1920. CBS bought it in 1936 and built Columbia Square for it in 1938; it is now an all-news station owned by Audacy. Null local_until_year means still on air.",
+      "precondition": "Needed a city of radio hobbyists and, later, Hollywood talent for network shows.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/KNX_(AM)"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "signal_oil_and_gas",
+      "name": "Signal Oil and Gas Company (Signal Gasoline)",
+      "category": "oil",
+      "tile_use": "industrial",
+      "founded_year": 1921,
+      "local_from_year": 1921,
+      "local_until_year": null,
+      "founders": "Samuel B. Mosher",
+      "what": "Company started beside the Signal Hill oil field to strip natural gasoline from gas that drillers were burning off; it became the largest California-based independent oil company.",
+      "origin_place": "Signal Hill, beside Long Beach",
+      "lat": null,
+      "lon": null,
+      "scale": [
+        {
+          "year": 1969,
+          "metric": "revenue_usd",
+          "value": 1500000000,
+          "source": "https://en.wikipedia.org/wiki/Signal_Oil_and_Gas_Company"
+        }
+      ],
+      "fate": "Mosher and partners built their first absorption device in 1921; the source does not give the incorporation year, so 1921 is the start of the business rather than a charter date. It moved into oil production in 1928 as Signal Oil and Gas, bought Garrett AiResearch in 1964 and became The Signal Companies in 1968, a forerunner of AlliedSignal and Honeywell. The year it left the region was not found, so local_until_year is null for lack of a date.",
+      "precondition": "Needed the Signal Hill field, found in the early 1920s, and a Standard Oil contract to take its gasoline.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Signal_Oil_and_Gas_Company",
+        "https://en.wikipedia.org/wiki/Signal_Hill,_California"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "khj_radio",
+      "name": "KHJ (AM 930)",
+      "category": "media",
+      "tile_use": "office",
+      "founded_year": 1922,
+      "local_from_year": 1922,
+      "local_until_year": null,
+      "founders": "C. R. Kierulff & Company, with the Los Angeles Times as owner within months",
+      "what": "Radio station that went on the air on 13 April 1922 from the Los Angeles Times building and became the city's top-40 'Boss Radio' in 1965.",
+      "origin_place": "Los Angeles Times building, First and Broadway",
+      "lat": null,
+      "lon": null,
+      "scale": [],
+      "fate": "Bought in 1927 by the car dealer Don Lee, who built a West Coast network around it. Top 40 from 1965 to 1980; now a Catholic station owned by Relevant Radio. Null local_until_year means still on air.",
+      "precondition": "Needed the newspaper's wish for a voice in the new medium.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/KHJ_(AM)"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "bel_air_estates",
+      "name": "Bel-Air Estates (Alphonzo Bell)",
+      "category": "developer",
+      "tile_use": "office",
+      "founded_year": 1922,
+      "local_from_year": 1922,
+      "local_until_year": null,
+      "founders": "Alphonzo E. Bell Sr.",
+      "what": "Hillside subdivision for the very rich, laid out by an oil millionaire on more than 600 acres above Sunset Boulevard.",
+      "origin_place": "Bel Air",
+      "lat": null,
+      "lon": null,
+      "scale": [],
+      "fate": "Bell financed it with oil found on his family's Santa Fe Springs ranch. The brief for this file gave 1923; the source read says he founded Bel Air Estates in 1922. The year the development company wound up was not found, so local_until_year is null for lack of a date.",
+      "precondition": "Needed oil money, the automobile and film-industry fortunes looking for estates.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Alphonzo_Bell"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "warner_bros",
+      "name": "Warner Bros.",
+      "category": "media",
+      "tile_use": "industrial",
+      "founded_year": 1923,
+      "local_from_year": 1923,
+      "local_until_year": null,
+      "founders": "The Warner brothers (Harry, Albert, Sam and Jack)",
+      "what": "Film studio incorporated on 4 April 1923 that brought sound to the movies and became one of the majors.",
+      "origin_place": null,
+      "lat": null,
+      "lon": null,
+      "scale": [],
+      "fate": "Wikipedia's 2026 text says Skydance now owns the film and television business that descends from the original studio; that ownership change was not checked against a second source. The Burbank lot and its dates were not confirmed in the page read. Null local_until_year means still operating.",
+      "precondition": "Needed Hollywood's pool of studios, labs and talent.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Warner_Bros."
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "walt_disney_company",
+      "name": "Disney Brothers Cartoon Studio (The Walt Disney Company)",
+      "category": "media",
+      "tile_use": "office",
+      "founded_year": 1923,
+      "local_from_year": 1923,
+      "local_until_year": null,
+      "founders": "Walt Disney and Roy O. Disney",
+      "what": "Cartoon studio founded on 16 October 1923 that grew into the world's best-known entertainment company, based in Burbank.",
+      "origin_place": "Los Angeles (1923); The Walt Disney Studios, Burbank",
+      "lat": null,
+      "lon": null,
+      "scale": [
+        {
+          "year": 2025,
+          "metric": "employees",
+          "value": 203280,
+          "source": "https://en.wikipedia.org/wiki/The_Walt_Disney_Company"
+        }
+      ],
+      "fate": "Known as Walt Disney Productions from 1929 to 1986. Publicly traded since 1940. Null local_until_year means still headquartered here.",
+      "precondition": "Needed Hollywood's film labs, distributors and trained artists.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Walt_Disney_Company"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "biltmore_hotel",
+      "name": "Los Angeles Biltmore Hotel",
+      "category": "hotel",
+      "tile_use": "commercial",
+      "founded_year": 1923,
+      "local_from_year": 1923,
+      "local_until_year": null,
+      "founders": "Bowman-Biltmore Hotels; architects Schultze & Weaver",
+      "what": "Grand hotel on Pershing Square, the largest in the United States west of Chicago when it opened on 1 October 1923.",
+      "origin_place": "506 South Grand Avenue",
+      "lat": 34.048908,
+      "lon": -118.253295,
+      "scale": [],
+      "fate": "Built with 1,500 guest rooms and now has 683; owned by Millennium & Copthorne. Null local_until_year means still open.",
+      "precondition": "Needed a booming downtown that wanted a convention-class hotel.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Millennium_Biltmore_Hotel"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "el_cholo",
+      "name": "El Cholo Spanish Cafe",
+      "category": "restaurant",
+      "tile_use": "commercial",
+      "founded_year": 1923,
+      "local_from_year": 1923,
+      "local_until_year": null,
+      "founders": "Alejandro and Rosa Borquez",
+      "what": "Mexican restaurant opened as the Sonora Cafe near the Coliseum and renamed El Cholo in 1925; now a small family chain.",
+      "origin_place": "Santa Barbara Avenue and Moneta Avenue, Exposition Park; flagship at 1121 South Western Avenue",
+      "lat": null,
+      "lon": null,
+      "scale": [],
+      "fate": "Has six locations in Southern California and marked its centenary in 2023. Null local_until_year means still open.",
+      "precondition": "Needed the city's Sonoran immigrant community and Anglo diners curious about 'Spanish' food.",
+      "is_chain": true,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/El_Cholo_Spanish_Cafe"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "mgm",
+      "name": "Metro-Goldwyn-Mayer",
+      "category": "media",
+      "tile_use": "industrial",
+      "founded_year": 1924,
+      "local_from_year": 1924,
+      "local_until_year": null,
+      "founders": "Marcus Loew, with Louis B. Mayer running the studio",
+      "what": "Film studio formed on 17 April 1924 on the Culver City lot, one of the leading studios of Hollywood's golden age.",
+      "origin_place": "Culver City",
+      "lat": null,
+      "lon": null,
+      "scale": [
+        {
+          "year": 2022,
+          "metric": "employees",
+          "value": 4200,
+          "source": "https://en.wikipedia.org/wiki/Metro-Goldwyn-Mayer"
+        }
+      ],
+      "fate": "Controlled by Loew's until 1959. In 1986 the Culver City lot was sold to Lorimar; it is now Sony Pictures Studios. Amazon has owned MGM since 2022. Null local_until_year means the company is still based in the area.",
+      "precondition": "Needed Harry Culver's studio-friendly new town and a studio lot already built there.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Metro-Goldwyn-Mayer"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "columbia_pictures",
+      "name": "Columbia Pictures",
+      "category": "media",
+      "tile_use": "industrial",
+      "founded_year": 1918,
+      "local_from_year": 1924,
+      "local_until_year": null,
+      "founders": "Harry Cohn, Jack Cohn and Joe Brandt",
+      "what": "Studio that started on Gower Street's 'Poverty Row' and rose to be one of the major film companies.",
+      "origin_place": "Gower Street, Hollywood; since 1990 the former MGM lot in Culver City",
+      "lat": null,
+      "lon": null,
+      "scale": [],
+      "fate": "Began in 1918 as CBC Film Sales and took the Columbia name on 10 January 1924. It sold its Gower Street studios in the early 1970s; Coca-Cola owned it from 1982; it is now part of Sony Pictures. Null local_until_year means still operating.",
+      "precondition": "Needed cheap rented stages among the small producers of Gower Street.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Columbia_Pictures"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "original_pantry_cafe",
+      "name": "The Original Pantry Cafe",
+      "category": "restaurant",
+      "tile_use": "commercial",
+      "founded_year": 1924,
+      "local_from_year": 1924,
+      "local_until_year": null,
+      "founders": "Dewey Logan",
+      "what": "Round-the-clock coffee shop that opened with a 15-stool counter on 29 May 1924 and was long famous for never closing.",
+      "origin_place": "9th and Francisco streets; since 1950 at 877 South Figueroa Street",
+      "lat": 34.046417,
+      "lon": -118.262944,
+      "scale": [],
+      "fate": "Moved in 1950 for a freeway ramp. Mayor Richard Riordan owned it from 1981. It cut its hours in the pandemic, closed in 2025 after his death and, according to Wikipedia's 2026 text, was reopened by a new owner in November 2026. Null local_until_year means open at the time of writing; the reopening rests on one source.",
+      "precondition": "Needed downtown's night workers and travellers.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Original_Pantry_Cafe"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "brown_derby",
+      "name": "The Brown Derby",
+      "category": "restaurant",
+      "tile_use": "commercial",
+      "founded_year": 1926,
+      "local_from_year": 1926,
+      "local_until_year": 1980,
+      "founders": "Opened by Wilson Mizner; the chain was built by Herbert K. Somborn and Robert H. Cobb",
+      "what": "Restaurant in a building shaped like a derby hat on Wilshire Boulevard, which with its Hollywood branch became the film colony's dining room.",
+      "origin_place": "3427 Wilshire Boulevard; Hollywood branch at 1628 North Vine Street",
+      "lat": null,
+      "lon": null,
+      "scale": [],
+      "fate": "The Wilshire original closed without warning in September 1980 and the other branches had gone by the 1980s; the Vine Street building was demolished in 1994. 1980 is the closing of the original.",
+      "precondition": "Needed Wilshire's motor traffic and a film industry that ate out.",
+      "is_chain": true,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Brown_Derby"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "la_opinion",
+      "name": "La Opinion",
+      "category": "media",
+      "tile_use": "office",
+      "founded_year": 1926,
+      "local_from_year": 1926,
+      "local_until_year": null,
+      "founders": "Ignacio E. Lozano Sr.",
+      "what": "Spanish-language daily first published on 16 September 1926, Mexican Independence Day; the largest Spanish-language newspaper in the United States.",
+      "origin_place": "Downtown Los Angeles",
+      "lat": null,
+      "lon": null,
+      "scale": [],
+      "fate": "The Lozano family kept control until a share went to Times Mirror; in 2004 ImpreMedia bought that share back and it remains the publisher. Null local_until_year means still publishing.",
+      "precondition": "Needed the large Mexican migration to Los Angeles in the 1920s.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/La_Opinión"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "lockheed",
+      "name": "Lockheed Aircraft Company",
+      "category": "manufacturing",
+      "tile_use": "industrial",
+      "founded_year": 1926,
+      "local_from_year": 1926,
+      "local_until_year": 1995,
+      "founders": "Allan Lockheed (Loughead) and partners",
+      "what": "Aircraft maker formed in Hollywood on 13 December 1926 that moved to Burbank in March 1928.",
+      "origin_place": "Hollywood (1926); Burbank from 1928",
+      "lat": null,
+      "lon": null,
+      "scale": [],
+      "fate": "Built more than 80 aircraft in 1926-28. It merged with Martin Marietta in 1995 to form Lockheed Martin; its last head office was in Calabasas. 1995 is the year the name ended as an independent company.",
+      "precondition": "Needed open valley land beside a rail line and the pool of aircraft workers around Los Angeles.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Lockheed_Corporation"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "paramount_pictures",
+      "name": "Paramount Pictures",
+      "category": "media",
+      "tile_use": "industrial",
+      "founded_year": 1912,
+      "local_from_year": 1926,
+      "local_until_year": null,
+      "founders": "Adolph Zukor, Jesse L. Lasky and W. W. Hodkinson",
+      "what": "Film company that is the last major studio still based in Hollywood itself.",
+      "origin_place": "5555 Melrose Avenue, Hollywood",
+      "lat": null,
+      "lon": null,
+      "scale": [],
+      "fate": "Dates its founding to 1912. Lasky bought the 26-acre Brunton studios in January 1926 and moved production from Sunset and Vine to the Melrose lot on 8 May 1926, the arrival date used here for the present studio. Wikipedia's 2026 text gives Skydance as owner. Null local_until_year means still operating.",
+      "precondition": "Needed Hollywood land while it was still affordable.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Paramount_Pictures"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "farmers_insurance",
+      "name": "Farmers Insurance Group",
+      "category": "insurance",
+      "tile_use": "office",
+      "founded_year": 1928,
+      "local_from_year": 1928,
+      "local_until_year": null,
+      "founders": "John C. Tyler and Thomas E. Leavey",
+      "what": "Car insurer founded in Los Angeles in 1928, now a national group of insurance exchanges.",
+      "origin_place": "Wilshire Boulevard; now 6301 Owensmouth Avenue, Woodland Hills",
+      "lat": null,
+      "lon": null,
+      "scale": [
+        {
+          "year": 2019,
+          "metric": "employees",
+          "value": 12740,
+          "source": "https://en.wikipedia.org/wiki/Farmers_Insurance_Group"
+        },
+        {
+          "year": 2019,
+          "metric": "revenue_usd",
+          "value": 11650000000,
+          "source": "https://en.wikipedia.org/wiki/Farmers_Insurance_Group"
+        }
+      ],
+      "fate": "A subsidiary of Zurich since 1998. Null local_until_year means still headquartered in the city.",
+      "precondition": "Needed a region where nearly every household was buying a car.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [
+        {
+          "text": "FARMERS INSURANCE",
+          "years": "name mark",
+          "trademark": {
+            "registration_or_serial": "4998575",
+            "owner": "Farmers Insurance Exchange",
+            "status": "LIVE - registered 12 Jul 2016, renewed (status date 1 Sep 2026); one of several FARMERS INSURANCE registrations",
+            "url": "https://tsdr.uspto.gov/statusview/sn86011225"
+          },
+          "source": "https://tsdr.uspto.gov/statusview/sn86011225"
+        }
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Farmers_Insurance_Group",
+        "https://tsdr.uspto.gov/statusview/sn86011225"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "getty_oil",
+      "name": "Getty Oil (Pacific Western Oil)",
+      "category": "oil",
+      "tile_use": "office",
+      "founded_year": 1928,
+      "local_from_year": null,
+      "local_until_year": 1984,
+      "founders": "J. Paul Getty",
+      "what": "The oil company through which J. Paul Getty built his fortune, headquartered in the Getty Building in Los Angeles.",
+      "origin_place": "Getty Building, Los Angeles",
+      "lat": null,
+      "lon": null,
+      "scale": [],
+      "fate": "Pacific Western Oil was incorporated in 1928 and renamed Getty Oil in 1956. Texaco bought the company in 1984, which led to the $10.53 billion Pennzoil verdict. The years its head office was in Los Angeles were not found, so local_from_year is null and the importer will fall back on 1928.",
+      "precondition": "Needed California crude and Getty's family base in the city.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Getty_Oil"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "north_american_aviation",
+      "name": "North American Aviation",
+      "category": "manufacturing",
+      "tile_use": "industrial",
+      "founded_year": 1928,
+      "local_from_year": 1935,
+      "local_until_year": 1967,
+      "founders": "Clement Melville Keys (holding company); James H. 'Dutch' Kindelberger as builder of the manufacturer",
+      "what": "Aircraft maker that moved from Maryland to a plant beside the Los Angeles airport and built the P-51, the B-25, the F-86 and the Apollo spacecraft.",
+      "origin_place": "Inglewood",
+      "lat": null,
+      "lon": null,
+      "scale": [],
+      "fate": "Kindelberger moved operations from Dundalk, Maryland, to Los Angeles in the mid-1930s; the exact year was not in the text read, so local_from_year is null and the importer will fall back on the 1928 founding of the holding company, which is too early. Merged in March 1967 into North American Rockwell. (Arrival year approximate: the move west was in the mid-1930s.)",
+      "precondition": "Needed year-round flying weather, the reason given for the move.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/North_American_Aviation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "rko_pictures",
+      "name": "RKO Radio Pictures",
+      "category": "media",
+      "tile_use": "industrial",
+      "founded_year": 1929,
+      "local_from_year": 1929,
+      "local_until_year": 1957,
+      "founders": "David Sarnoff of RCA",
+      "what": "One of the 'Big Five' Hollywood studios, formed when RCA joined a theatre chain to a film studio to sell its sound system.",
+      "origin_place": "Gower Street, Hollywood",
+      "lat": null,
+      "lon": null,
+      "scale": [],
+      "fate": "Incorporated on 25 January 1929. Under Howard Hughes it declined; production stopped in 1957 and the original company was dissolved two years later. The Gower Street location is from general knowledge.",
+      "precondition": "Needed the coming of sound and a studio lot already working in Hollywood.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/RKO_Pictures"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "chateau_marmont",
+      "name": "Chateau Marmont",
+      "category": "hotel",
+      "tile_use": "commercial",
+      "founded_year": 1929,
+      "local_from_year": 1929,
+      "local_until_year": null,
+      "founders": "Fred Horowitz, a Los Angeles attorney",
+      "what": "Castle-like apartment house on the Sunset Strip that opened on 1 February 1929 and became a hotel for film people.",
+      "origin_place": "8221 Sunset Boulevard, West Hollywood",
+      "lat": 34.09806,
+      "lon": -118.36861,
+      "scale": [],
+      "fate": "Sold in 1931 to Albert E. Smith for $750,000 when Depression-era tenants would not sign long leases; it is run as a hotel. It has 63 rooms, suites, cottages and bungalows. Null local_until_year means still open.",
+      "precondition": "Needed the unincorporated Sunset Strip between Hollywood and Beverly Hills.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Chateau_Marmont"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "ford_long_beach_assembly",
+      "name": "Ford Motor Company, Long Beach Assembly",
+      "category": "manufacturing",
+      "tile_use": "industrial",
+      "founded_year": 1930,
+      "local_from_year": 1930,
+      "local_until_year": 1959,
+      "founders": "Ford Motor Company; plant designed by Albert Kahn",
+      "what": "Ford's waterfront assembly plant on the Cerritos Channel, which built Model A's from March 1930.",
+      "origin_place": "700 Henry Ford Avenue, Long Beach",
+      "lat": null,
+      "lon": null,
+      "scale": [],
+      "fate": "Production ended on 20 March 1959 because oil-field subsidence had made the plant unstable; work moved to the new Pico Rivera plant, open since 1957. The article's opening line says the plant ran through 1958, its body gives March 1959; 1959 is used.",
+      "precondition": "Needed a deep-water harbour for parts by ship and a regional market for cars.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Long_Beach_Assembly"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "helms_bakery",
+      "name": "Helms Bakery",
+      "category": "manufacturing",
+      "tile_use": "industrial",
+      "founded_year": 1931,
+      "local_from_year": 1931,
+      "local_until_year": 1969,
+      "founders": "Paul Helms",
+      "what": "Industrial bakery that sold only from its own delivery coaches, which toured neighbourhoods every morning.",
+      "origin_place": "Venice Boulevard, on the Los Angeles and Culver City line",
+      "lat": 34.029945,
+      "lon": -118.385373,
+      "scale": [
+        {
+          "year": 1931,
+          "metric": "employees",
+          "value": 32,
+          "source": "https://en.wikipedia.org/wiki/Helms_Bakery"
+        }
+      ],
+      "fate": "Opened on 2 March 1931 and was official baker to the 1932 Olympics. It closed in 1969; the buildings are now the Helms Design District.",
+      "precondition": "Needed spread-out suburbs where housewives were at home and shops were a drive away.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": "a blue window placard with an 'H' told the driver to stop",
+        "hex": [],
+        "source": "https://en.wikipedia.org/wiki/Helms_Bakery"
+      },
+      "slogans": [
+        {
+          "text": "Daily at Your Door",
+          "years": "1931-1969 (company motto)",
+          "trademark": null,
+          "source": "https://en.wikipedia.org/wiki/Helms_Bakery"
+        },
+        {
+          "text": "Olympic Games Bakers - Choice of Olympic Champions",
+          "years": "from 1932",
+          "trademark": null,
+          "source": "https://en.wikipedia.org/wiki/Helms_Bakery"
+        }
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Helms_Bakery"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "cliftons_cafeteria",
+      "name": "Clifton's Cafeteria",
+      "category": "restaurant",
+      "tile_use": "commercial",
+      "founded_year": 1931,
+      "local_from_year": 1931,
+      "local_until_year": 2018,
+      "founders": "Clifford E. Clinton and Nelda Clinton",
+      "what": "Depression-era cafeteria chain with fantasy interiors and a 'Golden Rule' policy of never turning away the hungry.",
+      "origin_place": "Olive Street (1931); Clifton's Brookdale at 648 South Broadway from 1935",
+      "lat": 34.045319,
+      "lon": -118.252943,
+      "scale": [],
+      "fate": "Brookdale, the last branch, was sold in 2010, reopened after renovation on 1 October 2015 and closed as a cafeteria in November 2018; a bar took over the building. The source gives the chain's size both as eight restaurants and as ten at its height, so no count is recorded.",
+      "precondition": "Needed downtown crowds and hard times that made a cheap meal a draw.",
+      "is_chain": true,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Clifton's_Cafeteria"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "canters",
+      "name": "Canter's Deli",
+      "category": "restaurant",
+      "tile_use": "commercial",
+      "founded_year": 1931,
+      "local_from_year": 1931,
+      "local_until_year": null,
+      "founders": "The Canter family, who came west from New Jersey",
+      "what": "Jewish delicatessen that opened on Brooklyn Avenue in Boyle Heights and followed its customers west to Fairfax Avenue.",
+      "origin_place": "Brooklyn Avenue, Boyle Heights (1931); 419 North Fairfax Avenue since 1953",
+      "lat": 34.0788,
+      "lon": -118.3616,
+      "scale": [],
+      "fate": "Opened a Fairfax branch at 439 North Fairfax in 1948 and moved into the former Esquire Theater in 1953. Null local_until_year means still open.",
+      "precondition": "Needed Boyle Heights' large Jewish community, and then its post-war move to the Westside.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Canter's"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "hughes_aircraft",
+      "name": "Hughes Aircraft Company",
+      "category": "manufacturing",
+      "tile_use": "industrial",
+      "founded_year": 1934,
+      "local_from_year": 1934,
+      "local_until_year": 1997,
+      "founders": "Howard Hughes",
+      "what": "Aircraft workshop founded in Glendale on 14 February 1934 to build Hughes's racing planes; from its Culver City plant it became a major defense contractor in electronics, missiles and spacecraft.",
+      "origin_place": "Glendale (1934); Culver City from 1940",
+      "lat": null,
+      "lon": null,
+      "scale": [
+        {
+          "year": 1985,
+          "metric": "employees",
+          "value": 84000,
+          "source": "https://en.wikipedia.org/wiki/Hughes_Aircraft_Company"
+        },
+        {
+          "year": 1986,
+          "metric": "revenue_usd",
+          "value": 11000000000,
+          "source": "https://en.wikipedia.org/wiki/Hughes_Aircraft_Company"
+        }
+      ],
+      "fate": "Owned by the Howard Hughes Medical Institute from 1953 and General Motors from 1985; sold to Raytheon in 1997.",
+      "precondition": "Needed the local aircraft trade and Hughes's film and tool-company money.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Hughes_Aircraft_Company"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "bobs_big_boy",
+      "name": "Bob's Big Boy",
+      "category": "food_chain",
+      "tile_use": "commercial",
+      "founded_year": 1936,
+      "local_from_year": 1936,
+      "local_until_year": null,
+      "founders": "Bob Wian",
+      "what": "Glendale hamburger stand, opened as Bob's Pantry on 6 August 1936, where the double-decker Big Boy burger was invented.",
+      "origin_place": "Colorado Boulevard, Glendale; oldest survivor at 4211 Riverside Drive, Burbank (1949)",
+      "lat": null,
+      "lon": null,
+      "scale": [],
+      "fate": "Wian opened a second drive-in in Burbank in 1938 and franchised the Big Boy across the country in the 1940s. A handful of Bob's remain around Los Angeles. Null local_until_year means still operating. The Glendale street is from general knowledge.",
+      "precondition": "Needed drive-in culture and the car-borne teenagers of the valley suburbs.",
+      "is_chain": true,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bob's_Big_Boy"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "pinks_hot_dogs",
+      "name": "Pink's Hot Dogs",
+      "category": "restaurant",
+      "tile_use": "commercial",
+      "founded_year": 1939,
+      "local_from_year": 1939,
+      "local_until_year": null,
+      "founders": "Paul and Betty Pink",
+      "what": "Chili-dog pushcart at La Brea and Melrose that became a Hollywood landmark stand.",
+      "origin_place": "709 North La Brea Avenue",
+      "lat": 34.083941,
+      "lon": -118.344391,
+      "scale": [],
+      "fate": "The family built the present stand in 1946. Null local_until_year means still open.",
+      "precondition": "Needed a busy corner near the studios and ten-cent Depression appetites.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [
+        {
+          "text": "PINK'S",
+          "years": "name mark",
+          "trademark": {
+            "registration_or_serial": "4134306",
+            "owner": "Pink's Hot Dogs, Inc.",
+            "status": "LIVE - registered 1 May 2012, renewed (status date 7 Sep 2021); chili and hot dogs",
+            "url": "https://tsdr.uspto.gov/statusview/sn85307762"
+          },
+          "source": "https://tsdr.uspto.gov/statusview/sn85307762"
+        }
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Pink's_Hot_Dogs",
+        "https://tsdr.uspto.gov/statusview/sn85307762"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "northrop",
+      "name": "Northrop Corporation",
+      "category": "manufacturing",
+      "tile_use": "industrial",
+      "founded_year": 1939,
+      "local_from_year": 1939,
+      "local_until_year": 1994,
+      "founders": "Jack Northrop",
+      "what": "Aircraft company founded in Hawthorne in 1939, known for flying wings and later for the B-2 stealth bomber.",
+      "origin_place": "Hawthorne",
+      "lat": null,
+      "lon": null,
+      "scale": [],
+      "fate": "Merged with Grumman in 1994 to form Northrop Grumman; 1994 is the end of the Northrop name on its own.",
+      "precondition": "Needed open land near the Los Angeles airport and war orders.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Northrop_Corporation"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "carls_jr",
+      "name": "Carl's Jr.",
+      "category": "food_chain",
+      "tile_use": "commercial",
+      "founded_year": 1941,
+      "local_from_year": 1941,
+      "local_until_year": null,
+      "founders": "Carl and Margaret Karcher",
+      "what": "Fast-food chain that began on 17 July 1941 as a hot dog cart at Florence and Central avenues in South Los Angeles.",
+      "origin_place": "Florence Avenue and Central Avenue",
+      "lat": null,
+      "lon": null,
+      "scale": [
+        {
+          "year": 2021,
+          "metric": "locations",
+          "value": 1062,
+          "source": "https://en.wikipedia.org/wiki/Carl's_Jr."
+        }
+      ],
+      "fate": "The Karchers moved to Anaheim in 1945 to open Carl's Drive-In Barbecue and opened the first two Carl's Jr. restaurants in 1956. The parent, CKE, is now based in Franklin, Tennessee. Null local_until_year means the chain still trades here.",
+      "precondition": "Needed the factory workers of South Los Angeles and a loan against the family car.",
+      "is_chain": true,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Carl's_Jr."
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "capitol_records",
+      "name": "Capitol Records",
+      "category": "media",
+      "tile_use": "office",
+      "founded_year": 1942,
+      "local_from_year": 1942,
+      "local_until_year": null,
+      "founders": "Johnny Mercer, Buddy DeSylva and Glenn Wallichs",
+      "what": "The first major record label on the West Coast, founded in Hollywood in 1942.",
+      "origin_place": "Capitol Records Building, 1750 Vine Street, Hollywood",
+      "lat": null,
+      "lon": null,
+      "scale": [],
+      "fate": "EMI bought it in 1955 and built the round Capitol Records Building, finished in April 1956. Part of Universal Music Group since 2012. Null local_until_year means still operating.",
+      "precondition": "Needed Hollywood's film and radio musicians and Wallichs's Music City record shop.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Capitol_Records"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "parsons_corporation",
+      "name": "The Ralph M. Parsons Company",
+      "category": "services",
+      "tile_use": "office",
+      "founded_year": 1944,
+      "local_from_year": 1944,
+      "local_until_year": 2019,
+      "founders": "Ralph M. Parsons",
+      "what": "Engineering and construction firm founded in Los Angeles in 1944 that built refineries, missile sites and public works worldwide.",
+      "origin_place": "Los Angeles; headquarters in Pasadena from 1974",
+      "lat": null,
+      "lon": null,
+      "scale": [],
+      "fate": "Announced in February 2019 that its headquarters would move from Pasadena to Centreville, Virginia; it went public that May and moved again to Chantilly in 2023.",
+      "precondition": "Needed the region's oil, aerospace and military customers.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Parsons_Corporation"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "mattel",
+      "name": "Mattel",
+      "category": "manufacturing",
+      "tile_use": "industrial",
+      "founded_year": 1945,
+      "local_from_year": 1945,
+      "local_until_year": null,
+      "founders": "Harold 'Matt' Matson, Ruth Handler and Elliot Handler",
+      "what": "Toy maker started in a Los Angeles garage in January 1945, which introduced Barbie in 1959.",
+      "origin_place": "Los Angeles; incorporated in Hawthorne in 1948; headquarters in El Segundo",
+      "lat": null,
+      "lon": null,
+      "scale": [
+        {
+          "year": 2025,
+          "metric": "employees",
+          "value": 31000,
+          "source": "https://en.wikipedia.org/wiki/Mattel"
+        },
+        {
+          "year": 2025,
+          "metric": "revenue_usd",
+          "value": 5350000000,
+          "source": "https://en.wikipedia.org/wiki/Mattel"
+        }
+      ],
+      "fate": "Its first hit was a toy ukulele in 1947. Null local_until_year means still headquartered here.",
+      "precondition": "Needed post-war plastics, the baby boom and television advertising from nearby studios.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mattel"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "los_angeles_rams",
+      "name": "Los Angeles Rams",
+      "category": "sports",
+      "tile_use": "commercial",
+      "founded_year": 1936,
+      "local_from_year": 1946,
+      "local_until_year": null,
+      "founders": "Moved from Cleveland by owner Dan Reeves",
+      "what": "National Football League team that came from Cleveland in 1946, a year after winning the league title there.",
+      "origin_place": "Los Angeles Memorial Coliseum; now SoFi Stadium, Inglewood",
+      "lat": null,
+      "lon": null,
+      "scale": [],
+      "fate": "Played at the Coliseum until 1980, then at Anaheim Stadium; left for St. Louis after the 1994 season and returned for the 2016 season. Null local_until_year means here now; the team was away from 1995 to 2015.",
+      "precondition": "Needed air travel, a 100,000-seat stadium and a post-war population boom.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": "royal blue and 'sol' yellow, with white and midnight",
+        "hex": [],
+        "source": "https://en.wikipedia.org/wiki/Los_Angeles_Rams"
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Los_Angeles_Rams"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "original_tommys",
+      "name": "Original Tommy's",
+      "category": "food_chain",
+      "tile_use": "commercial",
+      "founded_year": 1946,
+      "local_from_year": 1946,
+      "local_until_year": null,
+      "founders": "Tom Koulax",
+      "what": "Chili-burger stand opened on 15 May 1946 at Beverly and Rampart, still trading from the same corner.",
+      "origin_place": "Beverly Boulevard and Rampart Boulevard",
+      "lat": 34.069545,
+      "lon": -118.276368,
+      "scale": [
+        {
+          "year": 2021,
+          "metric": "locations",
+          "value": 32,
+          "source": "https://en.wikipedia.org/wiki/Original_Tommy's"
+        },
+        {
+          "year": 2021,
+          "metric": "revenue_usd",
+          "value": 62000000,
+          "source": "https://en.wikipedia.org/wiki/Original_Tommy's"
+        }
+      ],
+      "fate": "Grew into a regional chain based in Monrovia. Null local_until_year means still open.",
+      "precondition": "Needed a busy corner west of downtown and all-night traffic.",
+      "is_chain": true,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Original_Tommy's"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "ktla",
+      "name": "KTLA (Channel 5)",
+      "category": "media",
+      "tile_use": "office",
+      "founded_year": 1947,
+      "local_from_year": 1947,
+      "local_until_year": null,
+      "founders": "Paramount Pictures' Television Productions, Inc., under Klaus Landsberg",
+      "what": "The first commercial television station in the western United States, licensed on 22 January 1947.",
+      "origin_place": "Paramount studio lot; now Sunset Bronson Studios, Sunset Boulevard, Hollywood",
+      "lat": null,
+      "lon": null,
+      "scale": [],
+      "fate": "Grew out of the experimental station W6XYZ, on the air from September 1942. Now owned by Nexstar. Null local_until_year means still on air.",
+      "precondition": "Needed a film studio willing to bet on television.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/KTLA"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "langers_deli",
+      "name": "Langer's Delicatessen-Restaurant",
+      "category": "restaurant",
+      "tile_use": "commercial",
+      "founded_year": 1947,
+      "local_from_year": 1947,
+      "local_until_year": null,
+      "founders": "The Langer family",
+      "what": "Kosher-style delicatessen opposite MacArthur Park, famous for its No. 19 pastrami sandwich.",
+      "origin_place": "704 South Alvarado Street, Westlake",
+      "lat": 34.0562,
+      "lon": -118.2768,
+      "scale": [],
+      "fate": "Still owned by the Langer family. Null local_until_year means still open.",
+      "precondition": "Needed the Westlake district's Jewish residents and the park's streetcar traffic.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Langer's_Deli"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "gm_van_nuys",
+      "name": "General Motors Van Nuys Assembly",
+      "category": "manufacturing",
+      "tile_use": "industrial",
+      "founded_year": 1947,
+      "local_from_year": 1947,
+      "local_until_year": 1992,
+      "founders": "General Motors",
+      "what": "Chevrolet plant in the San Fernando Valley that opened building trucks and ended building Camaros and Firebirds.",
+      "origin_place": "Van Nuys",
+      "lat": 34.21417,
+      "lon": -118.44444,
+      "scale": [],
+      "fate": "Closed in 1992 when Camaro and Firebird production moved to Quebec.",
+      "precondition": "Needed the valley's post-war housing boom for both workers and buyers.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Van_Nuys_Assembly"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "jacobs_engineering",
+      "name": "Jacobs Engineering Group",
+      "category": "services",
+      "tile_use": "office",
+      "founded_year": 1947,
+      "local_from_year": 1947,
+      "local_until_year": 2016,
+      "founders": "Joseph J. Jacobs",
+      "what": "Engineering consultancy founded in 1947 and long headquartered in Pasadena, which grew into one of the world's largest design firms.",
+      "origin_place": "Pasadena",
+      "lat": null,
+      "lon": null,
+      "scale": [],
+      "fate": "Moved its headquarters from Pasadena to Dallas in October 2016; now Jacobs Solutions. The page read confirms the 1947 founding and the Pasadena head office but not the founding address.",
+      "precondition": "Needed the chemical, oil and aerospace plants of post-war Southern California.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Jacobs_Solutions"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "security_pacific",
+      "name": "Security-First National Bank (Security Pacific)",
+      "category": "bank",
+      "tile_use": "office",
+      "founded_year": 1929,
+      "local_from_year": 1929,
+      "local_until_year": 1992,
+      "founders": "Formed by merging Security Trust and Savings Bank with the First National Bank of Los Angeles",
+      "what": "A large Los Angeles bank with branches across the West, which absorbed the old Farmers and Merchants Bank.",
+      "origin_place": "Downtown Los Angeles; 55-storey Security Pacific tower from 1975",
+      "lat": null,
+      "lon": null,
+      "scale": [],
+      "fate": "Created by the 1929 merger; took over Farmers and Merchants in 1956; became Security Pacific National Bank after merging with Pacific National of San Francisco (the article's text says 1968, its infobox 1967). Bank of America acquired it on 22 April 1992. Its older root, Security Savings Bank, is not dated in the page read, so 1929 is used as the founding year.",
+      "precondition": "Needed branch banking laws and the deposits of a fast-growing region.",
+      "is_chain": true,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Security_Pacific_Bank"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "home_savings_of_america",
+      "name": "Home Savings of America (H. F. Ahmanson & Co.)",
+      "category": "bank",
+      "tile_use": "office",
+      "founded_year": 1927,
+      "local_from_year": 1927,
+      "local_until_year": 1998,
+      "founders": "Howard F. Ahmanson Sr.",
+      "what": "Insurance agency founded in 1927 whose owner bought a small savings and loan in 1947 and built it into one of the largest in the country on post-war mortgages.",
+      "origin_place": "Los Angeles; later headquartered at Irwindale",
+      "lat": null,
+      "lon": null,
+      "scale": [
+        {
+          "year": 1997,
+          "metric": "employees",
+          "value": 10754,
+          "source": "https://en.wikipedia.org/wiki/Home_Savings_of_America"
+        }
+      ],
+      "fate": "Ahmanson paid $162,000 for Home Building and Loan in 1947 and bought 18 more thrifts in the next decade. Washington Mutual acquired the company on 1 October 1998. The brief asked for the thrift's own older founding date, which the page read does not give; 1927 is the founding of H. F. Ahmanson & Co.",
+      "precondition": "Needed the post-war tract-house boom and federally insured savings accounts.",
+      "is_chain": true,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Home_Savings_of_America"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "twentieth_century_fox",
+      "name": "Twentieth Century-Fox",
+      "category": "media",
+      "tile_use": "industrial",
+      "founded_year": 1935,
+      "local_from_year": 1935,
+      "local_until_year": null,
+      "founders": "Joseph M. Schenck and Darryl F. Zanuck, merging with William Fox's Fox Film",
+      "what": "Major film studio formed on 31 May 1935, whose back lot on the Westside became Century City.",
+      "origin_place": "Fox studio lot, Pico Boulevard, Century City",
+      "lat": null,
+      "lon": null,
+      "scale": [
+        {
+          "year": 2024,
+          "metric": "employees",
+          "value": 500,
+          "source": "https://en.wikipedia.org/wiki/20th_Century_Studios"
+        }
+      ],
+      "fate": "Sold its back lot to Alcoa in 1961 to raise funds during a run of costly productions. Owned by News Corporation from 1985 and Disney since 2019; renamed 20th Century Studios in 2020 and moved to Disney's Burbank lot when its lease ended. Fox Film's earlier Los Angeles studios are not dated in the page read, so 1935 is used as the arrival year. Null local_until_year means still operating in the area.",
+      "precondition": "Needed a large studio lot on the Westside.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/20th_Century_Studios"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "los_angeles_herald_examiner",
+      "name": "Los Angeles Examiner / Herald Examiner",
+      "category": "media",
+      "tile_use": "office",
+      "founded_year": 1903,
+      "local_from_year": 1903,
+      "local_until_year": 1989,
+      "founders": "William Randolph Hearst",
+      "what": "Hearst's Los Angeles daily, started in 1903 as a union-friendly rival to the Times and merged with the afternoon Herald-Express in 1962.",
+      "origin_place": "146 West 11th Street, downtown",
+      "lat": null,
+      "lon": null,
+      "scale": [],
+      "fate": "The Examiner's circulation peaked at 381,037 in 1960. After the 1962 merger the Herald Examiner was for a few years the largest afternoon paper in the country; it published its last edition on 2 November 1989.",
+      "precondition": "Needed a growing city with one dominant, anti-union newspaper to oppose.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Los_Angeles_Herald_Examiner"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "carnation_company",
+      "name": "Carnation Company",
+      "category": "manufacturing",
+      "tile_use": "office",
+      "founded_year": null,
+      "local_from_year": null,
+      "local_until_year": null,
+      "founders": "Elbridge Amos Stuart",
+      "what": "Evaporated-milk and food company that the brief for this file ties to Los Angeles; its head-office years in the city were not confirmed.",
+      "origin_place": "Los Angeles",
+      "lat": null,
+      "lon": null,
+      "scale": [],
+      "fate": "Nestle acquired Carnation in 1985. The years the head office was in Los Angeles were not found in the page read (it says only that the founder died in the city in 1944), so local_from_year and local_until_year are null; the importer will fall back on the 1899 brand date, which is wrong for Los Angeles and should be corrected before use. (Founded 1899 elsewhere; Los Angeles arrival year not found, so it is left out of the game.)",
+      "precondition": "Needed a West Coast dairy business large enough to want a big-city head office.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Carnation_(brand)"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "hunt_foods",
+      "name": "Hunt Foods (Hunt's)",
+      "category": "manufacturing",
+      "tile_use": "industrial",
+      "founded_year": 1888,
+      "local_from_year": 1943,
+      "local_until_year": 1999,
+      "founders": "Joseph and William Hunt (1888); Norton Simon (Fullerton merger, 1943)",
+      "what": "Tomato and fruit canner that became a Fullerton company when Norton Simon's Val Vita Food Products took it over in 1943.",
+      "origin_place": "Fullerton, Orange County",
+      "lat": null,
+      "lon": null,
+      "scale": [],
+      "fate": "Founded at Sebastopol and long based at Hayward. Later Hunt-Wesson and part of ConAgra, which moved the office from Fullerton to Irvine in 1999.",
+      "precondition": "Needed Orange County's orchards and tomato fields and a rail siding.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Hunt's"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "in_n_out_burger",
+      "name": "In-N-Out Burger",
+      "category": "food_chain",
+      "tile_use": "commercial",
+      "founded_year": 1948,
+      "local_from_year": 1948,
+      "local_until_year": null,
+      "founders": "Harry and Esther Snyder",
+      "what": "Drive-through hamburger stand opened in Baldwin Park on 22 October 1948; still family-owned and never franchised.",
+      "origin_place": "Baldwin Park",
+      "lat": null,
+      "lon": null,
+      "scale": [
+        {
+          "year": 2022,
+          "metric": "revenue_usd",
+          "value": 1823000000,
+          "source": "https://en.wikipedia.org/wiki/In-N-Out_Burger"
+        }
+      ],
+      "fate": "Headquartered in Irvine with a distribution centre at Baldwin Park; owned by the founders' granddaughter Lynsi Snyder. Null local_until_year means still operating.",
+      "precondition": "Needed the new San Gabriel Valley suburbs and a highway full of commuters.",
+      "is_chain": true,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [
+        {
+          "text": "Quality You Can Taste",
+          "years": "1950-present (first use 30 Apr 1950 per the registration)",
+          "trademark": {
+            "registration_or_serial": "1090096",
+            "owner": "In-N-Out Burger",
+            "status": "LIVE - registered 25 Apr 1978, renewed (status date 22 Feb 2018); restaurant services",
+            "url": "https://tsdr.uspto.gov/statusview/sn73095009"
+          },
+          "source": "https://tsdr.uspto.gov/statusview/sn73095009"
+        },
+        {
+          "text": "IN-N-OUT BURGER",
+          "years": "name mark",
+          "trademark": {
+            "registration_or_serial": "1023506",
+            "owner": "In-N-Out Burgers",
+            "status": "LIVE - registered 21 Oct 1975, renewed (status date 9 Dec 2025); restaurant services; first use claimed February 1960",
+            "url": "https://tsdr.uspto.gov/statusview/sn72452850"
+          },
+          "source": "https://tsdr.uspto.gov/statusview/sn72452850"
+        }
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/In-N-Out_Burger",
+        "https://tsdr.uspto.gov/statusview/sn73095009",
+        "https://tsdr.uspto.gov/statusview/sn72452850"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "winchells_donuts",
+      "name": "Winchell's Donut House",
+      "category": "food_chain",
+      "tile_use": "commercial",
+      "founded_year": 1948,
+      "local_from_year": 1948,
+      "local_until_year": null,
+      "founders": "Verne Winchell",
+      "what": "Doughnut-shop chain started in Temple City in October 1948.",
+      "origin_place": "Temple City",
+      "lat": null,
+      "lon": null,
+      "scale": [
+        {
+          "year": 1999,
+          "metric": "locations",
+          "value": 293,
+          "source": "https://en.wikipedia.org/wiki/Winchell's_Donuts"
+        }
+      ],
+      "fate": "Owned by Denny's from 1972 and by Yum Yum Donut Shops since 2004; based in the City of Industry. The source gives the opening as both 8 and 18 October 1948. Null local_until_year means still operating.",
+      "precondition": "Needed car-commuter suburbs with a taste for coffee and doughnuts on the way to work.",
+      "is_chain": true,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Winchell's_Donuts"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "fedco",
+      "name": "Fedco (Federal Employees' Distributing Company)",
+      "category": "retail",
+      "tile_use": "commercial",
+      "founded_year": 1948,
+      "local_from_year": 1948,
+      "local_until_year": 1999,
+      "founders": "800 U.S. Post Office employees; first board headed by Robert Kee",
+      "what": "Members-only, non-profit cooperative department store for government workers, a forerunner of the warehouse clubs.",
+      "origin_place": "Slauson Avenue",
+      "lat": null,
+      "lon": null,
+      "scale": [
+        {
+          "year": 1999,
+          "metric": "locations",
+          "value": 10,
+          "source": "https://en.wikipedia.org/wiki/Fedco"
+        }
+      ],
+      "fate": "Filed for bankruptcy in 1999 with ten stores; most were sold to Target.",
+      "precondition": "Needed a large federal and public payroll in post-war Los Angeles.",
+      "is_chain": true,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Fedco"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "lakewood_park_corporation",
+      "name": "Lakewood Park Corporation",
+      "category": "developer",
+      "tile_use": "office",
+      "founded_year": 1949,
+      "local_from_year": 1950,
+      "local_until_year": 1953,
+      "founders": "Louis Boyar, Mark Taper and Ben Weingart",
+      "what": "Developers of Lakewood, the mass-produced post-war suburb where 17,500 houses went up in under three years.",
+      "origin_place": "Lakewood",
+      "lat": null,
+      "lon": null,
+      "scale": [],
+      "fate": "Work began in late 1949 and sales opened on 24 March 1950, when about 30,000 people queued for the model homes; the plan was complete in 1953. 1953 is the end of building, not a dissolution date for the company.",
+      "precondition": "Needed veterans' no-down-payment loans, nearby aircraft-plant jobs and flat farm land.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Lakewood,_California"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "randys_donuts",
+      "name": "Randy's Donuts (Big Donut Drive-In)",
+      "category": "restaurant",
+      "tile_use": "commercial",
+      "founded_year": 1952,
+      "local_from_year": 1952,
+      "local_until_year": null,
+      "founders": "Russell C. Wendell",
+      "what": "Drive-in doughnut shop under a giant rooftop doughnut, built as the second unit of the Big Donut chain.",
+      "origin_place": "805 West Manchester Boulevard, Inglewood",
+      "lat": 33.9618,
+      "lon": -118.3703,
+      "scale": [],
+      "fate": "Wendell sold it in 1976 and it was renamed Randy's. The article's text says it opened in 1952, its infobox 1953. Null local_until_year means still open.",
+      "precondition": "Needed drivers on Manchester and La Cienega heading for the airport.",
+      "is_chain": true,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [
+        {
+          "text": "RANDY'S DONUTS",
+          "years": "name mark",
+          "trademark": {
+            "registration_or_serial": "5447538",
+            "owner": "Quad Queens LLC",
+            "status": "LIVE - registered 17 Apr 2018, Sections 8 and 15 declaration accepted; a merchandise registration (mugs, glassware)",
+            "url": "https://tsdr.uspto.gov/statusview/sn87586659"
+          },
+          "source": "https://tsdr.uspto.gov/statusview/sn87586659"
+        }
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Randy's_Donuts",
+        "https://tsdr.uspto.gov/statusview/sn87586659"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "ramo_wooldridge_trw",
+      "name": "Ramo-Wooldridge Corporation (TRW)",
+      "category": "manufacturing",
+      "tile_use": "industrial",
+      "founded_year": 1953,
+      "local_from_year": 1953,
+      "local_until_year": 2002,
+      "founders": "Simon Ramo and Dean Wooldridge, backed by Thompson Products",
+      "what": "Systems-engineering firm formed by two Hughes Aircraft scientists in September 1953; it led the Air Force's ICBM programme and built spacecraft at Space Park.",
+      "origin_place": "Los Angeles; Space Park, Redondo Beach",
+      "lat": null,
+      "lon": null,
+      "scale": [],
+      "fate": "Merged with Thompson Products to form TRW; Northrop Grumman bought TRW in 2002 and still runs Space Park.",
+      "precondition": "Needed the Air Force's ballistic missile programme and the local pool of aerospace engineers.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/TRW_Inc."
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "downey_mcdonalds",
+      "name": "McDonald's, Downey (oldest surviving)",
+      "category": "restaurant",
+      "tile_use": "commercial",
+      "founded_year": 1953,
+      "local_from_year": 1953,
+      "local_until_year": null,
+      "founders": "Franchised by Richard and Maurice McDonald before Ray Kroc",
+      "what": "Walk-up hamburger stand opened on 18 August 1953, the third McDonald's and the oldest still operating.",
+      "origin_place": "10207 Lakewood Boulevard at Florence Avenue, Downey",
+      "lat": 33.9471,
+      "lon": -118.1182,
+      "scale": [],
+      "fate": "Keeps the original Golden Arches design. Null local_until_year means still open.",
+      "precondition": "Needed Downey's aircraft-plant suburbs and car-borne families.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": "the original golden arches",
+        "hex": [],
+        "source": "https://en.wikipedia.org/wiki/Oldest_McDonald's_restaurant"
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Oldest_McDonald's_restaurant"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "dennys",
+      "name": "Denny's (Danny's Donuts)",
+      "category": "food_chain",
+      "tile_use": "commercial",
+      "founded_year": 1953,
+      "local_from_year": 1953,
+      "local_until_year": null,
+      "founders": "Harold Butler and Richard Jezak",
+      "what": "Coffee-shop chain that began in 1953 as a doughnut stand in Lakewood.",
+      "origin_place": "Bellflower Boulevard and Del Amo Boulevard, Lakewood",
+      "lat": null,
+      "lon": null,
+      "scale": [
+        {
+          "year": 2024,
+          "metric": "locations",
+          "value": 1499,
+          "source": "https://en.wikipedia.org/wiki/Denny's"
+        },
+        {
+          "year": 2024,
+          "metric": "revenue_usd",
+          "value": 452000000,
+          "source": "https://en.wikipedia.org/wiki/Denny's"
+        }
+      ],
+      "fate": "Renamed Denny's Coffee Shops in 1959 and went to 24-hour service. Now based in Spartanburg, South Carolina, and taken private in January 2026 according to Wikipedia. Null local_until_year means the chain still trades here.",
+      "precondition": "Needed the brand-new suburb of Lakewood and round-the-clock shift workers.",
+      "is_chain": true,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Denny's"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "big_5_sporting_goods",
+      "name": "Big 5 Sporting Goods",
+      "category": "retail",
+      "tile_use": "commercial",
+      "founded_year": 1955,
+      "local_from_year": 1955,
+      "local_until_year": null,
+      "founders": "Maurie Liff, Harry Liff and Robert Miller",
+      "what": "Sporting-goods chain named for its first five army-surplus stores, opened in September 1955.",
+      "origin_place": "El Segundo (headquarters)",
+      "lat": null,
+      "lon": null,
+      "scale": [
+        {
+          "year": 2024,
+          "metric": "revenue_usd",
+          "value": 795400000,
+          "source": "https://en.wikipedia.org/wiki/Big_5_Sporting_Goods"
+        }
+      ],
+      "fate": "Null local_until_year means still headquartered in El Segundo.",
+      "precondition": "Needed war-surplus stock and outdoor-minded suburbs.",
+      "is_chain": true,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Big_5_Sporting_Goods"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "disneyland",
+      "name": "Disneyland",
+      "category": "services",
+      "tile_use": "commercial",
+      "founded_year": 1955,
+      "local_from_year": 1955,
+      "local_until_year": null,
+      "founders": "Walt Disney",
+      "what": "The first Disney theme park, opened on 17 July 1955 on 160 acres of orange and walnut groves in Anaheim.",
+      "origin_place": "Anaheim, Orange County",
+      "lat": 33.81,
+      "lon": -117.92,
+      "scale": [],
+      "fate": "Cost $17 million to build. It drew 17.4 million visitors in 2025. Null local_until_year means still open.",
+      "precondition": "Needed the Santa Ana Freeway, cheap grove land and television to advertise it.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [
+        {
+          "text": "The Happiest Place on Earth",
+          "years": "registered 1999; the registration claims first use on 1 Jan 1972",
+          "trademark": {
+            "registration_or_serial": "2281559",
+            "owner": "Disney Enterprises, Inc.",
+            "status": "LIVE - registered 28 Sep 1999, renewed (status date 29 Jun 2019); amusement park services",
+            "url": "https://tsdr.uspto.gov/statusview/sn75543365"
+          },
+          "source": "https://en.wikipedia.org/wiki/Disneyland"
+        },
+        {
+          "text": "DISNEYLAND",
+          "years": "name mark",
+          "trademark": {
+            "registration_or_serial": "1037788",
+            "owner": "Disney Enterprises, Inc.",
+            "status": "LIVE - registered 13 Apr 1976, renewed (status date 4 Jun 2026); first use claimed 17 Jul 1955",
+            "url": "https://tsdr.uspto.gov/statusview/sn73055770"
+          },
+          "source": "https://tsdr.uspto.gov/statusview/sn73055770"
+        }
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Disneyland",
+        "https://tsdr.uspto.gov/statusview/sn73055770"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "rocketdyne",
+      "name": "Rocketdyne",
+      "category": "manufacturing",
+      "tile_use": "industrial",
+      "founded_year": 1955,
+      "local_from_year": 1955,
+      "local_until_year": null,
+      "founders": "North American Aviation",
+      "what": "Rocket-engine division spun off in 1955 with a plant in Canoga Park and a test site in the Simi Hills; it built the engines for Apollo and the Space Shuttle.",
+      "origin_place": "Canoga Park",
+      "lat": null,
+      "lon": null,
+      "scale": [],
+      "fate": "Passed to Rockwell, Boeing, Pratt & Whitney, Aerojet and L3Harris. Headquarters and manufacturing stayed at the original Canoga Park plant until 2014, then moved to its De Soto Avenue campus. Null local_until_year means the business still works in the valley as far as the source shows.",
+      "precondition": "Needed the Navaho missile programme and empty land at the west end of the San Fernando Valley.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Rocketdyne"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "toyota_motor_sales_usa",
+      "name": "Toyota Motor Sales, U.S.A.",
+      "category": "services",
+      "tile_use": "office",
+      "founded_year": 1957,
+      "local_from_year": 1957,
+      "local_until_year": 2017,
+      "founders": "Toyota Motor Corporation",
+      "what": "Toyota's American sales company, set up on 31 October 1957 in a former Rambler dealership in Hollywood.",
+      "origin_place": "Hollywood; headquarters in Torrance from February 1967",
+      "lat": null,
+      "lon": null,
+      "scale": [],
+      "fate": "Enlarged its Torrance campus in 1982. In 2017 its functions were folded into Toyota Motor North America at Plano, Texas.",
+      "precondition": "Needed the port at Long Beach for imports and California's taste for small cars.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Toyota_Motor_North_America"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "kaufman_and_broad",
+      "name": "Kaufman & Broad (KB Home)",
+      "category": "developer",
+      "tile_use": "office",
+      "founded_year": 1957,
+      "local_from_year": 1963,
+      "local_until_year": null,
+      "founders": "Donald Bruce Kaufman and Eli Broad",
+      "what": "Detroit tract-home builder that expanded into California in 1963 and made Los Angeles its base.",
+      "origin_place": "Westwood (headquarters)",
+      "lat": null,
+      "lon": null,
+      "scale": [
+        {
+          "year": 2024,
+          "metric": "employees",
+          "value": 2384,
+          "source": "https://en.wikipedia.org/wiki/KB_Home"
+        },
+        {
+          "year": 2024,
+          "metric": "revenue_usd",
+          "value": 6930000000,
+          "source": "https://en.wikipedia.org/wiki/KB_Home"
+        }
+      ],
+      "fate": "The first homebuilder listed on the New York Stock Exchange. Wikipedia's 2026 text says the headquarters will move to Tempe, Arizona, in 2027. Null local_until_year means still headquartered here.",
+      "precondition": "Needed the largest new-house market in the country.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/KB_Home"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "los_angeles_dodgers",
+      "name": "Los Angeles Dodgers",
+      "category": "sports",
+      "tile_use": "commercial",
+      "founded_year": 1883,
+      "local_from_year": 1958,
+      "local_until_year": null,
+      "founders": "Moved from Brooklyn by owner Walter O'Malley",
+      "what": "Baseball club that left Brooklyn for Los Angeles before the 1958 season.",
+      "origin_place": "Los Angeles Memorial Coliseum (1958-61); Dodger Stadium from 1962",
+      "lat": null,
+      "lon": null,
+      "scale": [],
+      "fate": "Won the World Series in 1959, its second year in the city. Null local_until_year means still here.",
+      "precondition": "Needed jet travel and the city's offer of Chavez Ravine.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": "Dodger blue",
+        "hex": [],
+        "source": "https://en.wikipedia.org/wiki/Los_Angeles_Dodgers"
+      },
+      "slogans": [
+        {
+          "text": "LOS ANGELES DODGERS",
+          "years": "name mark",
+          "trademark": {
+            "registration_or_serial": "1532903",
+            "owner": "Los Angeles Dodgers LLC",
+            "status": "LIVE - registered 4 Apr 1989, renewed (status date 7 Nov 2019); a merchandise registration, one of many Dodgers marks",
+            "url": "https://tsdr.uspto.gov/statusview/sn73746672"
+          },
+          "source": "https://tsdr.uspto.gov/statusview/sn73746672"
+        }
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Los_Angeles_Dodgers",
+        "https://tsdr.uspto.gov/statusview/sn73746672"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "ihop",
+      "name": "International House of Pancakes (IHOP)",
+      "category": "food_chain",
+      "tile_use": "commercial",
+      "founded_year": 1958,
+      "local_from_year": 1958,
+      "local_until_year": null,
+      "founders": "Jerry Lapin, Al Lapin Jr. and Albert Kallis",
+      "what": "Pancake-house chain whose first restaurant opened on 7 July 1958 in Burbank.",
+      "origin_place": "4301 West Riverside Drive, Burbank",
+      "lat": null,
+      "lon": null,
+      "scale": [
+        {
+          "year": 2022,
+          "metric": "locations",
+          "value": 1841,
+          "source": "https://en.wikipedia.org/wiki/IHOP"
+        }
+      ],
+      "fate": "Owned by Dine Brands; headquarters in Glendale. Null local_until_year means still operating.",
+      "precondition": "Needed the valley's family suburbs and the franchising boom.",
+      "is_chain": true,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/IHOP"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "american_honda",
+      "name": "American Honda Motor Company",
+      "category": "services",
+      "tile_use": "office",
+      "founded_year": 1959,
+      "local_from_year": 1959,
+      "local_until_year": null,
+      "founders": "Honda Motor Company",
+      "what": "Honda's American subsidiary, opened on Pico Boulevard in 1959, at first to sell motorcycles.",
+      "origin_place": "4077 West Pico Boulevard; Gardena from 1963; Torrance from 1990 (coordinates are for the Torrance campus)",
+      "lat": 33.8378194,
+      "lon": -118.3152342,
+      "scale": [],
+      "fate": "Null local_until_year means still headquartered in Torrance.",
+      "precondition": "Needed a motorcycle-friendly climate and a port of entry.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/American_Honda_Motor_Company"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "nissan_usa",
+      "name": "Nissan Motor Corporation in U.S.A.",
+      "category": "services",
+      "tile_use": "office",
+      "founded_year": 1960,
+      "local_from_year": 1960,
+      "local_until_year": 2005,
+      "founders": "Nissan Motor Company",
+      "what": "Nissan's American headquarters, set up in Gardena in 1960 to sell Datsuns.",
+      "origin_place": "Gardena",
+      "lat": null,
+      "lon": null,
+      "scale": [],
+      "fate": "Left Gardena for the Nashville area; the page read gives 2005, while the brief for this file gave 2006 (the move was announced in late 2005).",
+      "precondition": "Needed the harbour and the South Bay's cluster of Japanese importers.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Nissan_USA"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "los_angeles_lakers",
+      "name": "Los Angeles Lakers",
+      "category": "sports",
+      "tile_use": "commercial",
+      "founded_year": 1946,
+      "local_from_year": 1960,
+      "local_until_year": null,
+      "founders": "Moved from Minneapolis",
+      "what": "Basketball team that came from Minneapolis before the 1960-61 season.",
+      "origin_place": "Los Angeles Memorial Sports Arena (1960-67); The Forum, Inglewood, from 1967; now Crypto.com Arena",
+      "lat": null,
+      "lon": null,
+      "scale": [],
+      "fate": "Null local_until_year means still here.",
+      "precondition": "Needed a new indoor arena and jet schedules.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": "purple and gold, with black",
+        "hex": [],
+        "source": "https://en.wikipedia.org/wiki/Los_Angeles_Lakers"
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Los_Angeles_Lakers"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "aerospace_corporation",
+      "name": "The Aerospace Corporation",
+      "category": "services",
+      "tile_use": "office",
+      "founded_year": 1960,
+      "local_from_year": 1960,
+      "local_until_year": null,
+      "founders": "Created at the request of the U.S. Air Force",
+      "what": "Non-profit research centre set up on 3 June 1960 in El Segundo to give the Air Force independent engineering advice on missiles and space.",
+      "origin_place": "El Segundo",
+      "lat": null,
+      "lon": null,
+      "scale": [
+        {
+          "year": 2023,
+          "metric": "revenue_usd",
+          "value": 1290000000,
+          "source": "https://en.wikipedia.org/wiki/The_Aerospace_Corporation"
+        }
+      ],
+      "fate": "Its corporate headquarters is now listed at Chantilly, Virginia; the year of that move was not found. Null local_until_year means it still operates at El Segundo as far as the source shows.",
+      "precondition": "Needed the Air Force's ballistic missile office and the contractors around the airport.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Aerospace_Corporation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "zodys",
+      "name": "Zodys",
+      "category": "retail",
+      "tile_use": "commercial",
+      "founded_year": 1960,
+      "local_from_year": 1960,
+      "local_until_year": 1986,
+      "founders": "Hartfield Stores, a Los Angeles women's-wear chain",
+      "what": "Discount department store chain whose first store opened in Garden Grove on 13 June 1960.",
+      "origin_place": "Garden Grove (first store); head office in West Los Angeles",
+      "lat": null,
+      "lon": null,
+      "scale": [
+        {
+          "year": 1969,
+          "metric": "locations",
+          "value": 19,
+          "source": "https://en.wikipedia.org/wiki/Zody's"
+        },
+        {
+          "year": 1979,
+          "metric": "locations",
+          "value": 37,
+          "source": "https://en.wikipedia.org/wiki/Zody's"
+        }
+      ],
+      "fate": "Bankrupt twice; the last stores closed in March 1986.",
+      "precondition": "Needed freeway suburbs and shoppers moving from downtown to discount stores.",
+      "is_chain": true,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Zody's"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "los_angeles_angels",
+      "name": "Los Angeles Angels",
+      "category": "sports",
+      "tile_use": "commercial",
+      "founded_year": 1961,
+      "local_from_year": 1961,
+      "local_until_year": null,
+      "founders": "Gene Autry",
+      "what": "American League expansion team founded in Los Angeles in 1961, playing in Anaheim since 1966.",
+      "origin_place": "Los Angeles (1961-65); Angel Stadium, Anaheim, from 1966",
+      "lat": null,
+      "lon": null,
+      "scale": [],
+      "fate": "Known as the California Angels from 1965 to 1996. Null local_until_year means still in the region.",
+      "precondition": "Needed a second league's wish for a Los Angeles club.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Los_Angeles_Angels"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "wienerschnitzel",
+      "name": "Wienerschnitzel (Der Wienerschnitzel)",
+      "category": "food_chain",
+      "tile_use": "commercial",
+      "founded_year": 1961,
+      "local_from_year": 1961,
+      "local_until_year": null,
+      "founders": "John Galardi",
+      "what": "Hot-dog chain that began in June 1961 as a stand in Wilmington, later known for A-frame roofs.",
+      "origin_place": "1362 Gulf Avenue, Wilmington",
+      "lat": null,
+      "lon": null,
+      "scale": [
+        {
+          "year": 2026,
+          "metric": "locations",
+          "value": 322,
+          "source": "https://en.wikipedia.org/wiki/Wienerschnitzel"
+        },
+        {
+          "year": 2019,
+          "metric": "revenue_usd",
+          "value": 341000000,
+          "source": "https://en.wikipedia.org/wiki/Wienerschnitzel"
+        }
+      ],
+      "fate": "Dropped 'Der' from its name in 1979. Owned by the Galardi family and based in Orange County. Null local_until_year means still operating.",
+      "precondition": "Needed harbour-district workers and a mentor in Glen Bell.",
+      "is_chain": true,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Wienerschnitzel"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "taco_bell",
+      "name": "Taco Bell",
+      "category": "food_chain",
+      "tile_use": "commercial",
+      "founded_year": 1962,
+      "local_from_year": 1962,
+      "local_until_year": null,
+      "founders": "Glen Bell",
+      "what": "Taco chain whose first stand, a 400-square-foot building, opened in Downey on 6 July 1962.",
+      "origin_place": "7112 Firestone Boulevard, Downey",
+      "lat": null,
+      "lon": null,
+      "scale": [
+        {
+          "year": 2025,
+          "metric": "locations",
+          "value": 9030,
+          "source": "https://en.wikipedia.org/wiki/Taco_Bell"
+        }
+      ],
+      "fate": "Part of Yum! Brands, headquartered in Irvine; the first building was moved there in 2015. The infobox gives 21 March 1962 as the founding date. Null local_until_year means still operating.",
+      "precondition": "Needed Anglo suburbs ready to try Mexican food from a drive-in.",
+      "is_chain": true,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [
+        {
+          "text": "Live Más",
+          "years": "2012-present (first use 26 Feb 2012 per the registration)",
+          "trademark": {
+            "registration_or_serial": "4243633",
+            "owner": "Taco Bell IP Holder, LLC",
+            "status": "LIVE - registered 13 Nov 2012, renewed (status date 6 Mar 2023); restaurant services",
+            "url": "https://tsdr.uspto.gov/statusview/sn85543233"
+          },
+          "source": "https://tsdr.uspto.gov/statusview/sn85543233"
+        },
+        {
+          "text": "TACO BELL",
+          "years": "name mark",
+          "trademark": {
+            "registration_or_serial": "1322738",
+            "owner": "Taco Bell IP Holder, LLC",
+            "status": "LIVE - registered 26 Feb 1985, renewed (status date 23 Dec 2024); restaurant services",
+            "url": "https://tsdr.uspto.gov/statusview/sn73483935"
+          },
+          "source": "https://tsdr.uspto.gov/statusview/sn73483935"
+        }
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Taco_Bell",
+        "https://tsdr.uspto.gov/statusview/sn85543233",
+        "https://tsdr.uspto.gov/statusview/sn73483935"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "a_and_m_records",
+      "name": "A&M Records",
+      "category": "media",
+      "tile_use": "office",
+      "founded_year": 1962,
+      "local_from_year": 1962,
+      "local_until_year": 1999,
+      "founders": "Herb Alpert and Jerry Moss",
+      "what": "Independent record label that from 1966 worked out of the old Charlie Chaplin Studios.",
+      "origin_place": "1416 North La Brea Avenue, Hollywood (1966-1999)",
+      "lat": null,
+      "lon": null,
+      "scale": [],
+      "fate": "Sold to PolyGram in 1989; merged into Interscope Geffen A&M in January 1999.",
+      "precondition": "Needed Hollywood's studios and session players.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/A%26M_Records"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "arco",
+      "name": "Atlantic Richfield Company (ARCO)",
+      "category": "oil",
+      "tile_use": "office",
+      "founded_year": 1966,
+      "local_from_year": 1972,
+      "local_until_year": 2000,
+      "founders": "Merger of Atlantic Refining and Richfield Oil",
+      "what": "Oil major that made Los Angeles its world headquarters, in twin towers on the site of the Richfield Tower.",
+      "origin_place": "ARCO Plaza, Fifth and Flower streets",
+      "lat": null,
+      "lon": null,
+      "scale": [
+        {
+          "year": 2000,
+          "metric": "locations",
+          "value": 1200,
+          "source": "https://en.wikipedia.org/wiki/ARCO"
+        }
+      ],
+      "fate": "Formed on 3 January 1966 and first based in New York. Its headquarters were at ARCO Plaza from 1972 (the infobox says Los Angeles from 1971) until BP acquired the company on 18 April 2000.",
+      "precondition": "Needed Richfield's Los Angeles base and Alaskan oil coming to West Coast refineries.",
+      "is_chain": true,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/ARCO"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "trader_joes",
+      "name": "Trader Joe's",
+      "category": "grocery",
+      "tile_use": "commercial",
+      "founded_year": 1967,
+      "local_from_year": 1967,
+      "local_until_year": null,
+      "founders": "Joe Coulombe",
+      "what": "Grocery chain whose first store opened in Pasadena in 1967, grown out of the Pronto Markets convenience stores of 1958.",
+      "origin_place": "Pasadena",
+      "lat": null,
+      "lon": null,
+      "scale": [
+        {
+          "year": 2026,
+          "metric": "locations",
+          "value": 662,
+          "source": "https://en.wikipedia.org/wiki/Trader_Joe's"
+        },
+        {
+          "year": 2023,
+          "metric": "revenue_usd",
+          "value": 20000000000,
+          "source": "https://en.wikipedia.org/wiki/Trader_Joe's"
+        }
+      ],
+      "fate": "Bought in 1979 by Theo Albrecht of Aldi Nord. Headquarters are in Monrovia. Null local_until_year means still operating.",
+      "precondition": "Needed well-travelled, college-educated shoppers in the suburbs.",
+      "is_chain": true,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [
+        {
+          "text": "TRADER JOE'S",
+          "years": "name mark",
+          "trademark": {
+            "registration_or_serial": "4001531",
+            "owner": "Trader Joe's Company",
+            "status": "LIVE - registered 26 Jul 2011, renewed (status date 18 Oct 2021); retail grocery services; first use claimed 1 Jan 1967",
+            "url": "https://tsdr.uspto.gov/statusview/sn85146590"
+          },
+          "source": "https://tsdr.uspto.gov/statusview/sn85146590"
+        }
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Trader_Joe's",
+        "https://tsdr.uspto.gov/statusview/sn85146590"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "los_angeles_kings",
+      "name": "Los Angeles Kings",
+      "category": "sports",
+      "tile_use": "commercial",
+      "founded_year": 1967,
+      "local_from_year": 1967,
+      "local_until_year": null,
+      "founders": "Jack Kent Cooke",
+      "what": "National Hockey League expansion team founded on 5 June 1967.",
+      "origin_place": "The Forum, Inglewood (32 years); Crypto.com Arena since 1999",
+      "lat": null,
+      "lon": null,
+      "scale": [],
+      "fate": "Null local_until_year means still here.",
+      "precondition": "Needed Cooke's new Forum and the league's westward expansion.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": "black, silver and white",
+        "hex": [],
+        "source": "https://en.wikipedia.org/wiki/Los_Angeles_Kings"
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Los_Angeles_Kings"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "cheesecake_factory",
+      "name": "The Cheesecake Factory",
+      "category": "food_chain",
+      "tile_use": "commercial",
+      "founded_year": 1972,
+      "local_from_year": 1972,
+      "local_until_year": null,
+      "founders": "David Overton, with his parents",
+      "what": "Wholesale cheesecake bakery opened in 1972 that became a restaurant chain after its first restaurant opened in Beverly Hills in 1978.",
+      "origin_place": "Woodland Hills (bakery, 1972); Beverly Hills (restaurant, 1978)",
+      "lat": null,
+      "lon": null,
+      "scale": [
+        {
+          "year": 2025,
+          "metric": "locations",
+          "value": 370,
+          "source": "https://en.wikipedia.org/wiki/The_Cheesecake_Factory"
+        },
+        {
+          "year": 2022,
+          "metric": "employees",
+          "value": 47500,
+          "source": "https://en.wikipedia.org/wiki/The_Cheesecake_Factory"
+        },
+        {
+          "year": 2024,
+          "metric": "revenue_usd",
+          "value": 3581000000,
+          "source": "https://en.wikipedia.org/wiki/The_Cheesecake_Factory"
+        }
+      ],
+      "fate": "Headquartered in Calabasas. Null local_until_year means still operating.",
+      "precondition": "Needed restaurants to buy desserts and, later, shopping-mall diners.",
+      "is_chain": true,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Cheesecake_Factory"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "roscoes",
+      "name": "Roscoe's House of Chicken 'N Waffles",
+      "category": "restaurant",
+      "tile_use": "commercial",
+      "founded_year": 1975,
+      "local_from_year": 1975,
+      "local_until_year": 2026,
+      "founders": "Herb Hudson",
+      "what": "Soul-food restaurant chain known for chicken and waffles, begun in Hollywood in 1975.",
+      "origin_place": "Hollywood",
+      "lat": null,
+      "lon": null,
+      "scale": [
+        {
+          "year": 2026,
+          "metric": "locations",
+          "value": 7,
+          "source": "https://en.wikipedia.org/wiki/Roscoe's_House_of_Chicken_and_Waffles"
+        }
+      ],
+      "fate": "Filed for Chapter 11 in 2016. Wikipedia's text, read in mid-December 2026, says the company suspended business at all seven locations on 5 December 2026 and filed for Chapter 7; this is recent, rests on one source and should be checked before the game shows it as closed.",
+      "precondition": "Needed Black Los Angeles's music and film crowd.",
+      "is_chain": true,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Roscoe's_House_of_Chicken_and_Waffles"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "herbalife",
+      "name": "Herbalife",
+      "category": "manufacturing",
+      "tile_use": "office",
+      "founded_year": 1980,
+      "local_from_year": 1980,
+      "local_until_year": null,
+      "founders": "Mark R. Hughes",
+      "what": "Multi-level marketer of diet shakes and supplements, begun in February 1980 from the boot of its founder's car.",
+      "origin_place": "Los Angeles; headquarters at L.A. Live",
+      "lat": null,
+      "lon": null,
+      "scale": [
+        {
+          "year": 2025,
+          "metric": "revenue_usd",
+          "value": 5040000000,
+          "source": "https://en.wikipedia.org/wiki/Herbalife"
+        }
+      ],
+      "fate": "Null local_until_year means still headquartered in the city.",
+      "precondition": "Needed Southern California's diet and fitness culture.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Herbalife"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "guess",
+      "name": "Guess",
+      "category": "retail",
+      "tile_use": "commercial",
+      "founded_year": 1981,
+      "local_from_year": 1981,
+      "local_until_year": null,
+      "founders": "Georges, Maurice, Armand and Paul Marciano",
+      "what": "Jeans and fashion label started in 1981 by four brothers, known for its black-and-white advertising.",
+      "origin_place": "Los Angeles",
+      "lat": null,
+      "lon": null,
+      "scale": [
+        {
+          "year": 2025,
+          "metric": "locations",
+          "value": 1597,
+          "source": "https://en.wikipedia.org/wiki/Guess_(clothing)"
+        },
+        {
+          "year": 2025,
+          "metric": "revenue_usd",
+          "value": 2990000000,
+          "source": "https://en.wikipedia.org/wiki/Guess_(clothing)"
+        }
+      ],
+      "fate": "Wikipedia's 2026 text lists Authentic Brands Group as 51 percent owner. Null local_until_year means still headquartered here.",
+      "precondition": "Needed the downtown garment district's sewing shops and laundries.",
+      "is_chain": true,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Guess_(clothing)"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "los_angeles_raiders",
+      "name": "Los Angeles Raiders",
+      "category": "sports",
+      "tile_use": "commercial",
+      "founded_year": 1960,
+      "local_from_year": 1982,
+      "local_until_year": 1994,
+      "founders": "Al Davis",
+      "what": "The Oakland football team's thirteen seasons at the Coliseum, including a Super Bowl win after the 1983 season.",
+      "origin_place": "Los Angeles Memorial Coliseum",
+      "lat": null,
+      "lon": null,
+      "scale": [],
+      "fate": "First home game on 22 November 1982, last game as a Los Angeles team on 24 December 1994; the club returned to Oakland for 1995.",
+      "precondition": "Needed the Coliseum left empty by the Rams' move to Anaheim.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": "silver and black",
+        "hex": [],
+        "source": "https://en.wikipedia.org/wiki/History_of_the_Los_Angeles_Raiders"
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/History_of_the_Los_Angeles_Raiders"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "panda_express",
+      "name": "Panda Express",
+      "category": "food_chain",
+      "tile_use": "commercial",
+      "founded_year": 1983,
+      "local_from_year": 1983,
+      "local_until_year": null,
+      "founders": "Andrew and Peggy Cherng",
+      "what": "Fast-food version of the Cherngs' Pasadena restaurant Panda Inn, first opened in the Glendale Galleria food court in October 1983.",
+      "origin_place": "Glendale Galleria, Glendale",
+      "lat": null,
+      "lon": null,
+      "scale": [
+        {
+          "year": 2026,
+          "metric": "locations",
+          "value": 2600,
+          "source": "https://en.wikipedia.org/wiki/Panda_Express"
+        },
+        {
+          "year": 2026,
+          "metric": "employees",
+          "value": 55000,
+          "source": "https://en.wikipedia.org/wiki/Panda_Express"
+        },
+        {
+          "year": 2024,
+          "metric": "revenue_usd",
+          "value": 6205000000,
+          "source": "https://en.wikipedia.org/wiki/Panda_Express"
+        }
+      ],
+      "fate": "Panda Inn dates from 1973. Headquarters are in Rosemead. Null local_until_year means still operating.",
+      "precondition": "Needed enclosed shopping malls with food courts.",
+      "is_chain": true,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Panda_Express"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "forever_21",
+      "name": "Forever 21 (Fashion 21)",
+      "category": "retail",
+      "tile_use": "commercial",
+      "founded_year": 1984,
+      "local_from_year": 1984,
+      "local_until_year": 2025,
+      "founders": "Do Won Chang and Jin Sook Chang",
+      "what": "Fast-fashion chain that began on 16 April 1984 as a 900-square-foot shop called Fashion 21.",
+      "origin_place": "5637 North Figueroa Street, Highland Park",
+      "lat": null,
+      "lon": null,
+      "scale": [
+        {
+          "year": 2019,
+          "metric": "employees",
+          "value": 43000,
+          "source": "https://en.wikipedia.org/wiki/Forever_21"
+        },
+        {
+          "year": 2025,
+          "metric": "locations",
+          "value": 540,
+          "source": "https://en.wikipedia.org/wiki/Forever_21"
+        }
+      ],
+      "fate": "Filed for bankruptcy in 2019 and again in 2025; its United States stores closed by 1 May 2025 and the name survives online.",
+      "precondition": "Needed the Korean-American garment trade downtown, which could copy a style in weeks.",
+      "is_chain": true,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Forever_21"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "los_angeles_clippers",
+      "name": "Los Angeles Clippers",
+      "category": "sports",
+      "tile_use": "commercial",
+      "founded_year": 1970,
+      "local_from_year": 1984,
+      "local_until_year": null,
+      "founders": "Moved from San Diego by owner Donald Sterling",
+      "what": "Basketball franchise, founded as the Buffalo Braves, that moved up from San Diego in 1984.",
+      "origin_place": "Los Angeles Memorial Sports Arena; Intuit Dome, Inglewood, since 2024",
+      "lat": null,
+      "lon": null,
+      "scale": [],
+      "fate": "Shared the downtown arena with the Lakers from 1999 to 2024. Null local_until_year means still here.",
+      "precondition": "Needed an owner based in Los Angeles and an empty Sports Arena.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": "navy blue, ember red, Pacific blue and silver",
+        "hex": [],
+        "source": "https://en.wikipedia.org/wiki/Los_Angeles_Clippers"
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Los_Angeles_Clippers"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "california_pizza_kitchen",
+      "name": "California Pizza Kitchen",
+      "category": "food_chain",
+      "tile_use": "commercial",
+      "founded_year": 1985,
+      "local_from_year": 1985,
+      "local_until_year": null,
+      "founders": "Rick Rosenfield and Larry Flax",
+      "what": "Pizza restaurant opened on Beverly Drive in Beverly Hills by two lawyers, which made barbecue-chicken pizza a national dish.",
+      "origin_place": "Beverly Drive, Beverly Hills",
+      "lat": null,
+      "lon": null,
+      "scale": [
+        {
+          "year": 1992,
+          "metric": "locations",
+          "value": 26,
+          "source": "https://en.wikipedia.org/wiki/California_Pizza_Kitchen"
+        },
+        {
+          "year": 2023,
+          "metric": "locations",
+          "value": 184,
+          "source": "https://en.wikipedia.org/wiki/California_Pizza_Kitchen"
+        }
+      ],
+      "fate": "PepsiCo bought two-thirds of it in 1992. Now based in Costa Mesa. Null local_until_year means the chain still trades here; the year its head office left Los Angeles was not found.",
+      "precondition": "Needed Beverly Hills diners and the California-cuisine fashion of the 1980s.",
+      "is_chain": true,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/California_Pizza_Kitchen"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "aecom",
+      "name": "AECOM",
+      "category": "services",
+      "tile_use": "office",
+      "founded_year": 1990,
+      "local_from_year": 1990,
+      "local_until_year": 2021,
+      "founders": "Formed out of Ashland Technology",
+      "what": "Engineering and infrastructure consultancy formed in 1990 around the Los Angeles architects DMJM.",
+      "origin_place": "Los Angeles",
+      "lat": null,
+      "lon": null,
+      "scale": [],
+      "fate": "Announced in August 2021 that its global headquarters would move from Los Angeles to Dallas.",
+      "precondition": "Needed the city's engineering firms, built up on freeways, aerospace and public works.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/AECOM"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "activision",
+      "name": "Activision",
+      "category": "tech",
+      "tile_use": "office",
+      "founded_year": 1979,
+      "local_from_year": 1992,
+      "local_until_year": null,
+      "founders": "David Crane, Alan Miller, Bob Whitehead and Jim Levy (1979); Bobby Kotick (Los Angeles era)",
+      "what": "Video-game publisher founded in Sunnyvale in 1979 and moved to Los Angeles when Bobby Kotick rescued it from bankruptcy.",
+      "origin_place": "2701 Olympic Boulevard, Santa Monica (headquarters)",
+      "lat": null,
+      "lon": null,
+      "scale": [],
+      "fate": "Kotick's group bought the company around 1991 and moved it; the source dates the return to the Activision name to 1992, the arrival year used here. Now part of Activision Blizzard. Null local_until_year means still here.",
+      "precondition": "Needed cheaper offices and Hollywood talent and licences.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Activision"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "skechers",
+      "name": "Skechers",
+      "category": "manufacturing",
+      "tile_use": "office",
+      "founded_year": 1992,
+      "local_from_year": 1992,
+      "local_until_year": null,
+      "founders": "Robert Greenberg",
+      "what": "Footwear company founded in Manhattan Beach in 1992 by the founder of LA Gear.",
+      "origin_place": "Manhattan Beach",
+      "lat": null,
+      "lon": null,
+      "scale": [
+        {
+          "year": 2024,
+          "metric": "locations",
+          "value": 5296,
+          "source": "https://en.wikipedia.org/wiki/Skechers"
+        },
+        {
+          "year": 2024,
+          "metric": "employees",
+          "value": 20100,
+          "source": "https://en.wikipedia.org/wiki/Skechers"
+        },
+        {
+          "year": 2024,
+          "metric": "revenue_usd",
+          "value": 8970000000,
+          "source": "https://en.wikipedia.org/wiki/Skechers"
+        }
+      ],
+      "fate": "Went public in 1999; Wikipedia's 2026 text lists 3G Capital as parent. Null local_until_year means still headquartered here.",
+      "precondition": "Needed the South Bay's beach style and the ports for imported shoes.",
+      "is_chain": true,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Skechers"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "cbre",
+      "name": "CBRE (Coldwell Banker Commercial)",
+      "category": "services",
+      "tile_use": "office",
+      "founded_year": null,
+      "local_from_year": null,
+      "local_until_year": 2020,
+      "founders": "Colbert Coldwell (San Francisco, 1906, as Tucker, Lynch & Coldwell)",
+      "what": "Commercial real-estate brokerage with San Francisco roots that had its global headquarters in Los Angeles until 2020.",
+      "origin_place": "Los Angeles",
+      "lat": null,
+      "lon": null,
+      "scale": [],
+      "fate": "Sears sold Coldwell Banker's commercial arm to a buyout group in 1989. CBRE moved its headquarters from Los Angeles to Dallas in 2020. The year the head office came to Los Angeles was not found, so local_from_year is null; the importer will fall back on 1906, which is the San Francisco founding and should be corrected before use. (Founded 1906 elsewhere; Los Angeles arrival year not found, so it is left out of the game.)",
+      "precondition": "Needed the West Coast's largest office and industrial property market.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/CBRE_Group"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "la_galaxy",
+      "name": "LA Galaxy",
+      "category": "sports",
+      "tile_use": "commercial",
+      "founded_year": 1994,
+      "local_from_year": 1996,
+      "local_until_year": null,
+      "founders": "Major League Soccer charter club; owned by Anschutz Entertainment Group",
+      "what": "Soccer club that began play in 1996 as one of the league's ten original teams.",
+      "origin_place": "Rose Bowl, Pasadena (1996-2002); Dignity Health Sports Park, Carson, since 2003",
+      "lat": null,
+      "lon": null,
+      "scale": [],
+      "fate": "Null local_until_year means still here.",
+      "precondition": "Needed the 1994 World Cup's success at the Rose Bowl.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/LA_Galaxy"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "spacex",
+      "name": "SpaceX",
+      "category": "manufacturing",
+      "tile_use": "industrial",
+      "founded_year": 2002,
+      "local_from_year": 2002,
+      "local_until_year": null,
+      "founders": "Elon Musk",
+      "what": "Rocket company founded on 14 March 2002 in an El Segundo warehouse; it builds Falcon rockets and Dragon capsules at Hawthorne.",
+      "origin_place": "El Segundo (2002); Hawthorne",
+      "lat": null,
+      "lon": null,
+      "scale": [
+        {
+          "year": 2026,
+          "metric": "employees",
+          "value": 22621,
+          "source": "https://en.wikipedia.org/wiki/SpaceX"
+        },
+        {
+          "year": 2025,
+          "metric": "revenue_usd",
+          "value": 18700000000,
+          "source": "https://en.wikipedia.org/wiki/SpaceX"
+        }
+      ],
+      "fate": "Moved its headquarters to Starbase, Texas, in 2024, but the Hawthorne factory still builds and operates Falcon and Dragon. Null local_until_year means still operating here.",
+      "precondition": "Needed the South Bay's aerospace engineers, suppliers and empty aircraft plants.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/SpaceX"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "riot_games",
+      "name": "Riot Games",
+      "category": "tech",
+      "tile_use": "office",
+      "founded_year": 2006,
+      "local_from_year": 2006,
+      "local_until_year": null,
+      "founders": "Brandon Beck and Marc Merrill",
+      "what": "Video-game developer founded in Santa Monica in September 2006 to make League of Legends.",
+      "origin_place": "Santa Monica (2006); West Los Angeles campus from 2015",
+      "lat": null,
+      "lon": null,
+      "scale": [
+        {
+          "year": 2024,
+          "metric": "employees",
+          "value": 4200,
+          "source": "https://en.wikipedia.org/wiki/Riot_Games"
+        }
+      ],
+      "fate": "Owned by Tencent since 2011. Null local_until_year means still headquartered here.",
+      "precondition": "Needed the Westside's game studios and university graduates.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Riot_Games"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "hulu",
+      "name": "Hulu",
+      "category": "tech",
+      "tile_use": "office",
+      "founded_year": 2007,
+      "local_from_year": 2007,
+      "local_until_year": null,
+      "founders": "Joint venture of News Corporation and NBC Universal",
+      "what": "Streaming television service set up in 2007 and launched to the public in March 2008.",
+      "origin_place": "Los Angeles and Santa Monica",
+      "lat": null,
+      "lon": null,
+      "scale": [],
+      "fate": "Now wholly part of Disney. Null local_until_year means still here.",
+      "precondition": "Needed the studios that owned the programmes.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Hulu"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "snap_inc",
+      "name": "Snap Inc. (Snapchat)",
+      "category": "tech",
+      "tile_use": "office",
+      "founded_year": 2011,
+      "local_from_year": 2011,
+      "local_until_year": null,
+      "founders": "Evan Spiegel, Bobby Murphy and Reggie Brown",
+      "what": "Maker of the Snapchat app, founded in September 2011; its offices around Venice Beach helped give the Westside the name 'Silicon Beach'.",
+      "origin_place": "Venice; headquarters now in Santa Monica",
+      "lat": null,
+      "lon": null,
+      "scale": [
+        {
+          "year": 2025,
+          "metric": "employees",
+          "value": 5261,
+          "source": "https://en.wikipedia.org/wiki/Snap_Inc."
+        },
+        {
+          "year": 2025,
+          "metric": "revenue_usd",
+          "value": 5930000000,
+          "source": "https://en.wikipedia.org/wiki/Snap_Inc."
+        }
+      ],
+      "fate": "Renamed Snap Inc. in 2016. Null local_until_year means still headquartered here.",
+      "precondition": "Needed a beach district with cheap creative offices and nearby universities.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Snap_Inc."
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "dollar_shave_club",
+      "name": "Dollar Shave Club",
+      "category": "retail",
+      "tile_use": "office",
+      "founded_year": 2011,
+      "local_from_year": 2011,
+      "local_until_year": 2025,
+      "founders": "Michael Dubin and Mark Levine",
+      "what": "Mail-order razor subscription business started in Venice on 18 January 2011.",
+      "origin_place": "Venice",
+      "lat": null,
+      "lon": null,
+      "scale": [],
+      "fate": "Unilever paid a reported $1 billion for it in July 2016 and sold a majority to Nexus Capital in 2023. In February 2025 it announced a move of its headquarters to Durham, North Carolina.",
+      "precondition": "Needed online video marketing and the start-up incubator Science Inc.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Dollar_Shave_Club"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "los_angeles_chargers",
+      "name": "Los Angeles Chargers",
+      "category": "sports",
+      "tile_use": "commercial",
+      "founded_year": 1959,
+      "local_from_year": 2017,
+      "local_until_year": null,
+      "founders": "Owned by Dean Spanos",
+      "what": "Football team founded in Los Angeles in 1959 that played one season here, spent 56 in San Diego and came back in 2017.",
+      "origin_place": "StubHub Center, Carson (2017-19); SoFi Stadium, Inglewood, from 2020",
+      "lat": null,
+      "lon": null,
+      "scale": [],
+      "fate": "local_from_year is the 2017 return; the club also played its first season, 1960, in Los Angeles. Null local_until_year means still here.",
+      "precondition": "Needed the new Inglewood stadium to share.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": "powder blue, sunshine gold and white",
+        "hex": [],
+        "source": "https://en.wikipedia.org/wiki/Los_Angeles_Chargers"
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Los_Angeles_Chargers"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "lafc",
+      "name": "Los Angeles FC",
+      "category": "sports",
+      "tile_use": "commercial",
+      "founded_year": 2014,
+      "local_from_year": 2018,
+      "local_until_year": null,
+      "founders": "An ownership group granted an expansion franchise",
+      "what": "Major League Soccer club established on 30 October 2014 that began play in 2018.",
+      "origin_place": "BMO Stadium, Exposition Park",
+      "lat": null,
+      "lon": null,
+      "scale": [],
+      "fate": "Played its first league match on 4 March 2018. Null local_until_year means still here.",
+      "precondition": "Needed a soccer-specific stadium beside the Coliseum.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Los_Angeles_FC"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "irvine_company",
+      "name": "The Irvine Company",
+      "category": "developer",
+      "tile_use": "office",
+      "founded_year": 1864,
+      "local_from_year": 1864,
+      "local_until_year": null,
+      "founders": "James Irvine, Llewellyn Bixby, Benjamin Flint and Thomas Flint",
+      "what": "Owner and master-planner of the Irvine Ranch in Orange County, incorporated by James Irvine II in 1894.",
+      "origin_place": "Irvine Ranch, Orange County; headquarters in Newport Beach",
+      "lat": null,
+      "lon": null,
+      "scale": [],
+      "fate": "Sold land for the University of California's Irvine campus in the 1960s and planned the city around it; now wholly owned by Donald Bren. Most of the ranch lies beyond 30 miles from downtown Los Angeles, so it only reaches the edge of the map. Null local_until_year means still operating.",
+      "precondition": "Needed a Spanish-era ranch kept in one piece until the freeways reached it.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Irvine_Company"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "capitol_milling_company",
+      "name": "Capitol Milling Company",
+      "category": "manufacturing",
+      "tile_use": "industrial",
+      "founded_year": 1883,
+      "local_from_year": 1883,
+      "local_until_year": 1998,
+      "founders": "Jacob Loew, son-in-law of Harris Newmark, later with his nephew Herman Levi",
+      "what": "Flour mill at the edge of today's Chinatown, on a mill site dating from the pueblo era, run by one family for more than a century.",
+      "origin_place": "1231 North Spring Street",
+      "lat": null,
+      "lon": null,
+      "scale": [],
+      "fate": "Sources disagree on the first mill here: the Pacific Coast Architecture Database says the business started on the site in 1831, the Jewish Journal says Abel Stearns built the mill in the 1830s, and a search summary cites 1838 and the 1850s. The firm date is 1883, when Loew bought it and the main building went up (architects Morgan and Walls); that is the founding year used. Descendants ran it until production ended in 1998, when it was called the oldest family-run business in the city. The business went to ConAgra (2000 per one source) and the buildings to the Riboli family of San Antonio Winery.",
+      "precondition": "Needed water power from the pueblo's ditches and grain from the surrounding valleys.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://pcad.lib.washington.edu/building/3475",
+        "https://jewishjournal.com/culture/222132/will-capitol-milling-building-become-grist-downtown-redevelopment/"
+      ],
+      "confidence": "medium"
+    }
+  ]
+}

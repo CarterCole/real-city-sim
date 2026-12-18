@@ -1,0 +1,3672 @@
+{
+  "projects": [
+    {
+      "id": "fec_railway_miami",
+      "name": "Florida East Coast Railway reaches Miami",
+      "kind": "railroad",
+      "osm_ref": null,
+      "first_open_year": 1896,
+      "completed_year": 1904,
+      "miles": null,
+      "cost_nominal_usd": null,
+      "cost_year": null,
+      "cost_note": "No construction cost for the West Palm Beach-Miami extension was found in a fetched source, so cost is null. Flagler paid for it himself; in exchange Julia Tuttle and William Brickell gave him half of their holdings north and south of the Miami River, and Tuttle a further 50 acres for shops and yards (Wikipedia, Florida East Coast Railway). Track reached the site of downtown Miami on April 15, 1896. Mileage West Palm Beach-Miami not confirmed in a fetched source, so miles is null; the 1903 extension was 12 miles to the Cutler Ridge lowlands and the line reached Homestead in 1904.",
+      "funding": "Private: Henry M. Flagler, in exchange for land grants from Julia Tuttle and William and Mary Brickell.",
+      "lat": 25.7775,
+      "lon": -80.1958,
+      "segments": [
+        {
+          "name": "West Palm Beach to Miami (track reached the Miami River April 15, 1896)",
+          "opened_year": 1896,
+          "miles": null,
+          "cost_nominal_usd": null,
+          "source": "https://en.wikipedia.org/wiki/Florida_East_Coast_Railway"
+        },
+        {
+          "name": "Miami southwest 12 miles toward Cutler Ridge",
+          "opened_year": 1903,
+          "miles": 12.0,
+          "cost_nominal_usd": null,
+          "source": "https://en.wikipedia.org/wiki/Florida_East_Coast_Railway"
+        },
+        {
+          "name": "Extension to Homestead",
+          "opened_year": 1904,
+          "miles": null,
+          "cost_nominal_usd": null,
+          "source": "https://en.wikipedia.org/wiki/Overseas_Railroad"
+        }
+      ],
+      "why_it_mattered": "Henry Flagler's railroad is the reason there is a city: Julia Tuttle and the Brickells gave him land to bring the line to the Miami River, the first train arrived in April 1896 and the city incorporated that July. Direction: the main line leaves the city centre to the NORTH along the coastal ridge toward Fort Lauderdale and Jacksonville; the 1903-04 extension leaves to the SOUTH-SOUTHWEST toward Cutler and Homestead.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Florida_East_Coast_Railway",
+        "https://en.wikipedia.org/wiki/MiamiCentral",
+        "https://en.wikipedia.org/wiki/Overseas_Railroad"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "fec_key_west_extension",
+      "name": "FEC Key West Extension (Overseas Railroad)",
+      "kind": "railroad",
+      "osm_ref": null,
+      "first_open_year": 1912,
+      "completed_year": 1912,
+      "miles": null,
+      "cost_nominal_usd": 20000000,
+      "cost_year": 1912,
+      "cost_note": "Wikipedia (Overseas Railroad) gives 'more than $20 million' for the whole extension, built 1905-1912 with up to 4,000 men at a time; the figure is a floor, not an audited total, and other accounts give higher numbers that I did not fetch. First train reached Key West January 22, 1912. Total route miles not stated on the fetched page (it says only that Key West is 128 miles beyond the end of the peninsula), so miles is null. Sale price of the wrecked line to the state after 1935 not found.",
+      "funding": "Private: Henry M. Flagler / Florida East Coast Railway.",
+      "lat": null,
+      "lon": null,
+      "segments": [
+        {
+          "name": "Homestead to Key West, first through train January 22, 1912",
+          "opened_year": 1912,
+          "miles": null,
+          "cost_nominal_usd": 20000000,
+          "source": "https://en.wikipedia.org/wiki/Overseas_Railroad"
+        }
+      ],
+      "why_it_mattered": "Flagler pushed his railroad from Homestead across the Keys to Key West, making Miami the mainland base for a seven-year construction job and a through route to Havana ferries. The 1935 Labor Day hurricane destroyed it and the state rebuilt the roadbed as the Overseas Highway. Direction: leaves the city centre to the SOUTH-SOUTHWEST through Homestead (only the mainland part to Florida City is on the map).",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Overseas_Railroad"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "fec_double_track_1925",
+      "name": "FEC Miami Belt Line, Hialeah yard and double-tracking",
+      "kind": "railroad",
+      "osm_ref": null,
+      "first_open_year": 1923,
+      "completed_year": 1926,
+      "miles": null,
+      "cost_nominal_usd": null,
+      "cost_year": null,
+      "cost_note": "No cost found, so cost is null. Wikipedia (Florida East Coast Railway): Miami Belt Line built 1923 from Little River through Hialeah to Larkin near Kendall, with a yard at Hialeah; main line double-tracked Jacksonville-Miami in 1926 with automatic block signals (the brief says 1925; the page says 1926, which I used). By the end of 1926 there were 12 passenger trains a day from Jacksonville. The railway went into receivership by September 1931.",
+      "funding": "Private: Florida East Coast Railway (Flagler System).",
+      "lat": null,
+      "lon": null,
+      "segments": [
+        {
+          "name": "Miami Belt Line, Little River-Hialeah-Larkin",
+          "opened_year": 1923,
+          "miles": null,
+          "cost_nominal_usd": null,
+          "source": "https://en.wikipedia.org/wiki/Florida_East_Coast_Railway"
+        },
+        {
+          "name": "Main line double track Jacksonville to Miami",
+          "opened_year": 1926,
+          "miles": null,
+          "cost_nominal_usd": null,
+          "source": "https://en.wikipedia.org/wiki/Florida_East_Coast_Railway"
+        }
+      ],
+      "why_it_mattered": "During the land boom the single-track FEC choked on building materials. It built a freight belt line round the west side of the city through Hialeah in 1923 and double-tracked the whole main line from Jacksonville in 1926, just as the boom ended. Direction: main line NORTH from the city centre; the Belt Line loops from Little River in the north, WEST through Hialeah, and back to the main line near Kendall in the southwest.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Florida_East_Coast_Railway"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "seaboard_air_line_miami",
+      "name": "Seaboard Air Line extension to Miami (Seaboard-All Florida Railway)",
+      "kind": "railroad",
+      "osm_ref": null,
+      "first_open_year": 1927,
+      "completed_year": 1927,
+      "miles": 70.0,
+      "cost_nominal_usd": null,
+      "cost_year": null,
+      "cost_note": "No construction cost found (searched; Wikipedia's Seaboard-All Florida Railway and Miami Subdivision pages give none), so cost is null. Miles = roughly 70 from West Palm Beach to Miami (Miami Subdivision page, by milepost; a 1927 Miami News account also says 70 miles). Seaboard-All Florida Railway organized June 1925, contractor Foley Brothers of St. Paul; extension complete late 1926; first passenger train, the Orange Blossom Special with president S. Davies Warfield aboard, reached Miami January 8, 1927. Homestead branch from Hialeah built by end of 1927. The Miami passenger station at 2210 NW 7th Avenue, Allapattah, opened 1927 (building 1930) and closed June 19, 1978. LATER SALE (not a construction cost): CSX sold West Palm Beach-Miami to the Florida DOT in May 1988 for $264 million.",
+      "funding": "Private: Seaboard Air Line Railway through its subsidiary Seaboard-All Florida Railway.",
+      "lat": 25.7983,
+      "lon": -80.2075,
+      "segments": [
+        {
+          "name": "West Palm Beach to Miami (Allapattah station), first train January 8, 1927",
+          "opened_year": 1927,
+          "miles": 70.0,
+          "cost_nominal_usd": null,
+          "source": "https://en.wikipedia.org/wiki/Miami_Subdivision"
+        },
+        {
+          "name": "Hialeah to Homestead branch",
+          "opened_year": 1927,
+          "miles": null,
+          "cost_nominal_usd": null,
+          "source": "https://en.wikipedia.org/wiki/Miami_Subdivision"
+        }
+      ],
+      "why_it_mattered": "Gave Miami a second trunk railroad and broke the FEC monopoly just as the boom collapsed; it runs inland through Opa-locka and Hialeah, and the same track now carries Tri-Rail and Amtrak. Direction: leaves the city centre to the NORTHWEST (Allapattah, Hialeah) then north; the Homestead branch leaves Hialeah to the SOUTHWEST.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Miami_Subdivision",
+        "https://en.wikipedia.org/wiki/Seaboard%E2%80%93All_Florida_Railway",
+        "https://en.wikipedia.org/wiki/Miami_station_(Seaboard_Air_Line_Railroad)"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "amtrak_miami_station",
+      "name": "Amtrak Miami station (Hialeah yards)",
+      "kind": "railroad",
+      "osm_ref": null,
+      "first_open_year": 1978,
+      "completed_year": 1978,
+      "miles": null,
+      "cost_nominal_usd": 5700000,
+      "cost_year": 1978,
+      "cost_note": "$5.7 million station project (station, 269-car lot, two 2,000-foot platforms) per Wikipedia. Construction began May 13, 1977; opened June 20, 1978.",
+      "funding": "Amtrak (federal).",
+      "lat": 25.8497,
+      "lon": -80.2581,
+      "segments": [],
+      "why_it_mattered": "When the old Seaboard depot in Allapattah closed, intercity trains moved out to a new station by the Hialeah yards, leaving the city centre without a long-distance station.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Miami_station_(Amtrak)",
+        "https://en.wikipedia.org/wiki/Miami_station_(Seaboard_Air_Line_Railroad)"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "tri_rail",
+      "name": "Tri-Rail commuter rail",
+      "kind": "transit",
+      "osm_ref": null,
+      "first_open_year": 1989,
+      "completed_year": 2024,
+      "miles": 67.0,
+      "cost_nominal_usd": 264000000,
+      "cost_year": 1988,
+      "cost_note": "Cost field = the $264 million the Florida DOT paid CSX in May 1988 for the West Palm Beach-Miami Airport line (Wikipedia, Miami Subdivision); it is a purchase price, not a construction cost. Service began January 9, 1989 on 67 miles, West Palm Beach to Hialeah Market. Extended to Mangonia Park and Miami Airport in 1998; early-2000s improvement programme budgeted at $84.8 million; double track Mangonia Park-Miami Airport finished 2006-2007; Miami Intermodal Center station April 2015; Downtown Miami Link into MiamiCentral opened January 13, 2024 at about $70 million of local money.",
+      "funding": "State of Florida (FDOT bought the corridor), federal grants, and Miami-Dade, Broward and Palm Beach counties; fares.",
+      "lat": 25.7967,
+      "lon": -80.2614,
+      "segments": [
+        {
+          "name": "West Palm Beach to Hialeah Market, opened January 9, 1989",
+          "opened_year": 1989,
+          "miles": 67.0,
+          "cost_nominal_usd": null,
+          "source": "https://en.wikipedia.org/wiki/Tri-Rail"
+        },
+        {
+          "name": "Extensions to Mangonia Park and Miami Airport",
+          "opened_year": 1998,
+          "miles": null,
+          "cost_nominal_usd": null,
+          "source": "https://en.wikipedia.org/wiki/Tri-Rail"
+        },
+        {
+          "name": "Double-tracking Mangonia Park to Miami Airport complete",
+          "opened_year": 2007,
+          "miles": null,
+          "cost_nominal_usd": null,
+          "source": "https://en.wikipedia.org/wiki/Tri-Rail"
+        },
+        {
+          "name": "Downtown Miami Link to MiamiCentral, opened January 13, 2024",
+          "opened_year": 2024,
+          "miles": null,
+          "cost_nominal_usd": 70000000,
+          "source": "https://en.wikipedia.org/wiki/Tri-Rail"
+        }
+      ],
+      "why_it_mattered": "South Florida's commuter railroad, started as a temporary measure while I-95 was widened and then kept. It runs on the old Seaboard line the state bought from CSX, linking Miami's airport to Fort Lauderdale and West Palm Beach. Direction: leaves toward the NORTH-NORTHWEST from the airport/Hialeah.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Tri-Rail",
+        "https://en.wikipedia.org/wiki/Miami_Subdivision",
+        "https://en.wikipedia.org/wiki/MiamiCentral"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "brightline_miamicentral",
+      "name": "Brightline and MiamiCentral station",
+      "kind": "railroad",
+      "osm_ref": null,
+      "first_open_year": 2018,
+      "completed_year": 2023,
+      "miles": null,
+      "cost_nominal_usd": null,
+      "cost_year": null,
+      "cost_note": "No single construction cost for the Miami-West Palm Beach phase or for MiamiCentral station was found in a fetched source; Wikipedia says the project was put at $1.5 billion when announced in 2012 and that the Miami-Cocoa corridor needed more than $1.5 billion of upgrades, with $1.75 billion raised in April 2019 for the Orlando extension. Because none of these is a clean cost of the built Miami phase, cost is null. MiamiCentral: 9-acre site, about 3 million sq ft of mixed-use development; preparatory work August 2014, main construction mid-2015. Fort Lauderdale-West Palm Beach opened January 13, 2018; Miami May 19, 2018; Aventura December 24, 2022; Orlando September 22, 2023.",
+      "funding": "Private: Florida East Coast Industries / Fortress (All Aboard Florida), financed largely with tax-exempt private activity bonds.",
+      "lat": 25.7775,
+      "lon": -80.1958,
+      "segments": [
+        {
+          "name": "Fort Lauderdale to West Palm Beach",
+          "opened_year": 2018,
+          "miles": null,
+          "cost_nominal_usd": null,
+          "source": "https://en.wikipedia.org/wiki/Brightline"
+        },
+        {
+          "name": "Miami (MiamiCentral) to Fort Lauderdale, opened May 19, 2018",
+          "opened_year": 2018,
+          "miles": null,
+          "cost_nominal_usd": null,
+          "source": "https://en.wikipedia.org/wiki/Brightline"
+        },
+        {
+          "name": "Aventura station",
+          "opened_year": 2022,
+          "miles": null,
+          "cost_nominal_usd": null,
+          "source": "https://en.wikipedia.org/wiki/Brightline"
+        },
+        {
+          "name": "Extension to Orlando",
+          "opened_year": 2023,
+          "miles": null,
+          "cost_nominal_usd": null,
+          "source": "https://en.wikipedia.org/wiki/Brightline"
+        }
+      ],
+      "why_it_mattered": "The first privately built intercity passenger railroad in the US in a century put trains back on the FEC and a station back on the site of Flagler's 1896 terminal, with towers built over the tracks. Direction: leaves the city centre to the NORTH on the FEC line.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Brightline",
+        "https://en.wikipedia.org/wiki/MiamiCentral"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "government_cut",
+      "name": "Government Cut",
+      "kind": "port",
+      "osm_ref": null,
+      "first_open_year": 1905,
+      "completed_year": 1905,
+      "miles": null,
+      "cost_nominal_usd": null,
+      "cost_year": null,
+      "cost_note": "No cost found (searched govinfo and histories without a confirmed Miami line item), so cost is null. Authorized by Congress in 1902 (House Rivers and Harbors Committee approval June 13, 1902); dredging began 1903 and finished in summer 1905. Original depth and width not stated on the fetched page.",
+      "funding": "Federal (US Army Corps of Engineers, Rivers and Harbors appropriation).",
+      "lat": 25.7631,
+      "lon": -80.1323,
+      "segments": [],
+      "why_it_mattered": "A channel cut straight through the southern tip of the Miami Beach peninsula gave ships a direct way into Biscayne Bay instead of the shallow route round Cape Florida; its spoil made Fisher Island and, later, the islands the port stands on.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Government_Cut"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "miami_river_dredging",
+      "name": "Miami River dredging and removal of the rapids",
+      "kind": "port",
+      "osm_ref": null,
+      "first_open_year": 1908,
+      "completed_year": 1912,
+      "miles": null,
+      "cost_nominal_usd": null,
+      "cost_year": null,
+      "cost_note": "No cost found, so cost is null. Wikipedia (Miami River): modification began with the railway's arrival in 1896; the rapids at the head of the South Fork were removed in 1908; the Miami Canal was opened into the river in March 1912 and the silt it released meant the lower river had to be dredged three times in two years. completed_year is the 1912 canal connection; later federal deepening of the river channel (1930s) was not confirmed in a fetched source.",
+      "funding": "Private (Flagler's Florida East Coast interests) at first, then state drainage funds and federal river and harbor money.",
+      "lat": 25.7705,
+      "lon": -80.1851,
+      "segments": [],
+      "why_it_mattered": "Flagler and then the government dredged the river mouth and channel so schooners and later freighters could reach warehouses upstream; blasting out the rapids and joining the Miami Canal turned a clear spring-fed stream into a working harbour and a drain for the Everglades.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Miami_River_(Florida)"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "miami_city_docks",
+      "name": "Old Port of Miami (municipal docks on the bayfront)",
+      "kind": "port",
+      "osm_ref": null,
+      "first_open_year": null,
+      "completed_year": null,
+      "miles": null,
+      "cost_nominal_usd": null,
+      "cost_year": null,
+      "cost_note": "NOT SOURCED: opening year and cost of the city-built bayfront piers were not found in any page I could fetch (the PortMiami Wikipedia page gives only the early-1900s dredging and the 1960 decision to move). Years and cost are null rather than guessed. Operations moved to Dodge Island in the mid-1960s.",
+      "funding": "City of Miami (per general histories; not confirmed in a fetched source).",
+      "lat": 25.785,
+      "lon": -80.186,
+      "segments": [],
+      "why_it_mattered": "Before Dodge Island the port was a row of piers along Biscayne Boulevard where Bicentennial (Museum) Park is now, served by an FEC spur; the P&O steamers to Havana and Nassau and the first cruise ships sailed from here.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/PortMiami",
+        "https://www.miamidade.gov/portmiami/library/2035-master-plan/introduction-sec-1.pdf"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "dodge_island_seaport",
+      "name": "Dodge Island seaport (new Port of Miami)",
+      "kind": "port",
+      "osm_ref": null,
+      "first_open_year": 1964,
+      "completed_year": 1964,
+      "miles": null,
+      "cost_nominal_usd": null,
+      "cost_year": null,
+      "cost_note": "No construction cost or bond amount found (searched; neither Wikipedia nor the port's 2035 master plan introduction gives one), so cost is null. Dade County Resolution 4830 of April 5, 1960 and City of Miami Resolution 31837 of April 6, 1960 approved the port; operations moved once the seawalls, administration building and the vehicle and railroad bridge were complete; Wikipedia gives the opening as October 4, 1964. Later filling joined Lummus and Sam's islands to Dodge Island. Later works with figures: $40 million South Harbor expansion finished 2006; on-port rail reconnection estimated at $46.9 million (2011: $22 million federal TIGER grant, FEC $10.9 million, FDOT $10.9 million, port $4.8 million).",
+      "funding": "Dade County (seaport department, revenue and general obligation bonds) with the City of Miami contributing the land.",
+      "lat": 25.7742,
+      "lon": -80.1711,
+      "segments": [
+        {
+          "name": "Dodge Island port opened",
+          "opened_year": 1964,
+          "miles": null,
+          "cost_nominal_usd": null,
+          "source": "https://en.wikipedia.org/wiki/PortMiami"
+        },
+        {
+          "name": "South Harbor expansion",
+          "opened_year": 2006,
+          "miles": null,
+          "cost_nominal_usd": 40000000,
+          "source": "https://en.wikipedia.org/wiki/PortMiami"
+        },
+        {
+          "name": "Port rail reconnection (groundbreaking July 15, 2011)",
+          "opened_year": 2011,
+          "miles": null,
+          "cost_nominal_usd": 46900000,
+          "source": "https://en.wikipedia.org/wiki/PortMiami"
+        }
+      ],
+      "why_it_mattered": "City and county agreed to move the port off the downtown bayfront onto spoil islands in the bay, joined to the mainland by a road and rail bridge. That freed the waterfront for parks and gave Miami the room to become the world's busiest cruise port.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/PortMiami",
+        "https://en.wikipedia.org/wiki/Dodge_Island",
+        "https://www.miamidade.gov/portmiami/library/2035-master-plan/introduction-sec-1.pdf"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "portmiami_cruise_terminals",
+      "name": "PortMiami cruise terminals",
+      "kind": "port",
+      "osm_ref": null,
+      "first_open_year": 1964,
+      "completed_year": 2025,
+      "miles": null,
+      "cost_nominal_usd": 300000000,
+      "cost_year": 2019,
+      "cost_note": "Cost field = the $300 million contract for MSC's Terminal AA (finalized September 19, 2019; construction from March 2022; inaugurated April 5, 2025), the largest single terminal figure on the page. Others: Terminal V (Virgin) $150 million contract 2019, finished February 2022; Terminal A (Royal Caribbean) announced 2016, finished November 2018, cost not on the page; Terminal B (Norwegian) opened August 2021, cost not on the page; Terminal F (Carnival) finished February 14, 2023. No figures found for the 1960s-1990s terminals. first_open_year is the opening of Dodge Island.",
+      "funding": "Miami-Dade County seaport revenue bonds, repaid by the cruise lines through long-term leases; the newest terminals are largely financed by the lines themselves.",
+      "lat": 25.779,
+      "lon": -80.179,
+      "segments": [
+        {
+          "name": "Terminal A (Royal Caribbean)",
+          "opened_year": 2018,
+          "miles": null,
+          "cost_nominal_usd": null,
+          "source": "https://en.wikipedia.org/wiki/PortMiami"
+        },
+        {
+          "name": "Terminal B (Norwegian)",
+          "opened_year": 2021,
+          "miles": null,
+          "cost_nominal_usd": null,
+          "source": "https://en.wikipedia.org/wiki/PortMiami"
+        },
+        {
+          "name": "Terminal V (Virgin Voyages)",
+          "opened_year": 2022,
+          "miles": null,
+          "cost_nominal_usd": 150000000,
+          "source": "https://en.wikipedia.org/wiki/PortMiami"
+        },
+        {
+          "name": "Terminal AA (MSC)",
+          "opened_year": 2025,
+          "miles": null,
+          "cost_nominal_usd": 300000000,
+          "source": "https://en.wikipedia.org/wiki/PortMiami"
+        }
+      ],
+      "why_it_mattered": "Miami built the modern cruise industry: the lines that began with weekend runs to Nassau from the old docks grew into Carnival, Royal Caribbean and Norwegian, each of which now has its own terminal on Dodge Island.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/PortMiami"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "portmiami_deep_dredge",
+      "name": "PortMiami Deep Dredge",
+      "kind": "port",
+      "osm_ref": null,
+      "first_open_year": 2015,
+      "completed_year": 2015,
+      "miles": null,
+      "cost_nominal_usd": 205000000,
+      "cost_year": 2015,
+      "cost_note": "DISAGREEMENT: $205 million is the figure most reports give; a 2015 port presentation put the 'total current estimated cost' at $207,376,816.95; FreightWaves and NOAA coverage say $220 million. Wikipedia's Deep Dredge article gives a 'nominal price' of $180 million, with $120 million from the county and $17.5 million from the state as of December 2010, a $77 million state loan in 2011, and $75 million of federal money sought and then cut; it dates completion to July 2015. I used $205 million. Dredging began August 2013 (contractor Great Lakes Dredge & Dock, managed by the Army Corps) and completion was celebrated in September 2015. The port's presentation called it 'nearly 100% non-federal funding', advanced by the state and county; the split between them was not found. An earlier dredge in 1993 took the port to 43 feet.",
+      "funding": "Almost entirely non-federal: State of Florida and Miami-Dade County seaport funds, advanced so the Army Corps could manage the work.",
+      "lat": 25.765,
+      "lon": -80.145,
+      "segments": [],
+      "why_it_mattered": "Deepening the harbour to 50-52 feet let Miami take the larger ships coming through the widened Panama Canal, at the cost of heavy damage to nearby coral reef.",
+      "sources": [
+        "https://miamidade.gov/portmiami/press_releases/2015-09-18-big-ships-welcome.asp",
+        "https://www.freightwaves.com/news/portmiami-enters-big-ship-era-with-new-50-foot-harbor",
+        "https://www.freightwaves.com/news/noaa-portmiami-dredging-project-severely-damaged-coral-reef",
+        "https://en.wikipedia.org/wiki/PortMiami",
+        "https://en.wikipedia.org/wiki/PortMiami_Deep_Dredge_Project"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "port_of_miami_tunnel",
+      "name": "PortMiami Tunnel",
+      "kind": "tunnel",
+      "osm_ref": null,
+      "first_open_year": 2014,
+      "completed_year": 2014,
+      "miles": 0.8,
+      "cost_nominal_usd": 1000000000,
+      "cost_year": 2014,
+      "cost_note": "About $1 billion all-in per Wikipedia: $607 million design and construction, $195.1 million financing, $59.6 million insurance and maintenance during construction, $41.2 million reserves, $209.8 million state development cost. Public shares as listed there: State of Florida $650 million, Miami-Dade County $402 million, City of Miami $50 million; ten banks lent $341.5 million of senior debt. Built and operated by MAT Concessionaire LLC under a 30-year availability-payment concession. Construction began May 24, 2010; opened August 3, 2014. Length 4,200 feet (two tubes).",
+      "funding": "Public-private partnership: Florida DOT (largest share), Miami-Dade County and the City of Miami, with private finance from the concessionaire; no tolls.",
+      "lat": 25.769,
+      "lon": -80.156,
+      "segments": [],
+      "why_it_mattered": "Twin bored tubes under Government Cut connect the port on Dodge Island to the MacArthur Causeway and I-395, taking port trucks and cruise buses off downtown streets.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Port_of_Miami_Tunnel"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "collins_bridge",
+      "name": "Collins Bridge",
+      "kind": "bridge",
+      "osm_ref": null,
+      "first_open_year": 1913,
+      "completed_year": 1913,
+      "miles": 2.5,
+      "cost_nominal_usd": 150000,
+      "cost_year": 1913,
+      "cost_note": "'More than $150,000' per Wikipedia, so the field is a floor. John S. Collins ran out of money and Carl G. Fisher lent him $50,000 in 1911 in exchange for 200 acres of Miami Beach. Opened June 12, 1913. Replaced in the mid-1920s by the Venetian Causeway on the same line.",
+      "funding": "Private: John S. Collins and family, with a $50,000 loan from Carl Fisher; repaid from tolls.",
+      "lat": 25.7892,
+      "lon": -80.1891,
+      "segments": [],
+      "why_it_mattered": "A two-and-a-half-mile wooden toll bridge, the longest in the world when it opened, was the first fixed link to the barrier island and made Miami Beach possible. Carl Fisher's loan to finish it brought him the land he turned into a resort.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Collins_Bridge"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "county_causeway_macarthur",
+      "name": "County Causeway (MacArthur Causeway)",
+      "kind": "bridge",
+      "osm_ref": "FL A1A",
+      "first_open_year": 1920,
+      "completed_year": 1920,
+      "miles": 3.5,
+      "cost_nominal_usd": 600000,
+      "cost_year": 1916,
+      "cost_note": "Cost field = the $600,000 county bond issue voters approved on August 23, 1916 by about two to one (Miami-History.com); the final construction cost after the wartime delay was not found, so the real cost was probably higher. War Department approved the plans December 27, 1915; work began 1917 (Wikipedia), stopped for the war, and the causeway opened February 17, 1920. The westernmost and easternmost spans were replaced in the 1990s (eastbound bridges 1995, westbound 1997); cost of that not found.",
+      "funding": "Dade County general obligation bonds ($600,000, approved 1916).",
+      "lat": 25.7777,
+      "lon": -80.1642,
+      "segments": [],
+      "why_it_mattered": "The first free road to Miami Beach, built by the county on fill dredged from the ship channel, with the streetcar to the beach running along it. Renamed for General MacArthur in 1942, it carries FL A1A and is the port's road link.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/MacArthur_Causeway",
+        "https://miami-history.com/history-of-the-macarthur-causeway"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "venetian_causeway",
+      "name": "Venetian Causeway",
+      "kind": "bridge",
+      "osm_ref": null,
+      "first_open_year": 1926,
+      "completed_year": 1926,
+      "miles": 2.8,
+      "cost_nominal_usd": null,
+      "cost_year": null,
+      "cost_note": "No original construction cost found, so cost is null. DATE DISAGREEMENT: the Wikipedia articles on the causeway and on the Collins Bridge both say 1925, the brief says 1926 and a Miami Herald headline cited on the same Wikipedia page calls it the 'historic 1926 Venetian Causeway'; I kept 1926. Later: $29 million restoration, re-dedicated 1999; in 2023 the county began planning to replace 11 of the original bridges.",
+      "funding": "Private: the developers of the Venetian Islands, repaid by tolls; now owned by Miami-Dade County (the original company's name was not confirmed in a fetched source).",
+      "lat": 25.7911,
+      "lon": -80.165,
+      "segments": [
+        {
+          "name": "Restoration and bridge replacement, re-dedicated 1999",
+          "opened_year": 1999,
+          "miles": null,
+          "cost_nominal_usd": 29000000,
+          "source": "https://en.wikipedia.org/wiki/Venetian_Causeway"
+        }
+      ],
+      "why_it_mattered": "Built along the line of the worn-out Collins Bridge to sell the artificial Venetian Islands, it is the oldest causeway still standing across the bay and still collects a toll.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Venetian_Causeway",
+        "https://en.wikipedia.org/wiki/Collins_Bridge"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "seventy_ninth_street_causeway",
+      "name": "79th Street Causeway (John F. Kennedy Causeway)",
+      "kind": "bridge",
+      "osm_ref": "FL 934",
+      "first_open_year": null,
+      "completed_year": null,
+      "miles": null,
+      "cost_nominal_usd": null,
+      "cost_year": null,
+      "cost_note": "NOT SOURCED: the Wikipedia page for FL 934 gives no opening date or cost for the causeway, and I could not confirm the commonly cited late-1920s opening, so years and cost are null. The road as a whole (FL 934) is 13.1 miles from FL 826 to A1A; the number was assigned in 1983. A Florida DOT bridge document found by search speaks of two bridges having deteriorated 'since 1929', which fits a 1929 opening but could not be tied to this causeway with certainty.",
+      "funding": "Not confirmed.",
+      "lat": 25.849,
+      "lon": -80.156,
+      "segments": [],
+      "why_it_mattered": "The northern crossing of the bay, through North Bay Village to Normandy Isle, opened up the north end of Miami Beach.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/John_F._Kennedy_Causeway"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "rickenbacker_causeway",
+      "name": "Rickenbacker Causeway",
+      "kind": "bridge",
+      "osm_ref": null,
+      "first_open_year": 1947,
+      "completed_year": 1947,
+      "miles": 5.4,
+      "cost_nominal_usd": 6000000,
+      "cost_year": 1947,
+      "cost_note": "$6 million of county bonds, bought by financier Ed Ball (Wikipedia). Construction began 1941, stopped for the war, opened November 1947. In 1940 the Matheson heirs gave 808.8 acres for Crandon Park in exchange for the county building the causeway. The high-level William Powell Bridge and new adjoining spans opened in 1985 at $27 million.",
+      "funding": "Dade County revenue bonds ($6 million), repaid by tolls.",
+      "lat": 25.7336,
+      "lon": -80.1625,
+      "segments": [
+        {
+          "name": "Original causeway, opened November 1947",
+          "opened_year": 1947,
+          "miles": 5.4,
+          "cost_nominal_usd": 6000000,
+          "source": "https://en.wikipedia.org/wiki/Rickenbacker_Causeway"
+        },
+        {
+          "name": "William Powell Bridge (high-level replacement)",
+          "opened_year": 1985,
+          "miles": null,
+          "cost_nominal_usd": 27000000,
+          "source": "https://en.wikipedia.org/wiki/Rickenbacker_Causeway"
+        }
+      ],
+      "why_it_mattered": "Opened Virginia Key and Key Biscayne to cars. The county got Crandon Park from the Matheson family in return for building it, and the Seaquarium, Marine Stadium and the village of Key Biscayne all followed.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Rickenbacker_Causeway"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "broad_causeway",
+      "name": "Broad Causeway",
+      "kind": "bridge",
+      "osm_ref": "FL 922",
+      "first_open_year": 1951,
+      "completed_year": 1951,
+      "miles": null,
+      "cost_nominal_usd": null,
+      "cost_year": null,
+      "cost_note": "No cost found, so cost is null. Wikipedia: the causeway opened in 1951 and is named for Shepard Broad; the whole of FL 922 is 5.548 miles. It remains a toll crossing.",
+      "funding": "Built for Shepard Broad's Bay Harbor Islands and repaid by tolls (the financing was not detailed on the fetched page).",
+      "lat": 25.8907,
+      "lon": -80.1767,
+      "segments": [],
+      "why_it_mattered": "Shepard Broad built it to reach the town he was creating on two bay islands, Bay Harbor Islands, and it linked North Miami to Surfside and Bal Harbour.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Broad_Causeway"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "julia_tuttle_causeway",
+      "name": "Julia Tuttle Causeway (I-195)",
+      "kind": "bridge",
+      "osm_ref": "I 195",
+      "first_open_year": 1959,
+      "completed_year": 1961,
+      "miles": 4.4,
+      "cost_nominal_usd": 14000000,
+      "cost_year": 1959,
+      "cost_note": "'Nearly $14 million' for the causeway, single source (Interstate-Guide, I-195 Florida), which also gives construction start October 1957 and opening to traffic December 12, 1959. Wikipedia dates the opening of I-195 as a whole (with the Airport Expressway) to December 23, 1961; Interstate-Guide says December 22, 1961. Miles = I-195 as a whole (4.42 in the Wikipedia infobox, 4.708 in its text); the causeway itself is 2.5 miles.",
+      "funding": "Federal Interstate funds (90 percent) with the state share from the Florida State Road Department.",
+      "lat": 25.812,
+      "lon": -80.164,
+      "segments": [
+        {
+          "name": "Julia Tuttle Causeway opened December 12, 1959",
+          "opened_year": 1959,
+          "miles": 2.5,
+          "cost_nominal_usd": 14000000,
+          "source": "https://www.interstate-guide.com/i-195-fl/"
+        },
+        {
+          "name": "I-195 complete from I-95 to Alton Road, December 1961",
+          "opened_year": 1961,
+          "miles": 4.4,
+          "cost_nominal_usd": null,
+          "source": "https://en.wikipedia.org/wiki/Interstate_195_(Florida)"
+        }
+      ],
+      "why_it_mattered": "The first piece of Miami's expressway plan to be finished, a freeway-standard causeway from 36th Street to mid-Beach at 41st Street, later joined to I-95 and the airport expressway.",
+      "sources": [
+        "https://www.interstate-guide.com/i-195-fl/",
+        "https://en.wikipedia.org/wiki/Interstate_195_(Florida)",
+        "https://en.wikipedia.org/wiki/Florida_State_Road_112"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "brickell_avenue_bridge",
+      "name": "Brickell Avenue Bridge",
+      "kind": "bridge",
+      "osm_ref": "US 1",
+      "first_open_year": 1929,
+      "completed_year": 1995,
+      "miles": null,
+      "cost_nominal_usd": null,
+      "cost_year": null,
+      "cost_note": "No cost found for either bridge, so cost is null. Wikipedia: original bridge built 1929, replaced 1995; it opened for boats 4,990 times in 2010.",
+      "funding": "1929 bridge: state and county; 1995 bridge: Florida DOT with federal aid (shares not confirmed).",
+      "lat": 25.7698,
+      "lon": -80.1873,
+      "segments": [
+        {
+          "name": "Original bascule bridge",
+          "opened_year": 1929,
+          "miles": null,
+          "cost_nominal_usd": null,
+          "source": "https://en.wikipedia.org/wiki/Brickell_Avenue_Bridge"
+        },
+        {
+          "name": "Replacement bridge",
+          "opened_year": 1995,
+          "miles": null,
+          "cost_nominal_usd": null,
+          "source": "https://en.wikipedia.org/wiki/Brickell_Avenue_Bridge"
+        }
+      ],
+      "why_it_mattered": "The crossing at the mouth of the Miami River joins downtown to Brickell; the 1995 replacement with its Tequesta statue carries US 1 into what became the financial district.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Brickell_Avenue_Bridge"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "william_lehman_causeway",
+      "name": "William Lehman Causeway",
+      "kind": "bridge",
+      "osm_ref": "FL 856",
+      "first_open_year": 1983,
+      "completed_year": 1983,
+      "miles": 1.7,
+      "cost_nominal_usd": null,
+      "cost_year": null,
+      "cost_note": "No cost found, so cost is null. Wikipedia: causeway opened October 30, 1983; FL 856 is 1.704 miles.",
+      "funding": "Florida DOT.",
+      "lat": 25.9567,
+      "lon": -80.133,
+      "segments": [],
+      "why_it_mattered": "The last causeway built across the bay ties Aventura and its mall to Sunny Isles Beach.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/William_Lehman_Causeway"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "dixie_highway",
+      "name": "Dixie Highway",
+      "kind": "freeway",
+      "osm_ref": "US 1",
+      "first_open_year": 1915,
+      "completed_year": null,
+      "miles": null,
+      "cost_nominal_usd": null,
+      "cost_year": null,
+      "cost_note": "No cost: the Dixie Highway was a marked route assembled from county-built roads, not a single project, so cost is null. The Dixie Highway Association was organized in 1915 (Wikipedia infobox, established 1915); the date the route was passable into Miami was not confirmed in a fetched source. kind is 'freeway' only because the shape has no 'road' kind: it was an ordinary two-lane highway.",
+      "funding": "Dade County road bonds for the local sections; promoted privately by the Dixie Highway Association.",
+      "lat": null,
+      "lon": null,
+      "segments": [],
+      "why_it_mattered": "Carl Fisher's marked motor route from the Midwest ended at Miami and brought the first wave of car tourists; in the city it survives as US 1 (South Dixie Highway) and the Old Dixie alignments beside the FEC.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Dixie_Highway"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "tamiami_trail",
+      "name": "Tamiami Trail",
+      "kind": "freeway",
+      "osm_ref": "US 41",
+      "first_open_year": 1928,
+      "completed_year": 1928,
+      "miles": 284.0,
+      "cost_nominal_usd": 8000000,
+      "cost_year": 1928,
+      "cost_note": "$8 million for the whole Tampa-Miami road over 13 years (Wikipedia, Tamiami Trail), using 2.6 million sticks of dynamite; opened 1928. Barron Collier bankrolled the Collier County section in return for a county in his name. Miles = full length; only the eastern end is on the map. Later: $90 million state commitment in 2013 to raise 2.6 miles on bridges; 2019 $60 million federal grant matched by $43.5 million of state money to raise the remaining 6.5 miles. kind is 'freeway' only for want of a 'road' kind.",
+      "funding": "Dade County bonds for the eastern section from 1915, Barron Collier's private money in Collier County, and the State Road Department, which finished it.",
+      "lat": null,
+      "lon": null,
+      "segments": [
+        {
+          "name": "Tampa to Miami opened",
+          "opened_year": 1928,
+          "miles": 284.0,
+          "cost_nominal_usd": 8000000,
+          "source": "https://en.wikipedia.org/wiki/Tamiami_Trail"
+        },
+        {
+          "name": "First bridging of the eastern Trail for Everglades flow (state commitment)",
+          "opened_year": 2013,
+          "miles": 2.6,
+          "cost_nominal_usd": 90000000,
+          "source": "https://en.wikipedia.org/wiki/Tamiami_Trail"
+        }
+      ],
+      "why_it_mattered": "The first road across the Everglades joined Miami to Naples and Tampa. Its roadbed and borrow canal dammed the sheet flow of the glades, a mistake still being undone with bridges, and in the city it became SW 8th Street, Calle Ocho.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Tamiami_Trail"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "biscayne_boulevard",
+      "name": "Biscayne Boulevard",
+      "kind": "freeway",
+      "osm_ref": "US 1",
+      "first_open_year": 1927,
+      "completed_year": 1927,
+      "miles": null,
+      "cost_nominal_usd": null,
+      "cost_year": null,
+      "cost_note": "No cost found (searched), so cost is null. Construction began 1925, was set back by the 1926 hurricane, and the boulevard opened to cars in March 1927. Sources disagree on when the Phipps interests took over from the bankrupt Shoreland Company (1926, 1927 or 1928 in different preservation reports). kind is 'freeway' only for want of a 'road' kind.",
+      "funding": "Private: Shoreland Company, then the Phipps family's Biscayne Boulevard Company (Bessemer Properties), with the city.",
+      "lat": null,
+      "lon": null,
+      "segments": [],
+      "why_it_mattered": "The Shoreland Company and then the Phipps family's Biscayne Boulevard Company cut a wide boulevard north from downtown along the bay, intended as Miami's Fifth Avenue; it became US 1 and the city's main street north.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Biscayne_Boulevard",
+        "https://www.miami.gov/My-Government/Departments/Planning/Historic-Preservation/Historic-Districts"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "krome_avenue",
+      "name": "Krome Avenue",
+      "kind": "freeway",
+      "osm_ref": "FL 997",
+      "first_open_year": 1956,
+      "completed_year": 1956,
+      "miles": 36.7,
+      "cost_nominal_usd": null,
+      "cost_year": null,
+      "cost_note": "No cost found, so cost is null. Wikipedia (FL 997): paving, mostly along the old Ingraham Highway, was completed in 1956; the state number dates from 1983; a widening to four lanes over the whole length began in 2015. The road itself is older than 1956 (named for FEC engineer William J. Krome) but I found no sourced date for the first grading. kind is 'freeway' only for want of a 'road' kind.",
+      "funding": "Dade County and the State Road Department.",
+      "lat": null,
+      "lon": null,
+      "segments": [],
+      "why_it_mattered": "The farm-to-market road along the western edge of settlement, from the Tamiami Trail south through the Redland to Homestead; for decades it marked where the county stopped and the Everglades began.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Krome_Avenue"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "floridas_turnpike_1957",
+      "name": "Florida's Turnpike (Sunshine State Parkway), Golden Glades to Fort Pierce",
+      "kind": "tollway",
+      "osm_ref": "FL 91",
+      "first_open_year": 1957,
+      "completed_year": 1957,
+      "miles": 110.0,
+      "cost_nominal_usd": 70000000,
+      "cost_year": 1955,
+      "cost_note": "Cost field = the $70 million bond issue the Legislature authorized in June 1955 for the Miami-Fort Pierce section (Wikipedia); an itemized construction cost was not on the page. Construction began July 4, 1955 at the Golden Glades; opened January 25, 1957; 110 miles. The original toll Golden Glades-Wildwood (after the 1960s extension) was $4.80. Only the southern 35 miles or so are on the map.",
+      "funding": "Toll revenue bonds issued by the Florida State Turnpike Authority; no federal money.",
+      "lat": null,
+      "lon": null,
+      "segments": [
+        {
+          "name": "Golden Glades (Miami) to Fort Pierce, opened January 25, 1957",
+          "opened_year": 1957,
+          "miles": 110.0,
+          "cost_nominal_usd": 70000000,
+          "source": "https://en.wikipedia.org/wiki/Florida%27s_Turnpike"
+        }
+      ],
+      "why_it_mattered": "The first limited-access road into Miami ended at the Golden Glades, which became the junction every later freeway had to reach. It made the drive from the north a matter of hours and fed the postwar suburbs of north Dade and Broward.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Florida%27s_Turnpike",
+        "https://en.wikipedia.org/wiki/Golden_Glades_Interchange"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "homestead_extension_turnpike",
+      "name": "Homestead Extension of Florida's Turnpike (HEFT)",
+      "kind": "tollway",
+      "osm_ref": "FL 821",
+      "first_open_year": 1973,
+      "completed_year": 1974,
+      "miles": 47.9,
+      "cost_nominal_usd": null,
+      "cost_year": null,
+      "cost_note": "No cost for the whole extension on the page, so the project cost is null; the first 13 miles (US 27 to the Turnpike mainline at Miramar) cost $22 million and opened May 1, 1973. Construction began July 1971. Campbell Drive (Homestead) to US 27 opened in five stages in the first half of 1974, with a continuous road from the mainline to Homestead on May 20, 1974 and the last piece to US 1 at Florida City later that year. Length 47.856 miles.",
+      "funding": "Florida Turnpike Authority revenue bonds (1969 authorization), repaid by tolls.",
+      "lat": null,
+      "lon": null,
+      "segments": [
+        {
+          "name": "US 27 to Turnpike mainline (Miramar), opened May 1, 1973",
+          "opened_year": 1973,
+          "miles": 13.0,
+          "cost_nominal_usd": 22000000,
+          "source": "https://en.wikipedia.org/wiki/Homestead_Extension_of_Florida%27s_Turnpike"
+        },
+        {
+          "name": "Homestead (Campbell Drive) to US 27, complete May 20, 1974",
+          "opened_year": 1974,
+          "miles": null,
+          "cost_nominal_usd": null,
+          "source": "https://en.wikipedia.org/wiki/Homestead_Extension_of_Florida%27s_Turnpike"
+        },
+        {
+          "name": "Homestead to US 1, Florida City",
+          "opened_year": 1974,
+          "miles": null,
+          "cost_nominal_usd": null,
+          "source": "https://en.wikipedia.org/wiki/Homestead_Extension_of_Florida%27s_Turnpike"
+        }
+      ],
+      "why_it_mattered": "A western bypass round the whole urban county from Miramar to Florida City. Planned as the West Dade Expressway, it opened the Kendall and West Dade prairie to subdivisions and became the growth boundary that keeps moving.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Homestead_Extension_of_Florida%27s_Turnpike",
+        "https://en.wikipedia.org/wiki/Florida%27s_Turnpike"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "palmetto_expressway",
+      "name": "Palmetto Expressway",
+      "kind": "freeway",
+      "osm_ref": "FL 826",
+      "first_open_year": 1961,
+      "completed_year": 1961,
+      "miles": 24.4,
+      "cost_nominal_usd": 30000000,
+      "cost_year": 1961,
+      "cost_note": "$30 million for the expressway opened June 1961 (Wikipedia, FL 826). Construction started 1958 by the State Road Department. Miles = the 24.405-mile expressway section, US 1 at Pinecrest to the Golden Glades; the whole of FL 826 is 29.937 miles. Later: Dolphin-Palmetto interchange rebuilt November 2009-2016; express lanes Flagler Street to NW 154th Street finished 2019 (costs not on the page).",
+      "funding": "Florida State Road Department (state funds); untolled.",
+      "lat": null,
+      "lon": null,
+      "segments": [
+        {
+          "name": "US 1 (Pinecrest) to Golden Glades, opened June 1961",
+          "opened_year": 1961,
+          "miles": 24.4,
+          "cost_nominal_usd": 30000000,
+          "source": "https://en.wikipedia.org/wiki/Florida_State_Road_826"
+        },
+        {
+          "name": "Express lanes, West Flagler Street to NW 154th Street",
+          "opened_year": 2019,
+          "miles": null,
+          "cost_nominal_usd": null,
+          "source": "https://en.wikipedia.org/wiki/Florida_State_Road_826"
+        }
+      ],
+      "why_it_mattered": "Dade County's first expressway was a bypass through empty land west of the city; within a decade Hialeah's factories, Miami Lakes, the airport's west side and Kendall had filled in around it and it was the most congested road in the county.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Florida_State_Road_826",
+        "https://en.wikipedia.org/wiki/Golden_Glades_Interchange"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "airport_expressway",
+      "name": "Airport Expressway (36th Street Tollway)",
+      "kind": "tollway",
+      "osm_ref": "FL 112",
+      "first_open_year": 1961,
+      "completed_year": 1961,
+      "miles": 4.3,
+      "cost_nominal_usd": null,
+      "cost_year": null,
+      "cost_note": "No cost on the page, so cost is null. Construction began 1959; opened December 23, 1961 as the 36th Street Tollway, the same day as I-195 and a stretch of I-95. Tolled section 4.296 miles, airport entrance to I-95; extended onto the airport in 1990 (Wikipedia marks that date as needing a citation).",
+      "funding": "Toll revenue bonds (Dade County expressway authority) with the State Road Department.",
+      "lat": 25.81,
+      "lon": -80.24,
+      "segments": [],
+      "why_it_mattered": "The county's second expressway and first toll road linked the airport to the new I-95 and, across the Julia Tuttle Causeway, to Miami Beach's hotels.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Florida_State_Road_112"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "i_95_miami",
+      "name": "Interstate 95 (North-South Expressway) through Miami",
+      "kind": "freeway",
+      "osm_ref": "I 95",
+      "first_open_year": 1961,
+      "completed_year": 1968,
+      "miles": null,
+      "cost_nominal_usd": null,
+      "cost_year": null,
+      "cost_note": "No construction cost for the Miami-Dade or Broward sections was found (Wikipedia gives none), so cost is null. Dates from Wikipedia's Golden Glades Interchange and FL 112 articles: construction from NW 20th Street to FL 84 in Fort Lauderdale started 1959; the section south of NW 95th Street was completed in 1961 (a stretch opened December 23, 1961 with the Airport Expressway); Golden Glades to FL 84 completed 1963; the Golden Glades Interchange and I-95 south to NW 95th Street opened June 9, 1964; Fort Lauderdale-Miami 'complete by 1970' (I-95 in Florida). The 1968 opening of the southernmost downtown leg comes from displacement histories found by search (one says 8,500 households were expelled from Overtown by the time it opened; other estimates of people displaced run from about 10,000 to over 12,000; a 1957 city estimate was 5,700). CNU says half of Overtown's population had been displaced by 1965. Miles in the two counties not totalled on a fetched page, so null.",
+      "funding": "Federal Interstate Highway funds (90 percent) and the Florida State Road Department (10 percent).",
+      "lat": null,
+      "lon": null,
+      "segments": [
+        {
+          "name": "NW 20th Street area to NW 95th Street (opened with the Airport Expressway, December 23, 1961)",
+          "opened_year": 1961,
+          "miles": null,
+          "cost_nominal_usd": null,
+          "source": "https://en.wikipedia.org/wiki/Golden_Glades_Interchange"
+        },
+        {
+          "name": "Golden Glades north to FL 84, Fort Lauderdale",
+          "opened_year": 1963,
+          "miles": null,
+          "cost_nominal_usd": null,
+          "source": "https://en.wikipedia.org/wiki/Golden_Glades_Interchange"
+        },
+        {
+          "name": "Golden Glades Interchange and south to NW 95th Street, opened June 9, 1964",
+          "opened_year": 1964,
+          "miles": null,
+          "cost_nominal_usd": null,
+          "source": "https://en.wikipedia.org/wiki/Golden_Glades_Interchange"
+        },
+        {
+          "name": "Downtown leg through Overtown to US 1",
+          "opened_year": 1968,
+          "miles": null,
+          "cost_nominal_usd": null,
+          "source": "https://www.segregationbydesign.com/miami/i95-displacement"
+        }
+      ],
+      "why_it_mattered": "The spine of the region. Routed through the middle of Overtown, the centre of Black Miami, its downtown interchange with I-395 and the Dolphin displaced thousands of households and broke the neighbourhood.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Golden_Glades_Interchange",
+        "https://en.wikipedia.org/wiki/Interstate_95_in_Florida",
+        "https://en.wikipedia.org/wiki/Florida_State_Road_112",
+        "https://www.cnu.org/what-we-do/build-great-places/overtown-expressway",
+        "https://www.segregationbydesign.com/miami/i95-displacement"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "golden_glades_interchange",
+      "name": "Golden Glades Interchange",
+      "kind": "freeway",
+      "osm_ref": null,
+      "first_open_year": 1953,
+      "completed_year": 1964,
+      "miles": null,
+      "cost_nominal_usd": 908000000,
+      "cost_year": 2024,
+      "cost_note": "Cost field = the $908 million reconstruction begun in 2024 by FDOT and Florida's Turnpike Enterprise (32 new bridges; $150 million of it from the state's Moving Florida Forward programme). No cost found for the original interchange, which began as a US 441 / FL 826 intersection in 1953, took in the Turnpike in 1957, and opened in its freeway form on June 9, 1964. Elevated HOV lanes added 1995.",
+      "funding": "Original: state and federal Interstate funds plus Turnpike bonds. Reconstruction: FDOT and Florida's Turnpike Enterprise.",
+      "lat": 25.9277,
+      "lon": -80.2082,
+      "segments": [
+        {
+          "name": "Interchange opened in freeway form, June 9, 1964",
+          "opened_year": 1964,
+          "miles": null,
+          "cost_nominal_usd": null,
+          "source": "https://en.wikipedia.org/wiki/Golden_Glades_Interchange"
+        },
+        {
+          "name": "Reconstruction (begun 2024, under way)",
+          "opened_year": 2024,
+          "miles": null,
+          "cost_nominal_usd": 908000000,
+          "source": "https://en.wikipedia.org/wiki/Golden_Glades_Interchange"
+        }
+      ],
+      "why_it_mattered": "Where I-95, the Turnpike, the Palmetto, US 441 and FL 9 meet: the knot at the north end of the county that every commuter from Broward passes through.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Golden_Glades_Interchange"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "i_195_airport_link",
+      "name": "Interstate 195",
+      "kind": "freeway",
+      "osm_ref": "I 195",
+      "first_open_year": 1961,
+      "completed_year": 1961,
+      "miles": 4.4,
+      "cost_nominal_usd": null,
+      "cost_year": null,
+      "cost_note": "See julia_tuttle_causeway for the $14 million causeway (opened 1959). No separate cost found for the mainland section, so cost is null. I-195 as a whole opened December 22-23, 1961.",
+      "funding": "Federal Interstate funds (90 percent) and state.",
+      "lat": null,
+      "lon": null,
+      "segments": [],
+      "why_it_mattered": "The Interstate spur that joins I-95 to the Julia Tuttle Causeway and Miami Beach; with the Airport Expressway it forms one east-west route across the county at 36th Street.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Interstate_195_(Florida)",
+        "https://www.interstate-guide.com/i-195-fl/"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "dolphin_expressway",
+      "name": "Dolphin Expressway (East-West Expressway)",
+      "kind": "tollway",
+      "osm_ref": "FL 836",
+      "first_open_year": 1969,
+      "completed_year": 1974,
+      "miles": 14.2,
+      "cost_nominal_usd": null,
+      "cost_year": null,
+      "cost_note": "No original construction cost found (searched), so cost is null. Planned in 1964 as the Twentieth Street Tollway; construction between the Palmetto and downtown began 1967 and was completed 1969 (Wikipedia; AARoads says open by late 1968, and the I-395 end opened March 26, 1971); western extension to the Turnpike built 1971-1974; second extension to NW 137th Avenue built 2004, opened June 22, 2007; ramps to the HEFT ($41.1 million) opened October 23, 2024. Renamed for the Miami Dolphins in 1974. Miles = 14.204 (Dolphin Expressway without I-395). A search result quoting FHWA's project profile gives $832.9 million as the total for the Dolphin-Palmetto interchange reconstruction (2009-2016); I could not open that page to confirm it.",
+      "funding": "Toll revenue bonds of the Dade County expressway authority (now the Greater Miami Expressway Agency) with the state.",
+      "lat": null,
+      "lon": null,
+      "segments": [
+        {
+          "name": "Palmetto Expressway to I-95 / downtown",
+          "opened_year": 1969,
+          "miles": null,
+          "cost_nominal_usd": null,
+          "source": "https://en.wikipedia.org/wiki/Florida_State_Road_836"
+        },
+        {
+          "name": "Western extension to Florida's Turnpike (HEFT)",
+          "opened_year": 1974,
+          "miles": null,
+          "cost_nominal_usd": null,
+          "source": "https://en.wikipedia.org/wiki/Florida_State_Road_836"
+        },
+        {
+          "name": "Extension to NW 137th Avenue, opened June 22, 2007",
+          "opened_year": 2007,
+          "miles": 3.0,
+          "cost_nominal_usd": null,
+          "source": "https://en.wikipedia.org/wiki/Florida_State_Road_836"
+        },
+        {
+          "name": "Ramps to the Homestead Extension, opened October 23, 2024",
+          "opened_year": 2024,
+          "miles": null,
+          "cost_nominal_usd": 41100000,
+          "source": "https://en.wikipedia.org/wiki/Florida_State_Road_836"
+        }
+      ],
+      "why_it_mattered": "The main east-west road of the county, from downtown past the Orange Bowl and the airport to the western suburbs. Its toll has paid for most of the county's later expressway work.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Florida_State_Road_836",
+        "https://www.fhwa.dot.gov/ipd/project_profiles/fl_sr826_sr836_interchange_reconstruction.aspx"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "i_395",
+      "name": "Interstate 395",
+      "kind": "freeway",
+      "osm_ref": "I 395",
+      "first_open_year": 1971,
+      "completed_year": 1971,
+      "miles": 1.3,
+      "cost_nominal_usd": null,
+      "cost_year": null,
+      "cost_note": "No cost found, so cost is null. Opened March 26, 1971 (it was meant to open with the Dolphin in 1968 but was delayed by a federal freeze on road spending). Length 1.29 miles in the infobox, 1.183 in the text.",
+      "funding": "Federal Interstate funds (90 percent) and state.",
+      "lat": 25.787,
+      "lon": -80.195,
+      "segments": [],
+      "why_it_mattered": "A mile and a quarter of elevated Interstate from I-95 to the MacArthur Causeway; with the I-95 interchange it took most of what was left of Overtown and walled downtown off from the neighbourhoods to the north.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Interstate_395_(Florida)",
+        "https://en.wikipedia.org/wiki/Florida_State_Road_836"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "i_395_signature_bridge",
+      "name": "I-395 / FL 836 / I-95 'Connecting Miami' rebuild and Signature Bridge",
+      "kind": "freeway",
+      "osm_ref": "I 395",
+      "first_open_year": null,
+      "completed_year": null,
+      "miles": null,
+      "cost_nominal_usd": 866000000,
+      "cost_year": 2026,
+      "cost_note": "$866 million total project cost as given on Wikipedia in December 2026 (the contract was announced at a lower figure in 2018 and has risen; I did not fetch FDOT's own page). Construction began January 2019; completion now expected late 2029, so first_open_year and completed_year are null. FDOT manages the I-395 part and the bridge, the expressway agency the double-decked FL 836.",
+      "funding": "Florida DOT (state and federal funds) with the Greater Miami Expressway Agency paying for the FL 836 portion from tolls.",
+      "lat": 25.787,
+      "lon": -80.193,
+      "segments": [],
+      "why_it_mattered": "The rebuilding of the downtown interchange: a new I-395 on higher, longer spans under a six-arched 'fountain' bridge, a second deck on the Dolphin, and a park promised underneath for Overtown.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Florida_State_Road_836",
+        "https://en.wikipedia.org/wiki/Interstate_395_(Florida)"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "don_shula_expressway",
+      "name": "Don Shula Expressway (South Dade Expressway)",
+      "kind": "tollway",
+      "osm_ref": "FL 874",
+      "first_open_year": 1973,
+      "completed_year": 1975,
+      "miles": 7.0,
+      "cost_nominal_usd": null,
+      "cost_year": null,
+      "cost_note": "No cost found, so cost is null. Wikipedia: bonds were being arranged through the Turnpike Authority in 1969; funding secured 1971; established 1973; the final section between Kendall Drive and the Palmetto opened at midday on July 31, 1975 after right-of-way delays. Length 7.034 miles. A later extension/ramp project ran April 2017 to September 10, 2021.",
+      "funding": "County expressway bonds and state (FDOT) funds, repaid by tolls.",
+      "lat": null,
+      "lon": null,
+      "segments": [],
+      "why_it_mattered": "A diagonal toll road from the Palmetto to the Turnpike in Kendall, beside the old Seaboard tracks; it made deep southwest Dade commutable.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Florida_State_Road_874"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "snapper_creek_expressway",
+      "name": "Snapper Creek Expressway",
+      "kind": "tollway",
+      "osm_ref": "FL 878",
+      "first_open_year": 1980,
+      "completed_year": 1980,
+      "miles": 2.7,
+      "cost_nominal_usd": 8000000,
+      "cost_year": 1977,
+      "cost_note": "Cost field = the $8 million of federal emergency funds that finished the road in late 1977 after county expressway bond money ran out in 1974 and left it half built (Wikipedia); the total cost was not found. Planned from 1958; funded 1971; opened early 1980. Free until tolls began July 17, 2010. Length 2.658 miles.",
+      "funding": "Dade County expressway bonds, then $8 million of federal emergency funds; state.",
+      "lat": null,
+      "lon": null,
+      "segments": [],
+      "why_it_mattered": "A short spur from the Don Shula to US 1 at South Miami, the stub of a planned South Dade freeway grid that was mostly never built.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Florida_State_Road_878"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "gratigny_parkway",
+      "name": "Gratigny Parkway",
+      "kind": "tollway",
+      "osm_ref": "FL 924",
+      "first_open_year": 1992,
+      "completed_year": 1992,
+      "miles": 4.6,
+      "cost_nominal_usd": null,
+      "cost_year": null,
+      "cost_note": "No cost found, so cost is null. Wikipedia: planned in the 1960s; FDOT said in 1982 it would be a toll road; opposition from Miami Lakes and Hialeah in 1984 removed one interchange; construction began 1987; opened January 1992. Miles = the 4.606-mile freeway section.",
+      "funding": "Florida DOT with toll revenue bonds; transferred to the county expressway authority.",
+      "lat": null,
+      "lon": null,
+      "segments": [],
+      "why_it_mattered": "Built to carry I-75 traffic east toward I-95, it stops short at NW 32nd Avenue because the neighbourhoods beyond refused it: a freeway that ends in a traffic light.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Florida_State_Road_924"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "i_75_miami",
+      "name": "Interstate 75 extension to Miami",
+      "kind": "freeway",
+      "osm_ref": "I 75",
+      "first_open_year": 1986,
+      "completed_year": 1993,
+      "miles": null,
+      "cost_nominal_usd": null,
+      "cost_year": null,
+      "cost_note": "No cost for the Dade/Broward section found, so cost is null. Wikipedia: planning to extend I-75 south to Miami began in 1968; opened from US 27 to its end at the Palmetto Expressway in 1986; signed I-75 on November 25, 1992; the last portion of the highway in Florida (Alligator Alley) opened in 1993. Miles on the map not totalled on a fetched page.",
+      "funding": "Federal Interstate funds (90 percent) and Florida DOT.",
+      "lat": null,
+      "lon": null,
+      "segments": [
+        {
+          "name": "US 27 to the Palmetto Expressway (Hialeah/Miami Lakes)",
+          "opened_year": 1986,
+          "miles": null,
+          "cost_nominal_usd": null,
+          "source": "https://en.wikipedia.org/wiki/Interstate_75_in_Florida"
+        }
+      ],
+      "why_it_mattered": "Brought the Midwest's Interstate into northwest Dade over Alligator Alley and opened Miami Lakes, Pembroke Pines, Miramar and Weston to building.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Interstate_75_in_Florida",
+        "https://en.wikipedia.org/wiki/Florida_State_Road_924"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "i_595",
+      "name": "Interstate 595 (Port Everglades Expressway)",
+      "kind": "freeway",
+      "osm_ref": "I 595",
+      "first_open_year": 1988,
+      "completed_year": 1991,
+      "miles": 12.9,
+      "cost_nominal_usd": 1800000000,
+      "cost_year": 2014,
+      "cost_note": "Cost field = the $1.8 billion reversible express-lanes rebuild (a public-private concession) that opened March 26, 2014; the cost of the original 1984-1991 construction was not on the page. Construction began July 26, 1984; I-75 to Hiatus Road opened May 1988; Turnpike to US 1 February 24, 1989; the middle October 21, 1989; designated I-595 June 11, 1990; the I-95 'Rainbow' interchange finished March 22, 1991. Length 12.86 miles.",
+      "funding": "Original: federal Interstate and state funds. Express lanes: FDOT availability-payment concession with private finance.",
+      "lat": null,
+      "lon": null,
+      "segments": [
+        {
+          "name": "I-75 to Hiatus Road",
+          "opened_year": 1988,
+          "miles": null,
+          "cost_nominal_usd": null,
+          "source": "https://en.wikipedia.org/wiki/Interstate_595_(Florida)"
+        },
+        {
+          "name": "Complete end to end, October 21, 1989; I-95 interchange finished 1991",
+          "opened_year": 1989,
+          "miles": 12.9,
+          "cost_nominal_usd": null,
+          "source": "https://en.wikipedia.org/wiki/Interstate_595_(Florida)"
+        },
+        {
+          "name": "Reversible express lanes",
+          "opened_year": 2014,
+          "miles": null,
+          "cost_nominal_usd": 1800000000,
+          "source": "https://en.wikipedia.org/wiki/Interstate_595_(Florida)"
+        }
+      ],
+      "why_it_mattered": "Broward's east-west freeway ties I-75 and the Sawgrass to the Turnpike, I-95, the Fort Lauderdale airport and Port Everglades.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Interstate_595_(Florida)"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "sawgrass_expressway",
+      "name": "Sawgrass Expressway",
+      "kind": "tollway",
+      "osm_ref": "FL 869",
+      "first_open_year": 1986,
+      "completed_year": 1986,
+      "miles": 21.2,
+      "cost_nominal_usd": 200000000,
+      "cost_year": 1986,
+      "cost_note": "$200 million (Wikipedia). Groundbreaking November 2, 1984; opened July 3, 1986. Miles = the 21.242-mile tolled expressway. Original toll $1.50 end to end. Only its southern half is inside the map.",
+      "funding": "Broward County Expressway Authority revenue bonds; taken over by Florida's Turnpike in 1990.",
+      "lat": null,
+      "lon": null,
+      "segments": [],
+      "why_it_mattered": "A toll loop round the western and northern edge of Broward along the Everglades levee, built ahead of demand; Coral Springs, Sunrise and Weston grew out to meet it.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Sawgrass_Expressway"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "ninety_five_express",
+      "name": "95 Express lanes",
+      "kind": "tollway",
+      "osm_ref": "I 95",
+      "first_open_year": 2008,
+      "completed_year": 2015,
+      "miles": 21.0,
+      "cost_nominal_usd": 139000000,
+      "cost_year": 2010,
+      "cost_note": "Cost field = $139 million for Phases 1A and 1B (I-395 to the Golden Glades), as quoted by search from FHWA's project profile, which lists $62.9 million of USDOT Urban Partnership Agreement money ($19.5 million of it for transit), $62.6 million of other federal funds and a $33 million state earmark (those three add to more than $139 million; I could not open the page itself to resolve it). Phase 1B (southbound) opened January 2010 per the same profile; the December 2008 opening of the northbound lanes is the brief's date and my recollection, not confirmed by a fetched page. Phase 2 extended the lanes to Broward Boulevard, about 21 miles in all; its cost was not found and its 2015 completion is unconfirmed.",
+      "funding": "Federal Urban Partnership Agreement grant and other federal funds, with Florida DOT; operating costs from the tolls.",
+      "lat": null,
+      "lon": null,
+      "segments": [],
+      "why_it_mattered": "The HOV lanes of I-95 were restriped into two variably priced toll lanes each way, one of the first conversions of its kind, with express buses to Broward running in them.",
+      "sources": [
+        "https://www.fhwa.dot.gov/ipd/project_profiles/fl_95_express.aspx",
+        "https://en.wikipedia.org/wiki/Interstate_95_in_Florida",
+        "https://ops.fhwa.dot.gov/congestionpricing/agreements/docs/termsheetmiami.htm"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "henry_kinney_tunnel",
+      "name": "New River Tunnel (Henry E. Kinney Tunnel), Fort Lauderdale",
+      "kind": "tunnel",
+      "osm_ref": "US 1",
+      "first_open_year": 1960,
+      "completed_year": 1960,
+      "miles": 0.16,
+      "cost_nominal_usd": null,
+      "cost_year": null,
+      "cost_note": "No cost on the page, so cost is null. Opened December 9, 1960; 864 feet long.",
+      "funding": "Florida State Road Department.",
+      "lat": 26.118,
+      "lon": -80.137,
+      "segments": [],
+      "why_it_mattered": "US 1 dives under the New River in downtown Fort Lauderdale; when finished it was the only public road tunnel in Florida.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Henry_E._Kinney_Tunnel"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "kendall_parkway",
+      "name": "Kendall Parkway (FL 836 southwest extension), never built",
+      "kind": "tollway",
+      "osm_ref": "FL 836",
+      "first_open_year": null,
+      "completed_year": null,
+      "miles": 14.0,
+      "cost_nominal_usd": 3000000000,
+      "cost_year": 2026,
+      "cost_note": "PROPOSED, NOT BUILT. $3 billion is the estimate the 14-mile plan had risen to when it was cancelled (Wikipedia, citing June 2026 reporting; the body says June 11, 2026, the cited article is dated June 12). Its replacement is a four-mile extension ending near SW 8th Street and SW 157th Avenue, expected to cost $1.5 billion. The route was from NW 137th Avenue to SW 136th Street near Miami Executive Airport.",
+      "funding": "Would have been toll revenue bonds of the county expressway agency.",
+      "lat": null,
+      "lon": null,
+      "segments": [],
+      "why_it_mattered": "A 14-mile toll road proposed to run the Dolphin Expressway southwest across farmland and wetlands outside the Urban Development Boundary to relieve Kendall's commute. Fought for a decade as sprawl into the Everglades' edge, it was cancelled in 2026 in favour of a short stub.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Florida_State_Road_836"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "metrorail",
+      "name": "Metrorail",
+      "kind": "transit",
+      "osm_ref": null,
+      "first_open_year": 1984,
+      "completed_year": 1985,
+      "miles": 21.0,
+      "cost_nominal_usd": 1020000000,
+      "cost_year": 1985,
+      "cost_note": "$1.02 billion for the original 21-mile line, of which about $800 million was federal (Wikipedia). Voters approved a $132.5 million transit bond in 1972; the county acquired the FEC right-of-way along US 1 in April 1979; construction began December 1980 with the first guideway girder placed near the University of Miami. Dadeland South to Overtown opened May 20, 1984; Earlington Heights to Okeechobee between December 1984 and May 1985. The 2,704 guideway girders alone cost $55,887,830. Palmetto station extension opened May 2003 (cost not on the fetched part of the page).",
+      "funding": "About 80 percent federal (Urban Mass Transportation Administration), with the 1972 county Decade of Progress transit bonds and state money.",
+      "lat": 25.776,
+      "lon": -80.196,
+      "segments": [
+        {
+          "name": "Dadeland South to Overtown, opened May 20, 1984",
+          "opened_year": 1984,
+          "miles": null,
+          "cost_nominal_usd": null,
+          "source": "https://en.wikipedia.org/wiki/Metrorail_(Miami-Dade_County)"
+        },
+        {
+          "name": "Overtown to Okeechobee (Hialeah), December 1984 to May 1985",
+          "opened_year": 1985,
+          "miles": null,
+          "cost_nominal_usd": null,
+          "source": "https://en.wikipedia.org/wiki/Metrorail_(Miami-Dade_County)"
+        },
+        {
+          "name": "Extension to Palmetto station",
+          "opened_year": 2003,
+          "miles": null,
+          "cost_nominal_usd": null,
+          "source": "https://en.wikipedia.org/wiki/Metrorail_(Miami-Dade_County)"
+        }
+      ],
+      "why_it_mattered": "Florida's only heavy-rail metro, an elevated line from Kendall through downtown to Hialeah. Routed along an abandoned railway rather than through the densest corridors, it opened to thin ridership and the nickname Metrofail, and only one of the promised lines was built.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Metrorail_(Miami-Dade_County)"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "metrorail_orange_line_airport",
+      "name": "Metrorail Orange Line to the airport (AirportLink)",
+      "kind": "transit",
+      "osm_ref": null,
+      "first_open_year": 2012,
+      "completed_year": 2012,
+      "miles": 2.4,
+      "cost_nominal_usd": 506000000,
+      "cost_year": 2012,
+      "cost_note": "$506 million; opened July 28, 2012 (Wikipedia). Mostly paid from the half-penny transit sales tax voters approved in November 2002, with $101.3 million from the Florida DOT.",
+      "funding": "Miami-Dade half-penny transit surtax (People's Transportation Plan) plus $101.3 million from Florida DOT.",
+      "lat": 25.7967,
+      "lon": -80.2614,
+      "segments": [],
+      "why_it_mattered": "A 2.4-mile branch from Earlington Heights finally connected the metro to the airport and the new intermodal centre; it is the only rail extension the 2002 half-penny tax has delivered.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Metrorail_(Miami-Dade_County)",
+        "https://en.wikipedia.org/wiki/Miami_Intermodal_Center"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "metromover",
+      "name": "Metromover",
+      "kind": "transit",
+      "osm_ref": null,
+      "first_open_year": 1986,
+      "completed_year": 1994,
+      "miles": 4.4,
+      "cost_nominal_usd": 153300000,
+      "cost_year": 1986,
+      "cost_note": "'About $153.3 million' is the build cost Wikipedia gives for the system; the page does not say whether that covers only the 1986 downtown loop or the 1994 extensions as well (other accounts put the 1994 Omni and Brickell legs alone well above that), so treat it as the original loop at best. Downtown loop opened April 17, 1986; Omni and Brickell extensions May 26, 1994; fare dropped in 2002. Total 4.4 miles.",
+      "funding": "Federal transit grants with state and county shares; operating cost from the county transit surtax.",
+      "lat": 25.7745,
+      "lon": -80.193,
+      "segments": [
+        {
+          "name": "Downtown (Inner) loop, opened April 17, 1986",
+          "opened_year": 1986,
+          "miles": null,
+          "cost_nominal_usd": 153300000,
+          "source": "https://en.wikipedia.org/wiki/Metromover"
+        },
+        {
+          "name": "Omni and Brickell extensions, opened May 26, 1994",
+          "opened_year": 1994,
+          "miles": null,
+          "cost_nominal_usd": null,
+          "source": "https://en.wikipedia.org/wiki/Metromover"
+        }
+      ],
+      "why_it_mattered": "A free automated people mover looping round downtown with arms to Omni and Brickell; it distributes Metrorail riders and became the everyday transit of the downtown condo boom.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Metromover"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "miami_intermodal_center",
+      "name": "Miami Intermodal Center and MIA Mover",
+      "kind": "transit",
+      "osm_ref": null,
+      "first_open_year": 2010,
+      "completed_year": 2015,
+      "miles": null,
+      "cost_nominal_usd": null,
+      "cost_year": null,
+      "cost_note": "No total cost on the fetched page, so cost is null. Financing on the page: approved in 1999 for up to $433 million of federal TIFIA loans, the first $269 million on June 9, 2000 and a second $170 million in April 2005, with $100 million more added in August 2007; the 2005 federal transport act added $100 million for the Metrorail branch. Rental Car Center opened July 13, 2010; MIA Mover September 9, 2011; Metrorail July 28, 2012; Tri-Rail April 2015.",
+      "funding": "Florida DOT, with federal TIFIA loans repaid from rental-car customer charges, plus county and federal transit money.",
+      "lat": 25.7967,
+      "lon": -80.2614,
+      "segments": [],
+      "why_it_mattered": "A ground-transport hub east of the airport: the consolidated rental car centre, a people mover to the terminal, and Miami Central Station for Metrorail, Tri-Rail, Amtrak and buses.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Miami_Intermodal_Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "metrorail_full_network_unbuilt",
+      "name": "The full Metrorail network, planned and never built",
+      "kind": "transit",
+      "osm_ref": null,
+      "first_open_year": null,
+      "completed_year": null,
+      "miles": 50.0,
+      "cost_nominal_usd": null,
+      "cost_year": null,
+      "cost_note": "PROPOSED, NOT BUILT. Miles = the roughly 50 miles of the original multi-line plan (Wikipedia). The 2002 People's Transportation Plan promised up to 88.9 miles of additional track; the North Corridor up NW 27th Avenue to the Broward line was planned with five park-and-ride sites but by the late 2000s only AirportLink had been funded. No cost for the unbuilt lines is given.",
+      "funding": "Would have been federal New Starts grants matched by the county transit surtax.",
+      "lat": null,
+      "lon": null,
+      "segments": [],
+      "why_it_mattered": "The 1970s plan was about 50 miles of rapid transit on several corridors; one line was built. In 2002 voters approved a half-penny sales tax on the promise of up to 88.9 more miles by 2030, and got 2.4.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Metrorail_(Miami-Dade_County)"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "baylink",
+      "name": "Bay Link (Miami to Miami Beach rail), never built",
+      "kind": "transit",
+      "osm_ref": null,
+      "first_open_year": null,
+      "completed_year": null,
+      "miles": null,
+      "cost_nominal_usd": 770000000,
+      "cost_year": 2020,
+      "cost_note": "PROPOSED, NOT BUILT. $770 million is the 2020 public-private Miami Beach Monorail proposal approved by county commissioners (costing the public $1.8 billion over 30 years), from 5th Street in South Beach to the Metromover at Omni (Wikipedia). 55 percent of Miami Beach voters backed a light-rail or streetcar link in a non-binding referendum on November 2, 2004.",
+      "funding": "Proposed: county transit surtax, state and federal grants, private concessionaire.",
+      "lat": null,
+      "lon": null,
+      "segments": [],
+      "why_it_mattered": "A rail link across the MacArthur Causeway has been proposed for decades to replace the streetcar that ran there until 1939; it has been a light-rail line, a streetcar, a monorail and a Metromover extension, and nothing has been built.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Baylink"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "the_underline",
+      "name": "The Underline",
+      "kind": "landmark",
+      "osm_ref": null,
+      "first_open_year": 2021,
+      "completed_year": null,
+      "miles": 10.0,
+      "cost_nominal_usd": null,
+      "cost_year": null,
+      "cost_note": "No cost on the page, so cost is null. Phase 1 (Brickell) finished February 26, 2021; phase 2 to just south of Vizcaya station opened April 24, 2024; the third and last phase was scheduled for completion in 2026 (not confirmed finished). The county bought the corridor from the FEC in 1979.",
+      "funding": "Miami-Dade County, the cities, state and federal grants, and private donations through Friends of The Underline.",
+      "lat": 25.76,
+      "lon": -80.196,
+      "segments": [],
+      "why_it_mattered": "A ten-mile linear park and trail under the Metrorail viaduct from the Miami River to Dadeland, reusing the corridor of the FEC line abandoned in 1972.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Underline"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "pan_american_field",
+      "name": "Pan American Field (36th Street Airport)",
+      "kind": "airport",
+      "osm_ref": null,
+      "first_open_year": 1928,
+      "completed_year": 1929,
+      "miles": null,
+      "cost_nominal_usd": null,
+      "cost_year": null,
+      "cost_note": "No construction cost found, so cost is null. Pan American acquired 116 acres on NW 36th Street in June 1928; the airport opened September 15, 1928 (Wikipedia infobox) and was formally dedicated January 9, 1929. Eastern Air Transport began scheduled Miami-New York passenger flights from it on January 1, 1931 and made it its base in August 1935; National moved there in 1942.",
+      "funding": "Private: Pan American Airways.",
+      "lat": 25.805,
+      "lon": -80.275,
+      "segments": [],
+      "why_it_mattered": "Pan American Airways bought land on NW 36th Street for its own international airport, and Miami became the country's gateway to Latin America. The field is the seed of Miami International.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Miami_International_Airport"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "miami_international_airport_1949",
+      "name": "Miami International Airport (county takeover, Wilcox Field and the 1959 terminal)",
+      "kind": "airport",
+      "osm_ref": null,
+      "first_open_year": 1946,
+      "completed_year": 1959,
+      "miles": null,
+      "cost_nominal_usd": null,
+      "cost_year": null,
+      "cost_note": "No cost found for the 1959 terminal (searched: a $26 million figure is quoted in places but no fetched source confirmed it), so cost is null. Pan Am's transfer of the airport to Dade County took effect January 1, 1946; Miami Army Airfield had opened in 1943 on 1,400 acres to the south; the enlarged airport was dedicated January 4, 1950 (the brief's '1949 Wilcox Field'); the 20th Street terminal, with five concourses and a 270-room hotel, was inaugurated February 1, 1959 on Wilcox Field, named for Port Authority attorney J. Mark Wilcox. The old 36th Street terminal was demolished in November 1962. The airport now covers 3,300 acres.",
+      "funding": "Dade County Port Authority revenue bonds, repaid from airline rents and fees, with federal airport aid.",
+      "lat": 25.7933,
+      "lon": -80.2906,
+      "segments": [
+        {
+          "name": "County ownership begins January 1, 1946",
+          "opened_year": 1946,
+          "miles": null,
+          "cost_nominal_usd": null,
+          "source": "https://en.wikipedia.org/wiki/Miami_International_Airport"
+        },
+        {
+          "name": "Enlarged Miami International Airport dedicated January 4, 1950",
+          "opened_year": 1950,
+          "miles": null,
+          "cost_nominal_usd": null,
+          "source": "https://en.wikipedia.org/wiki/Miami_International_Airport"
+        },
+        {
+          "name": "20th Street terminal inaugurated February 1, 1959",
+          "opened_year": 1959,
+          "miles": null,
+          "cost_nominal_usd": null,
+          "source": "https://en.wikipedia.org/wiki/Miami_International_Airport"
+        }
+      ],
+      "why_it_mattered": "The county's Port Authority bought Pan Am's field, added the wartime Army airfield beside it, and built the 20th Street terminal, the largest central airport terminal in the world in 1959. The airport became the county's biggest employer and the hub for Pan Am, Eastern and National.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Miami_International_Airport"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "mia_north_terminal",
+      "name": "MIA North Terminal rebuild",
+      "kind": "airport",
+      "osm_ref": null,
+      "first_open_year": 2013,
+      "completed_year": 2013,
+      "miles": null,
+      "cost_nominal_usd": 2850000000,
+      "cost_year": 2005,
+      "cost_note": "$2.85 billion was the project budget when Miami-Dade County took control from American Airlines in 2005 (Wikipedia); the final cost was not on the page. Construction completed March 2013. In addition the County Commission has approved a $5 billion, 15-year improvement plan running to 2035.",
+      "funding": "Miami-Dade Aviation Department revenue bonds, repaid by airlines and passenger facility charges.",
+      "lat": 25.796,
+      "lon": -80.28,
+      "segments": [],
+      "why_it_mattered": "American Airlines' hub was rebuilt as a single mile-long concourse. Begun by the airline in the 1990s and due in 2004, it ran so far over that the county took the job over.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Miami_International_Airport"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "dinner_key_seaplane_base",
+      "name": "Dinner Key seaplane base (International Pan American Airport)",
+      "kind": "airport",
+      "osm_ref": null,
+      "first_open_year": 1934,
+      "completed_year": 1934,
+      "miles": null,
+      "cost_nominal_usd": null,
+      "cost_year": null,
+      "cost_note": "No cost found, so cost is null. Terminal designed by Delano & Aldrich and built in 1934 (Wikipedia, Miami City Hall); Pan Am had been flying from Dinner Key since the start of the 1930s (exact first year not confirmed on a fetched page). Dinner Key was joined to the mainland by fill in 1914. Pan Am's last flight from Dinner Key was August 9, 1945. One hangar became the Dinner Key Auditorium (Coconut Grove Convention Center), demolished 2014.",
+      "funding": "Private: Pan American Airways; bought by the City of Miami after the war.",
+      "lat": 25.7277,
+      "lon": -80.2338,
+      "segments": [],
+      "why_it_mattered": "Pan Am's flying-boat Clippers left for Havana, Rio and Buenos Aires from Coconut Grove; the terminal with its revolving globe was the busiest seaplane base in the country. Miami has used the building as its City Hall since 1954.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Miami_City_Hall",
+        "https://en.wikipedia.org/wiki/Dinner_Key",
+        "https://en.wikipedia.org/wiki/Pan_American_World_Airways"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "opa_locka_airport",
+      "name": "Opa-locka Airport (Naval Air Station Miami)",
+      "kind": "airport",
+      "osm_ref": null,
+      "first_open_year": 1962,
+      "completed_year": 1962,
+      "miles": null,
+      "cost_nominal_usd": null,
+      "cost_year": null,
+      "cost_note": "No cost found, so cost is null. Curtiss moved his Florida Aviation Camp from Hialeah to the site in late 1925; it became a Naval Reserve air base and then Naval Air Station Miami; part of the property passed to Dade County (the junior college opened there in 1961) and the rest became Opa-locka Airport in 1962. Coast Guard Air Station Miami moved in from Dinner Key in 1965. Second-busiest US airport by operations in 1966 and 1967.",
+      "funding": "Federal (Navy) construction; transferred to Dade County at no cost as surplus.",
+      "lat": 25.9075,
+      "lon": -80.2783,
+      "segments": [],
+      "why_it_mattered": "Glenn Curtiss's flying field became a Navy and Marine air station and then the county's general-aviation reliever; in the mid-1960s it was the second-busiest airfield in the country by movements.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Miami-Opa_Locka_Executive_Airport"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "homestead_air_force_base",
+      "name": "Homestead Air Force Base",
+      "kind": "airport",
+      "osm_ref": null,
+      "first_open_year": 1942,
+      "completed_year": 1956,
+      "miles": null,
+      "cost_nominal_usd": null,
+      "cost_year": null,
+      "cost_note": "No cost found, so cost is null. Named Homestead Army Air Field September 16, 1942 with construction starting the next day; opened as a ferry field that November; wrecked by the 1945 hurricane and left derelict; reactivated for SAC from summer 1954, with B-47 wings arriving in 1956. Largely destroyed by Hurricane Andrew on August 24, 1992 and rebuilt on a smaller scale as an Air Reserve base.",
+      "funding": "Federal: US Army Air Forces, then US Air Force.",
+      "lat": 25.4883,
+      "lon": -80.3836,
+      "segments": [],
+      "why_it_mattered": "A wartime ferry field rebuilt as a Strategic Air Command bomber base, it was the front line of the Cuban missile crisis and South Dade's biggest employer until Hurricane Andrew flattened it in 1992.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Homestead_Air_Reserve_Base"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "fort_lauderdale_hollywood_airport",
+      "name": "Fort Lauderdale-Hollywood International Airport",
+      "kind": "airport",
+      "osm_ref": null,
+      "first_open_year": 1929,
+      "completed_year": 1959,
+      "miles": null,
+      "cost_nominal_usd": 263000000,
+      "cost_year": 1985,
+      "cost_note": "Cost field = the $263 million mid-1980s project that built three of the terminals (Wikipedia). The site, a nine-hole golf course wrecked by the 1926 hurricane, was bought for $1,200 in 1928; opened as Merle Fogg Field May 1, 1929; Naval Air Station Fort Lauderdale in World War II; first commercial flights January 2, 1953; domestic trunk flights from 1958-59. Terminal 1 had a $300 million renovation 2015-2017 within a roughly $3 billion expansion.",
+      "funding": "City of Fort Lauderdale at first, the Navy in wartime, then Broward County aviation revenue bonds.",
+      "lat": 26.0725,
+      "lon": -80.1528,
+      "segments": [],
+      "why_it_mattered": "Broward's airport began as a golf course turned landing strip, trained Navy torpedo-bomber crews in the war, and grew into the low-fare alternative to Miami.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Fort_Lauderdale%E2%80%93Hollywood_International_Airport"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "port_everglades",
+      "name": "Port Everglades",
+      "kind": "port",
+      "osm_ref": null,
+      "first_open_year": 1928,
+      "completed_year": 1928,
+      "miles": null,
+      "cost_nominal_usd": 2000000,
+      "cost_year": 1926,
+      "cost_note": "Cost field = the $2 million harbour bond issue passed by Hollywood and Fort Lauderdale voters in 1926 (Wikipedia); the final cost was not on the page. Dedicated as Bay Mabel Harbor on February 22, 1928. A deepening and widening now under way was put at $509.6 million.",
+      "funding": "City bonds of Hollywood and Fort Lauderdale (1926), promoted by developer Joseph W. Young; now a Broward County enterprise.",
+      "lat": 26.086,
+      "lon": -80.1153,
+      "segments": [],
+      "why_it_mattered": "Hollywood and Fort Lauderdale cut a deep-water harbour out of Lake Mabel. It took the oil and bulk trade Miami's shallow harbour could not, and is now the region's petroleum port and a cruise rival.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Port_Everglades"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "miami_electric_railway_1906",
+      "name": "Miami Electric Railway (first streetcar)",
+      "kind": "streetcar",
+      "osm_ref": null,
+      "first_open_year": 1906,
+      "completed_year": 1907,
+      "miles": null,
+      "cost_nominal_usd": null,
+      "cost_year": null,
+      "cost_note": "No cost, mileage or car count found, so they are null. The Miami Electric Railway Co. began service July 25, 1906 (Bookleggers Library, Biscayne Bay Trolleys). A tram-history timeline quoted by search gives the first electric period as July 25, 1906 to September 3, 1907; I could not open that page, so the 1907 closing date is unconfirmed. WLRN's account describes the first line as running little more than a block.",
+      "funding": "Private company.",
+      "lat": 25.7743,
+      "lon": -80.1937,
+      "segments": [],
+      "why_it_mattered": "Miami's first streetcar ran a short downtown line ten years after the city was founded and failed within about a year; the town was still too small to pay for one.",
+      "sources": [
+        "https://www.bookleggerslibrary.com/post/biscayne-bay-trolleys",
+        "https://www.metrojacksonville.com/article/2013-oct-floridas-lost-transportation/page/2"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "miami_traction_and_city_railway",
+      "name": "Miami Traction Company and the City of Miami street railway",
+      "kind": "streetcar",
+      "osm_ref": null,
+      "first_open_year": 1915,
+      "completed_year": 1922,
+      "miles": null,
+      "cost_nominal_usd": null,
+      "cost_year": null,
+      "cost_note": "No construction cost or route mileage found, so they are null; Bookleggers quotes a contemporary figure of $100,000 per mile to extend the system. Dates: Miami Traction Company opened 1915 with battery-powered cars (a timeline quoted by search gives December 4, 1915 to October 27, 1919); the City of Miami bought the system in 1921 and had the Miami Beach Railway Company operate it (Metro Jacksonville); overhead-wire trolleys from 1922 (Bookleggers; the timeline says electric service resumed December 18, 1920). A referendum in October 1940 ended the streetcars; a funeral parade was held November 14 and the last car ran just after midnight on November 17, 1940. About 100 cars and five companies over the system's life. completed_year here is the conversion to overhead wire; the system CLOSED in 1940.",
+      "funding": "Private (Miami Traction Company) until 1921, then City of Miami ownership with a private operator.",
+      "lat": 25.7743,
+      "lon": -80.1937,
+      "segments": [
+        {
+          "name": "Battery-car service begins",
+          "opened_year": 1915,
+          "miles": null,
+          "cost_nominal_usd": null,
+          "source": "https://www.bookleggerslibrary.com/post/biscayne-bay-trolleys"
+        },
+        {
+          "name": "City ownership",
+          "opened_year": 1921,
+          "miles": null,
+          "cost_nominal_usd": null,
+          "source": "https://www.metrojacksonville.com/article/2013-oct-floridas-lost-transportation/page/2"
+        },
+        {
+          "name": "Overhead-wire electric trolleys",
+          "opened_year": 1922,
+          "miles": null,
+          "cost_nominal_usd": null,
+          "source": "https://www.bookleggerslibrary.com/post/biscayne-bay-trolleys"
+        },
+        {
+          "name": "Last streetcar, November 17, 1940 (closure)",
+          "opened_year": 1940,
+          "miles": null,
+          "cost_nominal_usd": null,
+          "source": "https://www.bookleggerslibrary.com/post/biscayne-bay-trolleys"
+        }
+      ],
+      "why_it_mattered": "A battery-car line started in 1915, was bought by the city and rebuilt with overhead wire in the boom, and carried downtown, Buena Vista, the northwest and Coral Gables riders until buses replaced it in 1940.",
+      "sources": [
+        "https://www.bookleggerslibrary.com/post/biscayne-bay-trolleys",
+        "https://www.metrojacksonville.com/article/2013-oct-floridas-lost-transportation/page/2",
+        "https://www.wlrn.org/news/2013-10-03/how-miami-dades-dreams-of-light-rail-look-a-lot-like-its-past"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "miami_beach_railway",
+      "name": "Miami Beach Railway (trolley over the County Causeway)",
+      "kind": "streetcar",
+      "osm_ref": null,
+      "first_open_year": 1920,
+      "completed_year": 1920,
+      "miles": null,
+      "cost_nominal_usd": null,
+      "cost_year": null,
+      "cost_note": "No cost or mileage found, so they are null. The Miami Beach Railway Company (Carl Fisher's Miami Beach Electric Company) operated from December 8, 1920 until October 17, 1939 (dates as quoted by search from Miami-History.com and Metro Jacksonville); Wikipedia's BayLink article says it ran three lines from 1920 to 1939, the main one via First Street, Alton Road and the County Causeway to NE 13th Street and NE 2nd Avenue. The State Railroad Commission approved replacing the cars with buses in October 1939. Miami-History.com says the county-run track over the causeway dates from 1927 to 1939, which conflicts with the 1920 start; not resolved.",
+      "funding": "Private: Carl Fisher's Miami Beach Electric Company (later absorbed into the regional power utility; not confirmed on a fetched page).",
+      "lat": 25.778,
+      "lon": -80.15,
+      "segments": [],
+      "why_it_mattered": "Carl Fisher's power company ran trolleys from downtown Miami over the new County Causeway and round South Beach, so that hotel workers and day-trippers could reach the island without a car.",
+      "sources": [
+        "https://www.miami-history.com/p/miami-beach-electric-company-1920",
+        "https://en.wikipedia.org/wiki/Baylink",
+        "https://www.metrojacksonville.com/article/2013-oct-floridas-lost-transportation/page/2",
+        "https://www.bookleggerslibrary.com/post/biscayne-bay-trolleys"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "coral_gables_rapid_transit",
+      "name": "Coral Gables streetcars and Rapid Transit line",
+      "kind": "streetcar",
+      "osm_ref": null,
+      "first_open_year": 1925,
+      "completed_year": 1926,
+      "miles": null,
+      "cost_nominal_usd": null,
+      "cost_year": null,
+      "cost_note": "No cost found, so cost is null. First day of streetcar operation April 30, 1925 (historical marker; another source says May 1); Merrick formed the Coral Gables Rapid Transit Corp. in the second half of 1925 for a high-speed line to downtown; extended June 1926 along Coral Way, Biltmore Way, Segovia Street, Bird Road and Ponce de Leon Boulevard; an extension south to Sunset Road due to open September 18, 1926 was cancelled by the hurricane the day before. The storm of November 4, 1935 destroyed most of the overhead wire and ended service for good.",
+      "funding": "Private: George Merrick's Coral Gables Corporation, later the City of Coral Gables.",
+      "lat": 25.75,
+      "lon": -80.259,
+      "segments": [
+        {
+          "name": "Local streetcar line, first day April 30, 1925",
+          "opened_year": 1925,
+          "miles": null,
+          "cost_nominal_usd": null,
+          "source": "https://www.hmdb.org/m.asp?m=193073"
+        },
+        {
+          "name": "Rapid Transit loop via Coral Way, June 1926",
+          "opened_year": 1926,
+          "miles": null,
+          "cost_nominal_usd": null,
+          "source": "https://cgmuseum.blogspot.com/2019/01/trolley-ho-history-of-coral-gables.html"
+        },
+        {
+          "name": "Service ended by the hurricane of November 4, 1935 (closure)",
+          "opened_year": 1935,
+          "miles": null,
+          "cost_nominal_usd": null,
+          "source": "https://www.metrojacksonville.com/article/2013-oct-floridas-lost-transportation/page/2"
+        }
+      ],
+      "why_it_mattered": "George Merrick built his own trolley and a high-speed interurban along Coral Way so that buyers in his new suburb could reach downtown Miami; the 1935 hurricane tore down the wire and it never ran again.",
+      "sources": [
+        "https://www.hmdb.org/m.asp?m=193073",
+        "https://cgmuseum.blogspot.com/2019/01/trolley-ho-history-of-coral-gables.html",
+        "https://www.metrojacksonville.com/article/2013-oct-floridas-lost-transportation/page/2"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "south_dade_busway",
+      "name": "South Dade Busway (TransitWay)",
+      "kind": "transit",
+      "osm_ref": null,
+      "first_open_year": 1997,
+      "completed_year": 2007,
+      "miles": 20.0,
+      "cost_nominal_usd": 21000000,
+      "cost_year": 1997,
+      "cost_note": "Cost field = about $21 million for the first 8.3 miles (Dadeland South to Cutler Ridge Mall), opened February 3, 1997 and built by Florida DOT on right-of-way it bought from the FEC in 1988 for $35.8 million. Extended 5 miles to SW 264th Street on April 24, 2005 and 6.5 miles to SW 344th Street, Florida City, on December 16, 2007; the combined 11.5-mile extension was budgeted at about $105 million. Conversion to bus rapid transit began early 2021 and finished October 27, 2025 at about $368 million.",
+      "funding": "Florida DOT built the first section; extensions and the BRT conversion used the county transit surtax with state and federal grants.",
+      "lat": 25.6,
+      "lon": -80.35,
+      "segments": [
+        {
+          "name": "Dadeland South to Cutler Ridge, opened February 3, 1997",
+          "opened_year": 1997,
+          "miles": 8.3,
+          "cost_nominal_usd": 21000000,
+          "source": "https://en.wikipedia.org/wiki/South_Dade_TransitWay"
+        },
+        {
+          "name": "Extension to SW 264th Street",
+          "opened_year": 2005,
+          "miles": 5.0,
+          "cost_nominal_usd": null,
+          "source": "https://en.wikipedia.org/wiki/South_Dade_TransitWay"
+        },
+        {
+          "name": "Extension to Florida City (both extensions about $105 million)",
+          "opened_year": 2007,
+          "miles": 6.5,
+          "cost_nominal_usd": 105000000,
+          "source": "https://en.wikipedia.org/wiki/South_Dade_TransitWay"
+        },
+        {
+          "name": "Bus rapid transit conversion, finished October 27, 2025",
+          "opened_year": 2025,
+          "miles": 20.0,
+          "cost_nominal_usd": 368000000,
+          "source": "https://en.wikipedia.org/wiki/South_Dade_TransitWay"
+        }
+      ],
+      "why_it_mattered": "Buses got their own road on the abandoned FEC line beside US 1 from the end of Metrorail to Florida City; South Dade wanted rail and in 2018 was given bus rapid transit instead.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/South_Dade_TransitWay"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "smart_plan",
+      "name": "SMART Plan (six rapid transit corridors)",
+      "kind": "transit",
+      "osm_ref": null,
+      "first_open_year": null,
+      "completed_year": null,
+      "miles": null,
+      "cost_nominal_usd": null,
+      "cost_year": null,
+      "cost_note": "A PLAN, mostly unbuilt: no plan-wide cost was found, so cost is null. The Miami-Dade TPO Governing Board adopted the Strategic Miami Area Rapid Transit Plan by Resolution 26-16 on April 21, 2016, after voting in February 2016 to make rapid transit its top priority. The South Dade corridor opened as BRT in October 2025 (see south_dade_busway).",
+      "funding": "County half-penny transit surtax, with state and federal New Starts grants sought corridor by corridor.",
+      "lat": null,
+      "lon": null,
+      "segments": [],
+      "why_it_mattered": "After the half-penny tax failed to deliver rail, the county's transport board named six corridors for rapid transit: Beach, East-West, Kendall, North, Northeast and South Dade. So far it has produced the South Dade bus rapid transit and commuter-rail plans rather than new Metrorail.",
+      "sources": [
+        "https://www.miamidadetpo.org/smartplan.asp",
+        "https://www.miamidade.gov/citt/smart-plan.asp"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "miami_canal",
+      "name": "Miami Canal",
+      "kind": "flood",
+      "osm_ref": null,
+      "first_open_year": 1912,
+      "completed_year": 1913,
+      "miles": 77.0,
+      "cost_nominal_usd": null,
+      "cost_year": null,
+      "cost_note": "No cost for this canal found (searched), so cost is null. Dug 1909-1912 (one source says 1910 to August 1912) by the Furst-Clark Construction Company for the Everglades Drainage District; opened into the Miami River in March 1912; an SFWMD timeline says the district had completed the Miami, North New River, Hillsboro and West Palm Beach canals by 1913. About 77 miles, Lake Okeechobee to the river (Wikipedia). The lat/lon is the canal's lower end at the Miami River.",
+      "funding": "State of Florida through the Everglades Drainage District: drainage taxes on land and sales of state swamp land.",
+      "lat": 25.799,
+      "lon": -80.2498,
+      "segments": [],
+      "why_it_mattered": "The state's dredges cut a canal from Lake Okeechobee to the head of the Miami River, blasting out the river's rapids. It was meant to drain the Everglades for farming; it lowered the water table, let salt water creep toward the wells, and made the land west of the city buildable.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Miami_Canal",
+        "https://en.wikipedia.org/wiki/Miami_River_(Florida)",
+        "https://www.sfwmd.gov/sites/default/files/documents/panel1-6.pdf"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "everglades_drainage_canals",
+      "name": "Everglades Drainage District canals (North New River, Hillsboro and others)",
+      "kind": "flood",
+      "osm_ref": null,
+      "first_open_year": 1912,
+      "completed_year": 1926,
+      "miles": null,
+      "cost_nominal_usd": 14000000,
+      "cost_year": 1926,
+      "cost_note": "Cost field = 'more than $14 million' spent on the canals by 1926 (Wikipedia, Draining and development of the Everglades); a floor for the whole district, not for the canals on the map. DISAGREEMENT on when the Everglades Drainage District was created: Wikipedia says 1907, an SFWMD timeline 1904 (the 1905 act was voided and re-passed), a Florida Memory record 1913. It taxed land at 5 cents an acre. Dredging of the North New River Canal began 1906 and it was complete in 1912 with Lock No. 1; the district's four main canals were done by 1913.",
+      "funding": "State of Florida, Everglades Drainage District: acreage taxes, land sales (500,000 acres to Richard Bolles for about $1 million) and district bonds.",
+      "lat": 26.094,
+      "lon": -80.23,
+      "segments": [],
+      "why_it_mattered": "Governor Broward's promise to drain the Everglades produced four big canals from the lake to the coast. They sold a great deal of swamp to northern buyers and moved too little water to keep it dry, as the floods of the 1920s and 1947 showed.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Draining_and_development_of_the_Everglades",
+        "https://en.wikipedia.org/wiki/Lock_No._1,_North_New_River_Canal",
+        "https://www.sfwmd.gov/sites/default/files/documents/panel1-5.pdf"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "tamiami_canal",
+      "name": "Tamiami Canal",
+      "kind": "flood",
+      "osm_ref": null,
+      "first_open_year": 1928,
+      "completed_year": 1928,
+      "miles": null,
+      "cost_nominal_usd": null,
+      "cost_year": null,
+      "cost_note": "No separate cost or length found: the canal was excavated as part of building the Tamiami Trail (see tamiami_trail, $8 million for the whole road, finished 1928), so cost and miles are null. Dates are those of the road.",
+      "funding": "Same as the Tamiami Trail: Dade County bonds, Barron Collier and the State Road Department.",
+      "lat": null,
+      "lon": null,
+      "segments": [],
+      "why_it_mattered": "The borrow canal dug to build the Tamiami Trail's roadbed runs west from the Miami River along the road. Together they acted as a dam across the Everglades' flow and as the drain for the city's western suburbs.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Tamiami_Trail",
+        "https://en.wikipedia.org/wiki/Miami_Canal"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "central_southern_florida_project",
+      "name": "Central and Southern Florida Project and the East Coast Protective Levee",
+      "kind": "flood",
+      "osm_ref": null,
+      "first_open_year": 1954,
+      "completed_year": 1963,
+      "miles": 100.0,
+      "cost_nominal_usd": 16300000,
+      "cost_year": 1948,
+      "cost_note": "Cost field = only the $16,300,000 Congress authorized in the Flood Control Act of 1948 'for partial accomplishment' of the first phase (text quoted on Wikipedia). The total cost of the project was not found in a fetched source (the commonly quoted original plan estimate of about $208 million was NOT confirmed), so treat the field as the opening instalment. The 1947 season brought about 100 inches of rain and some $59 million of farm losses. From 1952 to 1954 the Corps built the levee, about 100 miles from Palm Beach County to Homestead (miles field); from 1954 to 1963 it divided the Everglades into Water Conservation Areas (about 37 percent of the original marsh). SFWMD says that between 1950 and 1960 the Corps dug 128 miles of canals and built or improved 300 miles of levees; over three decades, more than 1,000 miles of canals. The coastal salinity control structures the brief asks about are part of this project but I found no sourced dates or costs for them.",
+      "funding": "Federal (Army Corps of Engineers) with the state's Central and Southern Florida Flood Control District, created 1949 and funded by a property tax, paying the local share and running the works.",
+      "lat": null,
+      "lon": null,
+      "segments": [
+        {
+          "name": "East Coast Protective Levee, Palm Beach County to Homestead",
+          "opened_year": 1954,
+          "miles": 100.0,
+          "cost_nominal_usd": null,
+          "source": "https://en.wikipedia.org/wiki/Draining_and_development_of_the_Everglades"
+        },
+        {
+          "name": "Water Conservation Areas enclosed",
+          "opened_year": 1963,
+          "miles": null,
+          "cost_nominal_usd": null,
+          "source": "https://en.wikipedia.org/wiki/Draining_and_development_of_the_Everglades"
+        }
+      ],
+      "why_it_mattered": "After the 1947 floods put the western suburbs under water, Congress had the Army Corps wall the Everglades off from the coast with a levee from Palm Beach County to Homestead, then divide the marsh into water conservation areas. Everything west of the old coastal ridge that is now city exists because of that levee.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Central_and_Southern_Florida_Project",
+        "https://en.wikipedia.org/wiki/Draining_and_development_of_the_Everglades",
+        "https://sfwmd.gov/sites/default/files/documents/nr_2009_0312_60anniversary_1949.pdf",
+        "https://nicholas.duke.edu/wetland/csf.htm"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "hialeah_water_plant",
+      "name": "Hialeah water treatment plant and the Biscayne Aquifer wellfields",
+      "kind": "water",
+      "osm_ref": null,
+      "first_open_year": null,
+      "completed_year": null,
+      "miles": null,
+      "cost_nominal_usd": null,
+      "cost_year": null,
+      "cost_note": "NOT SOURCED: I found no fetched source for the opening year or cost of the Hialeah plant (the brief's implied mid-1920s date fits a State Archives photograph of 'the Miami Water Company plant in Hialeah' dated 1927, but that is all), so years and cost are null. What is confirmed: Miami-Dade's three regional plants (Hialeah, John E. Preston and Alexander Orr Jr.) all draw on the Biscayne Aquifer; Hialeah and Preston are two plants on one site treating up to 225 million gallons a day. A separate Floridan-aquifer reverse-osmosis plant in Hialeah was a $120 million project (Parsons).",
+      "funding": "Private Miami Water Company at first (a Florida East Coast / Flagler-system utility), bought by the City of Miami and now run by Miami-Dade Water and Sewer; ownership dates not confirmed.",
+      "lat": 25.83,
+      "lon": -80.285,
+      "segments": [],
+      "why_it_mattered": "Miami drinks from the Biscayne Aquifer directly beneath it. When the downtown wells turned salty after the drainage canals were cut, the supply moved inland to wellfields and a softening plant at Hialeah on the Miami Canal, still one of the county's three main plants.",
+      "sources": [
+        "https://www.floridamemory.com/items/show/165608",
+        "https://www.miamidade.gov/water/water-supply-treatment.asp",
+        "https://www.miamidade.gov/water/library/water-treatment-booklet.pdf"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "virginia_key_sewage_plant",
+      "name": "Virginia Key sewage treatment plant",
+      "kind": "water",
+      "osm_ref": null,
+      "first_open_year": 1956,
+      "completed_year": 1956,
+      "miles": null,
+      "cost_nominal_usd": 27000000,
+      "cost_year": 1953,
+      "cost_note": "'Over $27 million' is the cost of the Virginia Key sewerage plan Miami voters approved in 1952 and the City Commission financed in 1953 (FIU history of Miami's sewage system); it covers the plant with its interceptor sewers, and is a plan figure rather than an audited final cost. By about 1926 the city had nearly 130 miles of sewers emptying through 60 outlets; a 1949 State Board of Health report counted 70 raw outfalls. The plant started up between about September 18 and December 15, 1956 (University of Miami report) as a primary treatment plant, serving about a third of the city at first; it is now the Central District plant, permitted for 143 million gallons a day. Later: $50 million of county sewer bonds in the November 1972 Decade of Progress vote (204,106 to 101,921).",
+      "funding": "City of Miami sewer revenue bonds (approved by voters 1952); later county bonds and 75 percent federal EPA grants for the regional system.",
+      "lat": 25.748,
+      "lon": -80.148,
+      "segments": [],
+      "why_it_mattered": "For sixty years Miami piped raw sewage into the river and bay through dozens of outfalls. The Virginia Key plant was the first treatment works, the start of a county-wide system, and the reason the bay was swimmable again.",
+      "sources": [
+        "https://faculty.fiu.edu/~revellk/Sewage.htm",
+        "https://www.aoml.noaa.gov/general/lib/CEDAR_files/cedar21.pdf",
+        "https://en.wikipedia.org/wiki/Virginia_Key"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "miami_beach_pumps_raised_streets",
+      "name": "Miami Beach stormwater pumps and raised streets",
+      "kind": "flood",
+      "osm_ref": null,
+      "first_open_year": 2014,
+      "completed_year": null,
+      "miles": null,
+      "cost_nominal_usd": 400000000,
+      "cost_year": 2016,
+      "cost_note": "$400 million is the programme as NPR reported it in 2016, for as many as 80 pump stations plus raised roads on the low western side; it is a programme budget, not money spent, and the work is unfinished (completed_year null). ENR described about 70 planned stations with about 30 working; the city's later model called for 83. The first project, Sunset Harbour (from 2014), raised the city's lowest road about 2.5 feet; Miami New Times put its pumps and drains at about $20 million plus about $3 million for the road raising. Later projects have stalled and risen in price (First Street: $46 million estimated in 2021, $178 million expected).",
+      "funding": "City of Miami Beach stormwater revenue bonds, repaid by sharply increased stormwater fees.",
+      "lat": 25.795,
+      "lon": -80.143,
+      "segments": [],
+      "why_it_mattered": "With tides coming up through the storm drains on sunny days, Miami Beach began replacing gravity drains with pumps and rebuilding its lowest streets two to three feet higher: the first American city to rebuild itself for sea-level rise, and a much-argued one.",
+      "sources": [
+        "https://www.npr.org/2016/05/10/476071206/as-waters-rise-miami-beach-builds-higher-streets-and-political-willpower",
+        "https://enr.com/articles/42497-discovery-of-engineering-failure-leads-miami-beach-to-flooding-fix",
+        "https://urbanland.uli.org/resilience-and-sustainability/miami-beachs-long-road-to-climate-resilience"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "back_bay_storm_surge_study",
+      "name": "Army Corps Miami-Dade Back Bay storm surge study",
+      "kind": "flood",
+      "osm_ref": null,
+      "first_open_year": null,
+      "completed_year": null,
+      "miles": null,
+      "cost_nominal_usd": 4586000000,
+      "cost_year": 2020,
+      "cost_note": "PROPOSED, NOT BUILT. $4,586,000,000 is the 'total project first cost' of the tentatively selected plan in the Corps' June 2020 draft report. The three-year study began under a 2018 law at full federal expense with Miami-Dade County as sponsor; the Corps approved a pause in August 2022 to develop alternatives; in October 2023 the Corps and county agreed to continue (65 percent federal, 35 percent county); a new draft report came out in April 2024. I could not confirm the cost of the 2024 plan (a figure of about $2.7 billion is quoted in places but was not in a fetched source).",
+      "funding": "Would be 65 percent federal (Army Corps) and 35 percent Miami-Dade County.",
+      "lat": 25.77,
+      "lon": -80.185,
+      "segments": [],
+      "why_it_mattered": "The federal plan to protect the county from hurricane surge first proposed miles of floodwall and surge gates along the bay and across the river mouth; the county and public rejected the walls and the Corps went back to redesign it.",
+      "sources": [
+        "https://www.miamidade.gov/global/environment/resilience/back-bay.page",
+        "https://www.govinfo.gov/content/pkg/FR-2019-07-18/html/2019-15292.htm",
+        "https://southeastfloridaclimatecompact.org/news-post/miami-dades-back-bay-study-moves-forward-with-shared-support-for-exploration-of-alternative-coastal-protection-measures/"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "everglades_national_park",
+      "name": "Everglades National Park",
+      "kind": "landmark",
+      "osm_ref": null,
+      "first_open_year": 1947,
+      "completed_year": 1947,
+      "miles": null,
+      "cost_nominal_usd": null,
+      "cost_year": null,
+      "cost_note": "No cost: the park was authorized by Congress in 1934 and dedicated in 1947, with the land largely given or bought by the State of Florida; no figure found. lat/lon is the main entrance area near Homestead (approximate).",
+      "funding": "State of Florida land donations and purchases; federal National Park Service.",
+      "lat": 25.395,
+      "lon": -80.583,
+      "segments": [],
+      "why_it_mattered": "The first national park created to protect an ecosystem rather than scenery fixed the southern and western limit of the metropolis, in the same year the floods set off the levee-building that would starve it of water.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Everglades_National_Park"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "everglades_jetport",
+      "name": "Everglades Jetport (Big Cypress Jetport), halted",
+      "kind": "airport",
+      "osm_ref": null,
+      "first_open_year": null,
+      "completed_year": null,
+      "miles": null,
+      "cost_nominal_usd": null,
+      "cost_year": null,
+      "cost_note": "PROPOSED, ONE RUNWAY BUILT, and OUTSIDE THE MAP: the site is 36 miles west of downtown Miami, a few miles beyond the map's western edge. Cost is null: one source found by search says the airport 'would cost the county $52 million' without saying what that covered, and no figure for the runway actually built was found. Begun 1968 on 39 square miles bought by the Port Authority, planned with six runways and a 1,000-foot transport corridor to both coasts; halted in 1970 by the Everglades Jetport Pact after Luna Leopold's impact study; the single 10,500-foot runway survives as the Dade-Collier Training and Transition Airport.",
+      "funding": "Dade County Port Authority (airport revenue), with federal airport aid expected.",
+      "lat": 25.8617,
+      "lon": -80.8969,
+      "segments": [],
+      "why_it_mattered": "The Dade County Port Authority began the largest airport in the world for supersonic jets in the Big Cypress Swamp. One runway was finished before a federal environmental study, the first of its kind to stop a project, forced the 1970 Jetport Pact. The fight created Big Cypress National Preserve.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Everglades_Jetport",
+        "https://www.nps.gov/bicy/learn/historyculture/worlds-largest-jetport.htm",
+        "https://www.wlrn.org/government-politics/2026-01-06/the-florida-everglades-jetport-that-never-was"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "interama",
+      "name": "Interama (Inter-American Center), never finished",
+      "kind": "landmark",
+      "osm_ref": null,
+      "first_open_year": null,
+      "completed_year": null,
+      "miles": null,
+      "cost_nominal_usd": null,
+      "cost_year": null,
+      "cost_note": "PROPOSED, NOT BUILT. No bond or loan amounts were found in a fetched source, so cost is null. The Legislature created the Inter-American Center Authority in 1951; the site was about 1,600 acres (the Graves Tract) on the bay in North Dade; the first construction phase, clearing and filling 680 acres, began September 1964 with an opening planned for July 4, 1968; construction stopped in mid-1968; only the Trade Center building was complete by 1974; the authority was abolished in 1975. North Miami received 350 acres in 1970; FIU opened its campus there in 1977. lat/lon approximate.",
+      "funding": "State authority revenue bonds and federal loans were intended; neither produced enough.",
+      "lat": 25.91,
+      "lon": -80.14,
+      "segments": [],
+      "why_it_mattered": "A permanent world's fair of the Americas was planned for twenty years on filled bayfront in North Dade, with buildings by Kahn, Rudolph, Breuer and others. It never opened; the land became FIU's Biscayne Bay Campus, Oleta River State Park and a landfill.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Interama_(exhibition)",
+        "https://www.floridamemory.com/items/show/61475",
+        "https://temp-shulman-design.squarespace.com/interama-1"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "islandia_causeway",
+      "name": "Islandia causeway and Seadade port, never built",
+      "kind": "bridge",
+      "osm_ref": null,
+      "first_open_year": null,
+      "completed_year": null,
+      "miles": null,
+      "cost_nominal_usd": null,
+      "cost_year": null,
+      "cost_note": "PROPOSED, NOT BUILT; no cost estimate found, so cost is null. In 1950 the Dade County Planning Board announced a highway from Key Biscayne over artificial islands to Elliott Key and Key Largo, dropped when it could not get a right of way across Key Biscayne. Islandia was incorporated by its handful of voters (13 of 18 registered, at the end of 1960; the NPS says 1961); the Seadade industrial seaport was announced in 1962. In February 1968 developers bulldozed a six-lane-wide strip about seven miles down the middle of Elliott Key (NPS; Wikipedia says 125 feet wide, Fodor's about 6 miles). Biscayne National Monument was created in 1968 and the federal government bought the land. The county abolished the city in 2011-12.",
+      "funding": "Would have been private developers with county road bonds.",
+      "lat": 25.3883,
+      "lon": -80.2361,
+      "segments": [],
+      "why_it_mattered": "Landowners on the northern Keys incorporated a paper city and planned a causeway from the mainland, hotels on Elliott Key and an oil-refinery port on the south bay shore. Conservationists beat them, the owners bulldozed 'Spite Highway' down the key in protest, and the bay became Biscayne National Monument.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Islandia,_Florida",
+        "https://www.nps.gov/bisc/learn/historyculture/the-birth-of-biscayne-national-park.htm",
+        "https://www.hmdb.org/m.asp?m=131792"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "watson_island_schemes",
+      "name": "Watson Island schemes",
+      "kind": "landmark",
+      "osm_ref": null,
+      "first_open_year": 1926,
+      "completed_year": null,
+      "miles": null,
+      "cost_nominal_usd": 281000000,
+      "cost_year": 2004,
+      "cost_note": "Cost field = the $281 million Island Gardens hotel and marina development approved by the city and county in 2004, which grew to a proposed $1 billion by 2013 and was never completed as planned: a PROPOSAL figure. The island was created in 1926; Chalk's seaplane base operated there from 1926 to 2007; considered in 1932 for the Pan-American Exposition that became Interama; the Japanese garden opened 1961; Jungle Island and the Miami Children's Museum moved there in 2003; the PortMiami Tunnel portal was built 2010-2014.",
+      "funding": "City of Miami land leased to private developers.",
+      "lat": 25.7847,
+      "lon": -80.1758,
+      "segments": [],
+      "why_it_mattered": "A spoil island beside the County Causeway that the city has owned for a century and never managed to develop: proposed site of a Pan-American exposition, theme parks, a heliport, towers and a megayacht marina. The seaplane base, a Japanese garden, Jungle Island and the children's museum are what got built.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Watson_Island"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "university_of_miami",
+      "name": "University of Miami",
+      "kind": "institution",
+      "osm_ref": null,
+      "first_open_year": 1926,
+      "completed_year": 1926,
+      "miles": null,
+      "cost_nominal_usd": null,
+      "cost_year": null,
+      "cost_note": "No construction cost found, so cost is null. Chartered April 8, 1925; George Merrick gave 160 acres and pledged nearly $5,000,000 (Wikipedia), most of which the bust wiped out; the first class of 372 enrolled in 1926 and met in the Anastasia Hotel because the Merrick Building stood unfinished for two decades.",
+      "funding": "Private: George Merrick's land and pledge, and donations; tuition.",
+      "lat": 25.7216,
+      "lon": -80.2793,
+      "segments": [],
+      "why_it_mattered": "Chartered at the top of the boom as the cultural centrepiece of Coral Gables, it opened weeks after the 1926 hurricane with its first building a bare steel frame, and survived to become the region's research university and medical school.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/University_of_Miami",
+        "https://en.wikipedia.org/wiki/Coral_Gables,_Florida"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "jackson_memorial_hospital",
+      "name": "Miami City Hospital (Jackson Memorial Hospital)",
+      "kind": "institution",
+      "osm_ref": null,
+      "first_open_year": 1918,
+      "completed_year": 1918,
+      "miles": null,
+      "cost_nominal_usd": null,
+      "cost_year": null,
+      "cost_note": "No original construction cost found, so cost is null. Plans by August Geiger accepted by the City Commission December 20, 1915; construction began 1916; opened June 25, 1918 with 13 beds; renamed for Dr. James M. Jackson after his death in 1924. The original building, 'the Alamo', was moved in 1979 and survives. Later: Miami-Dade voters approved an $830 million bond programme for the hospital in 2013.",
+      "funding": "City of Miami; later transferred to Dade County and now run by the county's Public Health Trust.",
+      "lat": 25.7915,
+      "lon": -80.2126,
+      "segments": [
+        {
+          "name": "Original hospital opened June 25, 1918",
+          "opened_year": 1918,
+          "miles": null,
+          "cost_nominal_usd": null,
+          "source": "https://en.wikipedia.org/wiki/Miami_City_Hospital,_Building_No._1"
+        },
+        {
+          "name": "$830 million county bond programme approved",
+          "opened_year": 2013,
+          "miles": null,
+          "cost_nominal_usd": 830000000,
+          "source": "https://en.wikipedia.org/wiki/Jackson_Memorial_Hospital"
+        }
+      ],
+      "why_it_mattered": "The city's public hospital opened with 13 beds in the middle of the 1918 influenza epidemic and grew into the county's safety-net hospital, the University of Miami's teaching hospital and the core of the Health District.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Jackson_Memorial_Hospital",
+        "https://en.wikipedia.org/wiki/Miami_City_Hospital,_Building_No._1",
+        "https://jacksonhealth.org/about-us/"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "mount_sinai_medical_center",
+      "name": "Mount Sinai Medical Center, Miami Beach",
+      "kind": "institution",
+      "osm_ref": null,
+      "first_open_year": 1949,
+      "completed_year": 1949,
+      "miles": null,
+      "cost_nominal_usd": null,
+      "cost_year": null,
+      "cost_note": "No cost found, so cost is null. Incorporated March 11, 1946; opened at its present site December 4, 1949. Bought the Miami Heart Institute in 2000 for $75 million.",
+      "funding": "Private non-profit: community donations.",
+      "lat": 25.8131,
+      "lon": -80.1408,
+      "segments": [],
+      "why_it_mattered": "Founded by Miami Beach's Jewish community when its doctors were shut out of other hospitals, it took over a former Carl Fisher hotel site on the bay and became the island's hospital.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mount_Sinai_Medical_Center_(Miami)"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "baptist_hospital",
+      "name": "Baptist Hospital of Miami",
+      "kind": "institution",
+      "osm_ref": null,
+      "first_open_year": 1960,
+      "completed_year": 1960,
+      "miles": null,
+      "cost_nominal_usd": null,
+      "cost_year": null,
+      "cost_note": "No cost found, so cost is null. Founded 1960 (Wikipedia).",
+      "funding": "Private non-profit: donations led by the Miami Baptist Association.",
+      "lat": 25.6856,
+      "lon": -80.3394,
+      "segments": [],
+      "why_it_mattered": "Built among the pine woods and tomato fields of Kendall, it anchored the southwest suburbs and grew into the region's largest private hospital system.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Baptist_Hospital_of_Miami"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "miami_dade_college",
+      "name": "Dade County Junior College (Miami Dade College)",
+      "kind": "institution",
+      "osm_ref": null,
+      "first_open_year": 1960,
+      "completed_year": 1960,
+      "miles": null,
+      "cost_nominal_usd": null,
+      "cost_year": null,
+      "cost_note": "No cost found, so cost is null. Founded 1960 as Dade County Junior College; desegregated 1962; renamed Miami Dade College in 2003. The North Campus stands on former Navy land at Opa-locka. lat/lon is the downtown Wolfson Campus, as Wikipedia gives it.",
+      "funding": "State of Florida and the Dade County school board; tuition.",
+      "lat": 25.7778,
+      "lon": -80.1906,
+      "segments": [],
+      "why_it_mattered": "Opened on a high-school farm and the old naval air station at Opa-locka, it desegregated in 1962, added Kendall and downtown campuses, and became the largest college in the country and the first rung for generations of immigrants.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Miami_Dade_College",
+        "https://en.wikipedia.org/wiki/Miami-Opa_Locka_Executive_Airport"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "florida_international_university",
+      "name": "Florida International University",
+      "kind": "institution",
+      "osm_ref": null,
+      "first_open_year": 1972,
+      "completed_year": 1972,
+      "miles": null,
+      "cost_nominal_usd": null,
+      "cost_year": null,
+      "cost_note": "No construction cost found for the opening campus (searched), so cost is null. Created by the Legislature in 1965; founding president appointed July 1969; opened September 14, 1972 with 5,667 students. The Biscayne Bay campus opened in 1977 on the Interama site. More than $600 million was later invested in campus building (Wikipedia).",
+      "funding": "State of Florida.",
+      "lat": 25.757,
+      "lon": -80.374,
+      "segments": [],
+      "why_it_mattered": "Miami's public university opened on the abandoned Tamiami Airport with the largest first-day enrolment of any American university to that date, using the old control tower as its first office.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Florida_International_University"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "barry_university",
+      "name": "Barry University",
+      "kind": "institution",
+      "osm_ref": null,
+      "first_open_year": 1940,
+      "completed_year": 1940,
+      "miles": null,
+      "cost_nominal_usd": null,
+      "cost_year": null,
+      "cost_note": "No cost found, so cost is null. Founded 1940.",
+      "funding": "Private: Adrian Dominican Sisters and the Catholic diocese.",
+      "lat": 25.8788,
+      "lon": -80.1973,
+      "segments": [],
+      "why_it_mattered": "A Catholic women's college founded in Miami Shores by the Adrian Dominican Sisters, now one of the larger private universities in the county.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Barry_University"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "nova_southeastern_university",
+      "name": "Nova Southeastern University",
+      "kind": "institution",
+      "osm_ref": null,
+      "first_open_year": 1964,
+      "completed_year": 1964,
+      "miles": null,
+      "cost_nominal_usd": null,
+      "cost_year": null,
+      "cost_note": "No cost found, so cost is null. Chartered December 4, 1964 as Nova University of Advanced Technology on a former naval outlying field.",
+      "funding": "Private non-profit.",
+      "lat": 26.079,
+      "lon": -80.242,
+      "segments": [],
+      "why_it_mattered": "Started as a graduate technology institute on a surplus Navy landing field in Davie, it became the largest private university in Florida and the centre of Broward's education district.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Nova_Southeastern_University"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "national_hurricane_center",
+      "name": "National Hurricane Center",
+      "kind": "institution",
+      "osm_ref": null,
+      "first_open_year": 1943,
+      "completed_year": null,
+      "miles": null,
+      "cost_nominal_usd": null,
+      "cost_year": null,
+      "cost_note": "No cost found, so cost is null. The Jacksonville hurricane warning office moved to Miami in 1943; Hurricane Andrew blew the radar off the roof of the office in 1992; the centre is now on the main campus of Florida International University at 11691 SW 17th Street (the date of that move, 1995 in most accounts, was not on the fetched page). Its fiscal 2008 budget was $6.8 million.",
+      "funding": "Federal: US Weather Bureau, now NOAA.",
+      "lat": 25.7544,
+      "lon": -80.3836,
+      "segments": [],
+      "why_it_mattered": "The Weather Bureau's hurricane warning office moved to Miami in the war and has stayed, making the city the place the whole Atlantic basin looks to each summer.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/National_Hurricane_Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "zoo_miami",
+      "name": "Miami MetroZoo (Zoo Miami)",
+      "kind": "institution",
+      "osm_ref": null,
+      "first_open_year": 1980,
+      "completed_year": 1980,
+      "miles": null,
+      "cost_nominal_usd": null,
+      "cost_year": null,
+      "cost_note": "No cost for the 1980 zoo found, so cost is null. Began 1948 as the Crandon Park Zoo (48 acres); the county applied for 600 acres of the former Naval Air Station Richmond on December 11, 1970; opened as Miami MetroZoo July 4, 1980; almost 750 acres, 324 developed. Later projects: $43 million Everglades exhibit and entry, $33 million Amazon section.",
+      "funding": "Miami-Dade County parks bonds.",
+      "lat": 25.61,
+      "lon": -80.4,
+      "segments": [],
+      "why_it_mattered": "The county moved its zoo from a cramped site on Key Biscayne to a cageless park on a former Navy blimp base in South Dade.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Zoo_Miami"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "hialeah_park",
+      "name": "Hialeah Park Race Track",
+      "kind": "stadium",
+      "osm_ref": null,
+      "first_open_year": 1925,
+      "completed_year": 1925,
+      "miles": null,
+      "cost_nominal_usd": null,
+      "cost_year": null,
+      "cost_note": "No cost found, so cost is null. The park opened January 14-15, 1922 (the brief's 1925 is the Miami Jockey Club's Thoroughbred track, launched January 25, 1925). Joseph E. Widener later had architect Lester Geisler rebuild the grandstand and clubhouse and stocked the infield lake with flamingos (the usual date, 1932, was not on the fetched page). Closed May 22, 2001; quarter-horse racing resumed November 28, 2009 and a casino opened August 14, 2013 after a restoration put at $40-90 million.",
+      "funding": "Private: Miami Jockey Club (Curtiss and Bright), then Joseph Widener.",
+      "lat": 25.8481,
+      "lon": -80.2783,
+      "segments": [
+        {
+          "name": "Hialeah Park opened",
+          "opened_year": 1922,
+          "miles": null,
+          "cost_nominal_usd": null,
+          "source": "https://en.wikipedia.org/wiki/Hialeah_Park_Race_Track"
+        },
+        {
+          "name": "Thoroughbred track launched January 25, 1925",
+          "opened_year": 1925,
+          "miles": null,
+          "cost_nominal_usd": null,
+          "source": "https://en.wikipedia.org/wiki/Hialeah_Park_Race_Track"
+        }
+      ],
+      "why_it_mattered": "Glenn Curtiss and James Bright's track made racing and betting part of the winter season; rebuilt by Joseph Widener with its flamingo lake, it was called the most beautiful racecourse in the world.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Hialeah_Park_Race_Track"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "orange_bowl",
+      "name": "Miami Orange Bowl (Burdine Stadium)",
+      "kind": "stadium",
+      "osm_ref": null,
+      "first_open_year": 1937,
+      "completed_year": 1937,
+      "miles": null,
+      "cost_nominal_usd": 340000,
+      "cost_year": 1937,
+      "cost_note": "$340,000 (Wikipedia infobox). Built by the City of Miami Public Works Department; construction began 1936; opened December 10, 1937 as Burdine Stadium. Capacity peaked at 80,010 after the 1960s upper deck. Closed January 26, 2008 and demolished March-May 2008 for the Marlins' ballpark.",
+      "funding": "City of Miami (built by its Public Works Department).",
+      "lat": 25.778,
+      "lon": -80.22,
+      "segments": [],
+      "why_it_mattered": "The city's stadium put Miami on the national sports calendar every New Year's Day and was home to the Hurricanes and the undefeated 1972 Dolphins.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Miami_Orange_Bowl"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "tropical_park",
+      "name": "Tropical Park Race Track",
+      "kind": "stadium",
+      "osm_ref": null,
+      "first_open_year": 1931,
+      "completed_year": 1931,
+      "miles": null,
+      "cost_nominal_usd": null,
+      "cost_year": null,
+      "cost_note": "No cost found, so cost is null. Opened December 26, 1931; closed January 15, 1972; reopened as a county park in 1979.",
+      "funding": "Private; bought by Dade County for a park.",
+      "lat": 25.7295,
+      "lon": -80.3202,
+      "segments": [],
+      "why_it_mattered": "A second racecourse out on Bird Road split the winter dates with Hialeah for forty years; the county turned it into Tropical Park.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Tropical_Park_Race_Track"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "miami_beach_convention_center",
+      "name": "Miami Beach Convention Center",
+      "kind": "stadium",
+      "osm_ref": null,
+      "first_open_year": 1958,
+      "completed_year": 1958,
+      "miles": null,
+      "cost_nominal_usd": 640000000,
+      "cost_year": 2018,
+      "cost_note": "Cost field = the $640 million renovation and expansion of 2015-2020 (the main work finished 2018); the cost of the original 1958 hall was not on the page. Construction began August 1956; completed September 1958; opened October 1958. Convention Hall added 1967; a $92 million renovation in 1989 doubled it.",
+      "funding": "City of Miami Beach.",
+      "lat": 25.7948,
+      "lon": -80.1332,
+      "segments": [
+        {
+          "name": "Original hall opened October 1958",
+          "opened_year": 1958,
+          "miles": null,
+          "cost_nominal_usd": null,
+          "source": "https://en.wikipedia.org/wiki/Miami_Beach_Convention_Center"
+        },
+        {
+          "name": "Renovation and doubling in size",
+          "opened_year": 1989,
+          "miles": null,
+          "cost_nominal_usd": 92000000,
+          "source": "https://en.wikipedia.org/wiki/Miami_Beach_Convention_Center"
+        },
+        {
+          "name": "Renovation and expansion 2015-2020",
+          "opened_year": 2018,
+          "miles": null,
+          "cost_nominal_usd": 640000000,
+          "source": "https://en.wikipedia.org/wiki/Miami_Beach_Convention_Center"
+        }
+      ],
+      "why_it_mattered": "The hall that hosted Ali and Liston, both party conventions of 1972 and, since 2002, Art Basel; it keeps the Beach's hotels full outside the winter season.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Miami_Beach_Convention_Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "miami_marine_stadium",
+      "name": "Miami Marine Stadium",
+      "kind": "stadium",
+      "osm_ref": null,
+      "first_open_year": 1963,
+      "completed_year": 1963,
+      "miles": null,
+      "cost_nominal_usd": 2000000,
+      "cost_year": 1963,
+      "cost_note": "$2 million (1963), per Wikipedia. Dedicated as the Ralph Munroe Marine Stadium, opened December 27, 1963; 6,566 seats; declared unsafe and closed September 18, 1992. The city approved up to $45 million of restoration bonds in 2016 and deferred a $61.2 million issue in 2022; not restored.",
+      "funding": "City of Miami.",
+      "lat": 25.7431,
+      "lon": -80.1697,
+      "segments": [],
+      "why_it_mattered": "A concrete grandstand cantilevered over a basin on Virginia Key for powerboat racing and floating-stage concerts, designed by a 28-year-old Cuban exile. Shut since Hurricane Andrew, it is the city's best-loved ruin.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Miami_Marine_Stadium"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "calder_race_course",
+      "name": "Calder Race Course",
+      "kind": "stadium",
+      "osm_ref": null,
+      "first_open_year": 1971,
+      "completed_year": 1971,
+      "miles": null,
+      "cost_nominal_usd": null,
+      "cost_year": null,
+      "cost_note": "No construction cost found, so cost is null. Racetrack opened May 6, 1971; bought by Churchill Downs in 1999 for about $86 million; casino 2010; racing ended November 28, 2020.",
+      "funding": "Private.",
+      "lat": 25.9692,
+      "lon": -80.2406,
+      "segments": [],
+      "why_it_mattered": "A summer racetrack by the county line that let Thoroughbred racing run year-round; the Dolphins' stadium was later built next door.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Calder_Race_Course"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "joe_robbie_stadium",
+      "name": "Joe Robbie Stadium (Hard Rock Stadium)",
+      "kind": "stadium",
+      "osm_ref": null,
+      "first_open_year": 1987,
+      "completed_year": 1987,
+      "miles": null,
+      "cost_nominal_usd": 115000000,
+      "cost_year": 1987,
+      "cost_note": "$115 million (Wikipedia infobox). Opened August 16, 1987. Wayne Huizenga bought half in 1990 and adapted it for baseball. A privately funded $350 million renovation with a canopy roof began January 2015.",
+      "funding": "Private: Joe Robbie, financed against long-term leases of suites and club seats (Wikipedia calls it the first multipurpose stadium in the US to be entirely privately financed).",
+      "lat": 25.9581,
+      "lon": -80.2389,
+      "segments": [
+        {
+          "name": "Stadium opened August 16, 1987",
+          "opened_year": 1987,
+          "miles": null,
+          "cost_nominal_usd": 115000000,
+          "source": "https://en.wikipedia.org/wiki/Hard_Rock_Stadium"
+        },
+        {
+          "name": "Privately funded renovation and canopy (begun 2015)",
+          "opened_year": 2016,
+          "miles": null,
+          "cost_nominal_usd": 350000000,
+          "source": "https://en.wikipedia.org/wiki/Hard_Rock_Stadium"
+        }
+      ],
+      "why_it_mattered": "When the city tried to raise his rent at the Orange Bowl, the Dolphins' owner built his own stadium on the county line with money from leased club seats, the first big American stadium paid for privately. It pulled pro sports out of the city toward Broward.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Hard_Rock_Stadium"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "miami_arena",
+      "name": "Miami Arena",
+      "kind": "stadium",
+      "osm_ref": null,
+      "first_open_year": 1988,
+      "completed_year": 1988,
+      "miles": null,
+      "cost_nominal_usd": 52500000,
+      "cost_year": 1988,
+      "cost_note": "$52.5 million (Wikipedia). Opened July 13, 1988; home of the Heat 1988-1999 and the Panthers 1993-1998; closed July 2008, demolished August-October 2008.",
+      "funding": "Public (the Kaseya Center article calls it 'publicly financed'): City of Miami sports authority bonds.",
+      "lat": 25.7811,
+      "lon": -80.1947,
+      "segments": [],
+      "why_it_mattered": "Built in Overtown to win an NBA franchise and revive the neighbourhood, the 'Pink Elephant' was obsolete within a decade for want of luxury boxes and was demolished after twenty years.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Miami_Arena",
+        "https://en.wikipedia.org/wiki/Kaseya_Center"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "american_airlines_arena",
+      "name": "American Airlines Arena (Kaseya Center)",
+      "kind": "stadium",
+      "osm_ref": null,
+      "first_open_year": 1999,
+      "completed_year": 1999,
+      "miles": null,
+      "cost_nominal_usd": 213000000,
+      "cost_year": 1999,
+      "cost_note": "$213 million construction cost (Wikipedia). Opened December 31, 1999. In 1997 the team's owners asked for the $38 million bayfront parcel; under the deal the county was to receive 40 percent of annual arena profits above $14 million.",
+      "funding": "Built by the Heat's owners on county-owned bayfront land under a management agreement with Miami-Dade County.",
+      "lat": 25.7814,
+      "lon": -80.1881,
+      "segments": [],
+      "why_it_mattered": "The Heat threatened to leave for Broward and got a bayfront site from the county; the arena opened on the last night of 1999 on land that had been promised as a park.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Kaseya_Center"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "broward_arena_sunrise",
+      "name": "National Car Rental Center (Amerant Bank Arena), Sunrise",
+      "kind": "stadium",
+      "osm_ref": null,
+      "first_open_year": 1998,
+      "completed_year": 1998,
+      "miles": null,
+      "cost_nominal_usd": 185000000,
+      "cost_year": 1998,
+      "cost_note": "DISAGREEMENT within Wikipedia: infobox $184 million, text $185 million; I used the text. Opened October 3, 1998; 'almost entirely publicly financed'. Broward County approved construction in February 1996 after Sunrise proposed a $167 million plan.",
+      "funding": "Broward County, almost entirely public.",
+      "lat": 26.1583,
+      "lon": -80.3256,
+      "segments": [],
+      "why_it_mattered": "Broward built an arena by the Sawgrass Expressway and took the Panthers out of Miami, part of the 1990s scramble between the two counties for teams.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Amerant_Bank_Arena"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "homestead_miami_speedway",
+      "name": "Homestead-Miami Speedway",
+      "kind": "stadium",
+      "osm_ref": null,
+      "first_open_year": 1995,
+      "completed_year": 1995,
+      "miles": null,
+      "cost_nominal_usd": 59000000,
+      "cost_year": 1995,
+      "cost_note": "$59 million construction cost (Wikipedia infobox). Groundbreaking August 24, 1993; opened November 3, 1995.",
+      "funding": "City of Homestead and Miami-Dade County public funds with promoter Ralph Sanchez; state grant.",
+      "lat": 25.4519,
+      "lon": -80.4086,
+      "segments": [],
+      "why_it_mattered": "Homestead courted a racetrack as its recovery project after Hurricane Andrew; it hosted NASCAR's season finale for nearly two decades.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Homestead%E2%80%93Miami_Speedway"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "marlins_park",
+      "name": "Marlins Park (loanDepot park)",
+      "kind": "stadium",
+      "osm_ref": null,
+      "first_open_year": 2012,
+      "completed_year": 2012,
+      "miles": null,
+      "cost_nominal_usd": 634000000,
+      "cost_year": 2012,
+      "cost_note": "$634 million total, about 80 percent of it from the city and county (Wikipedia); the bonds are estimated to cost about $2.4 billion in principal and interest over 40 years. Funding agreed February 2008; construction began July 2009; opened March 5, 2012.",
+      "funding": "About 80 percent public: Miami-Dade County and City of Miami bonds; the Marlins paid the rest.",
+      "lat": 25.7781,
+      "lon": -80.2197,
+      "segments": [],
+      "why_it_mattered": "A retractable-roof ballpark on the site of the Orange Bowl, paid for four-fifths by the public with bonds that will cost billions to repay; the deal cost the county mayor his job in a recall.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/LoanDepot_Park"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "miami_freedom_park_stadium",
+      "name": "Miami Freedom Park and Nu Stadium",
+      "kind": "stadium",
+      "osm_ref": null,
+      "first_open_year": 2026,
+      "completed_year": 2026,
+      "miles": null,
+      "cost_nominal_usd": null,
+      "cost_year": null,
+      "cost_note": "No construction cost on the fetched page, so cost is null. 26,700-seat stadium opened April 4, 2026 on 131 acres of city land, with a million square feet of offices and shops, 750 hotel rooms and a 58-acre park planned. Referendum November 2018; City Commission approval 2022. The owners are to pay $20 million a year for 30 years toward city parks; the state gave an $8 million road grant in 2024.",
+      "funding": "Private: Inter Miami's owners (the Mas family and David Beckham) on leased city land.",
+      "lat": 25.7931,
+      "lon": -80.259,
+      "segments": [],
+      "why_it_mattered": "After a decade of rejected sites, David Beckham's Inter Miami built its stadium on the city's Melreese golf course beside the airport, under a no-bid lease voters approved in 2018.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Miami_Freedom_Park"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "royal_palm_hotel",
+      "name": "Royal Palm Hotel",
+      "kind": "landmark",
+      "osm_ref": null,
+      "first_open_year": 1897,
+      "completed_year": 1897,
+      "miles": null,
+      "cost_nominal_usd": 750000,
+      "cost_year": 1897,
+      "cost_note": "$750,000 is an estimate from a 1996 Miami Herald retrospective (reposted on the Miami Archives blog); no documented final cost was found. Opened January 16, 1897; five storeys, 680 feet long, staff of 300; built on a Tequesta village and burial mound. Wrecked by the 1926 hurricane, condemned and demolished in 1930. lat/lon approximate (north bank of the river mouth).",
+      "funding": "Private: Henry M. Flagler.",
+      "lat": 25.7712,
+      "lon": -80.189,
+      "segments": [],
+      "why_it_mattered": "Flagler's side of the bargain with Julia Tuttle: a 450-room winter hotel at the mouth of the river, with the city's first electric lights, elevators and swimming pool. It made a railroad terminus into a resort.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Royal_Palm_Hotel_(Miami)",
+        "https://miamiarchives.blogspot.com/2015/05/henry-flaglers-royal-palm-hotel.html"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "vizcaya",
+      "name": "Villa Vizcaya",
+      "kind": "landmark",
+      "osm_ref": null,
+      "first_open_year": 1916,
+      "completed_year": 1923,
+      "miles": null,
+      "cost_nominal_usd": 15000000,
+      "cost_year": 1922,
+      "cost_note": "$15 million for the villa, built mainly 1914-1922 (Wikipedia); the gardens and village continued into 1923. first_open_year 1916 is when Deering took up residence (the brief's date; not on the fetched page). Dade County bought the villa and formal gardens in 1952 for $1 million.",
+      "funding": "Private: James Deering (International Harvester fortune).",
+      "lat": 25.7436,
+      "lon": -80.2103,
+      "segments": [],
+      "why_it_mattered": "James Deering's Italian villa and gardens on the bay employed a large share of the young city's workforce while it was built; it is the great house of the Gilded Age in Florida.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Vizcaya_Museum_and_Gardens"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "burdines_flagship",
+      "name": "Burdines department store",
+      "kind": "landmark",
+      "osm_ref": null,
+      "first_open_year": 1898,
+      "completed_year": 1912,
+      "miles": null,
+      "cost_nominal_usd": null,
+      "cost_year": null,
+      "cost_note": "No cost found, so cost is null. Founded 1898; Burdine bought a block on South Miami Avenue that year. The 1912 date for the flagship building on Flagler Street is from general histories, not the fetched page. Merged into Federated in 1956; the name was dropped for Macy's in 2005.",
+      "funding": "Private.",
+      "lat": 25.7741,
+      "lon": -80.1939,
+      "segments": [],
+      "why_it_mattered": "William Burdine's dry-goods shop grew with the city into 'the Florida store', whose downtown flagship on Flagler Street anchored the retail district for a century.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Burdines"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "bayfront_park",
+      "name": "Bayfront Park",
+      "kind": "landmark",
+      "osm_ref": null,
+      "first_open_year": 1925,
+      "completed_year": 1925,
+      "miles": null,
+      "cost_nominal_usd": null,
+      "cost_year": null,
+      "cost_note": "No cost found, so cost is null. Construction began 1924 to a design by Warren Henry Manning; opened March 1925; 32 acres. Redesigned by Isamu Noguchi from 1980.",
+      "funding": "City of Miami bonds.",
+      "lat": 25.775,
+      "lon": -80.186,
+      "segments": [],
+      "why_it_mattered": "The city filled the bay in front of downtown to make a park where the docks and Flagler's hotel grounds had been; it has been Miami's front lawn, band shell and protest ground ever since.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bayfront_Park"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "freedom_tower",
+      "name": "Miami News Tower (Freedom Tower)",
+      "kind": "landmark",
+      "osm_ref": null,
+      "first_open_year": 1925,
+      "completed_year": 1925,
+      "miles": null,
+      "cost_nominal_usd": null,
+      "cost_year": null,
+      "cost_note": "No original construction cost found, so cost is null. Built 1925 as the headquarters and printing plant of The Miami News. Bought in 1997 for $4.1 million by the Mas Canosa family; National Historic Landmark 2008; reopened September 16, 2025 after a $25 million state-funded restoration.",
+      "funding": "Private: James M. Cox's Miami Daily News.",
+      "lat": 25.78,
+      "lon": -80.1897,
+      "segments": [],
+      "why_it_mattered": "Built as a newspaper's headquarters at the height of the boom, it became the federal Cuban Refugee Center in the 1960s, 'the Ellis Island of the South', where several hundred thousand exiles were processed.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Freedom_Tower_(Miami)"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "olympia_theater",
+      "name": "Olympia Theater",
+      "kind": "landmark",
+      "osm_ref": null,
+      "first_open_year": 1926,
+      "completed_year": 1926,
+      "miles": null,
+      "cost_nominal_usd": 1500000,
+      "cost_year": 1926,
+      "cost_note": "$1.5 million (Wikipedia infobox). Built 1925-26 to designs by John Eberson; opened February 18, 1926.",
+      "funding": "Private: Paramount Enterprises.",
+      "lat": 25.7742,
+      "lon": -80.1905,
+      "segments": [],
+      "why_it_mattered": "An atmospheric movie palace on Flagler Street, one of the first air-conditioned buildings in the South, and the survivor of downtown's 1920s theatre row.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Olympia_Theater_(Miami)"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "coral_gables_plan",
+      "name": "Coral Gables (George Merrick's planned city)",
+      "kind": "landmark",
+      "osm_ref": null,
+      "first_open_year": 1925,
+      "completed_year": 1926,
+      "miles": null,
+      "cost_nominal_usd": null,
+      "cost_year": null,
+      "cost_note": "No overall development cost found in a fetched source, so cost is null. Incorporated as a city April 29, 1925; the Douglas Entrance and Venetian Pool (1924) and the Biltmore Hotel (January 1926) are its set pieces; Merrick's company went bankrupt April 13, 1929.",
+      "funding": "Private: George E. Merrick's Coral Gables Corporation, financed by lot sales.",
+      "lat": 25.749,
+      "lon": -80.261,
+      "segments": [],
+      "why_it_mattered": "Merrick turned his family's grapefruit groves into a complete planned suburb in Mediterranean style, with boulevards, plazas, entrance gates, a quarry turned into a swimming pool and its own trolley; the model for the boom and for American planned communities after it.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Coral_Gables,_Florida",
+        "https://en.wikipedia.org/wiki/Douglas_Entrance",
+        "https://en.wikipedia.org/wiki/Venetian_Pool"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "venetian_pool",
+      "name": "Venetian Pool",
+      "kind": "landmark",
+      "osm_ref": null,
+      "first_open_year": 1924,
+      "completed_year": 1924,
+      "miles": null,
+      "cost_nominal_usd": null,
+      "cost_year": null,
+      "cost_note": "No cost found, so cost is null. Completed 1924 as the Venetian Casino, designed by Phineas Paist with Denman Fink, in a 4-acre quarry abandoned in 1921.",
+      "funding": "Private: Merrick's Coral Gables Corporation; now city-owned.",
+      "lat": 25.7461,
+      "lon": -80.2742,
+      "segments": [],
+      "why_it_mattered": "A coral-rock quarry left by the building of Coral Gables was turned into a spring-fed public pool with a Venetian fantasy around it.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Venetian_Pool"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "miami_biltmore_hotel",
+      "name": "Miami Biltmore Hotel",
+      "kind": "landmark",
+      "osm_ref": null,
+      "first_open_year": 1926,
+      "completed_year": 1926,
+      "miles": null,
+      "cost_nominal_usd": null,
+      "cost_year": null,
+      "cost_note": "No construction cost on the fetched page (the $10 million usually quoted was not confirmed), so cost is null. Built in ten months by Merrick and John McEntee Bowman's Biltmore chain to designs by Schultze and Weaver; opened January 1926; 315 feet tall. Bowman bought out Merrick's stake in November 1929 for $2.1 million.",
+      "funding": "Private: George Merrick and the Bowman-Biltmore hotel company.",
+      "lat": 25.7411,
+      "lon": -80.2792,
+      "segments": [],
+      "why_it_mattered": "The tower of Coral Gables, modelled on Seville's Giralda and the tallest building in Florida when it opened, eight months before the hurricane that ended the boom. A wartime hospital and long derelict, it reopened as a hotel in the 1980s.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Miami_Biltmore_Hotel"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "opa_locka_city_hall",
+      "name": "Opa-locka Company Administration Building (City Hall)",
+      "kind": "landmark",
+      "osm_ref": null,
+      "first_open_year": 1926,
+      "completed_year": 1926,
+      "miles": null,
+      "cost_nominal_usd": null,
+      "cost_year": null,
+      "cost_note": "No cost found, so cost is null. Built 1926 to designs by Bernhardt Emil Muller; Opa-locka was chartered May 14, 1926.",
+      "funding": "Private: Glenn Curtiss's Opa-locka Company.",
+      "lat": 25.9047,
+      "lon": -80.2531,
+      "segments": [],
+      "why_it_mattered": "Glenn Curtiss's last boom town was themed on the Arabian Nights; its domed and minareted administration building became the city hall of what is now one of the poorest cities in the county.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Opa-locka_Company_Administration_Building",
+        "https://en.wikipedia.org/wiki/Opa-locka,_Florida"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "dade_county_courthouse",
+      "name": "Dade County Courthouse",
+      "kind": "landmark",
+      "osm_ref": null,
+      "first_open_year": 1928,
+      "completed_year": 1928,
+      "miles": null,
+      "cost_nominal_usd": 4000000,
+      "cost_year": 1928,
+      "cost_note": "$4 million (Wikipedia). Built 1925-1928 around the previous courthouse, which was then taken down; the 1904 courthouse it replaced cost $47,000.",
+      "funding": "Dade County bonds (the City of Miami shared the building as its city hall until 1954).",
+      "lat": 25.7746,
+      "lon": -80.1951,
+      "segments": [],
+      "why_it_mattered": "Begun in the boom and finished after the bust, the stepped tower was the tallest building south of Baltimore and held the county and city governments, the courts and the jail on its upper floors.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Miami-Dade_County_Courthouse"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "fairchild_garden",
+      "name": "Fairchild Tropical Garden",
+      "kind": "landmark",
+      "osm_ref": null,
+      "first_open_year": 1938,
+      "completed_year": 1938,
+      "miles": null,
+      "cost_nominal_usd": null,
+      "cost_year": null,
+      "cost_note": "No cost found, so cost is null. Established 1936 by Robert H. Montgomery; opened to the public in 1938; 83 acres.",
+      "funding": "Private donors, on land given to Dade County.",
+      "lat": 25.6787,
+      "lon": -80.2737,
+      "segments": [],
+      "why_it_mattered": "An 83-acre botanical garden of palms and cycads south of Coral Gables, named for the plant explorer David Fairchild.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Fairchild_Tropical_Botanic_Garden"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "crandon_and_haulover_parks",
+      "name": "Crandon Park and Haulover Park (county beach parks)",
+      "kind": "landmark",
+      "osm_ref": null,
+      "first_open_year": 1947,
+      "completed_year": 1948,
+      "miles": null,
+      "cost_nominal_usd": 2000000,
+      "cost_year": 1940,
+      "cost_note": "Cost field = the $2 million county bond issue of 1940 that bought the Haulover beachfront (Wikipedia). Crandon Park's 808.8 acres were given by the Matheson family in 1940 and opened with the Rickenbacker Causeway in 1947; Haulover Park was named in January 1947 and opened in late 1948. lat/lon is Crandon Park.",
+      "funding": "Dade County: land donation for Crandon, $2 million bond issue for Haulover.",
+      "lat": 25.7102,
+      "lon": -80.1564,
+      "segments": [],
+      "why_it_mattered": "County commissioner Charles Crandon assembled public oceanfront while it could still be had: the Matheson coconut plantation on Key Biscayne in exchange for a causeway, and Haulover at the north end with a bond issue.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Crandon_Park",
+        "https://en.wikipedia.org/wiki/Haulover_Park",
+        "https://en.wikipedia.org/wiki/Rickenbacker_Causeway"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "fontainebleau",
+      "name": "Fontainebleau Hotel",
+      "kind": "landmark",
+      "osm_ref": null,
+      "first_open_year": 1954,
+      "completed_year": 1954,
+      "miles": null,
+      "cost_nominal_usd": null,
+      "cost_year": null,
+      "cost_note": "COST NOT CONFIRMED, so null: one unofficial history found by search says Ben Novack's group bought the Firestone estate in 1952 for $2.3 million and planned a hotel 'to cost upwards of 14 million dollars'; the $13 million often quoted was not confirmed either. Opened 1954. Bought out of bankruptcy by Stephen Muss in 1978 for $27 million; sold to Turnberry in 2005 for $165 million; reopened November 18, 2008 after a $1 billion rebuilding.",
+      "funding": "Private: Ben Novack and partners.",
+      "lat": 25.8181,
+      "lon": -80.1222,
+      "segments": [],
+      "why_it_mattered": "Morris Lapidus's curving hotel on the old Firestone estate set the style of 1950s Miami Beach: glamour for the middle class, the Rat Pack in the showroom, and a wall of big hotels up Collins Avenue after it.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Fontainebleau_Miami_Beach",
+        "https://www.nps.gov/articles/fontainebleau-hotel-fl.htm"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "miami_seaquarium",
+      "name": "Miami Seaquarium",
+      "kind": "landmark",
+      "osm_ref": null,
+      "first_open_year": 1955,
+      "completed_year": 1955,
+      "miles": null,
+      "cost_nominal_usd": null,
+      "cost_year": null,
+      "cost_note": "No cost found (searched), so cost is null. Opened September 24, 1955 on 38 acres leased from the county; closed October 12, 2025.",
+      "funding": "Private (Fred D. Coppock and Captain W.B. Gray) on leased county land.",
+      "lat": 25.733,
+      "lon": -80.1655,
+      "segments": [],
+      "why_it_mattered": "The largest marine attraction in the world when it opened on Virginia Key, home of Flipper and of the orca Lolita; it closed in 2025 after seventy years.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Miami_Seaquarium"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "lincoln_road_mall",
+      "name": "Lincoln Road Mall",
+      "kind": "landmark",
+      "osm_ref": null,
+      "first_open_year": 1960,
+      "completed_year": 1960,
+      "miles": null,
+      "cost_nominal_usd": null,
+      "cost_year": null,
+      "cost_note": "No cost found (the $600,000 often quoted was not confirmed), so cost is null. Grand opening November 28, 1960. Extended a block west to Alton Road after 2006.",
+      "funding": "City of Miami Beach with an assessment on the street's property owners.",
+      "lat": 25.7906,
+      "lon": -80.1364,
+      "segments": [],
+      "why_it_mattered": "Miami Beach closed its smartest shopping street to cars and had Morris Lapidus fill it with fountains and follies: one of the first pedestrian malls in the country.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Lincoln_Road"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "dadeland_mall",
+      "name": "Dadeland Mall",
+      "kind": "landmark",
+      "osm_ref": null,
+      "first_open_year": 1962,
+      "completed_year": 1962,
+      "miles": null,
+      "cost_nominal_usd": null,
+      "cost_year": null,
+      "cost_note": "No cost found, so cost is null. Opened October 1, 1962 as a 535,000-square-foot open-air centre of 60 stores, developed by the Joseph Meyerhoff Company of Baltimore and anchored by Burdine's.",
+      "funding": "Private.",
+      "lat": 25.6903,
+      "lon": -80.3119,
+      "segments": [],
+      "why_it_mattered": "A shopping centre set down in open country at the Palmetto's south end became the downtown of Kendall and the densest suburban centre in the county.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Dadeland_Mall"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "art_deco_district",
+      "name": "Miami Beach Art Deco District (preservation)",
+      "kind": "landmark",
+      "osm_ref": null,
+      "first_open_year": 1979,
+      "completed_year": 1979,
+      "miles": null,
+      "cost_nominal_usd": null,
+      "cost_year": null,
+      "cost_note": "No cost: a designation, not a construction project, so cost is null. Listed on the National Register May 14, 1979; 960 historic buildings, mostly built between the Depression and the early 1940s; bounded by the ocean, Sixth Street, Alton Road and the Collins Canal.",
+      "funding": "Private renovation by hotel owners, helped by federal historic tax credits.",
+      "lat": 25.78,
+      "lon": -80.133,
+      "segments": [],
+      "why_it_mattered": "Barbara Capitman's campaign got a square mile of run-down 1930s hotels listed as the first twentieth-century historic district in the country; the pastel repainting that followed turned South Beach from a retirement slum into a world resort.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Miami_Beach_Architectural_District"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "atlantis_condominium",
+      "name": "Atlantis Condominium",
+      "kind": "landmark",
+      "osm_ref": null,
+      "first_open_year": 1982,
+      "completed_year": 1982,
+      "miles": null,
+      "cost_nominal_usd": null,
+      "cost_year": null,
+      "cost_note": "No cost found, so cost is null. Built 1980-1982. lat/lon approximate.",
+      "funding": "Private.",
+      "lat": 25.756,
+      "lon": -80.192,
+      "segments": [],
+      "why_it_mattered": "Arquitectonica's glass slab on Brickell with a hole through it, a palm tree and a red spiral stair in the gap: the building in the Miami Vice titles and the emblem of 1980s Miami.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Atlantis_Condominium"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "aventura_mall",
+      "name": "Aventura Mall",
+      "kind": "landmark",
+      "osm_ref": null,
+      "first_open_year": 1983,
+      "completed_year": 1983,
+      "miles": null,
+      "cost_nominal_usd": null,
+      "cost_year": null,
+      "cost_note": "No cost found, so cost is null. Opened April 29, 1983 at 1.2 million square feet; now 2.7 million.",
+      "funding": "Private: Oxford Development / Turnberry (Donald Soffer).",
+      "lat": 25.9581,
+      "lon": -80.1431,
+      "segments": [],
+      "why_it_mattered": "The mall the Soffer family built in their new town on drained mangrove by the Broward line is the largest in Florida and the reason there is a city of Aventura.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Aventura_Mall"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "southeast_financial_center",
+      "name": "Southeast Financial Center",
+      "kind": "landmark",
+      "osm_ref": null,
+      "first_open_year": 1984,
+      "completed_year": 1984,
+      "miles": null,
+      "cost_nominal_usd": 180000000,
+      "cost_year": 1984,
+      "cost_note": "$180 million, as the Wikipedia article gives it for the development by Gerald D. Hines Interests, Southeast Bank and Corporate Property Investors. Groundbreaking December 12, 1981; dedicated October 23, 1984; 55 floors; over 2.2 million square feet.",
+      "funding": "Private: Hines, Southeast Bank and Corporate Property Investors.",
+      "lat": 25.7723,
+      "lon": -80.1877,
+      "segments": [],
+      "why_it_mattered": "The headquarters tower of Florida's biggest bank was the tallest building south of New York when it opened, and marks Miami's arrival as the banking capital of Latin America. The bank itself failed in 1991.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Southeast_Financial_Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "government_center",
+      "name": "Metro-Dade Government Center (Stephen P. Clark Center)",
+      "kind": "landmark",
+      "osm_ref": null,
+      "first_open_year": 1985,
+      "completed_year": 1985,
+      "miles": null,
+      "cost_nominal_usd": null,
+      "cost_year": null,
+      "cost_note": "No cost for the tower found, so cost is null. Construction began 1982; completed 1985. The adjoining Cultural Center by Philip Johnson (library, historical museum and the Center for the Fine Arts, opened 1983-84) was a $24 million county complex.",
+      "funding": "Miami-Dade County bonds.",
+      "lat": 25.7756,
+      "lon": -80.1967,
+      "segments": [],
+      "why_it_mattered": "The county put its offices in a tower over the Metrorail and Metromover interchange, beside a new library and museums, to give downtown a civic centre.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Stephen_P._Clark_Government_Center",
+        "https://en.wikipedia.org/wiki/P%C3%A9rez_Art_Museum_Miami"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "bayside_marketplace",
+      "name": "Bayside Marketplace",
+      "kind": "landmark",
+      "osm_ref": null,
+      "first_open_year": 1987,
+      "completed_year": 1987,
+      "miles": null,
+      "cost_nominal_usd": 93000000,
+      "cost_year": 1987,
+      "cost_note": "$93 million (Wikipedia). Opened April 8, 1987.",
+      "funding": "Private: the Rouse Company, on land leased from the City of Miami.",
+      "lat": 25.7783,
+      "lon": -80.1865,
+      "segments": [],
+      "why_it_mattered": "A Rouse Company festival marketplace on city bayfront, built to bring people back to a downtown known for crime; it drew 12 million visitors in its first year.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bayside_Marketplace"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "centrust_tower",
+      "name": "CenTrust Tower (Miami Tower)",
+      "kind": "landmark",
+      "osm_ref": null,
+      "first_open_year": 1987,
+      "completed_year": 1987,
+      "miles": null,
+      "cost_nominal_usd": null,
+      "cost_year": null,
+      "cost_note": "No cost found, so cost is null. Construction began 1983; opened 1987; 47 storeys, 625 feet, on air rights over a 10-storey city-owned garage.",
+      "funding": "Private: CenTrust Savings Bank; the garage is the city's.",
+      "lat": 25.772,
+      "lon": -80.1912,
+      "segments": [],
+      "why_it_mattered": "I. M. Pei's three-tiered tower, floodlit in changing colours and built over a city garage and a Metromover station, became the picture of the skyline; the savings bank that built it collapsed in scandal in 1990.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Miami_Tower"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "arsht_center",
+      "name": "Performing Arts Center (Adrienne Arsht Center)",
+      "kind": "landmark",
+      "osm_ref": null,
+      "first_open_year": 2006,
+      "completed_year": 2006,
+      "miles": null,
+      "cost_nominal_usd": 472000000,
+      "cost_year": 2006,
+      "cost_note": "$472 million (Wikipedia infobox; the text also says $470 million). Opened October 5, 2006; designed by Cesar Pelli on two sites joined by a bridge, keeping the tower of the 1929 Sears store. Adrienne Arsht gave $30 million in January 2008.",
+      "funding": "Miami-Dade County, mainly from convention-development (hotel bed) taxes, with private donations.",
+      "lat": 25.7876,
+      "lon": -80.1921,
+      "segments": [],
+      "why_it_mattered": "The county's opera house and concert hall on Biscayne Boulevard opened years late and far over budget, then seeded the condo towers and museums of the district round it.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Adrienne_Arsht_Center_for_the_Performing_Arts"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "wynwood_walls",
+      "name": "Wynwood Walls",
+      "kind": "landmark",
+      "osm_ref": null,
+      "first_open_year": 2009,
+      "completed_year": 2009,
+      "miles": null,
+      "cost_nominal_usd": null,
+      "cost_year": null,
+      "cost_note": "No cost found, so cost is null. Opened 2009 (Wikipedia, Wynwood). Wynwood was a garment district from the 1920s and 'Little San Juan' from the 1950s. lat/lon approximate.",
+      "funding": "Private: Goldman Properties.",
+      "lat": 25.801,
+      "lon": -80.1994,
+      "segments": [],
+      "why_it_mattered": "Tony Goldman commissioned street artists to paint a block of windowless warehouses in the old garment district; within a decade the neighbourhood was an arts and nightlife district and the warehouses were being replaced by apartments.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Wynwood"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "perez_art_museum",
+      "name": "Perez Art Museum Miami",
+      "kind": "landmark",
+      "osm_ref": null,
+      "first_open_year": 2013,
+      "completed_year": 2013,
+      "miles": null,
+      "cost_nominal_usd": 131000000,
+      "cost_year": 2013,
+      "cost_note": "DISAGREEMENT: Wikipedia calls it a $131 million building; another report puts the cost of building the museum at $220 million (probably the whole project with endowment). I used $131 million. Miami-Dade voters' general obligation bonds supplied $100 million; Jorge Perez gave $35 million in cash and art. Opened December 2013. The museum began in 1984 as the Center for the Fine Arts. lat/lon approximate.",
+      "funding": "Miami-Dade County general obligation bonds ($100 million) plus private donations; city land.",
+      "lat": 25.7859,
+      "lon": -80.1862,
+      "segments": [],
+      "why_it_mattered": "Herzog & de Meuron's museum under hanging gardens on the bay opened the park the city had promised since the port moved; named, controversially, for a condo developer who gave $35 million.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/P%C3%A9rez_Art_Museum_Miami",
+        "https://miamidadearts.org/node/13109",
+        "https://www.npr.org/2013/12/03/248208687/for-miami-a-new-art-project-complete-with-drama"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "brickell_city_centre",
+      "name": "Brickell City Centre",
+      "kind": "landmark",
+      "osm_ref": null,
+      "first_open_year": 2016,
+      "completed_year": 2016,
+      "miles": null,
+      "cost_nominal_usd": 1050000000,
+      "cost_year": 2016,
+      "cost_note": "$1.05 billion for phase 1, completed 2016 (Wikipedia). Construction began 2012.",
+      "funding": "Private: Swire Properties.",
+      "lat": 25.7672,
+      "lon": -80.1931,
+      "segments": [],
+      "why_it_mattered": "Swire's nine-acre complex of towers and an open-air mall under a 'climate ribbon', with a Metromover station inside it, confirmed Brickell as the dense centre of the city.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Brickell_City_Centre"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "frost_museum_of_science",
+      "name": "Frost Museum of Science",
+      "kind": "landmark",
+      "osm_ref": null,
+      "first_open_year": 2017,
+      "completed_year": 2017,
+      "miles": null,
+      "cost_nominal_usd": 305000000,
+      "cost_year": 2017,
+      "cost_note": "$305 million at completion (Wikipedia; the art museum's article quotes the earlier budget of $275 million). Opened May 8, 2017; 250,000 square feet. Phillip and Patricia Frost gave $35 million in March 2011. The museum dates from 1949 as the Junior Museum of Miami.",
+      "funding": "Miami-Dade County general obligation bonds and a county rescue loan, with private donations.",
+      "lat": 25.7853,
+      "lon": -80.1878,
+      "segments": [],
+      "why_it_mattered": "The science museum moved from Coconut Grove to the bayfront park with an aquarium and planetarium; it ran out of money mid-construction and the county had to finish it.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Phillip_and_Patricia_Frost_Museum_of_Science",
+        "https://en.wikipedia.org/wiki/P%C3%A9rez_Art_Museum_Miami"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "panorama_tower",
+      "name": "Panorama Tower",
+      "kind": "landmark",
+      "osm_ref": null,
+      "first_open_year": 2018,
+      "completed_year": 2018,
+      "miles": null,
+      "cost_nominal_usd": 800000000,
+      "cost_year": 2018,
+      "cost_note": "$800 million is the 'preliminary estimate' in Wikipedia's infobox; firmer figures there are the $255 million main construction contract (Tutor Perini, 2014) and a $340 million construction loan (2015). The site was bought for $33 million. Construction from 2014; topped out late 2017; 2018 completion is the brief's date.",
+      "funding": "Private: Florida East Coast Realty (Tibor Hollo).",
+      "lat": 25.7631,
+      "lon": -80.1904,
+      "segments": [],
+      "why_it_mattered": "At 868 feet the tallest building in Florida, a rental and hotel tower that stands for the condo-and-apartment skyline built since 2000.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Panorama_Tower"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "miami_worldcenter",
+      "name": "Miami Worldcenter",
+      "kind": "landmark",
+      "osm_ref": null,
+      "first_open_year": 2019,
+      "completed_year": 2025,
+      "miles": null,
+      "cost_nominal_usd": null,
+      "cost_year": null,
+      "cost_note": "No total cost on the fetched page, so cost is null. 27 acres over ten blocks; first tower (Caoba) opened January 14, 2019; Wikipedia's infobox gives an opening date of May 22, 2025 for the retail district.",
+      "funding": "Private developers, with community redevelopment agency tax rebates.",
+      "lat": 25.7819,
+      "lon": -80.1906,
+      "segments": [],
+      "why_it_mattered": "Ten blocks of parking lots between downtown and Overtown, left empty since the arena era, rebuilt at once as towers, shops and a convention hotel site beside the Brightline station.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Miami_Worldcenter"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "pan_am_miami_base",
+      "name": "Pan American Airways base",
+      "kind": "industry",
+      "osm_ref": null,
+      "first_open_year": 1928,
+      "completed_year": 1934,
+      "miles": null,
+      "cost_nominal_usd": null,
+      "cost_year": null,
+      "cost_note": "No cost found, so cost is null. Pan American bought 116 acres on NW 36th Street in June 1928; Dinner Key terminal built 1934; last Dinner Key flight August 9, 1945. In December 1991 Pan Am's remaining Miami routes to Europe and Latin America were sold to United for $135 million in its liquidation.",
+      "funding": "Private: Pan American Airways.",
+      "lat": 25.805,
+      "lon": -80.275,
+      "segments": [],
+      "why_it_mattered": "Pan Am made Miami the aerial gateway to Latin America: land planes from 36th Street, flying boats from Dinner Key, and after the war a headquarters and overhaul base at the airport that employed thousands until the airline died in 1991.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Miami_International_Airport",
+        "https://en.wikipedia.org/wiki/Pan_American_World_Airways",
+        "https://en.wikipedia.org/wiki/Miami_City_Hall"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "eastern_air_lines_base",
+      "name": "Eastern Air Lines headquarters and maintenance base",
+      "kind": "industry",
+      "osm_ref": null,
+      "first_open_year": 1935,
+      "completed_year": 1935,
+      "miles": null,
+      "cost_nominal_usd": null,
+      "cost_year": null,
+      "cost_note": "No cost found, so cost is null. Eastern Air Transport began Miami-New York passenger flights January 1, 1931 and took up primary residence at the 36th Street Airport in August 1935; Concourse B was added in 1973 for its expansion; headquartered at the airport until it was dissolved (1991).",
+      "funding": "Private: Eastern Air Lines, on leased county airport land.",
+      "lat": 25.799,
+      "lon": -80.28,
+      "segments": [],
+      "why_it_mattered": "Eastern moved to the 36th Street airport in the 1930s and later made Miami its headquarters; for decades it was the largest private employer in the county, and its 1989 strike and 1991 shutdown put thousands out of work.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Miami_International_Airport",
+        "https://en.wikipedia.org/wiki/Eastern_Air_Lines"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "hialeah_garment_district",
+      "name": "Hialeah and Wynwood garment district",
+      "kind": "industry",
+      "osm_ref": null,
+      "first_open_year": null,
+      "completed_year": null,
+      "miles": null,
+      "cost_nominal_usd": null,
+      "cost_year": null,
+      "cost_note": "NOT QUANTIFIED: no sourced count of factories, workers or a start year was found, so years and cost are null. A Miami Herald history says the trade took shape in the 1950s and 1960s in Wynwood, Hialeah and Allapattah; Wikipedia dates Wynwood's first garment factories to the 1920s; local accounts put the peak in the 1970s-80s, with decline as work moved offshore. lat/lon is the Hialeah industrial area (approximate).",
+      "funding": "Private manufacturers.",
+      "lat": 25.84,
+      "lon": -80.27,
+      "segments": [],
+      "why_it_mattered": "New York clothing makers followed the sun to cheap warehouses in Wynwood, Allapattah and Hialeah, and after 1959 found a workforce in Cuban refugee women; for a generation sewing was the county's biggest factory trade and the way exile families got started.",
+      "sources": [
+        "https://news.mdc.edu/wp-content/uploads/2016/02/Miami%E2%80%99s-vibrant-fashion-industry-has-a-rich-history-_-Miami-Herald.pdf",
+        "https://en.wikipedia.org/wiki/Wynwood",
+        "https://www.pbs.org/video/miami-schmatta-nwg5yz"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "homestead_farm_belt",
+      "name": "Redland and Homestead farm belt",
+      "kind": "industry",
+      "osm_ref": null,
+      "first_open_year": 1904,
+      "completed_year": 1904,
+      "miles": null,
+      "cost_nominal_usd": null,
+      "cost_year": null,
+      "cost_note": "No cost: farmland, not a project, so cost is null. First house in the Redland 1897; the FEC reached Princeton and Homestead in 1904, which is the date used. By 1990 the district was the country's largest winter tomato producer and grew 95 percent of US limes; avocados cover nearly 8,000 acres. Hurricane Andrew (1992) devastated it (Wikipedia's farm-loss figure of over $41 billion looks wrong and is not used).",
+      "funding": "Private farmers; state and federal farm roads and drainage.",
+      "lat": 25.5283,
+      "lon": -80.4903,
+      "segments": [],
+      "why_it_mattered": "The rock-soil farms south of the city, opened by the railroad, grew the country's winter tomatoes, limes, avocados and mangoes and later its ornamental plants; the farm belt is what the Urban Development Boundary is meant to protect.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Redland,_Florida",
+        "https://en.wikipedia.org/wiki/Overseas_Railroad"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "turkey_point_power_plant",
+      "name": "Turkey Point power plant",
+      "kind": "industry",
+      "osm_ref": null,
+      "first_open_year": 1967,
+      "completed_year": 1973,
+      "miles": null,
+      "cost_nominal_usd": null,
+      "cost_year": null,
+      "cost_note": "No nominal construction cost found, so cost is null: the EIA figure on Wikipedia, $1.013 billion for nuclear Units 3-4, is in 2007 dollars, not dollars of the day. Unit 1 (oil/gas, 404 MW) commissioned April 1967 and Unit 2 April 1968; nuclear construction permits April 27, 1967; Unit 3 in commercial operation December 1972, Unit 4 September 1973 (802 MW each); a 1,150 MW gas Unit 5 came later. The cooling canal system covers about 6,700 acres. Hit directly by Hurricane Andrew, August 24, 1992.",
+      "funding": "Private: Florida Power & Light, recovered from ratepayers.",
+      "lat": 25.4342,
+      "lon": -80.3306,
+      "segments": [
+        {
+          "name": "Oil-fired Unit 1",
+          "opened_year": 1967,
+          "miles": null,
+          "cost_nominal_usd": null,
+          "source": "https://en.wikipedia.org/wiki/Turkey_Point_Nuclear_Generating_Station"
+        },
+        {
+          "name": "Oil-fired Unit 2",
+          "opened_year": 1968,
+          "miles": null,
+          "cost_nominal_usd": null,
+          "source": "https://en.wikipedia.org/wiki/Turkey_Point_Nuclear_Generating_Station"
+        },
+        {
+          "name": "Nuclear Unit 3",
+          "opened_year": 1972,
+          "miles": null,
+          "cost_nominal_usd": null,
+          "source": "https://fpl.com/clean-energy/nuclear/turkey-point-plant.html"
+        },
+        {
+          "name": "Nuclear Unit 4",
+          "opened_year": 1973,
+          "miles": null,
+          "cost_nominal_usd": null,
+          "source": "https://fpl.com/clean-energy/nuclear/turkey-point-plant.html"
+        }
+      ],
+      "why_it_mattered": "Florida Power & Light's plant on south Biscayne Bay powers the metropolis: two oil units and then two reactors, cooled by a 6,700-acre maze of canals dug after its hot-water discharge was found to be killing the bay.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Turkey_Point_Nuclear_Generating_Station",
+        "https://fpl.com/clean-energy/nuclear/turkey-point-plant.html"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "miami_free_zone",
+      "name": "Miami Free Zone (Foreign-Trade Zone 32)",
+      "kind": "industry",
+      "osm_ref": null,
+      "first_open_year": 1979,
+      "completed_year": 1979,
+      "miles": null,
+      "cost_nominal_usd": null,
+      "cost_year": null,
+      "cost_note": "No original construction cost found, so cost is null. Foreign-Trade Zone 32 was granted to the Greater Miami Chamber of Commerce by Board Order 123 on September 6, 1977; the Miami Free Zone site at NW 25th Street and 107th Avenue was activated April 16, 1979; 47 acres at 2305 NW 107th Avenue with about 100 companies in 2015. A $61 million expansion was reported in 2018.",
+      "funding": "Private developer under a federal zone grant held by the Greater Miami Chamber of Commerce.",
+      "lat": 25.796,
+      "lon": -80.37,
+      "segments": [],
+      "why_it_mattered": "A bonded warehouse and showroom complex west of the airport where goods bound for Latin America could be stored and re-exported duty-free; it helped make Doral the logistics district of the hemisphere's trade.",
+      "sources": [
+        "https://www.miamichamber.com/ftz-32",
+        "https://ofis.trade.gov/Zones/Details/177",
+        "https://therealdeal.com/miami/2018/10/17/foundry-and-partner-to-expand-miami-free-zone-complex"
+      ],
+      "confidence": "medium"
+    }
+  ]
+}

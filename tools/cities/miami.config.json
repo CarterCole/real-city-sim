@@ -1,0 +1,33 @@
+{
+  "id": "miami",
+  "name": "Miami",
+  "state": "Florida",
+  "state_abbr": "FL",
+  "county": "Miami-Dade County",
+  "county_fips": "12086",
+  "place_fips": "1245000",
+  "cbsa": "33100",
+  "lat": 25.7743,
+  "lon": -80.1937,
+  "founded": {
+    "year": 1896,
+    "month": 7
+  },
+  "grid": {
+    "size": 128,
+    "tile_miles": 0.5
+  },
+  "timezone": "America/New_York",
+  "vegetation": {
+    "note": "Stylised tree cover before settlement.",
+    "forest_bearing_deg": 210.0,
+    "forest_share": 0.15
+  },
+  "terms": {
+    "stream": "Canal",
+    "streams": "canals"
+  },
+  "curated": "miami.curated.json",
+  "water_exclude": ["Maule Lake", "Great Blue Heron", "C-111", "C-113", "C-14", "Mowry Canal"],
+  "stream_min_tiles": 26
+}

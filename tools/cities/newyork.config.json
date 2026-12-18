@@ -1,0 +1,33 @@
+{
+  "id": "newyork",
+  "name": "New York",
+  "state": "New York",
+  "state_abbr": "NY",
+  "county": "New York County",
+  "county_fips": "36061",
+  "place_fips": "3651000",
+  "cbsa": "35620",
+  "lat": 40.704,
+  "lon": -74.0137,
+  "founded": {
+    "year": 1624,
+    "month": 5
+  },
+  "grid": {
+    "size": 128,
+    "tile_miles": 0.5
+  },
+  "timezone": "America/New_York",
+  "vegetation": {
+    "note": "Stylised tree cover before settlement.",
+    "forest_bearing_deg": 315.0,
+    "forest_share": 0.7
+  },
+  "terms": {
+    "stream": "Creek",
+    "streams": "creeks"
+  },
+  "curated": "newyork.curated.json",
+  "water_exclude": [],
+  "stream_min_tiles": 26
+}

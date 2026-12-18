@@ -1,0 +1,2282 @@
+{
+ "_meta": {
+  "city": "Chicago, Illinois",
+  "place_fips": "1714000",
+  "county": "Cook County",
+  "county_fips": "17031",
+  "cbsa": "16980",
+  "compiled": "2026-12-18",
+  "format": "Simple series are arrays of [year, value, source_url, note]. value is null where the figure could not be confirmed; the note says what was found instead. Years are census years unless the note says ACS: 2010 and 2020 rows drawn from the ACS are 5-year period estimates (2006-2010, 2016-2020), 2024 = ACS 2020-2024 5-year, 2025 = ACS 2025 1-year. Income rows carry the census year but refer to the calendar year before it; all dollars are nominal. Geography is the City of Chicago unless a note or 'geo' says county (Cook County) or metro. race_ethnicity rows with geo 'county' carry only Hispanic / non-Hispanic columns and have null 'black', so the game skips them. In race_ethnicity, 'enslaved' is 0 for 1840-1860 because Illinois was a free state. 'Computed' means simple arithmetic on two sourced counts; nothing is estimated or interpolated. Figures marked 'read from the page image' were read by eye from scanned census volumes (1950, 1960, 1970, 1980) and carry more risk than text-layer or API values. vehicles_registered is the City of Chicago; the state's 'Cook County' registration report excludes the city and is in vehicles_registered_cook_county_outside_chicago. migration_waves[].summary is written in my own words from the listed sources plus general knowledge of the city's history (street and neighbourhood names, well-known dates); every figure is in 'numbers' and comes from the listed sources. migration_waves[].numbers is a text string of sourced figures; sources lists the pages they came from. Encyclopedia of Chicago pages did not answer directly in December 2026 and were read from Internet Archive copies of the same URLs."
+ },
+ "series": {
+  "race_ethnicity": [
+   {
+    "year": 1840,
+    "geo": "city",
+    "total": 4470,
+    "white": 4417,
+    "black": 53,
+    "enslaved": 0,
+    "hispanic": null,
+    "asian": null,
+    "aian": null,
+    "other": null,
+    "nh_white": null,
+    "free_colored": 53,
+    "source": "https://www2.census.gov/library/working-papers/2005/demo/pop-twps0076/iltab.xls",
+    "note": "Census Working Paper 76 (Gibson & Jung 2005), Illinois Table 14, Chicago city. 'asian' = Asian and Pacific Islander; 'aian' = American Indian, Eskimo and Aleut; white and black include Hispanics. First census of Chicago (incorporated as a town 1833, city 1837). All 53 Black residents were free; Illinois was a free state, so 'enslaved' is 0, not missing. No Indian, Asian or Hispanic counts in 1840."
+   },
+   {
+    "year": 1850,
+    "geo": "city",
+    "total": 29963,
+    "white": 29640,
+    "black": 323,
+    "enslaved": 0,
+    "hispanic": null,
+    "asian": null,
+    "aian": null,
+    "other": null,
+    "nh_white": null,
+    "free_colored": 323,
+    "source": "https://www2.census.gov/library/working-papers/2005/demo/pop-twps0076/iltab.xls",
+    "note": "Census Working Paper 76 (Gibson & Jung 2005), Illinois Table 14, Chicago city. 'asian' = Asian and Pacific Islander; 'aian' = American Indian, Eskimo and Aleut; white and black include Hispanics. All 323 Black residents free."
+   },
+   {
+    "year": 1860,
+    "geo": "city",
+    "total": 112172,
+    "white": 111214,
+    "black": 958,
+    "enslaved": 0,
+    "hispanic": null,
+    "asian": null,
+    "aian": null,
+    "other": null,
+    "nh_white": null,
+    "free_colored": 955,
+    "source": "https://www2.census.gov/library/working-papers/2005/demo/pop-twps0076/iltab.xls",
+    "note": "Census Working Paper 76 (Gibson & Jung 2005), Illinois Table 14, Chicago city. 'asian' = Asian and Pacific Islander; 'aian' = American Indian, Eskimo and Aleut; white and black include Hispanics. The paper's main columns give 958 Black residents (white 111,214 + 958 = 112,172) but its own free/slave detail columns give 955, all free; both are printed in the same table and I could not resolve the 3-person difference, so black = 958 (the figure that sums to the total) and free_colored = 955. The 1860 nativity tables use a different city total, 109,260 (see foreign_born_pct)."
+   },
+   {
+    "year": 1870,
+    "geo": "city",
+    "total": 298977,
+    "white": 295281,
+    "black": 3691,
+    "enslaved": null,
+    "hispanic": null,
+    "asian": 0,
+    "aian": 5,
+    "other": null,
+    "nh_white": null,
+    "source": "https://www2.census.gov/library/working-papers/2005/demo/pop-twps0076/iltab.xls",
+    "note": "Census Working Paper 76 (Gibson & Jung 2005), Illinois Table 14, Chicago city. 'asian' = Asian and Pacific Islander; 'aian' = American Indian, Eskimo and Aleut; white and black include Hispanics. 5 American Indians; the paper shows a dash (zero) for Asians."
+   },
+   {
+    "year": 1880,
+    "geo": "city",
+    "total": 503185,
+    "white": 496495,
+    "black": 6480,
+    "enslaved": null,
+    "hispanic": null,
+    "asian": 173,
+    "aian": 37,
+    "other": null,
+    "nh_white": null,
+    "source": "https://www2.census.gov/library/working-papers/2005/demo/pop-twps0076/iltab.xls",
+    "note": "Census Working Paper 76 (Gibson & Jung 2005), Illinois Table 14, Chicago city. 'asian' = Asian and Pacific Islander; 'aian' = American Indian, Eskimo and Aleut; white and black include Hispanics."
+   },
+   {
+    "year": 1890,
+    "geo": "city",
+    "total": 1099850,
+    "white": 1084998,
+    "black": 14271,
+    "enslaved": null,
+    "hispanic": null,
+    "asian": 567,
+    "aian": 14,
+    "other": null,
+    "nh_white": null,
+    "source": "https://www2.census.gov/library/working-papers/2005/demo/pop-twps0076/iltab.xls",
+    "note": "Census Working Paper 76 (Gibson & Jung 2005), Illinois Table 14, Chicago city. 'asian' = Asian and Pacific Islander; 'aian' = American Indian, Eskimo and Aleut; white and black include Hispanics. The 1889 annexations (Lake, Hyde Park, Lake View, Jefferson) roughly quadrupled the city's area before this count."
+   },
+   {
+    "year": 1900,
+    "geo": "city",
+    "total": 1698575,
+    "white": 1667140,
+    "black": 30150,
+    "enslaved": null,
+    "hispanic": null,
+    "asian": 1277,
+    "aian": 8,
+    "other": null,
+    "nh_white": null,
+    "source": "https://www2.census.gov/library/working-papers/2005/demo/pop-twps0076/iltab.xls",
+    "note": "Census Working Paper 76 (Gibson & Jung 2005), Illinois Table 14, Chicago city. 'asian' = Asian and Pacific Islander; 'aian' = American Indian, Eskimo and Aleut; white and black include Hispanics."
+   },
+   {
+    "year": 1910,
+    "geo": "city",
+    "total": 2185283,
+    "white": 2139057,
+    "black": 44103,
+    "enslaved": null,
+    "hispanic": null,
+    "asian": 2015,
+    "aian": 108,
+    "other": null,
+    "nh_white": null,
+    "source": "https://www2.census.gov/library/working-papers/2005/demo/pop-twps0076/iltab.xls",
+    "note": "Census Working Paper 76 (Gibson & Jung 2005), Illinois Table 14, Chicago city. 'asian' = Asian and Pacific Islander; 'aian' = American Indian, Eskimo and Aleut; white and black include Hispanics."
+   },
+   {
+    "year": 1920,
+    "geo": "city",
+    "total": 2701705,
+    "white": 2589169,
+    "black": 109458,
+    "enslaved": null,
+    "hispanic": null,
+    "asian": 2984,
+    "aian": 94,
+    "other": null,
+    "nh_white": null,
+    "source": "https://www2.census.gov/library/working-papers/2005/demo/pop-twps0076/iltab.xls",
+    "note": "Census Working Paper 76 (Gibson & Jung 2005), Illinois Table 14, Chicago city. 'asian' = Asian and Pacific Islander; 'aian' = American Indian, Eskimo and Aleut; white and black include Hispanics."
+   },
+   {
+    "year": 1930,
+    "geo": "city",
+    "total": 3376438,
+    "white": 3137093,
+    "black": 233903,
+    "enslaved": null,
+    "hispanic": null,
+    "asian": 5196,
+    "aian": 246,
+    "other": null,
+    "nh_white": null,
+    "mexican_1930_race": 19362,
+    "source": "https://www2.census.gov/library/working-papers/2005/demo/pop-twps0076/iltab.xls",
+    "note": "Census Working Paper 76 (Gibson & Jung 2005), Illinois Table 14, Chicago city. 'asian' = Asian and Pacific Islander; 'aian' = American Indian, Eskimo and Aleut; white and black include Hispanics. The 1930 census classed 'Mexican' as a separate race: 19,362 people in Chicago (0.57%). The white figure here is the revised one with those 19,362 moved back into white (as originally published: white 3,117,731, other race 19,362). The 19,362 is carried in 'mexican_1930_race', not in 'hispanic', because it is a race category, not a Hispanic-origin count."
+   },
+   {
+    "year": 1940,
+    "geo": "city",
+    "total": 3396808,
+    "white": 3114564,
+    "black": 277731,
+    "enslaved": null,
+    "hispanic": null,
+    "asian": 4239,
+    "aian": 274,
+    "other": null,
+    "nh_white": null,
+    "source": "https://www2.census.gov/library/working-papers/2005/demo/pop-twps0076/iltab.xls",
+    "note": "Census Working Paper 76 (Gibson & Jung 2005), Illinois Table 14, Chicago city. 'asian' = Asian and Pacific Islander; 'aian' = American Indian, Eskimo and Aleut; white and black include Hispanics. A 5% sample of the 1940 census gives 16,438-16,460 whites of Spanish mother tongue (0.5%), which the paper uses as a stand-in for Hispanic origin (non-Hispanic white about 3,098,126); it is a language count, so 'hispanic' is left null."
+   },
+   {
+    "year": 1950,
+    "geo": "city",
+    "total": 3620962,
+    "white": 3111525,
+    "black": 492265,
+    "enslaved": null,
+    "hispanic": null,
+    "asian": 14163,
+    "aian": 775,
+    "other": 2234,
+    "nh_white": null,
+    "source": "https://www2.census.gov/library/working-papers/2005/demo/pop-twps0076/iltab.xls",
+    "note": "Census Working Paper 76 (Gibson & Jung 2005), Illinois Table 14, Chicago city. 'asian' = Asian and Pacific Islander; 'aian' = American Indian, Eskimo and Aleut; white and black include Hispanics. Chicago's census peak."
+   },
+   {
+    "year": 1960,
+    "geo": "city",
+    "total": 3550404,
+    "white": 2712748,
+    "black": 812637,
+    "enslaved": null,
+    "hispanic": null,
+    "asian": 19182,
+    "aian": 3394,
+    "other": 2443,
+    "nh_white": null,
+    "source": "https://www2.census.gov/library/working-papers/2005/demo/pop-twps0076/iltab.xls",
+    "note": "Census Working Paper 76 (Gibson & Jung 2005), Illinois Table 14, Chicago city. 'asian' = Asian and Pacific Islander; 'aian' = American Indian, Eskimo and Aleut; white and black include Hispanics."
+   },
+   {
+    "year": 1970,
+    "geo": "city",
+    "total": 3366957,
+    "white": 2207767,
+    "black": 1102620,
+    "enslaved": null,
+    "hispanic": 247343,
+    "asian": 29687,
+    "aian": 6575,
+    "other": 20308,
+    "nh_white": 1985295,
+    "source": "https://www2.census.gov/library/working-papers/2005/demo/pop-twps0076/iltab.xls",
+    "note": "Census Working Paper 76 (Gibson & Jung 2005), Illinois Table 14, Chicago city. 'asian' = Asian and Pacific Islander; 'aian' = American Indian, Eskimo and Aleut; white and black include Hispanics. Race columns are the 100% count. Hispanic origin was first asked in 1970 and only of a sample: the 15% sample gives 247,343 of 'Spanish language' (7.35%) and 1,985,295 non-Hispanic whites (59.0%) on a sample total of 3,362,947; the 5% sample gives 247,857 of 'Spanish origin'. The 15% figures are used here, as in the paper."
+   },
+   {
+    "year": 1980,
+    "geo": "city",
+    "total": 3005072,
+    "white": 1490216,
+    "black": 1197000,
+    "enslaved": null,
+    "hispanic": 422063,
+    "asian": 69191,
+    "aian": 6072,
+    "other": 242593,
+    "nh_white": 1299557,
+    "source": "https://www2.census.gov/library/working-papers/2005/demo/pop-twps0076/iltab.xls",
+    "note": "Census Working Paper 76 (Gibson & Jung 2005), Illinois Table 14, Chicago city. 'asian' = Asian and Pacific Islander; 'aian' = American Indian, Eskimo and Aleut; white and black include Hispanics. 100% count. The sample tabulation differs slightly (white 1,512,411; Hispanic 423,357; non-Hispanic white 1,311,808 on a total of 3,005,078)."
+   },
+   {
+    "year": 1990,
+    "geo": "city",
+    "total": 2783726,
+    "white": 1263524,
+    "black": 1087711,
+    "enslaved": null,
+    "hispanic": 545852,
+    "asian": 104118,
+    "aian": 7064,
+    "other": 321309,
+    "nh_white": 1056048,
+    "source": "https://www2.census.gov/library/working-papers/2005/demo/pop-twps0076/iltab.xls",
+    "note": "Census Working Paper 76 (Gibson & Jung 2005), Illinois Table 14, Chicago city. 'asian' = Asian and Pacific Islander; 'aian' = American Indian, Eskimo and Aleut; white and black include Hispanics. 100% count."
+   },
+   {
+    "year": 2000,
+    "geo": "city",
+    "total": 2896016,
+    "white": 1215315,
+    "black": 1065009,
+    "enslaved": null,
+    "hispanic": 753644,
+    "asian": 125974,
+    "aian": 10290,
+    "other": 393203,
+    "nh_white": 907166,
+    "nhpi": 1788,
+    "two_or_more": 84437,
+    "nh_black": 1053739,
+    "nh_asian": 124437,
+    "nh_two_or_more": 47474,
+    "source": "https://data.census.gov/api/access/data/table?id=DECENNIALSF12000.P004&g=1600000US1714000",
+    "note": "Census 2000 SF1 tables P003 (race) and P004 (Hispanic by race). First census allowing more than one race, so race-alone counts are not strictly comparable with 1990. 'asian' = Asian alone (Pacific Islander separate: nhpi). Race table: https://data.census.gov/api/access/data/table?id=DECENNIALSF12000.P003&g=1600000US1714000"
+   },
+   {
+    "year": 2010,
+    "geo": "city",
+    "total": 2695598,
+    "white": 1212835,
+    "black": 887608,
+    "enslaved": null,
+    "hispanic": 778862,
+    "asian": 147164,
+    "aian": 13337,
+    "other": 360493,
+    "nh_white": 854717,
+    "nhpi": 1013,
+    "two_or_more": 73148,
+    "nh_black": 872286,
+    "nh_asian": 144903,
+    "nh_two_or_more": 35949,
+    "source": "https://data.census.gov/api/access/data/table?id=DECENNIALSF12010.P5&g=1600000US1714000",
+    "note": "Census 2010 SF1 tables P3 (race) and P5 (Hispanic by race). Race table: https://data.census.gov/api/access/data/table?id=DECENNIALSF12010.P3&g=1600000US1714000"
+   },
+   {
+    "year": 2020,
+    "geo": "city",
+    "total": 2746388,
+    "white": 986280,
+    "black": 801195,
+    "enslaved": null,
+    "hispanic": 819518,
+    "asian": 192586,
+    "aian": 34543,
+    "other": 434452,
+    "nh_white": 863622,
+    "nhpi": 1087,
+    "two_or_more": 296245,
+    "nh_black": 787551,
+    "nh_asian": 189857,
+    "nh_two_or_more": 70443,
+    "source": "https://data.census.gov/api/access/data/table?id=DECENNIALPL2020.P2&g=1600000US1714000",
+    "note": "2020 Census redistricting file tables P1 (race) and P2 (Hispanic by race). The 2020 race question and coding changed, moving many people from 'white alone' to 'two or more'; compare 2010 to 2020 using hispanic / nh_white / nh_black / nh_asian, not the race-alone columns. Race table: https://data.census.gov/api/access/data/table?id=DECENNIALPL2020.P1&g=1600000US1714000"
+   },
+   {
+    "year": 2000,
+    "geo": "county",
+    "total": 5376741,
+    "white": null,
+    "black": null,
+    "enslaved": null,
+    "hispanic": 1071740,
+    "asian": null,
+    "aian": null,
+    "other": null,
+    "nh_white": 2558709,
+    "nh_black": 1390448,
+    "nh_asian": 257843,
+    "source": "https://data.census.gov/api/access/data/table?id=DECENNIALSF12000.P004&g=0500000US17031",
+    "note": "Cook County, Census 2000 SF1 P004. Only the Hispanic / non-Hispanic columns were extracted (race-alone white and black not extracted, so the game skips this row)."
+   },
+   {
+    "year": 2010,
+    "geo": "county",
+    "total": 5194675,
+    "white": null,
+    "black": null,
+    "enslaved": null,
+    "hispanic": 1244762,
+    "asian": null,
+    "aian": null,
+    "other": null,
+    "nh_white": 2278358,
+    "nh_black": 1265778,
+    "nh_asian": 318869,
+    "source": "https://data.census.gov/api/access/data/table?id=DECENNIALSF12010.P5&g=0500000US17031",
+    "note": "Cook County, Census 2010 SF1 P5. Only the Hispanic / non-Hispanic columns were extracted."
+   },
+   {
+    "year": 2020,
+    "geo": "county",
+    "total": 5275541,
+    "white": null,
+    "black": null,
+    "enslaved": null,
+    "hispanic": 1382778,
+    "asian": null,
+    "aian": null,
+    "other": null,
+    "nh_white": 2135243,
+    "nh_black": 1185601,
+    "nh_asian": 408691,
+    "source": "https://data.census.gov/api/access/data/table?id=DECENNIALPL2020.P2&g=0500000US17031",
+    "note": "Cook County, 2020 Census table P2. Only the Hispanic / non-Hispanic columns were extracted."
+   },
+   {
+    "year": 2024,
+    "geo": "city",
+    "total": 2711226,
+    "white": 977223,
+    "black": 755488,
+    "enslaved": null,
+    "hispanic": 805318,
+    "asian": 198842,
+    "aian": 29720,
+    "other": 372698,
+    "nh_white": 870127,
+    "two_or_more": 375822,
+    "nh_black": 743710,
+    "nh_asian": 196435,
+    "source": "https://data.census.gov/api/access/data/table?id=ACSDP5Y2024.DP05&g=1600000US1714000",
+    "note": "ACS 2020-2024 5-year estimate (latest 5-year); a sample estimate with margins of error, not a count. Shares: Hispanic 29.7%, non-Hispanic white 32.1%, non-Hispanic Black 27.4%, non-Hispanic Asian 7.2%."
+   },
+   {
+    "year": 2025,
+    "geo": "city",
+    "total": 2731618,
+    "white": 949312,
+    "black": 726666,
+    "enslaved": null,
+    "hispanic": 828696,
+    "asian": 223260,
+    "aian": 32939,
+    "other": 452615,
+    "nh_white": 848592,
+    "two_or_more": 346599,
+    "nh_black": 714580,
+    "nh_asian": 220427,
+    "source": "https://data.census.gov/api/access/data/table?id=ACSDP1Y2025.DP05&g=1600000US1714000",
+    "note": "ACS 2025 1-year estimate (latest 1-year); sample estimate with margins of error. Shares: Hispanic 30.3%, non-Hispanic white 31.1%, non-Hispanic Black 26.2%, non-Hispanic Asian 8.1%. Hispanics passed non-Hispanic Blacks as the city's second-largest group in these estimates."
+   },
+   {
+    "year": 2025,
+    "geo": "county",
+    "total": 5194625,
+    "white": null,
+    "black": null,
+    "enslaved": null,
+    "hispanic": 1441908,
+    "asian": null,
+    "aian": null,
+    "other": null,
+    "nh_white": 2006609,
+    "nh_black": 1080214,
+    "nh_asian": 447326,
+    "source": "https://data.census.gov/api/access/data/table?id=ACSDP1Y2025.DP05&g=0500000US17031",
+    "note": "Cook County, ACS 2025 1-year estimate. Only the Hispanic / non-Hispanic columns were extracted."
+   }
+  ],
+  "foreign_born_pct": [
+   [
+    1840,
+    null,
+    "https://www2.census.gov/library/working-papers/1999/demo/pop-twps0029/table22.xlsx",
+    "The 1840 census did not ask place of birth; nativity was first asked in 1850."
+   ],
+   [
+    1850,
+    52.3,
+    "https://www2.census.gov/library/working-papers/1999/demo/pop-twps0029/table22.xlsx",
+    "Census Working Paper 29 (Gibson & Lennon 1999), Table 22, Chicago city: 15,682 foreign-born of 29,963. More than half the city was born abroad."
+   ],
+   [
+    1860,
+    50.0,
+    "https://www2.census.gov/library/working-papers/1999/demo/pop-twps0029/table22.xlsx",
+    "Census Working Paper 29 (Gibson & Lennon 1999), Table 22, Chicago city: 54,624 foreign-born of 109,260. The nativity tables use a city total of 109,260; the official 1860 population is 112,172 (see race_ethnicity), so the share against the official total would be 48.7% (computed)."
+   ],
+   [
+    1870,
+    48.4,
+    "https://www2.census.gov/library/working-papers/1999/demo/pop-twps0029/table22.xlsx",
+    "Census Working Paper 29 (Gibson & Lennon 1999), Table 22, Chicago city: 144,557 foreign-born of 298,977."
+   ],
+   [
+    1880,
+    40.7,
+    "https://www2.census.gov/library/working-papers/1999/demo/pop-twps0029/table22.xlsx",
+    "Census Working Paper 29 (Gibson & Lennon 1999), Table 22, Chicago city: 204,859 foreign-born of 503,185."
+   ],
+   [
+    1890,
+    41.0,
+    "https://www2.census.gov/library/working-papers/1999/demo/pop-twps0029/table22.xlsx",
+    "Census Working Paper 29 (Gibson & Lennon 1999), Table 22, Chicago city: 450,666 foreign-born of 1,099,850."
+   ],
+   [
+    1900,
+    34.6,
+    "https://www2.census.gov/library/working-papers/1999/demo/pop-twps0029/table22.xlsx",
+    "Census Working Paper 29 (Gibson & Lennon 1999), Table 22, Chicago city: 587,112 foreign-born of 1,698,575."
+   ],
+   [
+    1910,
+    35.9,
+    "https://www2.census.gov/library/working-papers/1999/demo/pop-twps0029/table22.xlsx",
+    "Census Working Paper 29 (Gibson & Lennon 1999), Table 22, Chicago city: 783,428 foreign-born of 2,185,283."
+   ],
+   [
+    1920,
+    29.9,
+    "https://www2.census.gov/library/working-papers/1999/demo/pop-twps0029/table22.xlsx",
+    "Census Working Paper 29 (Gibson & Lennon 1999), Table 22, Chicago city: 808,558 foreign-born of 2,701,705."
+   ],
+   [
+    1930,
+    25.5,
+    "https://www2.census.gov/library/working-papers/1999/demo/pop-twps0029/table22.xlsx",
+    "Census Working Paper 29 (Gibson & Lennon 1999), Table 22, Chicago city: 859,409 foreign-born of 3,376,438, the largest number ever counted in the city."
+   ],
+   [
+    1940,
+    19.9,
+    "https://www2.census.gov/library/working-papers/1999/demo/pop-twps0029/table22.xlsx",
+    "Census Working Paper 29 (Gibson & Lennon 1999), Table 22, Chicago city: 675,147 foreign-born of 3,396,808."
+   ],
+   [
+    1950,
+    14.8,
+    "https://www2.census.gov/library/working-papers/1999/demo/pop-twps0029/table22.xlsx",
+    "Census Working Paper 29 (Gibson & Lennon 1999), Table 22, Chicago city: 532,970 foreign-born of 3,611,580 (sample-based total; the full count was 3,620,962)."
+   ],
+   [
+    1960,
+    12.3,
+    "https://www2.census.gov/library/working-papers/1999/demo/pop-twps0029/table22.xlsx",
+    "Census Working Paper 29 (Gibson & Lennon 1999), Table 22, Chicago city: 438,392 foreign-born of 3,550,404 (sample)."
+   ],
+   [
+    1970,
+    11.1,
+    "https://www2.census.gov/library/working-papers/1999/demo/pop-twps0029/table22.xlsx",
+    "Census Working Paper 29 (Gibson & Lennon 1999), Table 22, Chicago city: 373,919 foreign-born of 3,362,947 (sample). The low point."
+   ],
+   [
+    1980,
+    14.5,
+    "https://www2.census.gov/library/working-papers/1999/demo/pop-twps0029/table22.xlsx",
+    "Census Working Paper 29 (Gibson & Lennon 1999), Table 22, Chicago city: 435,232 foreign-born of 3,005,078 (sample)."
+   ],
+   [
+    1990,
+    16.9,
+    "https://www2.census.gov/library/working-papers/1999/demo/pop-twps0029/table22.xlsx",
+    "Census Working Paper 29 (Gibson & Lennon 1999), Table 22, Chicago city: 469,187 foreign-born of 2,783,726 (sample)."
+   ],
+   [
+    2000,
+    21.7,
+    "https://data.census.gov/api/access/data/table?id=DECENNIALDPSF32000.DP2&g=1600000US1714000",
+    "Census 2000 SF3 profile DP2: 628,903 foreign-born of 2,895,964."
+   ],
+   [
+    2010,
+    21.1,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2010.DP02&g=1600000US1714000",
+    "ACS 2006-2010 5-year estimate (period average, not the April 2010 census): 570,543 foreign-born. By region of birth: Latin America 56.9%, Asia 20.2%, Europe 18.4%, Africa 3.7%."
+   ],
+   [
+    2020,
+    20.3,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2020.DP02&g=1600000US1714000",
+    "ACS 2016-2020 5-year estimate: 546,635 foreign-born. The 2020 census itself did not ask place of birth."
+   ],
+   [
+    2024,
+    20.9,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2024.DP02&g=1600000US1714000",
+    "ACS 2020-2024 5-year estimate (latest 5-year): 566,883 foreign-born."
+   ],
+   [
+    2025,
+    21.1,
+    "https://data.census.gov/api/access/data/table?id=ACSDP1Y2025.DP02&g=1600000US1714000",
+    "ACS 2025 1-year estimate (latest 1-year): 577,431 foreign-born."
+   ]
+  ],
+  "median_age": [
+   [
+    1940,
+    null,
+    "",
+    "Not found. Would be in the 1940 census Illinois population volume or the 1949 County and City Data Book, neither of which I could open as text."
+   ],
+   [
+    1950,
+    33.6,
+    "https://archive.org/details/aah3435.1952.001.umich.edu/page/n483/mode/1up",
+    "County and City Data Book 1952, Table 4 (cities of 25,000 or more), Chicago row (1950 census); read by me from the page image and checked against the scan's OCR text. Item 212 (printed p. 450). The city's highest median age until 2020: the baby boom and later in-migration made the city younger through 1980."
+   ],
+   [
+    1960,
+    32.9,
+    "https://archive.org/details/dli.ernet.168689/page/n522/mode/1up",
+    "County and City Data Book 1967, Table 4 (cities), Chicago row (1960 census); read by me from the page image. Item 212 (printed p. 484)."
+   ],
+   [
+    1970,
+    29.6,
+    "https://www2.census.gov/library/publications/decennial/1970/population-volume-1/1970a_il1-02.pdf",
+    "1970 Census of Population, PC(1)-B15 Illinois (General Population Characteristics), scanned page read by me from a 300-dpi render. Table 24, Chicago SMSA - Chicago block (pdf page 36, printed 15-113): median age of all persons; male 28.5, female 30.7; white 32.5 (male) and 36.6 (female), Negro 21.1 and 23.7. The same table repeats the 1960 median, 32.9, which matches the County and City Data Book reading."
+   ],
+   [
+    1980,
+    29.4,
+    "https://archive.org/details/countycitydatabo00unit/page/n770/mode/1up",
+    "County and City Data Book 1983, Table C (cities), Chicago row; read by me from the page image. Item 16."
+   ],
+   [
+    1990,
+    31.1,
+    "https://www2.census.gov/library/publications/decennial/1990/cp-1/cp-1-15.pdf",
+    "1990 Census CP-1-15 (General Population Characteristics, Illinois), Table 1, Chicago city."
+   ],
+   [
+    2000,
+    31.5,
+    "https://data.census.gov/api/access/data/table?id=DECENNIALSF12000.P013&g=1600000US1714000",
+    "Census 2000 SF1 P013."
+   ],
+   [
+    2010,
+    32.9,
+    "https://data.census.gov/api/access/data/table?id=DECENNIALSF12010.P13&g=1600000US1714000",
+    "Census 2010 SF1 P13."
+   ],
+   [
+    2020,
+    35.1,
+    "https://data.census.gov/api/access/data/table?id=DECENNIALDHC2020.P13&g=1600000US1714000",
+    "2020 Census DHC P13."
+   ],
+   [
+    2024,
+    35.8,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2024.DP05&g=1600000US1714000",
+    "ACS 2020-2024 5-year estimate (latest 5-year)."
+   ],
+   [
+    2025,
+    35.8,
+    "https://data.census.gov/api/access/data/table?id=ACSDP1Y2025.DP05&g=1600000US1714000",
+    "ACS 2025 1-year estimate (latest 1-year)."
+   ]
+  ],
+  "under_18_pct": [
+   [
+    1960,
+    31.1,
+    "https://archive.org/details/dli.ernet.168689/page/n522/mode/1up",
+    "County and City Data Book 1967, Table 4 (cities), Chicago row (1960 census); read by me from the page image. Item 213."
+   ],
+   [
+    1970,
+    32.1,
+    "https://www2.census.gov/library/publications/decennial/1970/population-volume-1/1970a_il1-02.pdf",
+    "1970 Census of Population, PC(1)-B15 Illinois (General Population Characteristics), scanned page read by me from a 300-dpi render. Table 16 percent under 18; Table 24 gives the count, 1,081,398 of 3,366,957."
+   ],
+   [
+    1980,
+    28.4,
+    "https://archive.org/details/countycitydatabo00unit/page/n770/mode/1up",
+    "County and City Data Book 1983, Table C (cities), Chicago row; read by me from the page image. Computed from items 12 and 13: 7.7% under 5 plus 20.7% aged 5 to 17. Item 15 gives 2,152,196 people aged 18 and over of 3,005,072, i.e. 28.4% under 18."
+   ],
+   [
+    1990,
+    26.0,
+    "https://www2.census.gov/library/publications/decennial/1990/cp-1/cp-1-15.pdf",
+    "1990 Census CP-1-15 Table 1."
+   ],
+   [
+    2020,
+    20.5,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2020.DP05&g=1600000US1714000",
+    "ACS 2016-2020 5-year estimate: 552,668 under 18."
+   ],
+   [
+    2024,
+    19.4,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2024.DP05&g=1600000US1714000",
+    "ACS 2020-2024 5-year estimate (latest 5-year): 525,626 under 18."
+   ],
+   [
+    2025,
+    17.9,
+    "https://data.census.gov/api/access/data/table?id=ACSDP1Y2025.DP05&g=1600000US1714000",
+    "ACS 2025 1-year estimate (latest 1-year): 488,737 under 18."
+   ]
+  ],
+  "age_65_plus_pct": [
+   [
+    1950,
+    7.6,
+    "https://archive.org/details/aah3435.1952.001.umich.edu/page/n483/mode/1up",
+    "County and City Data Book 1952, Table 4 (cities of 25,000 or more), Chicago row (1950 census); read by me from the page image and checked against the scan's OCR text. Computed: 273,724 people aged 65 and over (item 211) of 3,620,962 (item 202). 327,176 children were under 5."
+   ],
+   [
+    1960,
+    9.8,
+    "https://archive.org/details/dli.ernet.168689/page/n522/mode/1up",
+    "County and City Data Book 1967, Table 4 (cities), Chicago row (1960 census); read by me from the page image. Item 214."
+   ],
+   [
+    1970,
+    10.6,
+    "https://www2.census.gov/library/publications/decennial/1970/population-volume-1/1970a_il1-02.pdf",
+    "1970 Census of Population, PC(1)-B15 Illinois (General Population Characteristics), scanned page read by me from a 300-dpi render. Table 16 percent 65 and over; Table 24 gives the count, 355,298 of 3,366,957."
+   ],
+   [
+    1980,
+    11.4,
+    "https://archive.org/details/countycitydatabo00unit/page/n770/mode/1up",
+    "County and City Data Book 1983, Table C (cities), Chicago row; read by me from the page image. Item 14."
+   ],
+   [
+    1990,
+    11.9,
+    "https://www2.census.gov/library/publications/decennial/1990/cp-1/cp-1-15.pdf",
+    "1990 Census CP-1-15 Table 1."
+   ],
+   [
+    2010,
+    10.3,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2010.DP05&g=1600000US1714000",
+    "ACS 2006-2010 5-year estimate (period average, not the April 2010 census): 279,773 aged 65 and over."
+   ],
+   [
+    2020,
+    12.7,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2020.DP05&g=1600000US1714000",
+    "ACS 2016-2020 5-year estimate: 342,174."
+   ],
+   [
+    2024,
+    13.8,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2024.DP05&g=1600000US1714000",
+    "ACS 2020-2024 5-year estimate (latest 5-year): 374,665."
+   ],
+   [
+    2025,
+    14.7,
+    "https://data.census.gov/api/access/data/table?id=ACSDP1Y2025.DP05&g=1600000US1714000",
+    "ACS 2025 1-year estimate (latest 1-year): 401,360."
+   ]
+  ],
+  "household_size": [
+   [
+    1950,
+    null,
+    "https://archive.org/details/aah3435.1952.001.umich.edu/page/n486/mode/1up",
+    "Mean household size is not printed for 1950. The data book gives a MEDIAN of 2.9 persons per occupied dwelling unit (1,087,258 occupied units). Total population divided by occupied units is 3.33, but that includes people in group quarters, so it is not entered as the value."
+   ],
+   [
+    1960,
+    3.0,
+    "https://archive.org/details/dli.ernet.168689/page/n522/mode/1up",
+    "County and City Data Book 1967, Table 4 (cities), Chicago row (1960 census); read by me from the page image. Item 215, population per household, printed to one decimal."
+   ],
+   [
+    1970,
+    2.91,
+    "https://www2.census.gov/library/publications/decennial/1970/population-volume-1/1970a_il1-02.pdf",
+    "1970 Census of Population, PC(1)-B15 Illinois (General Population Characteristics), scanned page read by me from a 300-dpi render. Table 16 (pdf page 7): persons per household, 1,137,854 households; 51,087 people (1.5%) lived in group quarters. Check: (3,366,957 - 51,087) / 1,137,854 = 2.91."
+   ],
+   [
+    1980,
+    2.71,
+    "https://archive.org/details/countycitydatabo00unit/page/n771/mode/1up",
+    "County and City Data Book 1983, Table C (cities), Chicago row; read by me from the page image. Item 20, persons per household; 1,093,409 households, 339,221 of them one person."
+   ],
+   [
+    1990,
+    2.67,
+    "https://www2.census.gov/library/publications/decennial/1990/cp-1/cp-1-15.pdf",
+    "1990 Census CP-1-15 Table 2, persons per household (1,025,174 households)."
+   ],
+   [
+    2000,
+    2.67,
+    "https://data.census.gov/api/access/data/table?id=DECENNIALSF12000.P017&g=1600000US1714000",
+    "Census 2000 SF1 P017, average household size."
+   ],
+   [
+    2010,
+    2.52,
+    "https://data.census.gov/api/access/data/table?id=DECENNIALSF12010.P17&g=1600000US1714000",
+    "Census 2010 SF1 P17."
+   ],
+   [
+    2020,
+    2.36,
+    "https://data.census.gov/api/access/data/table?id=DECENNIALDHC2020.P17&g=1600000US1714000",
+    "Computed from 2020 Census DHC: 2,698,875 people in households (P17) divided by 1,142,725 occupied housing units (H4) = 2.362. ACS 2016-2020 gives 2.44."
+   ],
+   [
+    2024,
+    2.29,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2024.DP02&g=1600000US1714000",
+    "ACS 2020-2024 5-year estimate (latest 5-year)."
+   ],
+   [
+    2025,
+    2.26,
+    "https://data.census.gov/api/access/data/table?id=ACSDP1Y2025.DP02&g=1600000US1714000",
+    "ACS 2025 1-year estimate (latest 1-year)."
+   ]
+  ],
+  "median_household_income_usd": [
+   [
+    1950,
+    null,
+    "https://archive.org/details/aah3435.1952.001.umich.edu/page/n484/mode/1up",
+    "Household median not published for 1950; see median_family_income_usd ($3,956 for 1949)."
+   ],
+   [
+    1960,
+    null,
+    "https://archive.org/details/dli.ernet.168689/page/n523/mode/1up",
+    "Household median not published for 1960; see median_family_income_usd ($6,738 for 1959)."
+   ],
+   [
+    1970,
+    null,
+    "https://www2.census.gov/library/publications/decennial/1970/population-volume-1/1970a_il1-06.pdf",
+    "Household median not published in the 1970 volume used; families $10,242 (see median_family_income_usd). Families and unrelated individuals combined numbered 1,232,039."
+   ],
+   [
+    1980,
+    15301,
+    "https://archive.org/details/countycitydatabo00unit/page/n775/mode/1up",
+    "County and City Data Book 1983, Table C (cities), Chicago row; read by me from the page image. Item 99. Nominal dollars; the 1980 census reports 1979 income. Chicago ranked 587th among the cities listed. 34.3% of households had under $10,000."
+   ],
+   [
+    1990,
+    26301,
+    "https://www2.census.gov/library/publications/decennial/1990/cph-5/cph-5-15.pdf",
+    "Nominal dollars. Census asks about the previous calendar year, so the 1990 census reports 1989 income. 1990 Census CPH-5-15 (Summary Social, Economic and Housing Characteristics, Illinois), Table 10."
+   ],
+   [
+    2000,
+    38625,
+    "https://data.census.gov/api/access/data/table?id=DECENNIALDPSF32000.DP3&g=1600000US1714000",
+    "Nominal dollars. Census asks about the previous calendar year, so the 2000 census reports 1999 income. Census 2000 SF3 DP3."
+   ],
+   [
+    2010,
+    46877,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2010.DP03&g=1600000US1714000",
+    "ACS 2006-2010 5-year estimate (period average, not the April 2010 census), in 2010 dollars."
+   ],
+   [
+    2020,
+    62097,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2020.DP03&g=1600000US1714000",
+    "ACS 2016-2020 5-year estimate, in 2020 dollars."
+   ],
+   [
+    2024,
+    77902,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2024.DP03&g=1600000US1714000",
+    "ACS 2020-2024 5-year estimate (latest 5-year), in 2024 dollars."
+   ],
+   [
+    2025,
+    82429,
+    "https://data.census.gov/api/access/data/table?id=ACSDP1Y2025.DP03&g=1600000US1714000",
+    "ACS 2025 1-year estimate (latest 1-year), in 2025 dollars. Same survey: Cook County $87,711; Chicago metro area $93,989 (https://data.census.gov/api/access/data/table?id=ACSDP1Y2025.DP03&g=310XX00US16980)."
+   ]
+  ],
+  "median_family_income_usd": [
+   [
+    1950,
+    3956,
+    "https://archive.org/details/aah3435.1952.001.umich.edu/page/n484/mode/1up",
+    "County and City Data Book 1952, Table 4 (cities of 25,000 or more), Chicago row (1950 census); read by me from the page image and checked against the scan's OCR text. Item 220, income in 1949 of the city's 963,260 families, nominal dollars; 14.5% had under $2,000 and 33.2% had $5,000 or more."
+   ],
+   [
+    1960,
+    6738,
+    "https://archive.org/details/dli.ernet.168689/page/n523/mode/1up",
+    "County and City Data Book 1967, Table 4 (cities), Chicago row (1960 census); read by me from the page image. Income in 1959 of the city's 909,204 families, nominal dollars; 13.6% of families had under $3,000 and 21.3% had $10,000 or more."
+   ],
+   [
+    1970,
+    10242,
+    "https://www2.census.gov/library/publications/decennial/1970/population-volume-1/1970a_il1-06.pdf",
+    "1970 Census of Population, PC(1)-C15 Illinois (General Social and Economic Characteristics), Chicago city column; scanned page read by me from a 260-dpi render. Table 89 (pdf page 56, printed 15-454): income in 1969 of 826,441 families, nominal dollars; mean $11,418. Chicago SMSA median: $11,931."
+   ],
+   [
+    1980,
+    18776,
+    "https://archive.org/details/countycitydatabo00unit/page/n775/mode/1up",
+    "County and City Data Book 1983, Table C (cities), Chicago row; read by me from the page image. Item 92, 1979 income, nominal dollars."
+   ],
+   [
+    1990,
+    30707,
+    "https://www2.census.gov/library/publications/decennial/1990/cph-5/cph-5-15.pdf",
+    "1989 income, nominal dollars. CPH-5-15 Table 10."
+   ],
+   [
+    2000,
+    42724,
+    "https://data.census.gov/api/access/data/table?id=DECENNIALDPSF32000.DP3&g=1600000US1714000",
+    "1999 income, nominal dollars. Census 2000 SF3 DP3."
+   ],
+   [
+    2010,
+    53338,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2010.DP03&g=1600000US1714000",
+    "ACS 2006-2010 5-year estimate (period average, not the April 2010 census), in 2010 dollars."
+   ],
+   [
+    2020,
+    74580,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2020.DP03&g=1600000US1714000",
+    "ACS 2016-2020 5-year estimate, in 2020 dollars."
+   ],
+   [
+    2024,
+    95774,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2024.DP03&g=1600000US1714000",
+    "ACS 2020-2024 5-year estimate (latest 5-year), in 2024 dollars."
+   ],
+   [
+    2025,
+    99967,
+    "https://data.census.gov/api/access/data/table?id=ACSDP1Y2025.DP03&g=1600000US1714000",
+    "ACS 2025 1-year estimate (latest 1-year), in 2025 dollars."
+   ]
+  ],
+  "per_capita_income_usd": [
+   [
+    1970,
+    3420,
+    "https://www2.census.gov/library/publications/decennial/1970/population-volume-1/1970a_il1-06.pdf",
+    "1970 Census of Population, PC(1)-C15 Illinois (General Social and Economic Characteristics), Chicago city column; scanned page read by me from a 260-dpi render. Table 89, per capita income of persons in 1969, nominal dollars."
+   ],
+   [
+    1980,
+    6933,
+    "https://archive.org/details/countycitydatabo00unit/page/n775/mode/1up",
+    "County and City Data Book 1983, Table C (cities), Chicago row; read by me from the page image. Item 101, 1979 income, nominal dollars."
+   ],
+   [
+    1990,
+    12899,
+    "https://www2.census.gov/library/publications/decennial/1990/cph-5/cph-5-15.pdf",
+    "1989 income, nominal dollars. CPH-5-15 Table 10."
+   ],
+   [
+    2000,
+    20175,
+    "https://data.census.gov/api/access/data/table?id=DECENNIALDPSF32000.DP3&g=1600000US1714000",
+    "1999 income, nominal dollars. Census 2000 SF3 DP3."
+   ],
+   [
+    2010,
+    27148,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2010.DP03&g=1600000US1714000",
+    "ACS 2006-2010 5-year estimate (period average, not the April 2010 census), in 2010 dollars."
+   ],
+   [
+    2020,
+    39068,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2020.DP03&g=1600000US1714000",
+    "ACS 2016-2020 5-year estimate, in 2020 dollars."
+   ],
+   [
+    2024,
+    50086,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2024.DP03&g=1600000US1714000",
+    "ACS 2020-2024 5-year estimate (latest 5-year), in 2024 dollars."
+   ],
+   [
+    2025,
+    52284,
+    "https://data.census.gov/api/access/data/table?id=ACSDP1Y2025.DP03&g=1600000US1714000",
+    "ACS 2025 1-year estimate (latest 1-year), in 2025 dollars."
+   ]
+  ],
+  "poverty_pct": [
+   [
+    1950,
+    null,
+    "https://archive.org/details/aah3435.1952.001.umich.edu/page/n484/mode/1up",
+    "No official poverty measure existed before 1969 income. Closest 1950 figure: 14.5% of Chicago families had 1949 income under $2,000."
+   ],
+   [
+    1960,
+    null,
+    "https://archive.org/details/dli.ernet.168689/page/n523/mode/1up",
+    "No official poverty measure existed before 1969 income. Closest 1960 figure: 13.6% of Chicago families had 1959 income under $3,000."
+   ],
+   [
+    1970,
+    14.5,
+    "https://www2.census.gov/library/publications/decennial/1970/population-volume-1/1970a_il1-06.pdf",
+    "1970 Census of Population, PC(1)-C15 Illinois (General Social and Economic Characteristics), Chicago city column; scanned page read by me from a 260-dpi render. Table 90 (pdf page 65, printed 15-463): 483,487 people below the poverty level in 1969, of 3,327,145 for whom it was determined; 87,928 families (10.6%); 213,192 related children under 18. First census with the official poverty measure."
+   ],
+   [
+    1980,
+    20.3,
+    "https://archive.org/details/countycitydatabo00unit/page/n776/mode/1up",
+    "County and City Data Book 1983, Table C (cities), Chicago row; read by me from the page image. Items 104-105: 601,400 people (printed in thousands as 601.4) below the poverty level in 1979; 30.8% of children under 18; 16.8% of families (item 102)."
+   ],
+   [
+    1990,
+    21.6,
+    "https://www2.census.gov/library/publications/decennial/1990/cph-5/cph-5-15.pdf",
+    "CPH-5-15 Table 10: 592,298 of 2,739,439 people for whom poverty status was determined were below the poverty level in 1989; 33.6% of children under 18."
+   ],
+   [
+    2000,
+    19.6,
+    "https://data.census.gov/api/access/data/table?id=DECENNIALDPSF32000.DP3&g=1600000US1714000",
+    "Census 2000 SF3 DP3: 556,791 people below the poverty level in 1999."
+   ],
+   [
+    2010,
+    20.9,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2010.DP03&g=1600000US1714000",
+    "ACS 2006-2010 5-year estimate (period average, not the April 2010 census)."
+   ],
+   [
+    2020,
+    17.3,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2020.DP03&g=1600000US1714000",
+    "ACS 2016-2020 5-year estimate."
+   ],
+   [
+    2024,
+    16.8,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2024.DP03&g=1600000US1714000",
+    "ACS 2020-2024 5-year estimate (latest 5-year)."
+   ],
+   [
+    2025,
+    17.1,
+    "https://data.census.gov/api/access/data/table?id=ACSDP1Y2025.DP03&g=1600000US1714000",
+    "ACS 2025 1-year estimate (latest 1-year)."
+   ]
+  ],
+  "bachelors_pct": [
+   [
+    1940,
+    null,
+    "",
+    "Not found."
+   ],
+   [
+    1950,
+    null,
+    "https://archive.org/details/aah3435.1952.001.umich.edu/page/n484/mode/1up",
+    "Not printed in the 1952 data book, which gives median school years completed (9.5) and no college share."
+   ],
+   [
+    1960,
+    null,
+    "https://archive.org/details/dli.ernet.168689/page/n523/mode/1up",
+    "The 1967 data book gives only median school years (10.0) and the share of people 25 and over who completed high school or more (35.2%); the college share was not found."
+   ],
+   [
+    1970,
+    8.1,
+    "https://www2.census.gov/library/publications/decennial/1970/population-volume-1/1970a_il1-06.pdf",
+    "1970 Census of Population, PC(1)-C15 Illinois (General Social and Economic Characteristics), Chicago city column; scanned page read by me from a 260-dpi render. Table 83 (pdf page 2, printed 15-400): percent of the 1,903,382 people aged 25 and over with 4 years of college or more."
+   ],
+   [
+    1980,
+    13.8,
+    "https://archive.org/details/countycitydatabo00unit/page/n773/mode/1up",
+    "County and City Data Book 1983, Table C (cities), Chicago row; read by me from the page image. Item 70: percent of the 1,749,574 people aged 25 and over with 16 or more years of school (four years of college or more), the 1980 equivalent of a bachelor's degree."
+   ],
+   [
+    1990,
+    19.5,
+    "https://www2.census.gov/library/publications/decennial/1990/cph-5/cph-5-15.pdf",
+    "CPH-5-15 Table 4: share of the 1,746,997 people aged 25 and over with a bachelor's degree or higher."
+   ],
+   [
+    2000,
+    25.5,
+    "https://data.census.gov/api/access/data/table?id=DECENNIALDPSF32000.DP2&g=1600000US1714000",
+    "Census 2000 SF3 DP2: share of people 25 and over with a bachelor's degree or higher."
+   ],
+   [
+    2010,
+    32.2,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2010.DP02&g=1600000US1714000",
+    "ACS 2006-2010 5-year estimate (period average, not the April 2010 census)."
+   ],
+   [
+    2020,
+    41.1,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2020.DP02&g=1600000US1714000",
+    "ACS 2016-2020 5-year estimate: 773,555 people."
+   ],
+   [
+    2024,
+    44.3,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2024.DP02&g=1600000US1714000",
+    "ACS 2020-2024 5-year estimate (latest 5-year): 853,484 people."
+   ],
+   [
+    2025,
+    46.9,
+    "https://data.census.gov/api/access/data/table?id=ACSDP1Y2025.DP02&g=1600000US1714000",
+    "ACS 2025 1-year estimate (latest 1-year): 927,877 people."
+   ]
+  ],
+  "high_school_pct": [
+   [
+    1950,
+    null,
+    "https://archive.org/details/aah3435.1952.001.umich.edu/page/n484/mode/1up",
+    "Left null on purpose. The 1952 data book prints 53.2 for Chicago under 'percent who completed high school or more' (item 230), with median school years 9.5 and 9.8% under 5 grades. A median of 9.5 years cannot go with 53.2% finishing twelve, and every Illinois city on the page shows the same pattern, so the column evidently counts everyone with at least one year of high school. It is not comparable with the 1960 figure (35.2% completed four years of high school or more)."
+   ],
+   [
+    1960,
+    35.2,
+    "https://archive.org/details/dli.ernet.168689/page/n523/mode/1up",
+    "County and City Data Book 1967, Table 4 (cities), Chicago row (1960 census); read by me from the page image. People 25 and over who completed high school or more; median school years completed 10.0; 8.9% had under 5 years of school."
+   ],
+   [
+    1970,
+    43.9,
+    "https://www2.census.gov/library/publications/decennial/1970/population-volume-1/1970a_il1-06.pdf",
+    "1970 Census of Population, PC(1)-C15 Illinois (General Social and Economic Characteristics), Chicago city column; scanned page read by me from a 260-dpi render. Table 83: 4 years of high school or more; median school years completed 11.2; 6.7% had under 5 years of elementary school."
+   ],
+   [
+    1980,
+    56.2,
+    "https://archive.org/details/countycitydatabo00unit/page/n773/mode/1up",
+    "County and City Data Book 1983, Table C (cities), Chicago row; read by me from the page image. Item 69: 12 or more years of school."
+   ],
+   [
+    1990,
+    66.0,
+    "https://www2.census.gov/library/publications/decennial/1990/cph-5/cph-5-15.pdf",
+    "CPH-5-15 Table 4: people 25 and over, high-school graduate or higher."
+   ],
+   [
+    2000,
+    71.8,
+    "https://data.census.gov/api/access/data/table?id=DECENNIALDPSF32000.DP2&g=1600000US1714000",
+    "Census 2000 SF3 DP2: people 25 and over who are high-school graduates or higher."
+   ],
+   [
+    2010,
+    79.4,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2010.DP02&g=1600000US1714000",
+    "ACS 2006-2010 5-year estimate (period average, not the April 2010 census)."
+   ],
+   [
+    2020,
+    85.9,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2020.DP02&g=1600000US1714000",
+    "ACS 2016-2020 5-year estimate."
+   ],
+   [
+    2024,
+    87.2,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2024.DP02&g=1600000US1714000",
+    "ACS 2020-2024 5-year estimate (latest 5-year)."
+   ],
+   [
+    2025,
+    89.3,
+    "https://data.census.gov/api/access/data/table?id=ACSDP1Y2025.DP02&g=1600000US1714000",
+    "ACS 2025 1-year estimate (latest 1-year)."
+   ]
+  ],
+  "housing_units": [
+   [
+    1940,
+    989503,
+    "https://archive.org/details/aah3435.1952.001.umich.edu/page/n486/mode/1up",
+    "County and City Data Book 1952, Table 4 (cities of 25,000 or more), Chicago row (1950 census); read by me from the page image and checked against the scan's OCR text. Item 248, total dwelling units in 1940 (first housing census)."
+   ],
+   [
+    1950,
+    1106119,
+    "https://archive.org/details/aah3435.1952.001.umich.edu/page/n486/mode/1up",
+    "County and City Data Book 1952, Table 4 (cities of 25,000 or more), Chicago row (1950 census); read by me from the page image and checked against the scan's OCR text. Item 249, dwelling units; 1,087,258 occupied; only 4.8% were in structures built 1940 or later and 17.1% were one-unit detached houses; 0.8% vacant and available (the post-war housing shortage)."
+   ],
+   [
+    1960,
+    1214958,
+    "https://archive.org/details/dli.ernet.168689/page/n524/mode/1up",
+    "County and City Data Book 1967, Table 4 (cities), Chicago row (1960 census); read by me from the page image. Total housing units; 24.1% in one-unit structures; 1,157,409 occupied."
+   ],
+   [
+    1970,
+    1208771,
+    "https://www2.census.gov/library/publications/decennial/1970/housing-volume-1/38133703v1p15ch1.pdf",
+    "1970 Census of Housing, HC(1)-A15 Illinois (General Housing Characteristics), Table 1, Chicago row (pdf page 7, printed 15-7); scanned page read by me. Total housing units (1,208,327 year-round); 23.7% in one-unit structures; 1,137,854 occupied; rental vacancy rate 6.7%. The 1990 census volume CPH-2-15 (Table 8) prints a later corrected 1970 count of 1,209,418 housing units and 3,369,357 people; the original 1970 publication figure is kept here."
+   ],
+   [
+    1980,
+    1174706,
+    "https://archive.org/details/countycitydatabo00unit/page/n772/mode/1up",
+    "County and City Data Book 1983, Table C (cities), Chicago row; read by me from the page image. Item 42, total housing units, down 2.9% from 1970 (item 43); 1,173,758 year-round units, 6.8% vacant; 1,093,409 occupied. 51.8% of units were in structures built 1939 or earlier, 5.9% built 1970 to March 1980."
+   ],
+   [
+    1990,
+    1133039,
+    "https://www2.census.gov/library/publications/decennial/1990/ch-1/ch-1-15.pdf",
+    "1990 Census CH-1-15 (General Housing Characteristics, Illinois), Table 1: 1,025,174 occupied."
+   ],
+   [
+    2000,
+    1152868,
+    "https://data.census.gov/api/access/data/table?id=DECENNIALSF12000.H001&g=1600000US1714000",
+    "Census 2000 SF1 H001 (100% count). The SF3 sample profile gives 1,152,871."
+   ],
+   [
+    2010,
+    1194337,
+    "https://data.census.gov/api/access/data/table?id=DECENNIALSF12010.H1&g=1600000US1714000",
+    "Census 2010 SF1 H1."
+   ],
+   [
+    2020,
+    1262612,
+    "https://data.census.gov/api/access/data/table?id=DECENNIALPL2020.H1&g=1600000US1714000",
+    "2020 Census redistricting file H1: 1,142,725 occupied, 119,887 vacant."
+   ],
+   [
+    2024,
+    1277054,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2024.DP04&g=1600000US1714000",
+    "ACS 2020-2024 5-year estimate (latest 5-year)."
+   ],
+   [
+    2025,
+    1291845,
+    "https://data.census.gov/api/access/data/table?id=ACSDP1Y2025.DP04&g=1600000US1714000",
+    "ACS 2025 1-year estimate (latest 1-year)."
+   ]
+  ],
+  "homeownership_pct": [
+   [
+    1940,
+    null,
+    "",
+    "Not found for the city."
+   ],
+   [
+    1950,
+    30.4,
+    "https://archive.org/details/aah3435.1952.001.umich.edu/page/n486/mode/1up",
+    "County and City Data Book 1952, Table 4 (cities of 25,000 or more), Chicago row (1950 census); read by me from the page image and checked against the scan's OCR text. Owner-occupied share of the 1,087,258 occupied dwelling units; 12.1% of occupied units had a nonwhite household."
+   ],
+   [
+    1960,
+    34.3,
+    "https://archive.org/details/dli.ernet.168689/page/n524/mode/1up",
+    "County and City Data Book 1967, Table 4 (cities), Chicago row (1960 census); read by me from the page image. Owner-occupied share of the 1,157,409 occupied units."
+   ],
+   [
+    1970,
+    34.8,
+    "https://www2.census.gov/library/publications/decennial/1970/housing-volume-1/38133703v1p15ch1.pdf",
+    "1970 Census of Housing, HC(1)-A15 Illinois (General Housing Characteristics), Table 1, Chicago row (pdf page 7, printed 15-7); scanned page read by me. Owner-occupied share of 1,137,854 occupied units; 27.7% of occupied units had a Black household head."
+   ],
+   [
+    1980,
+    38.9,
+    "https://archive.org/details/countycitydatabo00unit/page/n773/mode/1up",
+    "County and City Data Book 1983, Table C (cities), Chicago row; read by me from the page image. Item 58, owner-occupied share of the 1,093,409 occupied units (667,543 renter-occupied)."
+   ],
+   [
+    1990,
+    41.5,
+    "https://www2.census.gov/library/publications/decennial/1990/ch-1/ch-1-15.pdf",
+    "CH-1-15 Table 1, percent of occupied units owner-occupied (425,411 of 1,025,174 in CPH-5-15 Table 16)."
+   ],
+   [
+    2000,
+    43.8,
+    "https://data.census.gov/api/access/data/table?id=DECENNIALSF12000.H004&g=1600000US1714000",
+    "Computed from Census 2000 SF1 H004: 464,865 owner-occupied of 1,061,928 occupied units."
+   ],
+   [
+    2010,
+    44.9,
+    "https://data.census.gov/api/access/data/table?id=DECENNIALSF12010.H4&g=1600000US1714000",
+    "Computed from Census 2010 SF1 H4: 469,562 owner-occupied (358,415 with a mortgage + 111,147 free and clear) of 1,045,560 occupied units."
+   ],
+   [
+    2020,
+    41.3,
+    "https://data.census.gov/api/access/data/table?id=DECENNIALDHC2020.H4&g=1600000US1714000",
+    "Computed from 2020 Census DHC H4: 472,199 owner-occupied (345,005 + 127,194) of 1,142,725 occupied units. ACS 2016-2020 gives 45.3%; the census count is used."
+   ],
+   [
+    2024,
+    46.0,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2024.DP04&g=1600000US1714000",
+    "ACS 2020-2024 5-year estimate (latest 5-year): 534,012 owner-occupied of 1,160,205 occupied units. ACS runs several points above the 2020 census count, so do not read 2020-2024 as a jump."
+   ],
+   [
+    2025,
+    47.3,
+    "https://data.census.gov/api/access/data/table?id=ACSDP1Y2025.DP04&g=1600000US1714000",
+    "ACS 2025 1-year estimate (latest 1-year): 559,586 owner-occupied of 1,183,062."
+   ]
+  ],
+  "median_home_value_usd": [
+   [
+    1940,
+    null,
+    "",
+    "Not found for the city."
+   ],
+   [
+    1950,
+    12232,
+    "https://archive.org/details/aah3435.1952.001.umich.edu/page/n486/mode/1up",
+    "County and City Data Book 1952, Table 4 (cities of 25,000 or more), Chicago row (1950 census); read by me from the page image and checked against the scan's OCR text. Median value of owner-occupied one-dwelling-unit structures, nominal dollars."
+   ],
+   [
+    1960,
+    18000,
+    "https://archive.org/details/dli.ernet.168689/page/n524/mode/1up",
+    "County and City Data Book 1967, Table 4 (cities), Chicago row (1960 census); read by me from the page image. Median value of owner-occupied units (one-unit structures), nominal dollars."
+   ],
+   [
+    1970,
+    21200,
+    "https://www2.census.gov/library/publications/decennial/1970/housing-volume-1/38133703v1p15ch1.pdf",
+    "1970 Census of Housing, HC(1)-A15 Illinois (General Housing Characteristics), Table 1, Chicago row (pdf page 7, printed 15-7); scanned page read by me. Median value of owner-occupied units (specified one-family houses), nominal dollars."
+   ],
+   [
+    1980,
+    47200,
+    "https://archive.org/details/countycitydatabo00unit/page/n773/mode/1up",
+    "County and City Data Book 1983, Table C (cities), Chicago row; read by me from the page image. Item 60, median value of owner-occupied units (specified single-family houses), nominal dollars."
+   ],
+   [
+    1990,
+    78000,
+    "https://www2.census.gov/library/publications/decennial/1990/ch-1/ch-1-15.pdf",
+    "CH-1-15 Table 1: median value of specified owner-occupied units (single-family houses), nominal dollars. By householder: white non-Hispanic $93,100, Black $61,500, Hispanic $70,600."
+   ],
+   [
+    2000,
+    132400,
+    "https://data.census.gov/api/access/data/table?id=DECENNIALDPSF32000.DP4&g=1600000US1714000",
+    "Census 2000 SF3 DP4: median value of specified owner-occupied units (single-family houses on under 10 acres; excludes condominiums and flats in owner-occupied multi-unit buildings, which are common in Chicago). Nominal dollars."
+   ],
+   [
+    2010,
+    269200,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2010.DP04&g=1600000US1714000",
+    "ACS 2006-2010 5-year estimate (period average, not the April 2010 census), all owner-occupied units, 2010 dollars. Covers the peak and bust of the housing bubble."
+   ],
+   [
+    2020,
+    267600,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2020.DP04&g=1600000US1714000",
+    "ACS 2016-2020 5-year estimate, all owner-occupied units, 2020 dollars."
+   ],
+   [
+    2024,
+    334100,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2024.DP04&g=1600000US1714000",
+    "ACS 2020-2024 5-year estimate (latest 5-year), 2024 dollars."
+   ],
+   [
+    2025,
+    340000,
+    "https://data.census.gov/api/access/data/table?id=ACSDP1Y2025.DP04&g=1600000US1714000",
+    "ACS 2025 1-year estimate (latest 1-year), 2025 dollars."
+   ]
+  ],
+  "median_gross_rent_usd": [
+   [
+    1940,
+    null,
+    "",
+    "Not found for the city."
+   ],
+   [
+    1950,
+    48.28,
+    "https://archive.org/details/aah3435.1952.001.umich.edu/page/n486/mode/1up",
+    "County and City Data Book 1952, Table 4 (cities of 25,000 or more), Chicago row (1950 census); read by me from the page image and checked against the scan's OCR text. Median gross monthly rent, renter-occupied nonfarm units (median contract rent $44.04). Rents were still under federal rent control."
+   ],
+   [
+    1960,
+    88,
+    "https://archive.org/details/dli.ernet.168689/page/n524/mode/1up",
+    "County and City Data Book 1967, Table 4 (cities), Chicago row (1960 census); read by me from the page image. Median gross monthly rent, renter-occupied units."
+   ],
+   [
+    1970,
+    121,
+    "https://www2.census.gov/library/publications/decennial/1970/housing-volume-1/38133703v1p15ch2.pdf",
+    "1970 Census of Housing, HC(1)-B15 Illinois (Detailed Housing Characteristics), Table 44, Chicago column (pdf page 29); scanned page read by me. Median monthly gross rent of 738,110 specified renter-occupied units (sample). The printed distribution sums to the total and puts the median in the $120-$149 class, consistent with $121. Median contract rent (without utilities) was $108."
+   ],
+   [
+    1980,
+    231,
+    "https://archive.org/details/countycitydatabo00unit/page/n773/mode/1up",
+    "County and City Data Book 1983, Table C (cities), Chicago row; read by me from the page image. Item 62, per month."
+   ],
+   [
+    1990,
+    445,
+    "https://www2.census.gov/library/publications/decennial/1990/cph-5/cph-5-15.pdf",
+    "CPH-5-15 Table 16, median gross rent of specified renter-occupied units paying cash rent, per month. Median CONTRACT rent (without utilities) was $373 (CH-1-15 Table 1)."
+   ],
+   [
+    2000,
+    616,
+    "https://data.census.gov/api/access/data/table?id=DECENNIALDPSF32000.DP4&g=1600000US1714000",
+    "Census 2000 SF3 DP4, specified renter-occupied units, per month, nominal dollars."
+   ],
+   [
+    2010,
+    885,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2010.DP04&g=1600000US1714000",
+    "ACS 2006-2010 5-year estimate (period average, not the April 2010 census), 2010 dollars."
+   ],
+   [
+    2020,
+    1154,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2020.DP04&g=1600000US1714000",
+    "ACS 2016-2020 5-year estimate, 2020 dollars."
+   ],
+   [
+    2024,
+    1440,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2024.DP04&g=1600000US1714000",
+    "ACS 2020-2024 5-year estimate (latest 5-year), 2024 dollars."
+   ],
+   [
+    2025,
+    1644,
+    "https://data.census.gov/api/access/data/table?id=ACSDP1Y2025.DP04&g=1600000US1714000",
+    "ACS 2025 1-year estimate (latest 1-year), 2025 dollars."
+   ]
+  ],
+  "mean_commute_minutes": [
+   [
+    1960,
+    null,
+    "",
+    "Travel time was first asked in the 1980 census; no 1960 or 1970 figure exists."
+   ],
+   [
+    1970,
+    null,
+    "",
+    "Travel time was first asked in the 1980 census."
+   ],
+   [
+    1980,
+    null,
+    "https://archive.org/details/countycitydatabo00unit/page/n773/mode/1up",
+    "Travel time was first asked in the 1980 census, but the 1983 data book prints only the means of travel for cities: 41.7% drove alone, 16.4% carpooled, 32.4% used public transport, and 19.0% of resident workers worked outside the city (items 64-67). City mean travel time not found. Chicago METRO area (1980 census, FHWA 1993): see metro_mean_commute_minutes if present."
+   ],
+   [
+    1990,
+    31.5,
+    "https://www2.census.gov/library/publications/decennial/1990/cp-2/cp-2-15-1.pdf",
+    "1990 Census CP-2-15 (Social and Economic Characteristics, Illinois), Table 172, Chicago city: workers 16 and over who did not work at home. Of 1,181,677 workers, 546,955 drove alone, 175,028 carpooled, 351,059 used public transport (228,222 bus, 93,824 subway or elevated, 17,759 railroad) and 76,041 walked."
+   ],
+   [
+    2000,
+    35.2,
+    "https://data.census.gov/api/access/data/table?id=DECENNIALDPSF32000.DP3&g=1600000US1714000",
+    "Chicago city, Census 2000 SF3 DP3, workers 16 and over."
+   ],
+   [
+    2010,
+    33.6,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2010.DP03&g=1600000US1714000",
+    "ACS 2006-2010 5-year estimate (period average, not the April 2010 census). City."
+   ],
+   [
+    2020,
+    34.7,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2020.DP03&g=1600000US1714000",
+    "ACS 2016-2020 5-year estimate. City."
+   ],
+   [
+    2024,
+    33.1,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2024.DP03&g=1600000US1714000",
+    "ACS 2020-2024 5-year estimate (latest 5-year). City."
+   ],
+   [
+    2025,
+    33.6,
+    "https://data.census.gov/api/access/data/table?id=ACSDP1Y2025.DP03&g=1600000US1714000",
+    "ACS 2025 1-year estimate (latest 1-year). City. Same survey: Cook County 32.1 minutes; Chicago metro area 30.9 minutes."
+   ]
+  ],
+  "households_no_vehicle_pct": [
+   [
+    1990,
+    34.3,
+    "https://www2.census.gov/library/publications/decennial/1990/cph-5/cph-5-15.pdf",
+    "CPH-5-15 Table 14: occupied housing units with no vehicle available; 41.1% had one, 24.6% two or more."
+   ],
+   [
+    2000,
+    28.8,
+    "https://data.census.gov/api/access/data/table?id=DECENNIALDPSF32000.DP4&g=1600000US1714000",
+    "Census 2000 SF3 DP4: 306,336 occupied housing units with no vehicle available."
+   ],
+   [
+    2010,
+    26.0,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2010.DP04&g=1600000US1714000",
+    "ACS 2006-2010 5-year estimate (period average, not the April 2010 census): 268,467 households."
+   ],
+   [
+    2020,
+    26.8,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2020.DP04&g=1600000US1714000",
+    "ACS 2016-2020 5-year estimate: 289,649 households."
+   ],
+   [
+    2024,
+    26.6,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2024.DP04&g=1600000US1714000",
+    "ACS 2020-2024 5-year estimate (latest 5-year): 308,497 households."
+   ],
+   [
+    2025,
+    26.7,
+    "https://data.census.gov/api/access/data/table?id=ACSDP1Y2025.DP04&g=1600000US1714000",
+    "ACS 2025 1-year estimate (latest 1-year): 315,529 households with no vehicle, 540,959 with one, 243,470 with two, 83,104 with three or more."
+   ]
+  ],
+  "cook_county_population": [
+   [
+    1940,
+    4063342,
+    "https://www2.census.gov/library/publications/decennial/1990/cph-2/cph-2-15.pdf",
+    "Cook County, 1990 Census of Population and Housing, CPH-2-15 Illinois, Table 3 (text layer). City of Chicago 3,396,808, so the rest of the county held 666,534."
+   ],
+   [
+    1950,
+    4508792,
+    "https://www2.census.gov/library/publications/decennial/1990/cph-2/cph-2-15.pdf",
+    "Cook County, 1990 Census of Population and Housing, CPH-2-15 Illinois, Table 3 (text layer). Rest of county outside Chicago: 887,830 (computed)."
+   ],
+   [
+    1960,
+    5129725,
+    "https://www2.census.gov/library/publications/decennial/1990/cph-2/cph-2-15.pdf",
+    "Cook County, 1990 Census of Population and Housing, CPH-2-15 Illinois, Table 3 (text layer). Rest of county: 1,579,321 (computed)."
+   ],
+   [
+    1970,
+    5493766,
+    "https://www2.census.gov/library/publications/decennial/1990/cph-2/cph-2-15.pdf",
+    "Cook County, 1990 Census of Population and Housing, CPH-2-15 Illinois, Table 3 (text layer). County peak. Rest of county: 2,126,809 (computed)."
+   ],
+   [
+    1980,
+    5253628,
+    "https://www2.census.gov/library/publications/decennial/1990/cph-2/cph-2-15.pdf",
+    "Cook County, 1990 Census of Population and Housing, CPH-2-15 Illinois, Table 3 (text layer). Revised 1980 count as printed in the 1990 volume. Rest of county: 2,248,556 (computed)."
+   ],
+   [
+    1990,
+    5105067,
+    "https://www2.census.gov/library/publications/decennial/1990/cph-2/cph-2-15.pdf",
+    "Cook County, 1990 Census of Population and Housing, CPH-2-15 Illinois, Table 3 (text layer). Rest of county: 2,321,341 (computed)."
+   ],
+   [
+    2000,
+    5376741,
+    "https://data.census.gov/api/access/data/table?id=DECENNIALSF12000.P004&g=0500000US17031",
+    "Cook County, Census 2000."
+   ],
+   [
+    2010,
+    5194675,
+    "https://data.census.gov/api/access/data/table?id=DECENNIALSF12010.P5&g=0500000US17031",
+    "Cook County, Census 2010."
+   ],
+   [
+    2020,
+    5275541,
+    "https://data.census.gov/api/access/data/table?id=DECENNIALPL2020.P2&g=0500000US17031",
+    "Cook County, 2020 Census."
+   ],
+   [
+    2025,
+    5194625,
+    "https://data.census.gov/api/access/data/table?id=ACSDP1Y2025.DP05&g=0500000US17031",
+    "Cook County, ACS 2025 1-year estimate."
+   ]
+  ],
+  "vehicles_registered": [
+   [
+    1900,
+    377,
+    "https://www.chipublib.org/technology-that-changed-chicago-horses-go-out-of-business/",
+    "City of Chicago: automobiles registered with the city's Board of Examiners of Operators of Automobiles. Secondary source (Chicago Public Library exhibit page, 2013; page now gone, read from the Internet Archive copy)."
+   ],
+   [
+    1916,
+    65651,
+    "https://www.chipublib.org/technology-that-changed-chicago-horses-go-out-of-business/",
+    "City of Chicago: automobiles in the city's Comparative Wheel Tax Statement, against 46,662 horse-drawn vehicles the same year. Secondary source (Chicago Public Library exhibit page)."
+   ],
+   [
+    1920,
+    110000,
+    "https://ecuip.lib.uchicago.edu/diglib/social/chi1919/dline/d4/d4f.html",
+    "City of Chicago: 'contained 110,000 motor vehicles in 1920' (Harold L. Platt, Loyola University, on a University of Chicago teaching site). Round figure, no source cited on the page. Lower confidence."
+   ],
+   [
+    1925,
+    338000,
+    "https://ecuip.lib.uchicago.edu/diglib/social/chi1919/dline/d4/d4f.html",
+    "City of Chicago: 'over 338,000 cars and trucks' five years after 1920 (Platt). The source says 'over'; lower confidence, no primary source cited. The same page says the city had almost half a million vehicles by the late 1920s."
+   ],
+   [
+    1940,
+    null,
+    "https://www.chipublib.org/technology-that-changed-chicago-horses-go-out-of-business/",
+    "Not confirmed as a figure. The Chicago Public Library page says only that by 1940 there were 'over 600,000 automobiles' and fewer than 2,000 horse-drawn vehicles."
+   ],
+   [
+    1950,
+    null,
+    "",
+    "Not found. No city or county registration count for 1950-2010 was located in the sources reachable (Illinois Secretary of State annual reports before 2015 are not online in a form I could fetch)."
+   ],
+   [
+    1980,
+    null,
+    "",
+    "Not found. See 1950."
+   ],
+   [
+    2000,
+    null,
+    "https://data.census.gov/api/access/data/table?id=DECENNIALDPSF32000.DP4&g=1600000US1714000",
+    "Registration count not found. Census 2000: 28.8% of Chicago households had no vehicle (see households_no_vehicle_pct)."
+   ],
+   [
+    2015,
+    1336139,
+    "https://web.archive.org/web/20150908103657/http://www.cyberdriveillinois.com/departments/vehicles/statistics/lpcountycounts/COUNTY103.PDF",
+    "City of Chicago. Illinois Secretary of State, 'Active Registration Counts - City of Chicago' report (the state lists Chicago as its own unit, number 103, apart from Cook County). All plate categories; report dated 4 September 2015. Passenger plates alone: 1,160,102."
+   ],
+   [
+    2017,
+    1341406,
+    "https://web.archive.org/web/20170217103728/http://www.cyberdriveillinois.com/departments/vehicles/statistics/lpcountycounts/COUNTY103.PDF",
+    "City of Chicago. Illinois Secretary of State, 'Active Registration Counts - City of Chicago' report (the state lists Chicago as its own unit, number 103, apart from Cook County). All plate categories; report dated 14 February 2017. Passenger plates alone: 1,166,967."
+   ],
+   [
+    2020,
+    1251879,
+    "https://web.archive.org/web/20201018120014/https://www.cyberdriveillinois.com/departments/vehicles/statistics/lpcountycounts/COUNTY103.PDF",
+    "City of Chicago. Illinois Secretary of State, 'Active Registration Counts - City of Chicago' report (the state lists Chicago as its own unit, number 103, apart from Cook County). All plate categories; report dated 16 October 2020 (registrations were depressed by pandemic renewal extensions). Passenger plates alone: 1,080,455; electric vehicles 3,622."
+   ],
+   [
+    2021,
+    1355692,
+    "https://data.metabolismofcities.org/library/1001894/download/1001899",
+    "City of Chicago. Illinois Secretary of State, 'Active Registration Counts - City of Chicago' report (the state lists Chicago as its own unit, number 103, apart from Cook County). All plate categories; report dated 23 July 2021 (copy held by a third-party data library). Passenger plates alone: 1,175,025; electric vehicles 5,106; motorcycles 22,517."
+   ],
+   [
+    2022,
+    1307250,
+    "https://web.archive.org/web/20221130175424/https://www.ilsos.gov/departments/vehicles/statistics/lpcountycounts/COUNTY103.PDF",
+    "City of Chicago. Illinois Secretary of State, 'Active Registration Counts - City of Chicago' report (the state lists Chicago as its own unit, number 103, apart from Cook County). All plate categories; report dated 23 November 2022. Passenger plates alone: 1,109,716; electric vehicles 8,228."
+   ],
+   [
+    2024,
+    1297201,
+    "https://web.archive.org/web/20240727192003/https://www.ilsos.gov/departments/vehicles/statistics/lpcountycounts/COUNTY103.PDF",
+    "City of Chicago. Illinois Secretary of State, 'Active Registration Counts - City of Chicago' report (the state lists Chicago as its own unit, number 103, apart from Cook County). All plate categories; report dated 19 July 2024. Passenger plates alone: 1,087,965; electric vehicles 11,975; B-trucks (pickups and vans) 69,215."
+   ]
+  ],
+  "vehicles_registered_cook_county_outside_chicago": [
+   [
+    2015,
+    2051268,
+    "https://web.archive.org/web/20150908060924/http://www.cyberdriveillinois.com/departments/vehicles/statistics/lpcountycounts/COUNTY016.PDF",
+    "Cook County OUTSIDE Chicago: Illinois Secretary of State 'Active Registration Counts - Cook County' report. The state reports Chicago separately, and the size of this figure against the suburban population indicates it excludes the city (my inference; the report does not say so). All plate categories; report dated 4 September 2015. Passenger 1,701,616. With the city's 1,336,139 the same day, the whole county had 3,387,407 (computed)."
+   ],
+   [
+    2020,
+    1861704,
+    "https://web.archive.org/web/20201019122612/https://www.cyberdriveillinois.com/departments/vehicles/statistics/lpcountycounts/COUNTY016.PDF",
+    "Cook County OUTSIDE Chicago: Illinois Secretary of State 'Active Registration Counts - Cook County' report. The state reports Chicago separately, and the size of this figure against the suburban population indicates it excludes the city (my inference; the report does not say so). All plate categories; report dated 16 October 2020. Passenger 1,521,748; electric 5,499. With the city's 1,251,879 the same day, the whole county had 3,113,583 (computed)."
+   ],
+   [
+    2025,
+    1987436,
+    "https://web.archive.org/web/20250304231458/https://www.ilsos.gov/departments/vehicles/statistics/lpcountycounts/COUNTY016.PDF",
+    "Cook County OUTSIDE Chicago: Illinois Secretary of State 'Active Registration Counts - Cook County' report. The state reports Chicago separately, and the size of this figure against the suburban population indicates it excludes the city (my inference; the report does not say so). All plate categories; report dated 28 February 2025. Passenger 1,588,294; electric 21,136; B-trucks 140,845."
+   ]
+  ],
+  "foreign_born_origins": [
+   {
+    "year": 1990,
+    "geo": "city",
+    "total_foreign_born": 469187,
+    "origins": {
+     "Mexico": 174709,
+     "Poland": 52669,
+     "Philippines": 22851,
+     "Korea": 11267,
+     "Germany": 10442,
+     "China": 10423,
+     "Guatemala": 10348,
+     "Soviet Union": 10120,
+     "India": 9962,
+     "Italy": 8928,
+     "Yugoslavia": 8639,
+     "Greece": 7238,
+     "Cuba": 6992,
+     "Ireland": 5774,
+     "Iraq": 5017,
+     "Ecuador": 4771,
+     "Vietnam": 4499,
+     "Pakistan": 4408,
+     "United Kingdom": 4321,
+     "Colombia": 4080,
+     "Lithuania": 3247,
+     "Hong Kong": 2660,
+     "Jamaica": 2453,
+     "Nigeria": 2160,
+     "Japan": 1854
+    },
+    "regions": {
+     "Europe": 118476,
+     "Asia": 90382,
+     "North America (incl. Mexico, Central America, Caribbean)": 210422,
+     "South America": 15206,
+     "Africa": 6256
+    },
+    "source": "https://www2.census.gov/library/publications/decennial/1990/cp-2/cp-2-15-1.pdf",
+    "note": "1990 Census of Population, CP-2-15 Illinois (Social and Economic Characteristics), Table 168, Chicago city column (text layer). Sample data."
+   },
+   {
+    "year": 2000,
+    "geo": "city",
+    "total_foreign_born": 628903,
+    "origins": {
+     "Mexico": 292565,
+     "Poland": 69501,
+     "Philippines": 22678,
+     "China": 21725,
+     "India": 15486,
+     "Guatemala": 13699,
+     "Korea": 10167,
+     "Ecuador": 9921,
+     "Ukraine": 8296,
+     "Vietnam": 8072,
+     "Germany": 6878,
+     "Italy": 6128,
+     "Yugoslavia": 5374,
+     "Greece": 4879,
+     "Russia": 4643,
+     "Ireland": 4323
+    },
+    "regions": {
+     "Europe": 145462,
+     "Asia": 112932,
+     "Africa": 12613,
+     "Latin America": 354034
+    },
+    "source": "https://data.census.gov/api/access/data/table?id=DECENNIALSF32000.PCT019&g=1600000US1714000",
+    "note": "Census 2000 SF3 table PCT019 (place of birth of the foreign-born). Sample data. Only the countries listed were extracted."
+   },
+   {
+    "year": 2024,
+    "geo": "city",
+    "total_foreign_born": 566883,
+    "origins": {
+     "Mexico": 222978,
+     "China": 40610,
+     "India": 28235,
+     "Poland": 26188,
+     "Philippines": 21740,
+     "Ecuador": 14043,
+     "Guatemala": 11016,
+     "Nigeria": 9223,
+     "Venezuela": 9222,
+     "Ukraine": 8599,
+     "Colombia": 8061,
+     "Korea": 7987,
+     "Vietnam": 6676
+    },
+    "source": "https://data.census.gov/api/access/data/table?id=ACSDT5Y2024.B05006&g=1600000US1714000",
+    "note": "ACS 2020-2024 5-year estimate, table B05006. Sample estimates with margins of error."
+   },
+   {
+    "year": 2025,
+    "geo": "city",
+    "total_foreign_born": 577431,
+    "origins": {
+     "Mexico": 199575,
+     "China": 44826,
+     "India": 30271,
+     "Venezuela": 27833,
+     "Guatemala": 19908,
+     "Poland": 18745,
+     "Ecuador": 18674,
+     "Philippines": 17732,
+     "Ukraine": 12538,
+     "Pakistan": 9439,
+     "Colombia": 9016,
+     "Vietnam": 8554,
+     "Nigeria": 8532,
+     "Korea": 8503
+    },
+    "source": "https://data.census.gov/api/access/data/table?id=ACSDT1Y2025.B05006&g=1600000US1714000",
+    "note": "ACS 2025 1-year estimate, table B05006. One-year sample: margins are wide (Venezuela plus or minus about 8,500)."
+   }
+  ],
+  "commute_mode_pct": [
+   {
+    "year": 1980,
+    "geo": "city",
+    "drove_alone": 41.7,
+    "carpool": 16.4,
+    "transit": 32.4,
+    "walk": null,
+    "wfh": null,
+    "other": null,
+    "source": "https://archive.org/details/countycitydatabo00unit",
+    "note": "County and City Data Book 1983, Chicago city row, read by me from the page image. Percent of workers 16 and over. Walk, work-at-home and other were not printed in that table."
+   }
+  ],
+  "metro_mean_commute_minutes": [
+   [
+    1980,
+    null,
+    "https://rosap.ntl.bts.gov/view/dot/4357/dot_4357_DS1.pdf",
+    "Not retrieved: the FHWA Journey-to-Work Trends report that holds the Chicago metro figures for 1980 and 1990 returned HTTP 403 to automated download."
+   ],
+   [
+    2025,
+    30.9,
+    "https://data.census.gov/api/access/data/table?id=ACSDP1Y2025.DP03&g=310XX00US16980",
+    "Chicago-Naperville-Elgin metro area, mean travel time to work in minutes, ACS 2025 1-year. Cook County: 32.1. City: 33.6. Median household income: metro $93,989; Cook County $87,711; city $82,429."
+   ]
+  ],
+  "density_per_sq_mi": [
+   [
+    1950,
+    17450,
+    "https://archive.org/details/aah3435.1952.001.umich.edu",
+    "County and City Data Book 1952, read from the page image: land area 207.5 square miles."
+   ],
+   [
+    1960,
+    16014,
+    "https://archive.org/details/dli.ernet.168689",
+    "County and City Data Book 1967, read from the page image: land area 222 square miles."
+   ],
+   [
+    1980,
+    13174,
+    "https://archive.org/details/countycitydatabo00unit",
+    "County and City Data Book 1983, read from the page image: land area 228.1 square miles."
+   ],
+   [
+    1990,
+    12252.3,
+    "https://www2.census.gov/library/publications/decennial/1990/cph-2/cph-2-15.pdf",
+    "1990 census CPH-2-15 Table 8 (text layer): persons per square mile of land; land area 227.2 square miles, total area 234.1."
+   ]
+  ]
+ },
+ "migration_waves": [
+  {
+   "id": "potawatomi_removal",
+   "years": "1833-1837",
+   "title": "The Potawatomi give up Chicago and are removed west",
+   "summary": "Potawatomi villages had stood along the Chicago, Des Plaines and Calumet rivers since the 1690s, joined after the War of 1812 by Ottawa and Ojibwa families. A run of treaties from 1816 took northern Illinois piece by piece; the last, signed at Chicago in September 1833 with thousands of people camped around the settlement, gave up everything that was left in Illinois in exchange for land beyond the Mississippi. The first Chicago bands left with Billy Caldwell in 1835 and the last camp was emptied in 1837. The town that the canal commissioners had platted in 1830 grew on the land they left.",
+   "numbers": "1833: more than 6,000 Potawatomi and allied people gathered at Chicago for the treaty council. 1835: first emigrant party leaves under Billy Caldwell. September 1837: the remaining 450 Chicago Potawatomi leave. After 1840 most were gone from the region; a few, mainly Metis families, stayed on private tracts. The US census did not count Indians in Chicago before 1870 (5 counted then, 37 in 1880).",
+   "sources": [
+    "http://www.encyclopedia.chicagohistory.org/pages/1001.html",
+    "http://www.encyclopedia.chicagohistory.org/pages/874.html",
+    "https://www2.census.gov/library/working-papers/2005/demo/pop-twps0076/iltab.xls"
+   ],
+   "not_confirmed": "The size of the 1835 emigrant party, and the Potawatomi population of the Chicago area before removal, were not found in the sources read. The brief names 1835 as the removal: the treaty was 1833, the first party left in 1835 and the last in 1837."
+  },
+  {
+   "id": "yankee_settlers",
+   "years": "1830-1860",
+   "title": "Yankees and New Yorkers found the town",
+   "summary": "The first American townspeople came overwhelmingly from New England and upstate New York, many by way of the Erie Canal and the lake steamers. They bought the canal lots, set up the banks, newspapers, law offices, Protestant churches and schools, and tied the town to Boston and New York money. William Ogden (arrived 1835, first mayor in 1837), Walter Newberry (1833), John Wentworth (1836) and later Potter Palmer, George Pullman and Marshall Field were all part of this stream. They stayed a minority of the population once Irish and German immigration began, but ran business, reform politics and high society for most of a century.",
+   "numbers": "Town population: about 4,000 when chartered as a city in 1837 (Encyclopedia of Chicago); 4,470 in the 1840 census; 29,963 in 1850, when 47.7% were US-born (14,281 of 29,963); 112,172 in 1860.",
+   "sources": [
+    "http://www.encyclopedia.chicagohistory.org/pages/1391.html",
+    "http://www.encyclopedia.chicagohistory.org/pages/962.html",
+    "https://www2.census.gov/library/working-papers/2005/demo/pop-twps0076/iltab.xls",
+    "https://www2.census.gov/library/working-papers/1999/demo/pop-twps0029/table22.xlsx"
+   ],
+   "not_confirmed": "No count of New England-born or New York-born residents was found: the published census summaries used here give nativity (native or foreign) for the city, not state of birth. The share of Yankees among the native-born is therefore not given."
+  },
+  {
+   "id": "irish_canal_and_famine",
+   "years": "1836-1870",
+   "title": "Irish canal diggers and famine refugees",
+   "summary": "Irish labourers came to dig the Illinois and Michigan Canal, begun in 1836, stalled by the depression and state insolvency of the early 1840s, and finished in 1848. They settled at the canal's Chicago end in Bridgeport and stayed to work the lumber docks, railroads, stockyards and mills. The potato famine after 1845 sent many more. Poor, Catholic and concentrated in a few wards, they met Yankee nativism head on, built the city's Catholic parish system, schools and hospitals, and moved early into ward politics, the police and the fire department.",
+   "numbers": "Illinois and Michigan Canal: built 1836-1848, 96 miles from Bridgeport to LaSalle. A few hundred Irish residents in the 1830s; by 1860 Chicago was the fourth-largest Irish city in the United States. Irish-born residents peaked at 73,912 in 1900. The Irish community, counting the American-born, was estimated at nearly 300,000 by 1890. 1990 census: 5,774 residents born in Ireland; 2000 census: 4,323.",
+   "sources": [
+    "http://www.encyclopedia.chicagohistory.org/pages/652.html",
+    "http://www.encyclopedia.chicagohistory.org/pages/626.html",
+    "https://www2.census.gov/library/publications/decennial/1990/cp-2/cp-2-15-1.pdf",
+    "https://data.census.gov/api/access/data/table?id=DECENNIALSF32000.PCT019&g=1600000US1714000"
+   ],
+   "not_confirmed": "The number of Irish canal labourers, and Irish-born counts for the city in 1850, 1860 and 1870, were not found in the sources read (the 1850-1870 printed census volumes with country of birth by city were not consulted). The 'nearly 300,000 by 1890' is an estimate quoted by the encyclopedia, not a census count."
+  },
+  {
+   "id": "german_immigration",
+   "years": "1840-1890",
+   "title": "Germans become the largest group in the city",
+   "summary": "Germans arrived from the 1830s and in very large numbers after the failed revolutions of 1848, with a second and bigger surge in the 1880s. The early arrivals came from the south-west, later ones from Prussia, Pomerania and Mecklenburg. They filled the North Side, dominated skilled trades such as baking, brewing, butchering, cigar making, furniture and wagon building, and built a dense world of Turner halls, singing societies, German-language newspapers, Lutheran and Catholic parishes and socialist clubs. German was taught in the public schools from the late 1860s. The First World War made German identity unpopular and the community faded into the general population.",
+   "numbers": "1850: Germans were about one-sixth of the population. 1850 to about 1900: the largest ethnic group in the city. 1900: about 470,000 Chicagoans, one in four, were born in Germany or had a German-born parent. 1920: 22% still claimed German heritage. About 20,000 German Jews by 1900. By 1930 the Poles had overtaken them. 1990 census: 10,442 residents born in Germany; 2000: 6,878. Whole city: 52.3% foreign-born in 1850, 50.0% in 1860, 48.4% in 1870.",
+   "sources": [
+    "http://www.encyclopedia.chicagohistory.org/pages/512.html",
+    "https://www2.census.gov/library/working-papers/1999/demo/pop-twps0029/table22.xlsx",
+    "https://www2.census.gov/library/publications/decennial/1990/cp-2/cp-2-15-1.pdf",
+    "https://data.census.gov/api/access/data/table?id=DECENNIALSF32000.PCT019&g=1600000US1714000"
+   ],
+   "not_confirmed": "German-born counts for individual census years (1850-1930) were not extracted; the figures above are the encyclopedia's, which mix the foreign-born with their children."
+  },
+  {
+   "id": "scandinavian_immigration",
+   "years": "1846-1930",
+   "title": "Swedes, Norwegians and Danes",
+   "summary": "Norwegians reached Chicago in the 1830s and Swedes from 1846; by 1870 Chicago held the largest single cluster of Swedes in the United States. Swedes settled first in 'Swede Town' on the Near North Side, then moved north to Lake View and Andersonville; Norwegians gathered on the Northwest Side around Humboldt Park and Logan Square. Many were building tradesmen, sailors and domestic servants. Immigration ended with the 1920s quotas and the Depression, and the communities dispersed to the suburbs after 1945.",
+   "numbers": "Swedes: 816 in 1860; 6,154 in 1870; more than 43,000 Swedish-born by 1890 (up roughly 233% in the 1880s); 65,735 Swedish-born in 1930 plus more than 140,000 children of Swedish immigrants; 16,674 Swedish-born in 1960; a little over 7,000 by 1970. Norwegians: 1,313 in the 1860s; 41,551 in 1900; 55,948 in 1930.",
+   "sources": [
+    "http://www.encyclopedia.chicagohistory.org/pages/1222.html",
+    "http://www.encyclopedia.chicagohistory.org/pages/911.html"
+   ],
+   "not_confirmed": "No figures for Danes were collected. The encyclopedia's Norwegian figures for 1900 and 1930 are given as 'Norwegian residents' and appear to include the American-born children of immigrants; I could not confirm which. None of these were checked against the census volumes."
+  },
+  {
+   "id": "polish_immigration",
+   "years": "1850-1924",
+   "title": "Poles build Polonia",
+   "summary": "A few exiles of the 1830-31 rising came first, but the mass movement was the peasant migration 'for bread' that began after 1850 and swelled from the 1880s to 1914, first from the German partition, then the Russian and Austrian ones. The first parish, St Stanislaus Kostka (1867), anchored 'Polish Downtown' on the Northwest Side around Milwaukee Avenue and Division Street; other settlements grew beside the workplaces, at Pilsen, Bridgeport, Back of the Yards and the South Chicago steel mills. Poles built nearly 60 parishes, their own schools, newspapers, fraternal insurance societies and banks, and were central to the packinghouse and steel strikes. War and the 1920s quota laws cut the flow.",
+   "numbers": "About 500 Poles by the time of the Civil War. 23 Polish Catholic parishes in Chicago and its industrial suburbs by 1900, nearly 60 in the archdiocese eventually. By 1930 Polish immigrants and their children had passed the Germans as the city's largest ethnic group. 1960 census: Poland was the leading country of origin of the city's 'foreign stock' (immigrants plus children of immigrants), at 20.2% of a foreign stock that was 35.9% of all residents.",
+   "sources": [
+    "http://www.encyclopedia.chicagohistory.org/pages/982.html",
+    "https://archive.org/details/dli.ernet.168689"
+   ],
+   "not_confirmed": "Polish-born counts by census year were not found; before 1920 Poland did not exist as a state and the census recorded Poles under Germany, Russia and Austria, so early counts are unreliable. The 1960 percentages were read by me from a scanned page of the County and City Data Book 1967."
+  },
+  {
+   "id": "czech_bohemian_immigration",
+   "years": "1850-1924",
+   "title": "Bohemians settle Pilsen",
+   "summary": "Czechs from Bohemia began arriving in the 1850s once railroads linked Chicago to the Atlantic ports. They settled on the Near West Side, moved south-west after the 1871 fire into the district they named Pilsen, and by the 1890s into South Lawndale ('Czech California'), then on to Cicero and Berwyn. Many started as lumber shovers in the yards beside Pilsen, among the lowest-paid work in the city. The community split between Catholics and freethinkers, each with its own schools, halls, newspapers and cemetery. Czech votes helped build the Democratic machine and made Anton Cermak mayor in 1931.",
+   "numbers": "Settlement from the 1850s; St Procopius parish in Pilsen founded 1875; Bohemian National Cemetery 1877. 1960 census: 18,891 of the 91,711 foreign-born Americans with Czech as mother tongue lived in Chicago. 1990 census, Cook County: 4,760 residents born in Czechoslovakia.",
+   "sources": [
+    "http://www.encyclopedia.chicagohistory.org/pages/153.html",
+    "https://www2.census.gov/library/publications/decennial/1990/cp-2/cp-2-15-1.pdf"
+   ],
+   "not_confirmed": "No count of Bohemian-born residents for 1870-1920 was found in the sources read. The encyclopedia says the Czech-born population peaked in the 1870s, which I could not confirm and which looks early; it is not used here."
+  },
+  {
+   "id": "lithuanian_immigration",
+   "years": "1880-1924",
+   "title": "Lithuanians in Bridgeport and Back of the Yards",
+   "summary": "Lithuanians left the Russian Empire from the 1880s and came to the stockyards, the steel mills and the garment shops; Upton Sinclair's 'The Jungle' is about one such family. They gathered in Bridgeport, Back of the Yards, and later Marquette Park, and made Chicago the centre of Lithuanian life abroad, with presses, parishes and societies that mattered in Lithuania's own independence movement. A second, smaller group of refugees from the Soviet occupation arrived after 1948.",
+   "numbers": "Community estimates: about 50,000 Lithuanians by 1914 (called the largest urban Lithuanian settlement in the world) and about 100,000 in 1940. 1990 census: 3,247 city residents born in Lithuania. 2000 census: 11,000 people of Lithuanian first ancestry in the city and nearly 80,000 with some Lithuanian ancestry in the metropolitan area.",
+   "sources": [
+    "http://www.encyclopedia.chicagohistory.org/pages/757.html",
+    "https://www2.census.gov/library/publications/decennial/1990/cp-2/cp-2-15-1.pdf"
+   ],
+   "not_confirmed": "The 1914 and 1940 figures are community estimates repeated by the encyclopedia, which itself warns that census figures for the period are unreliable (Lithuanians were recorded as Russians or Poles). No census count was found."
+  },
+  {
+   "id": "italian_immigration",
+   "years": "1880-1924",
+   "title": "Southern Italians",
+   "summary": "A small group of Ligurian merchants and artisans arrived from the 1850s. The mass migration after 1880 came from the south: Sicily, Calabria, Basilicata, Campania. Many men came as seasonal railroad and construction labourers recruited by padroni, and a large share went home again. Those who stayed formed several separate colonies rather than one district: the Near West Side around Taylor Street, the Near North Side's 'Little Sicily', Chinatown's edge at 24th and Oakley, Grand Avenue, and Roseland and Pullman in the far south. Urban renewal and expressways broke up the Taylor Street and Near North settlements after 1950.",
+   "numbers": "1880: 1,357 Italians in the city. Italian-born residents: 16,008 in 1900, peaking at 73,960 in 1930. 1970: Italian immigrants and their children in the metropolitan area 202,373, about 3% of the area. 1990 census: 8,928 city residents born in Italy; 2000: 6,128.",
+   "sources": [
+    "http://www.encyclopedia.chicagohistory.org/pages/658.html",
+    "https://www2.census.gov/library/publications/decennial/1990/cp-2/cp-2-15-1.pdf",
+    "https://data.census.gov/api/access/data/table?id=DECENNIALSF32000.PCT019&g=1600000US1714000"
+   ],
+   "not_confirmed": "Counts for 1890, 1910 and 1920 were not collected. Return migration is described by the encyclopedia but not quantified for Chicago."
+  },
+  {
+   "id": "greek_immigration",
+   "years": "1880-1924",
+   "title": "Greeks and the Delta",
+   "summary": "Greek men, mostly from the Peloponnese, came from the 1870s and in numbers after 1890, intending to earn and go home; many did. Those who stayed went from pushcart peddling into fruit stands, candy shops, flower shops and restaurants, and by the 1920s Greeks owned a remarkable share of the city's small food businesses. Their centre was the 'Delta' at Halsted, Harrison and Blue Island on the Near West Side, which the University of Illinois campus largely cleared in the 1960s. A second stream came after 1965.",
+   "numbers": "About 1,000 Greeks in 1882. About 30,000 first- and second-generation Greek Americans by 1930. 1927: a newspaper report credited Greeks with more than 10,000 stores, 500 of them in the Loop. 1990 census: 7,238 city residents born in Greece; 2000: 4,879. 2000 census: 93,140 people of Greek ancestry in the metropolitan region, roughly one-third in the city in 1990.",
+   "sources": [
+    "http://www.encyclopedia.chicagohistory.org/pages/548.html",
+    "https://www2.census.gov/library/publications/decennial/1990/cp-2/cp-2-15-1.pdf",
+    "https://data.census.gov/api/access/data/table?id=DECENNIALSF32000.PCT019&g=1600000US1714000"
+   ],
+   "not_confirmed": "The 1882 and 1930 figures are the encyclopedia's approximations; the 1927 store count is a newspaper claim. No census counts of Greek-born residents before 1990 were collected."
+  },
+  {
+   "id": "eastern_european_jews",
+   "years": "1880-1924",
+   "title": "Eastern European Jews and Maxwell Street",
+   "summary": "German-speaking Jews had been in Chicago since the 1840s and were by 1880 an established merchant community on the South Side. After the pogroms of 1881 a far larger migration came from the Russian Empire, Poland, Lithuania and Romania: Yiddish-speaking, poor and mostly Orthodox. They packed into the Near West Side around Maxwell Street, with its open-air market, synagogues, garment sweatshops and peddlers, then moved west to North Lawndale, which was the largest Jewish neighbourhood in the city by the 1920s. After 1945 almost the whole community moved north to West Rogers Park and then to the northern suburbs.",
+   "numbers": "About 20,000 German Jews by 1900. By 1930 Eastern Europeans were over 80% of Chicago's Jews. About 1930: 270,000 Jews, about 9% of the city, the third-largest Jewish community in the world after New York and Warsaw. Share living in the suburbs: about 5% in 1950, about 70% in the 1990s, of a metropolitan total still near 270,000. About 22,000 Russian Jewish immigrants in the late twentieth century.",
+   "sources": [
+    "http://www.encyclopedia.chicagohistory.org/pages/671.html",
+    "http://www.encyclopedia.chicagohistory.org/pages/512.html"
+   ],
+   "not_confirmed": "The census never asked religion, so every figure is a community estimate reported by the encyclopedia. Arrivals per decade were not found."
+  },
+  {
+   "id": "early_black_community",
+   "years": "1840-1915",
+   "title": "Freedmen, fugitives and the early Black community",
+   "summary": "Chicago's Black community began in the 1840s with free people and people who had escaped slavery; the city was a station on the Underground Railroad and a centre of abolitionism, although Illinois law denied Black residents the vote and other rights until after the Civil War. Growth was slow and steady from the South after Reconstruction collapsed. By 1910 most Black Chicagoans lived in a narrow chain of South Side neighbourhoods and worked as servants, porters and waiters, shut out of factory jobs except as strikebreakers, but they had already built the churches, newspapers (the Defender, 1905), businesses and political clubs that received the Great Migration.",
+   "numbers": "Census counts of Black residents: 53 in 1840 and 323 in 1850 (all free); 958 in 1860; 3,691 in 1870; 6,480 in 1880; 14,271 in 1890; 30,150 in 1900; 44,103 in 1910 (2.0% of the city). In 1910, 78% lived in the South Side chain of neighbourhoods.",
+   "sources": [
+    "https://www2.census.gov/library/working-papers/2005/demo/pop-twps0076/iltab.xls",
+    "http://www.encyclopedia.chicagohistory.org/pages/27.html"
+   ],
+   "not_confirmed": "The 1860 count is 958 in the census paper's main column and 955 in its free/slave detail; the 3-person gap is unexplained."
+  },
+  {
+   "id": "first_great_migration",
+   "years": "1916-1930",
+   "title": "The first Great Migration",
+   "summary": "When the First World War cut off European immigration just as war orders flooded the factories, the packinghouses, steel mills and foundries opened jobs to Black workers for the first time. Southerners, especially from Mississippi, Louisiana, Alabama and Arkansas, came up the Illinois Central, encouraged by the Chicago Defender and by letters home. They were confined by violence and restrictive covenants to the South Side 'Black Belt' and a smaller West Side district, where crowding and rents rose sharply; the 1919 race riot followed a contest over a beach and the boundaries of that district. Bronzeville became a city within a city, with its own banks, insurance companies, theatres and politics.",
+   "numbers": "Black population: 44,103 in 1910 (2.0%); 109,458 in 1920 (4.1%); 233,903 in 1930 (6.9%). At least 50,000 Black southerners moved to Chicago between 1916 and 1920. Olivet Baptist Church had 10,000 members in 1920, the largest Black congregation in the country. Over the whole Great Migration, 1916-1970, Chicago took slightly more than 500,000 of about 7 million migrants.",
+   "sources": [
+    "http://www.encyclopedia.chicagohistory.org/pages/545.html",
+    "http://www.encyclopedia.chicagohistory.org/pages/27.html",
+    "https://www2.census.gov/library/working-papers/2005/demo/pop-twps0076/iltab.xls"
+   ],
+   "not_confirmed": "Census counts are of residents, not arrivals; the '50,000 between 1916 and 1920' is the encyclopedia's estimate. Percentages are computed from the census counts."
+  },
+  {
+   "id": "mexican_first_wave",
+   "years": "1916-1940",
+   "title": "Mexicans come to the rails, mills and packinghouses, and many are sent back",
+   "summary": "The Mexican Revolution and the wartime labour shortage brought the first Mexican workers north, recruited as railroad track labourers and then into the South Chicago steel mills and the stockyards, sometimes first as strikebreakers. Three colonias formed: the Near West Side around Hull House, Back of the Yards and South Chicago, where Our Lady of Guadalupe (1924) was the first Mexican church. Industry lobbied to keep Mexicans outside the 1924 quotas. The Depression reversed the flow: relief agencies and officials pushed voluntary and forced repatriation, and the community shrank by nearly half in the 1930s. Wartime braceros revived it after 1943.",
+   "numbers": "1930 census: 19,362 people classed as 'Mexican' by race in the city (0.57%). The Mexican population of the Chicago area fell by nearly half in the 1930s; about 16,000 remained in the city by 1940 (the 1940 census sample found about 16,400 whites of Spanish mother tongue). 1943-1945: over 15,000 braceros were brought to the Chicago area for railroad work. 1960: a community of nearly 56,000.",
+   "sources": [
+    "http://www.encyclopedia.chicagohistory.org/pages/824.html",
+    "https://www2.census.gov/library/working-papers/2005/demo/pop-twps0076/iltab.xls"
+   ],
+   "not_confirmed": "No count for 1920 was found. The number repatriated from Chicago in the 1930s is not given in the sources read, only 'nearly half'. The 1940 figure of 16,000 is an estimate."
+  },
+  {
+   "id": "japanese_american_resettlement",
+   "years": "1942-1950",
+   "title": "Japanese Americans resettle from the camps",
+   "summary": "Chicago had only a few hundred Japanese residents before the war. From 1942 the War Relocation Authority released people from the internment camps on condition that they move inland, and Chicago, with plentiful war jobs and less hostility than the coast, became the most popular destination. Resettlers lived around Clark and Division, in Kenwood and Hyde Park, and later Lakeview and Uptown. Many went back to the West Coast after 1945, but the community stayed large into the 1960s.",
+   "numbers": "About 300 Japanese Americans in the 1920s and about 400 by 1941; almost 20,000 Issei and Nisei had settled in Chicago by the end of the war. A second entry of the encyclopedia says war jobs drew about 60,000 Japanese Americans, which conflicts with this; the 20,000 figure is given in both the Japanese and Demography entries and is used here. 1990 census: 1,854 city residents born in Japan.",
+   "sources": [
+    "http://www.encyclopedia.chicagohistory.org/pages/664.html",
+    "http://www.encyclopedia.chicagohistory.org/pages/962.html",
+    "http://www.encyclopedia.chicagohistory.org/pages/1384.html",
+    "https://www2.census.gov/library/publications/decennial/1990/cp-2/cp-2-15-1.pdf"
+   ],
+   "not_confirmed": "The number who stayed after 1950 was not found. The encyclopedia's World War II entry gives 60,000 Japanese American arrivals against 20,000 in two other entries; I could not resolve this and regard 60,000 as an error."
+  },
+  {
+   "id": "second_great_migration",
+   "years": "1940-1970",
+   "title": "The second Great Migration",
+   "summary": "War work restarted the movement from the South and the mechanical cotton picker kept it going long after Chicago's own job growth slowed. The Black population nearly quadrupled in thirty years. The old Black Belt could not hold the newcomers: the South Side ghetto pushed south and east, and a second, poorer one spread across the West Side through North Lawndale and Garfield Park as white residents left block by block, often after panic selling encouraged by speculators. The city answered with high-rise public housing built inside the existing ghetto. By the late 1960s the packinghouses had closed, steel was shrinking, and the migration ended.",
+   "numbers": "Black population: 277,731 in 1940 (8.2%); 492,265 in 1950 (13.6%); 812,637 in 1960 (22.9%); 1,102,620 in 1970 (32.7%); 1,197,000 in 1980 (39.8%), the peak count. War jobs alone drew about 60,000 Black southerners in the early 1940s. 1970 housing census: 27.7% of occupied homes had a Black household head. 1990 census: 353,349 Chicago residents of all races had been born in the South.",
+   "sources": [
+    "http://www.encyclopedia.chicagohistory.org/pages/545.html",
+    "http://www.encyclopedia.chicagohistory.org/pages/27.html",
+    "http://www.encyclopedia.chicagohistory.org/pages/1384.html",
+    "https://www2.census.gov/library/working-papers/2005/demo/pop-twps0076/iltab.xls",
+    "https://www2.census.gov/library/publications/decennial/1990/cp-2/cp-2-15-1.pdf",
+    "https://www2.census.gov/library/publications/decennial/1970/housing-volume-1/38133703v1p15ch1.pdf"
+   ],
+   "not_confirmed": "Net migration by decade (arrivals minus departures, separate from births) was not found; the census figures are resident counts. Percentages are computed from the census counts."
+  },
+  {
+   "id": "puerto_rican_migration",
+   "years": "1946-1970",
+   "title": "Puerto Ricans and Division Street",
+   "summary": "A few Puerto Ricans came from New York in the 1930s, but the real movement began in 1946 when a Chicago employment agency recruited island men for foundry work and women as domestic servants. As US citizens they could come freely, and cheap air travel made it easy. They settled first in Lincoln Park, the Near West Side and Woodlawn, were pushed out of Lincoln Park by urban renewal in the 1960s, and regrouped in West Town and Humboldt Park, where Division Street became Paseo Boricua. A police shooting during the first Puerto Rican Parade in June 1966 set off three days of rioting and a generation of community organising.",
+   "numbers": "1990 census: 53,868 Chicago residents born in Puerto Rico. People of Puerto Rican origin in the city: 113,055 in 2000 (15% of the city's Latinos); 102,703 in 2010; about 90,600 in the 2020-2024 ACS; about 80,700 in the 2025 ACS. In 1990, 60% of Puerto Rican workers were in manufacturing, labouring and service jobs.",
+   "sources": [
+    "http://www.encyclopedia.chicagohistory.org/pages/1027.html",
+    "https://www2.census.gov/library/publications/decennial/1990/cp-2/cp-2-15-1.pdf",
+    "https://data.census.gov/api/access/data/table?id=DECENNIALSF12000.PCT011&g=1600000US1714000",
+    "https://data.census.gov/api/access/data/table?id=DECENNIALSF12010.PCT11&g=1600000US1714000",
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2024.DP05&g=1600000US1714000",
+    "https://data.census.gov/api/access/data/table?id=ACSDP1Y2025.DP05&g=1600000US1714000"
+   ],
+   "not_confirmed": "Counts of Puerto Ricans in Chicago for 1950, 1960, 1970 and 1980 were not found in the sources read; the first hard figure here is 1990. The number recruited in 1946 is not given."
+  },
+  {
+   "id": "appalachian_southern_whites",
+   "years": "1940-1970",
+   "title": "Southern and Appalachian whites in Uptown",
+   "summary": "White southerners left the coalfields and hill farms of Kentucky, Tennessee, West Virginia and the Deep South in the same decades as the Black migration, and Chicago was one of their main destinations. Many moved back and forth with the seasons and with layoffs. The cheap furnished rooms of Uptown on the North Side, and a strip of West Madison Street, became their ports of entry, with storefront Baptist and Pentecostal churches and taverns advertising live hillbilly music. Newspapers of the late 1950s and 1960s treated the 'hillbilly problem' as a social crisis; Uptown became a testing ground for the War on Poverty and for poor-white organising such as JOIN and the Young Patriots.",
+   "numbers": "About 3.2 million people left Appalachia for the Midwest as a whole between 1940 and 1970. Southern Baptist Convention churches in Chicago: 9 in 1950, more than 70 nine years later. Between 1955 and 1960 almost twice as many migrants came from western Tennessee as from eastern (Appalachian) Tennessee. Uptown (then including Edgewater) had 122,595 white residents in 1960.",
+   "sources": [
+    "http://www.encyclopedia.chicagohistory.org/pages/1178.html",
+    "http://www.encyclopedia.chicagohistory.org/pages/1293.html"
+   ],
+   "not_confirmed": "No count of southern-born whites in Chicago or in Uptown was found. Wikipedia's figure of about 70,000 mid-South whites moving to Chicago after the Korean War could not be traced to a primary source and is not used. The 3.2 million is for the whole Midwest, not Chicago."
+  },
+  {
+   "id": "native_american_relocation",
+   "years": "1952-1972",
+   "title": "American Indian relocation",
+   "summary": "The federal Bureau of Indian Affairs relocation programme of the 1950s and 1960s paid reservation families to move to selected cities, and Chicago was one of the first. People from Ojibwa, Ho-Chunk, Menominee, Lakota, Oneida and many other nations arrived, most settling in Uptown. The American Indian Center opened in 1953 to serve them.",
+   "numbers": "Census counts of American Indians in the city: 274 in 1940; 775 in 1950; 3,394 in 1960; 6,575 in 1970; 6,072 in 1980; 7,064 in 1990. Nearly 40,000 Native Americans from close to one hundred tribes lived in the Chicago area at the end of the twentieth century (encyclopedia figure, on a broader definition).",
+   "sources": [
+    "http://www.encyclopedia.chicagohistory.org/pages/874.html",
+    "https://www2.census.gov/library/working-papers/2005/demo/pop-twps0076/iltab.xls"
+   ],
+   "not_confirmed": "The number of people moved to Chicago by the relocation programme was not found. The 40,000 figure is far above the census counts and is not reconciled with them."
+  },
+  {
+   "id": "suburbanization",
+   "years": "1950-1980",
+   "title": "The move to the suburbs",
+   "summary": "Chicago reached its highest population in 1950 and then lost people for forty years while the region kept growing. New expressways (the Edens 1951, Congress/Eisenhower 1955-60, Northwest/Kennedy 1960, Dan Ryan 1962), federally insured mortgages and cheap land drew white families and then employers out to suburban Cook County and to DuPage, Lake, Will, Kane and McHenry counties. Within the city, neighbourhood after neighbourhood changed from white to Black or Latino. Almost all the loss was white: the city's white population halved between 1950 and 1980 while its Black, Latino and Asian populations grew. Suburban housing was largely closed to Black buyers.",
+   "numbers": "City of Chicago: 3,620,962 in 1950; 3,550,404 in 1960; 3,366,957 in 1970; 3,005,072 in 1980 (a loss of 615,890). Cook County outside the city: 887,830 in 1950 and 2,248,556 in 1980 (computed: county minus city). Cook County: 4,508,792 in 1950; 5,129,725 in 1960; 5,493,766 in 1970; 5,253,628 in 1980. The five collar counties together (DuPage, Kane, Lake, McHenry, Will): 669,076 in 1950 and 1,850,008 in 1980; DuPage alone went from 154,599 to 658,858. White residents of the city: 3,111,525 in 1950; 1,490,216 in 1980. Commuting: about 330,000 suburbanites worked in the city in 1960 while over 100,000 city residents already worked in the suburbs.",
+   "sources": [
+    "https://www2.census.gov/library/publications/decennial/1990/cph-2/cph-2-15.pdf",
+    "https://www2.census.gov/library/working-papers/2005/demo/pop-twps0076/iltab.xls",
+    "http://www.encyclopedia.chicagohistory.org/pages/323.html",
+    "http://www.encyclopedia.chicagohistory.org/pages/962.html"
+   ],
+   "not_confirmed": "Net migration from city to suburbs was not found as a figure; the numbers are census populations, which also reflect births and deaths. County sums are my arithmetic on the census table. Expressway opening dates are from general knowledge of the record and were not sourced in this file."
+  },
+  {
+   "id": "polish_postwar_and_solidarity",
+   "years": "1945-2000",
+   "title": "Displaced persons and the Solidarity-era Poles",
+   "summary": "Two later Polish movements renewed the old community. Refugees and displaced persons from the war and the Communist takeover arrived from the late 1940s, better educated and more political than the earlier peasant migrants. After martial law in 1981, and through the 1990s, a third movement came, many on tourist visas, working in construction, cleaning and home care; it refilled the Northwest Side along Milwaukee Avenue (Avondale's 'Jackowo') and Belmont-Central even as older Polish Americans left for the suburbs. After Poland joined the European Union in 2004 the flow stopped and the Polish-born population fell quickly.",
+   "numbers": "Residents born in Poland, City of Chicago: 52,669 in 1990; 69,501 in 2000; about 26,200 in the 2020-2024 ACS; about 18,700 in the 2025 ACS (one-year sample, wide margin). Cook County had 72,366 Poland-born residents in 1990. In 1990, 65% of Polish Americans in the Chicago area lived in the suburbs.",
+   "sources": [
+    "http://www.encyclopedia.chicagohistory.org/pages/982.html",
+    "https://www2.census.gov/library/publications/decennial/1990/cp-2/cp-2-15-1.pdf",
+    "https://data.census.gov/api/access/data/table?id=DECENNIALSF32000.PCT019&g=1600000US1714000",
+    "https://data.census.gov/api/access/data/table?id=ACSDT5Y2024.B05006&g=1600000US1714000",
+    "https://data.census.gov/api/access/data/table?id=ACSDT1Y2025.B05006&g=1600000US1714000"
+   ],
+   "not_confirmed": "The encyclopedia says the post-war movement brought 'hundreds of thousands' of Poles; that is a national figure at best and no Chicago count of displaced persons was found. Poland-born counts for 1950-1980 were not collected. The brief calls the post-1965 movement the second Polish wave; the encyclopedia numbers the displaced persons as the second and the 1980s Solidarity migrants as the third."
+  },
+  {
+   "id": "mexican_second_wave",
+   "years": "1965-2010",
+   "title": "The great Mexican immigration",
+   "summary": "Mexican immigration grew steadily after the war and enormously after 1965, by family reunification, by people crossing without papers, and by movement up from Texas. When the University of Illinois campus cleared the Near West Side colonia in the 1960s, its residents moved to Pilsen, replacing the Czechs, and by the mid-1970s spread west into South Lawndale, renamed La Villita (Little Village), whose 26th Street became one of the busiest shopping streets in the city. Back of the Yards, South Chicago, and then Cicero, Berwyn, Aurora and Waukegan followed. Mexicans replaced the city's lost population through the 1990s, the first decade since the 1940s in which the city gained people. Arrivals slowed after 2007 and the Mexican-born population is now ageing and shrinking.",
+   "numbers": "Hispanic residents of the city (all origins): 247,343 in 1970 (sample); 422,063 in 1980; 545,852 in 1990; 753,644 in 2000; 778,862 in 2010; 819,518 in 2020. Born in Mexico: 174,709 in 1990; 292,565 in 2000; about 223,000 in the 2020-2024 ACS; about 199,600 in the 2025 ACS. Of Mexican origin: 530,462 in 2000; 578,100 in 2010; about 582,700 in the 2020-2024 ACS. Metropolitan area: more than 1.1 million people of Mexican origin in 2000.",
+   "sources": [
+    "http://www.encyclopedia.chicagohistory.org/pages/824.html",
+    "https://www2.census.gov/library/working-papers/2005/demo/pop-twps0076/iltab.xls",
+    "https://www2.census.gov/library/publications/decennial/1990/cp-2/cp-2-15-1.pdf",
+    "https://data.census.gov/api/access/data/table?id=DECENNIALSF32000.PCT019&g=1600000US1714000",
+    "https://data.census.gov/api/access/data/table?id=DECENNIALSF12000.PCT011&g=1600000US1714000",
+    "https://data.census.gov/api/access/data/table?id=DECENNIALSF12010.PCT11&g=1600000US1714000",
+    "https://data.census.gov/api/access/data/table?id=ACSDT5Y2024.B05006&g=1600000US1714000",
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2024.DP05&g=1600000US1714000"
+   ],
+   "not_confirmed": "The unauthorised share is not estimated here. Mexican-origin counts for 1970 and 1980 were not extracted separately from the all-Hispanic totals."
+  },
+  {
+   "id": "asian_immigration_after_1965",
+   "years": "1965-2025",
+   "title": "Indians, Chinese, Koreans and Filipinos after 1965",
+   "summary": "The 1965 Immigration Act ended the national-origin quotas and favoured professionals and relatives. Indian doctors, engineers and graduate students came first and made Devon Avenue in West Ridge their shopping street before spreading to the north-west suburbs. Filipino nurses and doctors were recruited by Chicago hospitals. Koreans opened small businesses across the South and West Sides and settled along Lawrence Avenue in Albany Park. Chinatown, which had moved to Cermak and Wentworth in 1912, grew with new arrivals from Hong Kong, Taiwan and the mainland, and a second 'New Chinatown' of Chinese-Vietnamese refugees formed on Argyle Street in Uptown after 1975. Chinatown has kept growing south-west into Bridgeport and McKinley Park.",
+   "numbers": "Asian residents of the city: 19,182 in 1960; 29,687 in 1970; 69,191 in 1980; 104,118 in 1990; 125,974 in 2000; 147,164 in 2010; 192,586 in 2020. Chinese: 172 in 1880; 1,179 in 1900; 2,353 in 1920; about 3,000 in 1950 and 6,000 in 1960; about 12,000 by 1970; over 23,000 in 1990; 31,280 in 2000; 42,060 in 2010; about 64,800 in the 2020-2024 ACS. Filipinos: 154 in 1920; 1,796 in 1930; 3,554 in 1960; 9,497 in 1970; 28,423 in 2000; 29,664 in 2010; about 31,100 in 2020-2024. Indians: 25,004 in 2000; 29,948 in 2010; about 47,000 in 2020-2024; metropolitan area 33,541 in 1980 and 125,208 in 2000. Koreans: about 10,000 by 1972; 11,895 in 2000; 11,422 in 2010; about 12,800 in 2020-2024; about 100,000 in the metropolitan area by 1990. Born abroad, 1990 city: Philippines 22,851; Korea 11,267; China 10,423; India 9,962; Vietnam 4,499.",
+   "sources": [
+    "http://www.encyclopedia.chicagohistory.org/pages/635.html",
+    "http://www.encyclopedia.chicagohistory.org/pages/285.html",
+    "http://www.encyclopedia.chicagohistory.org/pages/694.html",
+    "http://www.encyclopedia.chicagohistory.org/pages/451.html",
+    "https://www2.census.gov/library/working-papers/2005/demo/pop-twps0076/iltab.xls",
+    "https://www2.census.gov/library/publications/decennial/1990/cp-2/cp-2-15-1.pdf",
+    "https://data.census.gov/api/access/data/table?id=DECENNIALSF12000.PCT005&g=1600000US1714000",
+    "https://data.census.gov/api/access/data/table?id=DECENNIALSF12010.PCT5&g=1600000US1714000",
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2024.DP05&g=1600000US1714000"
+   ],
+   "not_confirmed": "The encyclopedia gives slightly different 2000 figures (almost 34,000 Chinese; 32,266 Filipinos) from the census table used here, probably because it counts people who reported more than one group; the census 'alone' counts are used. The metropolitan Korean figure for 1990 is the encyclopedia's approximation. City counts for Indians and Koreans in 1980 and 1990 were not extracted."
+  },
+  {
+   "id": "black_out_migration",
+   "years": "2000-2025",
+   "title": "Black Chicagoans leave",
+   "summary": "The Black population of the city peaked at about 1.2 million in 1980 and has fallen in every census since, fastest after 2000. The demolition of the public-housing high-rises under the 1999 Plan for Transformation, the loss of industrial jobs, school closings, violence and the foreclosure crisis emptied large parts of the South and West Sides; Englewood, West Englewood, Austin and North Lawndale lost the most. People moved to the south suburbs, to north-west Indiana, and in a reversal of the Great Migration to Atlanta, Texas and other Southern metros.",
+   "numbers": "Black residents of the city (race alone): 1,197,000 in 1980; 1,087,711 in 1990; 1,065,009 in 2000; 887,608 in 2010; 801,195 in 2020. That is 263,814 fewer in 2020 than in 2000. Share of the city: 36.8% in 2000, 32.9% in 2010, 29.2% in 2020. Non-Hispanic Black: 1,053,739 in 2000; 872,286 in 2010; 787,551 in 2020; about 743,700 in the 2020-2024 ACS; about 714,600 in the 2025 ACS. Cook County non-Hispanic Black: 1,390,448 in 2000; 1,185,601 in 2020.",
+   "sources": [
+    "https://data.census.gov/api/access/data/table?id=DECENNIALSF12000.P004&g=1600000US1714000",
+    "https://data.census.gov/api/access/data/table?id=DECENNIALSF12010.P5&g=1600000US1714000",
+    "https://data.census.gov/api/access/data/table?id=DECENNIALPL2020.P2&g=1600000US1714000",
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2024.DP05&g=1600000US1714000",
+    "https://data.census.gov/api/access/data/table?id=ACSDP1Y2025.DP05&g=1600000US1714000",
+    "https://www2.census.gov/library/working-papers/2005/demo/pop-twps0076/iltab.xls"
+   ],
+   "not_confirmed": "Destinations and causes are described from general knowledge of the period and are not sourced to a document in this file; no figure for how many moved to the suburbs versus the South was found. Shares are computed from the census counts."
+  },
+  {
+   "id": "asylum_seekers_2022_2024",
+   "years": "2022-2024",
+   "title": "Asylum seekers bused from the border",
+   "summary": "On 31 August 2022 the first buses of asylum seekers sent north by the governor of Texas arrived in Chicago. Over the next two years tens of thousands came by bus and plane, most of them Venezuelans, with Ecuadorians, Colombians and others. With shelters full, families slept on the floors of police stations and at O'Hare; the city opened temporary shelters in closed schools, park fieldhouses, hotels and warehouses, and neighbourhood fights broke out over where to put them and over spending. Arrivals fell sharply after mid-2024 when the border rules changed, and the city merged the migrant shelters into its ordinary homeless-shelter system.",
+   "numbers": "More than 51,000 new arrivals from the southern border since 31 August 2022 (City of Chicago dashboard, undated total). Shelter population peaked at nearly 15,000 people in 28 shelters on 12 January 2024, and was down to about 5,800 in 17 shelters by early July 2024. Residents born in Venezuela: about 9,200 in the 2020-2024 ACS and about 27,800 in the 2025 one-year ACS (margin of error about 8,500).",
+   "sources": [
+    "https://www.chicago.gov/city/en/sites/texas-new-arrivals/home/Dashboard.html",
+    "https://www.cbsnews.com/chicago/news/chicago-migrant-numbers-down/",
+    "https://data.census.gov/api/access/data/table?id=ACSDT5Y2024.B05006&g=1600000US1714000",
+    "https://data.census.gov/api/access/data/table?id=ACSDT1Y2025.B05006&g=1600000US1714000"
+   ],
+   "not_confirmed": "The dashboard's total has no as-of date on the page; a ward office copy of it showed 51,779. Nationalities of the arrivals, the number who stayed in Chicago, and the city's total spending were not confirmed here. The 12 January 2024 peak is from a CBS Chicago report of 5 July 2024, not from a city document (the city's briefing PDFs refused automated download)."
+  }
+ ],
+ "generic_sources": [
+  {
+   "item": "all 2000-latest series",
+   "source": "data.census.gov table service (keyless)",
+   "url_pattern": "https://data.census.gov/api/access/data/table?id={TABLE}&g={GEOID}  (labels: https://data.census.gov/api/search/metadata/table?id={TABLE}&g={GEOID})",
+   "works_without_key": true,
+   "coverage_years": "2000-2025",
+   "note": "Worked for every table tried: DECENNIALSF12000.P003/P004/P013/P017/H001/H004/PCT005/PCT011, DECENNIALSF32000.PCT019, DECENNIALDPSF32000.DP2/DP3/DP4, DECENNIALSF12010.P3/P5/P13/P17/H1/H4/PCT5/PCT11, DECENNIALPL2020.P1/P2/H1, DECENNIALDHC2020.P13/P17/H4/H12, DECENNIALDP2020.DP1, ACSDP5Y{2010,2020,2024}.DP02-DP05, ACSDP1Y2025.DP02-DP05, ACSDT5Y2024.B05006, ACSDT1Y2025.B05006. ACSDP5Y2025.* returned 'no table with the ID' in December 2026 (2021-2025 5-year not loaded yet). Table ids DECENNIALSF12000.QTP9 and DECENNIALSF12010.QTP10 do not exist."
+  },
+  {
+   "item": "1 race/ethnicity 1790-1990",
+   "source": "Census Working Paper 76 (Gibson and Jung 2005), one spreadsheet per state",
+   "url_pattern": "https://www2.census.gov/library/working-papers/2005/demo/pop-twps0076/{ST}tab.xls",
+   "works_without_key": true,
+   "coverage_years": "1790-1990",
+   "note": "Illinois file is ILtab.xls; Chicago is Table 14. Old .xls: read with xlrd. Gives 100% and sample rows for 1970-1990, the 1930 'Mexican' race count and the 1940 Spanish-mother-tongue sample."
+  },
+  {
+   "item": "2 foreign-born share 1850-1990",
+   "source": "Census Working Paper 29 (Gibson and Lennon 1999), Table 22, nativity for the 50 largest urban places",
+   "url_pattern": "https://www2.census.gov/library/working-papers/1999/demo/pop-twps0029/table22.xlsx",
+   "works_without_key": true,
+   "coverage_years": "1850-1990",
+   "note": "Chicago 1850-1990 all present. Country of birth by city is NOT in this paper; for 1990 use CP-2 Table 168, for 2000 SF3 PCT019, later ACS B05006."
+  },
+  {
+   "item": "3-6 age, households, income, poverty, education, housing 1990",
+   "source": "1990 census printed reports with text layers",
+   "url_pattern": "https://www2.census.gov/library/publications/decennial/1990/{cph-5|cp-1|ch-1|cp-2|cph-2}/{series}-{state number}{-part}.pdf",
+   "works_without_key": true,
+   "coverage_years": "1990 (CPH-2 Table 3 also gives county population and housing units 1940-1990)",
+   "note": "Illinois is state number 15: cph-5-15.pdf, cp-1-15.pdf, ch-1-15.pdf, cp-2-15-1.pdf, cph-2-15.pdf. pdftotext -layout gives clean columns. CP-2 Table 172 has mean travel time and place of birth for the city; Table 168 has country of birth."
+  },
+  {
+   "item": "3-6 for 1950, 1960, 1980",
+   "source": "County and City Data Book scans on archive.org",
+   "url_pattern": "https://archive.org/details/{aah3435.1952.001.umich.edu | dli.ernet.168689 | countycitydatabo00unit}",
+   "works_without_key": true,
+   "coverage_years": "1950 (1952 ed.), 1960 (1967 ed.), 1980 (1983 ed.)",
+   "note": "Page images only; read by eye. 1983 and 1967 editions serve IIIF crops; the 1952 item has no jp2 so use https://archive.org/download/{id}/page/n{leaf}_w1100.jpg. The 1952 edition's 'high school' column is not comparable with later 'completed high school' figures (it printed 53.2% for Chicago against a median of 9.5 school years), so do not use it for high_school_pct."
+  },
+  {
+   "item": "3-6 for 1970",
+   "source": "1970 census state volumes (scans)",
+   "url_pattern": "https://www2.census.gov/library/publications/decennial/1970/population-volume-1/1970a_{st}1-{nn}.pdf and https://www2.census.gov/library/publications/decennial/1970/housing-volume-1/{id}v1p{state number}ch{n}.pdf",
+   "works_without_key": true,
+   "coverage_years": "1970",
+   "note": "Illinois: 1970a_il1-06.pdf holds PC(1)-C15 Tables 83 (education), 89 (income) and 90 (poverty) for the city; housing is 38133703v1p15ch1.pdf Table 1. Mostly no usable text layer: render pages with pdftoppm and read them. Median age and gross rent are in other parts and were not located."
+  },
+  {
+   "item": "7 vehicles registered",
+   "source": "State motor-vehicle agency county reports, with Internet Archive snapshots for past years",
+   "url_pattern": "https://www.ilsos.gov/departments/vehicles/statistics/lpcountycounts/COUNTY{nnn}.PDF (before 2021: www.cyberdriveillinois.com, same path); history via https://web.archive.org/cdx/search/cdx?url={url}&output=txt",
+   "works_without_key": true,
+   "coverage_years": "2015-2025 (snapshots)",
+   "note": "Illinois only. Chicago is unit 103 and Cook County (016) excludes it. The live ilsos.gov site returned 403 to automated requests; the archived copies worked. Nothing found for 1941-2014."
+  },
+  {
+   "item": "7 commuting",
+   "source": "FHWA Journey-to-Work Trends reports",
+   "url_pattern": "https://rosap.ntl.bts.gov/view/dot/4357/dot_4357_DS1.pdf and https://rosap.ntl.bts.gov/view/dot/5543/dot_5543_DS1.pdf",
+   "works_without_key": true,
+   "coverage_years": "1960-2000 metro",
+   "note": "Returned 403 to curl in December 2026, so the Chicago metro travel times for 1980-2000 are not in this file. City mean travel time 1990 is in CP-2 Table 172."
+  },
+  {
+   "item": "10 migration context",
+   "source": "Encyclopedia of Chicago (2005), one entry per ethnic group, each with a bibliography",
+   "url_pattern": "http://www.encyclopedia.chicagohistory.org/pages/{n}.html, read via https://web.archive.org/web/2023id_/{url}",
+   "works_without_key": true,
+   "coverage_years": "1780-2004",
+   "note": "Chicago only. The live site timed out; the Internet Archive copies worked with 8 seconds between requests (faster gave HTTP 429). Entry numbers used: 27 African Americans, 153 Czechs, 285 Chinese, 451 Filipinos, 512 Germans, 545 Great Migration, 548 Greeks, 626 I&M Canal, 635 Indians, 652 Irish, 658 Italians, 664 Japanese, 671 Jews, 694 Koreans, 757 Lithuanians, 824 Mexicans, 874 Native Americans, 911 Norwegians, 962 Demography, 982 Poles, 1001 Potawatomis, 1027 Puerto Ricans, 1178 Southerners, 1222 Swedes, 1293 Uptown, 1384 World War II, 1391 Yankees. Its figures are secondary and sometimes mix immigrants with their children; one entry contradicts two others on Japanese American numbers."
+  },
+  {
+   "item": "10 migration: recent arrivals",
+   "source": "City new-arrivals dashboard and ACS place-of-birth table",
+   "url_pattern": "https://www.chicago.gov/city/en/sites/texas-new-arrivals/home/Dashboard.html ; https://data.census.gov/api/access/data/table?id=ACSDT1Y{year}.B05006&g={GEOID}",
+   "works_without_key": true,
+   "coverage_years": "2022-2025",
+   "note": "Chicago-specific dashboard (read from the Internet Archive copy; chicago.gov PDFs returned 403). B05006 works for any city and shows the jump in Venezuela-born residents."
+  }
+ ]
+}

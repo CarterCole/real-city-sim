@@ -1,4 +1,7 @@
 [
  {"id":"houston","name":"Houston","state":"Texas","founded":1836,"projects":85,"decisions":39},
- {"id":"denver","name":"Denver","state":"Colorado","founded":1858,"projects":0,"decisions":0}
+ {"id":"losangeles","name":"Los Angeles","state":"California","founded":1781,"projects":154,"decisions":59},
+ {"id":"miami","name":"Miami","state":"Florida","founded":1896,"projects":136,"decisions":33},
+ {"id":"denver","name":"Denver","state":"Colorado","founded":1858,"projects":0,"decisions":0},
+ {"id":"lasvegas","name":"Las Vegas","state":"Nevada","founded":1905,"projects":0,"decisions":0}
 ]

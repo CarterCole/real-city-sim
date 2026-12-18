@@ -1,0 +1,33 @@
+{
+  "id": "chicago",
+  "name": "Chicago",
+  "state": "Illinois",
+  "state_abbr": "IL",
+  "county": "Cook County",
+  "county_fips": "17031",
+  "place_fips": "1714000",
+  "cbsa": "16980",
+  "lat": 41.8857,
+  "lon": -87.6325,
+  "founded": {
+    "year": 1830,
+    "month": 8
+  },
+  "grid": {
+    "size": 128,
+    "tile_miles": 0.5
+  },
+  "timezone": "America/Chicago",
+  "vegetation": {
+    "note": "Stylised tree cover before settlement.",
+    "forest_bearing_deg": 0.0,
+    "forest_share": 0.12
+  },
+  "terms": {
+    "stream": "River",
+    "streams": "rivers"
+  },
+  "curated": "chicago.curated.json",
+  "water_exclude": [],
+  "stream_min_tiles": 26
+}

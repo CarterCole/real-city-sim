@@ -1,0 +1,1861 @@
+{
+ "_meta": {
+  "city": "Miami, Florida",
+  "place_fips": "1245000",
+  "county": "Miami-Dade County (Dade County until 1997)",
+  "county_fips": "12086",
+  "cbsa": "33100",
+  "compiled": "2026-12-18",
+  "format": "Simple series are arrays of [year, value, source_url, note] (the first two elements are the [year, value] pair). value is null where the figure could not be confirmed; the note says what was found instead. Years are census years unless the note says ACS: 2010 and 2020 rows from ACS are 5-year period estimates (2006-2010, 2016-2020), 2024 = ACS 2020-2024, 2025 = ACS 2025 1-year. Income rows are labelled with the census year but refer to the previous calendar year. Geography is the City of Miami (place 12-45000) unless a note or 'geo' says county (Miami-Dade County, FIPS 12086, called Dade County before 1997) or metro (Miami-Fort Lauderdale-West Palm Beach, CBSA 33100). The city is small beside its urban area (about 36 square miles of land; 442,241 of the county's 2,701,767 people in 2020), so county figures are given in the notes and in the county_* series. Values described as 'computed' are simple arithmetic on two sourced counts; nothing is estimated or interpolated. 'page image' / 'read by eye' = transcribed from a scan with no text layer. Sources of the form data.census.gov/api/access/data/table are the keyless JSON service behind data.census.gov."
+ },
+ "series": {
+  "race_ethnicity": [
+   {
+    "year": 1900,
+    "geo": "city",
+    "total": 1681,
+    "white": null,
+    "black": null,
+    "enslaved": null,
+    "hispanic": null,
+    "asian": null,
+    "nh_white": null,
+    "source": "https://fcit.usf.edu/florida/docs/c/census/1900.htm",
+    "note": "No race breakdown confirmed for 1900. The census counted 1,681 people in Miami city (incorporated July 1896) and 4,955 in Dade County (county figure: Forstall, 'Population of Counties by Decennial Census', at the source URL; the city total is the figure carried in the census historical tables). Census Working Paper 76, the source for 1910-1990, has no Miami row before 1910, and the 1900 census volume was not read. What was found instead: of the 368 men who voted on incorporation in July 1896, 162 were Black (Paul George, 'Colored Town: Miami's Black Community, 1896-1930', Florida Historical Quarterly, 1978, https://media.bahaiteachings.org/2018/08/Colored_Town_Florida_Historical_Quarterly_1978.pdf); in 1910 the city was 41.3% Black (2,258 of 5,471)."
+   },
+   {
+    "year": 1910,
+    "geo": "city",
+    "total": 5471,
+    "white": 3209,
+    "black": 2258,
+    "enslaved": null,
+    "hispanic": null,
+    "asian": 4,
+    "aian": 0,
+    "other": null,
+    "nh_white": null,
+    "source": "https://www2.census.gov/library/working-papers/2005/demo/pop-twps0076/fltab.xls",
+    "note": "Census Working Paper 76 (Gibson & Jung 2005), Florida Table 10, Miami city. 'asian' = Asian and Pacific Islander; 'aian' = American Indian/Eskimo/Aleut; white and black include Hispanics. First census with a race count for the city: 41.3% Black, the highest share Miami ever recorded."
+   },
+   {
+    "year": 1920,
+    "geo": "city",
+    "total": 29571,
+    "white": 20269,
+    "black": 9270,
+    "enslaved": null,
+    "hispanic": null,
+    "asian": 32,
+    "aian": 0,
+    "other": null,
+    "nh_white": null,
+    "source": "https://www2.census.gov/library/working-papers/2005/demo/pop-twps0076/fltab.xls",
+    "note": "Census Working Paper 76 (Gibson & Jung 2005), Florida Table 10, Miami city. 'asian' = Asian and Pacific Islander; 'aian' = American Indian/Eskimo/Aleut; white and black include Hispanics."
+   },
+   {
+    "year": 1930,
+    "geo": "city",
+    "total": 110637,
+    "white": 85468,
+    "black": 25116,
+    "enslaved": null,
+    "hispanic": null,
+    "asian": 53,
+    "aian": 0,
+    "other": null,
+    "nh_white": null,
+    "source": "https://www2.census.gov/library/working-papers/2005/demo/pop-twps0076/fltab.xls",
+    "note": "Census Working Paper 76 (Gibson & Jung 2005), Florida Table 10, Miami city. 'asian' = Asian and Pacific Islander; 'aian' = American Indian/Eskimo/Aleut; white and black include Hispanics. The 1930 census put 7 people in a separate 'Mexican' race; with them moved out, white is 85,461."
+   },
+   {
+    "year": 1940,
+    "geo": "city",
+    "total": 172172,
+    "white": 135192,
+    "black": 36857,
+    "enslaved": null,
+    "hispanic": null,
+    "asian": 118,
+    "aian": 5,
+    "other": null,
+    "nh_white": null,
+    "source": "https://www2.census.gov/library/working-papers/2005/demo/pop-twps0076/fltab.xls",
+    "note": "Census Working Paper 76 (Gibson & Jung 2005), Florida Table 10, Miami city. 'asian' = Asian and Pacific Islander; 'aian' = American Indian/Eskimo/Aleut; white and black include Hispanics."
+   },
+   {
+    "year": 1950,
+    "geo": "city",
+    "total": 249276,
+    "white": 208700,
+    "black": 40262,
+    "enslaved": null,
+    "hispanic": null,
+    "asian": 157,
+    "aian": 54,
+    "other": 103,
+    "nh_white": null,
+    "source": "https://www2.census.gov/library/working-papers/2005/demo/pop-twps0076/fltab.xls",
+    "note": "Census Working Paper 76 (Gibson & Jung 2005), Florida Table 10, Miami city. 'asian' = Asian and Pacific Islander; 'aian' = American Indian/Eskimo/Aleut; white and black include Hispanics."
+   },
+   {
+    "year": 1950,
+    "geo": "county",
+    "total": 495084,
+    "white": null,
+    "black": 64947,
+    "enslaved": null,
+    "hispanic": null,
+    "asian": null,
+    "nh_white": null,
+    "source": "https://www2.census.gov/library/publications/decennial/1960/pc-s1-supplementary-reports/pc-s1-52.pdf",
+    "note": "Dade County. Total from the 1950 census; Negro population 64,947 from the Census Bureau's 1960 supplementary report PC(S1)-52 'Negro Population, by County: 1960 and 1950' (page image, read by eye). White count not confirmed: the County and City Data Book 1952 gives nonwhite as 13.2% of the county (https://archive.org/details/aah3435.1952.001.umich.edu/page/n155/mode/1up), so white was about 86.8%."
+   },
+   {
+    "year": 1960,
+    "geo": "city",
+    "total": 291688,
+    "white": 225888,
+    "black": 65213,
+    "enslaved": null,
+    "hispanic": null,
+    "asian": 424,
+    "aian": 103,
+    "other": 60,
+    "nh_white": null,
+    "source": "https://www2.census.gov/library/working-papers/2005/demo/pop-twps0076/fltab.xls",
+    "note": "Census Working Paper 76 (Gibson & Jung 2005), Florida Table 10, Miami city. 'asian' = Asian and Pacific Islander; 'aian' = American Indian/Eskimo/Aleut; white and black include Hispanics. No Hispanic-origin count in 1960; the census was taken in April 1960, fifteen months into the Cuban exodus."
+   },
+   {
+    "year": 1960,
+    "geo": "county",
+    "total": 935047,
+    "white": 796054,
+    "black": 137299,
+    "enslaved": null,
+    "hispanic": 50000,
+    "asian": null,
+    "nonwhite": 138993,
+    "hispanic_is_estimate": true,
+    "nh_white_and_other": 747748,
+    "nh_white": null,
+    "source": "https://www2.census.gov/library/publications/decennial/1960/pc-s1-supplementary-reports/pc-s1-52.pdf",
+    "note": "Dade County. Total 935,047, nonwhite 138,993, Negro 137,299 (14.7%) from Census supplementary report PC(S1)-52 (page image, read by eye); white computed as total minus nonwhite. The 1960 census did not count Hispanics: 'hispanic' 50,000 (5.3%) is an ESTIMATE by the county planning department, not a census count, from Miami-Dade County Department of Planning and Zoning, 'Demographic Profile, Miami-Dade County, Florida, 1960-2000' (September 2003), compiled from the decennial census volumes (https://omb.report/icr/200903-0925-002/doc/11007401.pdf), which puts 'White and other non-Hispanic' at 747,748 (80.0%)."
+   },
+   {
+    "year": 1970,
+    "geo": "city",
+    "total": 334859,
+    "white": 256377,
+    "black": 76156,
+    "enslaved": null,
+    "hispanic": 151914,
+    "asian": 976,
+    "aian": 286,
+    "other": 1064,
+    "nh_white": 110145,
+    "source": "https://www2.census.gov/library/working-papers/2005/demo/pop-twps0076/fltab.xls",
+    "note": "Census Working Paper 76 (Gibson & Jung 2005), Florida Table 10, Miami city. 'asian' = Asian and Pacific Islander; 'aian' = American Indian/Eskimo/Aleut; white and black include Hispanics. Race is the 100% count. Hispanic and non-Hispanic white are from the 15% sample (Spanish language or surname): 151,914 (45.3%) and 110,145 (32.9%). The 5% sample (Spanish origin) gives a different pair: 149,305 (44.7%) and 117,260 (35.1%). First census with a Hispanic figure."
+   },
+   {
+    "year": 1970,
+    "geo": "county",
+    "total": 1267792,
+    "white": null,
+    "black": 186369,
+    "enslaved": null,
+    "hispanic": 299065,
+    "asian": null,
+    "nh_black": 186369,
+    "nh_white_and_other": 782358,
+    "nh_white": null,
+    "source": "https://omb.report/icr/200903-0925-002/doc/11007401.pdf",
+    "note": "Dade County, from Miami-Dade County Department of Planning and Zoning, 'Demographic Profile, Miami-Dade County, Florida, 1960-2000' (September 2003), compiled from the decennial census volumes, Table 5: Hispanic 299,065 (23.6%), Black non-Hispanic 186,369 (14.7%), 'White and other non-Hispanic' 782,358 (61.7%). 'black' here is the non-Hispanic Black count. The 1970 Hispanic figure is 'persons of Spanish language'. Race-alone counts for the county were not extracted."
+   },
+   {
+    "year": 1980,
+    "geo": "city",
+    "total": 346865,
+    "white": 231008,
+    "black": 87110,
+    "enslaved": null,
+    "hispanic": 194037,
+    "asian": 1858,
+    "aian": 327,
+    "other": 26562,
+    "nh_white": 67249,
+    "source": "https://www2.census.gov/library/working-papers/2005/demo/pop-twps0076/fltab.xls",
+    "note": "Census Working Paper 76 (Gibson & Jung 2005), Florida Table 10, Miami city. 'asian' = Asian and Pacific Islander; 'aian' = American Indian/Eskimo/Aleut; white and black include Hispanics. Hispanic 55.9%, non-Hispanic white 19.4%: the first census in which Hispanics were a majority of the city. Taken 1 April 1980, three weeks before the Mariel boatlift began, so the roughly 125,000 Mariel arrivals are not in it."
+   },
+   {
+    "year": 1980,
+    "geo": "county",
+    "total": 1625781,
+    "white": null,
+    "black": 271749,
+    "enslaved": null,
+    "hispanic": 580994,
+    "asian": null,
+    "nh_black": 271749,
+    "nh_white_and_other": 773038,
+    "white_pct": 77.2,
+    "black_pct": 17.31,
+    "asian_pct": 0.87,
+    "nh_white": null,
+    "source": "https://omb.report/icr/200903-0925-002/doc/11007401.pdf",
+    "note": "Dade County, from Miami-Dade County Department of Planning and Zoning, 'Demographic Profile, Miami-Dade County, Florida, 1960-2000' (September 2003), compiled from the decennial census volumes, Table 5: Hispanic 580,994 (35.7%), Black non-Hispanic 271,749 (16.7%), 'White and other non-Hispanic' 773,038 (47.6%). 'black' here is the non-Hispanic Black count. Race shares including Hispanics, from the County and City Data Book 1983 (page image, https://archive.org/details/countycitydatabo00unit/page/n142/mode/1up): white 77.20%, Black 17.31%, American Indian 0.12%, Asian and Pacific Islander 0.87%, Spanish origin 35.68%. Census day was 1 April 1980, before Mariel."
+   },
+   {
+    "year": 1990,
+    "geo": "city",
+    "total": 358548,
+    "white": 235358,
+    "black": 98207,
+    "enslaved": null,
+    "hispanic": 223964,
+    "asian": 2272,
+    "aian": 545,
+    "other": 22166,
+    "nh_white": 43752,
+    "source": "https://www2.census.gov/library/working-papers/2005/demo/pop-twps0076/fltab.xls",
+    "note": "Census Working Paper 76 (Gibson & Jung 2005), Florida Table 10, Miami city. 'asian' = Asian and Pacific Islander; 'aian' = American Indian/Eskimo/Aleut; white and black include Hispanics. Hispanic 62.5%, non-Hispanic white 12.2%. The same counts are printed in the 1990 census report CP-1-11 (https://www2.census.gov/library/publications/decennial/1990/cp-1/cp-1-11-1.pdf)."
+   },
+   {
+    "year": 1990,
+    "geo": "county",
+    "total": 1937094,
+    "white": 1413015,
+    "black": 397993,
+    "enslaved": null,
+    "hispanic": 953407,
+    "asian": 26307,
+    "aian": 3066,
+    "other": 96713,
+    "nh_black": 369621,
+    "nh_white": 585607,
+    "source": "https://www2.census.gov/library/publications/decennial/1990/cp-1/cp-1-11-1.pdf",
+    "note": "Dade County, 1990 Census CP-1-11 (General Population Characteristics, Florida): white 1,413,015, Black 397,993, American Indian 3,066, Asian and Pacific Islander 26,307, Hispanic origin 953,407 (49.2%), white not of Hispanic origin 585,607 (30.2%). 'other' computed as the remainder. The county's own table gives Black non-Hispanic 369,621 (19.1%). 'black' includes Black Hispanics."
+   },
+   {
+    "year": 2000,
+    "geo": "city",
+    "total": 362470,
+    "white": 241470,
+    "black": 80858,
+    "enslaved": null,
+    "hispanic": 238351,
+    "asian": 2376,
+    "aian": 810,
+    "nhpi": 130,
+    "other": 19644,
+    "two_or_more": 17182,
+    "nh_black": 72190,
+    "nh_asian": 2181,
+    "nh_white": 42897,
+    "source": "https://data.census.gov/api/access/data/table?id=DECENNIALSF12000.P004&g=1600000US1245000",
+    "note": "Census 2000 SF1 tables P003 (race alone) and P004 (Hispanic by race). Race columns are 'alone'; from 2000 people could pick more than one race, so not strictly comparable with 1990 and earlier. 'black' includes Black Hispanics; nh_black is the non-Hispanic count. Hispanic 65.8%, non-Hispanic white 11.8%, non-Hispanic Black 19.9%. Race-alone table: https://data.census.gov/api/access/data/table?id=DECENNIALSF12000.P003&g=1600000US1245000"
+   },
+   {
+    "year": 2000,
+    "geo": "county",
+    "total": 2253362,
+    "white": 1570558,
+    "black": 457214,
+    "enslaved": null,
+    "hispanic": 1291737,
+    "asian": 31753,
+    "aian": 4365,
+    "nhpi": 799,
+    "other": 103251,
+    "two_or_more": 85422,
+    "nh_black": 427140,
+    "nh_asian": 30537,
+    "nh_white": 465772,
+    "source": "https://data.census.gov/api/access/data/table?id=DECENNIALSF12000.P004&g=0500000US12086",
+    "note": "Miami-Dade County, Census 2000 SF1 P003/P004. Race columns are 'alone'; 'black' includes Black Hispanics. Hispanic 57.3%, non-Hispanic white 20.7%, non-Hispanic Black 19.0%. (The county's own 1960-2000 table shows 534,485 'White & Other non-Hispanic', 23.7%, a wider group.)"
+   },
+   {
+    "year": 2010,
+    "geo": "city",
+    "total": 399457,
+    "white": 289920,
+    "black": 76880,
+    "enslaved": null,
+    "hispanic": 279456,
+    "asian": 3953,
+    "aian": 1195,
+    "nhpi": 85,
+    "other": 16684,
+    "two_or_more": 10740,
+    "nh_black": 64993,
+    "nh_asian": 3649,
+    "nh_white": 47622,
+    "source": "https://data.census.gov/api/access/data/table?id=DECENNIALSF12010.P5&g=1600000US1245000",
+    "note": "Census 2010 SF1 tables P3 (race alone) and P5 (Hispanic by race). 'black' includes 11,887 Black Hispanics. Hispanic 70.0%, non-Hispanic white 11.9%, non-Hispanic Black 16.3%. Race-alone table: https://data.census.gov/api/access/data/table?id=DECENNIALSF12010.P3&g=1600000US1245000"
+   },
+   {
+    "year": 2010,
+    "geo": "county",
+    "total": 2496435,
+    "white": 1841887,
+    "black": 472976,
+    "enslaved": null,
+    "hispanic": 1623859,
+    "asian": 37669,
+    "aian": 5000,
+    "nhpi": 675,
+    "other": 79351,
+    "two_or_more": 58877,
+    "nh_black": 425650,
+    "nh_asian": 35841,
+    "nh_white": 383551,
+    "source": "https://data.census.gov/api/access/data/table?id=DECENNIALSF12010.P5&g=0500000US12086",
+    "note": "Miami-Dade County, Census 2010 SF1 P3/P5. 'black' includes 47,326 Black Hispanics. Hispanic 65.0%, non-Hispanic white 15.4%, non-Hispanic Black 17.1%."
+   },
+   {
+    "year": 2020,
+    "geo": "city",
+    "total": 442241,
+    "white": 133690,
+    "black": 57254,
+    "enslaved": null,
+    "hispanic": 310472,
+    "asian": 6145,
+    "aian": 1890,
+    "nhpi": 90,
+    "other": 63383,
+    "two_or_more": 179789,
+    "nh_black": 52447,
+    "nh_asian": 5789,
+    "nh_two_or_more": 8871,
+    "nh_white": 61829,
+    "source": "https://data.census.gov/api/access/data/table?id=DECENNIALPL2020.P2&g=1600000US1245000",
+    "note": "2020 Census redistricting file tables P1 (race) and P2 (Hispanic by race). The 2020 race question and coding changed, which moved very many Hispanic Miamians from 'white alone' to 'two or more races' (179,789) or 'some other race' (63,383): compare 2010 with 2020 using hispanic / nh_white / nh_black, not the race-alone columns. Hispanic 70.2%, non-Hispanic white 14.0%, non-Hispanic Black 11.9%. Race table: https://data.census.gov/api/access/data/table?id=DECENNIALPL2020.P1&g=1600000US1245000"
+   },
+   {
+    "year": 2020,
+    "geo": "county",
+    "total": 2701767,
+    "white": 796893,
+    "black": 400002,
+    "enslaved": null,
+    "hispanic": 1856938,
+    "asian": 44124,
+    "aian": 9107,
+    "nhpi": 641,
+    "other": 319419,
+    "two_or_more": 1131581,
+    "nh_black": 378756,
+    "nh_asian": 41672,
+    "nh_two_or_more": 46243,
+    "nh_white": 361517,
+    "source": "https://data.census.gov/api/access/data/table?id=DECENNIALPL2020.P2&g=0500000US12086",
+    "note": "Miami-Dade County, 2020 Census P1/P2. See the 2020 city row on the race-question change. Hispanic 68.7%, non-Hispanic white 13.4%, non-Hispanic Black 14.0%."
+   },
+   {
+    "year": 2024,
+    "geo": "city",
+    "total": 459745,
+    "white": 106052,
+    "black": 57732,
+    "enslaved": null,
+    "hispanic": 328679,
+    "asian": 8022,
+    "aian": 2339,
+    "other": 43469,
+    "two_or_more": 242096,
+    "nh_black": 54641,
+    "nh_asian": 7539,
+    "nh_white": 55516,
+    "source": "https://data.census.gov/api/access/data/table?id=ACSDP5Y2024.DP05&g=1600000US1245000",
+    "note": "ACS 2020-2024 5-year estimate (latest 5-year); sample estimate, race columns are 'alone'. Hispanic 71.5%, non-Hispanic white 12.1%, non-Hispanic Black 11.9%, non-Hispanic Asian 1.6%. Cuban origin 139,430 (30.3% of the city)."
+   },
+   {
+    "year": 2024,
+    "geo": "county",
+    "total": 2738356,
+    "white": 725047,
+    "black": 403015,
+    "enslaved": null,
+    "hispanic": 1898211,
+    "asian": 43196,
+    "aian": 6935,
+    "other": 241747,
+    "two_or_more": 1317855,
+    "nh_black": 384902,
+    "nh_asian": 40782,
+    "nh_white": 344354,
+    "source": "https://data.census.gov/api/access/data/table?id=ACSDP5Y2024.DP05&g=0500000US12086",
+    "note": "Miami-Dade County, ACS 2020-2024 5-year estimate. Hispanic 69.3%, non-Hispanic white 12.6%, non-Hispanic Black 14.1%. Cuban origin 962,511 (35.1% of the county)."
+   },
+   {
+    "year": 2025,
+    "geo": "city",
+    "total": 489809,
+    "white": 116663,
+    "black": 46067,
+    "enslaved": null,
+    "hispanic": 348230,
+    "asian": 8669,
+    "aian": 1500,
+    "other": 75839,
+    "two_or_more": 241071,
+    "nh_black": 44133,
+    "nh_asian": 8447,
+    "nh_white": 71662,
+    "source": "https://data.census.gov/api/access/data/table?id=ACSDP1Y2025.DP05&g=1600000US1245000",
+    "note": "ACS 2025 1-year estimate (latest 1-year); sample estimate with wide margins of error, race columns are 'alone'. Hispanic 71.1%, non-Hispanic white 14.6%, non-Hispanic Black 9.0%, non-Hispanic Asian 1.7%. Cuban origin 145,318 (29.7%)."
+   },
+   {
+    "year": 2025,
+    "geo": "county",
+    "total": 2802029,
+    "white": 664823,
+    "black": 363227,
+    "enslaved": null,
+    "hispanic": 1977314,
+    "asian": 43351,
+    "aian": 3289,
+    "other": 292971,
+    "two_or_more": 1434237,
+    "nh_black": 348898,
+    "nh_asian": 41387,
+    "nh_white": 352066,
+    "source": "https://data.census.gov/api/access/data/table?id=ACSDP1Y2025.DP05&g=0500000US12086",
+    "note": "Miami-Dade County, ACS 2025 1-year estimate. Hispanic 70.6%, non-Hispanic white 12.6%, non-Hispanic Black 12.5%. Cuban origin 1,017,251 (36.3%). Metro area (Miami-Fort Lauderdale-West Palm Beach, 6,391,072 people): Hispanic 48.4%, non-Hispanic white 26.5%, non-Hispanic Black 17.9% (https://data.census.gov/api/access/data/table?id=ACSDP1Y2025.DP05&g=310XX00US33100)."
+   }
+  ],
+  "foreign_born_pct": [
+   [
+    1900,
+    null,
+    "https://www2.census.gov/library/working-papers/1999/demo/pop-twps0029/table22.xlsx",
+    "Not confirmed: Census Working Paper 29, Table 22, starts for Miami in 1920 (25.0%), and the 1900 census volume was not read. Bahamians were already a large part of the Black population of Miami and Coconut Grove by then (see migration_waves)."
+   ],
+   [
+    1920,
+    25.0,
+    "https://www2.census.gov/library/working-papers/1999/demo/pop-twps0029/table22.xlsx",
+    "Census Working Paper 29 (Gibson & Lennon 1999), Table 22, Miami city: 7,398 foreign-born of 29,571. Most were Black Bahamians (see migration_waves)."
+   ],
+   [
+    1930,
+    12.4,
+    "https://www2.census.gov/library/working-papers/1999/demo/pop-twps0029/table22.xlsx",
+    "WP29 Table 22, Miami city: 13,771 foreign-born of 110,637."
+   ],
+   [
+    1940,
+    9.7,
+    "https://www2.census.gov/library/working-papers/1999/demo/pop-twps0029/table22.xlsx",
+    "WP29 Table 22, Miami city: 16,625 foreign-born of 172,172."
+   ],
+   [
+    1950,
+    12.1,
+    "https://www2.census.gov/library/working-papers/1999/demo/pop-twps0029/table22.xlsx",
+    "WP29 Table 22, Miami city (sample): 30,120 foreign-born of 248,970."
+   ],
+   [
+    1960,
+    16.9,
+    "https://www2.census.gov/library/working-papers/1999/demo/pop-twps0029/table22.xlsx",
+    "WP29 Table 22, Miami city (sample): 49,246 foreign-born of 291,688. April 1960, early in the Cuban exodus."
+   ],
+   [
+    1970,
+    41.8,
+    "https://www2.census.gov/library/working-papers/1999/demo/pop-twps0029/table22.xlsx",
+    "WP29 Table 22, Miami city (sample): 140,207 foreign-born of 335,062."
+   ],
+   [
+    1980,
+    53.7,
+    "https://www2.census.gov/library/working-papers/1999/demo/pop-twps0029/table22.xlsx",
+    "WP29 Table 22, Miami city (sample): 186,280 foreign-born of 346,865. First census in which most Miamians were born abroad; taken before Mariel."
+   ],
+   [
+    1990,
+    59.7,
+    "https://www2.census.gov/library/working-papers/1999/demo/pop-twps0029/table22.xlsx",
+    "WP29 Table 22, Miami city (sample): 214,128 foreign-born of 358,548. The highest share of any city in the working paper's table of large cities (Los Angeles was next at 38.4%)."
+   ],
+   [
+    2000,
+    59.5,
+    "https://data.census.gov/api/access/data/table?id=DECENNIALDPSF32000.DP2&g=1600000US1245000",
+    "Census 2000 SF3 DP2: 215,739 foreign-born, 96.4% of them born in Latin America; 109,855 born in Cuba (SF3 PCT019: https://data.census.gov/api/access/data/table?id=DECENNIALSF32000.PCT019&g=1600000US1245000). Miami-Dade County: 50.9% (1,147,765), 525,841 born in Cuba."
+   ],
+   [
+    2010,
+    58.1,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2010.DP02&g=1600000US1245000",
+    "ACS 2006-2010 5-year estimate (period average): 227,605 foreign-born; 107,232 born in Cuba (B05006: https://data.census.gov/api/access/data/table?id=ACSDT5Y2010.B05006&g=1600000US1245000). Miami-Dade County: 51.1% (1,248,803), 574,020 born in Cuba."
+   ],
+   [
+    2020,
+    58.1,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2020.DP02&g=1600000US1245000",
+    "ACS 2016-2020 5-year estimate: 268,066 foreign-born. Miami-Dade County: 54.0% (1,460,319)."
+   ],
+   [
+    2024,
+    57.7,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2024.DP02&g=1600000US1245000",
+    "ACS 2020-2024 5-year estimate (latest 5-year): 265,248 foreign-born; 107,424 born in Cuba (B05006: https://data.census.gov/api/access/data/table?id=ACSDT5Y2024.B05006&g=1600000US1245000). Miami-Dade County: 54.5% (1,493,272), 682,735 born in Cuba."
+   ],
+   [
+    2025,
+    61.0,
+    "https://data.census.gov/api/access/data/table?id=ACSDP1Y2025.DP02&g=1600000US1245000",
+    "ACS 2025 1-year estimate (latest 1-year): 298,792 foreign-born. Miami-Dade County: 55.5% (1,555,840), 720,614 born in Cuba; metro area 43.1% (2,756,036), 857,794 born in Cuba (https://data.census.gov/api/access/data/table?id=ACSDT1Y2025.B05006&g=0500000US12086). The city B05006 table was not released for 2025."
+   ]
+  ],
+  "median_age": [
+   [
+    1940,
+    null,
+    "",
+    "Not extracted: the 1940 and earlier census volumes for Florida were not read for this item; the earliest confirmed figure is 1950."
+   ],
+   [
+    1950,
+    35.8,
+    "https://archive.org/details/aah3435.1952.001.umich.edu/page/n483/mode/1up",
+    "County and City Data Book 1952, Table 4 item 212, Miami city; read from page image. Dade County: 34.0 (Table 3, https://archive.org/details/aah3435.1952.001.umich.edu/page/n155/mode/1up)."
+   ],
+   [
+    1960,
+    37.4,
+    "https://archive.org/details/dli.ernet.168689/page/n522/mode/1up",
+    "County and City Data Book 1967, Table 4 item 212, Miami city; page image read by eye. Under 18: 24.9%; 65 and over: 12.7%. Dade County: 33.3 (https://omb.report/icr/200903-0925-002/doc/11007401.pdf). Miami Beach the same year: median age 54.0, 28.2% aged 65 and over."
+   ],
+   [
+    1970,
+    37.4,
+    "https://www2.census.gov/library/publications/decennial/1970/population-volume-1/1970a_fl1-02.pdf",
+    "1970 Census, General Population Characteristics, Florida, Table 24 (Miami SMSA - Miami), page image read by eye: 334,859 persons, 48,483 aged 65 and over (14.5%). The table repeats 37.4 for 1960. Dade County: 34.1 (https://omb.report/icr/200903-0925-002/doc/11007401.pdf). Miami Beach 1970: 48.7% aged 65 and over."
+   ],
+   [
+    1980,
+    38.0,
+    "https://archive.org/details/countycitydatabo00unit/page/n760/mode/1up",
+    "County and City Data Book 1983, Table C item 16, Miami city; page image (printed p. 690). Dade County: 34.7 (county profile, https://omb.report/icr/200903-0925-002/doc/11007401.pdf)."
+   ],
+   [
+    1990,
+    35.9,
+    "https://www2.census.gov/library/publications/decennial/1990/cp-1/cp-1-11-1.pdf",
+    "1990 Census CP-1-11 (General Population Characteristics, Florida), Table 1, Miami city. Dade County: 34.2."
+   ],
+   [
+    2000,
+    37.7,
+    "https://data.census.gov/api/access/data/table?id=DECENNIALSF12000.P013&g=1600000US1245000",
+    "Census 2000 SF1 P013. Miami-Dade County: 35.6."
+   ],
+   [
+    2010,
+    38.8,
+    "https://data.census.gov/api/access/data/table?id=DECENNIALSF12010.P13&g=1600000US1245000",
+    "Census 2010 SF1 P13. Miami-Dade County: 38.2; metro 39.8."
+   ],
+   [
+    2020,
+    39.7,
+    "https://data.census.gov/api/access/data/table?id=DECENNIALDHC2020.P13&g=1600000US1245000",
+    "2020 Census DHC P13. Miami-Dade County: 41.0; metro 42.1. ACS 2016-2020 gives 40.1 for the city."
+   ],
+   [
+    2024,
+    39.3,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2024.DP05&g=1600000US1245000",
+    "ACS 2020-2024 5-year estimate (latest 5-year). Miami-Dade County: 40.7."
+   ],
+   [
+    2025,
+    41.2,
+    "https://data.census.gov/api/access/data/table?id=ACSDP1Y2025.DP05&g=1600000US1245000",
+    "ACS 2025 1-year estimate (latest 1-year). Miami-Dade County: 41.2; metro 42.4."
+   ]
+  ],
+  "household_size": [
+   [
+    1940,
+    null,
+    "",
+    "Not extracted: the 1940 and earlier census volumes for Florida were not read for this item; the earliest confirmed figure is 1950."
+   ],
+   [
+    1950,
+    null,
+    "https://archive.org/details/aah3435.1952.001.umich.edu/page/n486/mode/1up",
+    "No mean published in the 1952 data book. It gives the MEDIAN persons per occupied dwelling unit: 2.6 for Miami city (78,385 occupied units), 2.7 for Dade County."
+   ],
+   [
+    1960,
+    2.6,
+    "https://archive.org/details/dli.ernet.168689/page/n522/mode/1up",
+    "Population per household, County and City Data Book 1967, Table 4 item 215, Miami city (printed to one decimal); page image. Dade County: 2.98 (https://omb.report/icr/200903-0925-002/doc/11007401.pdf)."
+   ],
+   [
+    1970,
+    2.73,
+    "https://www2.census.gov/library/publications/decennial/1970/population-volume-1/1970a_fl1-02.pdf",
+    "1970 Census, General Population Characteristics, Florida, Table 16: 120,393 households, 2.73 persons per household, Miami city; page image. Dade County: 2.91 (https://omb.report/icr/200903-0925-002/doc/11007401.pdf). Miami Beach: 1.88."
+   ],
+   [
+    1980,
+    2.54,
+    "https://archive.org/details/countycitydatabo00unit/page/n761/mode/1up",
+    "County and City Data Book 1983, Table C item 20, Miami city: 134,046 households; page image. Dade County: 2.62 (county profile, https://omb.report/icr/200903-0925-002/doc/11007401.pdf)."
+   ],
+   [
+    1990,
+    2.7,
+    "https://www2.census.gov/library/publications/decennial/1990/cp-1/cp-1-11-1.pdf",
+    "1990 Census CP-1-11 Table 2, Miami city: 130,252 households, 2.70 persons per household. Dade County: 692,355 households, 2.75."
+   ],
+   [
+    2000,
+    2.61,
+    "https://data.census.gov/api/access/data/table?id=DECENNIALSF12000.P017&g=1600000US1245000",
+    "Census 2000 SF1 P017. Miami-Dade County: 2.84."
+   ],
+   [
+    2010,
+    2.47,
+    "https://data.census.gov/api/access/data/table?id=DECENNIALSF12010.P17&g=1600000US1245000",
+    "Census 2010 SF1 P17. Miami-Dade County: 2.83; metro 2.62."
+   ],
+   [
+    2020,
+    2.33,
+    "https://data.census.gov/api/access/data/table?id=DECENNIALDHC2020.P17&g=1600000US1245000",
+    "Computed: 435,844 persons in households (DHC P17) / 187,379 occupied units (DHC H12) = 2.326. ACS 2016-2020 gives 2.50. Miami-Dade County, same computation: 2,663,050 / 967,414 = 2.75."
+   ],
+   [
+    2024,
+    2.32,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2024.DP02&g=1600000US1245000",
+    "ACS 2020-2024 5-year estimate (latest 5-year). Miami-Dade County: 2.76."
+   ],
+   [
+    2025,
+    2.22,
+    "https://data.census.gov/api/access/data/table?id=ACSDP1Y2025.DP02&g=1600000US1245000",
+    "ACS 2025 1-year estimate (latest 1-year). Miami-Dade County: 2.73; metro 2.62."
+   ]
+  ],
+  "median_household_income_usd": [
+   [
+    1940,
+    null,
+    "",
+    "Not extracted: the 1940 and earlier census volumes for Florida were not read for this item; the earliest confirmed figure is 1950."
+   ],
+   [
+    1950,
+    null,
+    "https://archive.org/details/aah3435.1952.001.umich.edu/page/n484/mode/1up",
+    "Household median not published for 1950. Median FAMILY income in 1949: $3,004 for Miami city (70,910 families; 30.7% under $2,000), $3,130 for Dade County. County and City Data Book 1952; page image."
+   ],
+   [
+    1960,
+    null,
+    "https://archive.org/details/dli.ernet.168689/page/n523/mode/1up",
+    "Household median not published in the data book. Median FAMILY income in 1959: $4,450 for Miami city (78,191 families; 29.7% under $3,000; 9.2% at $10,000 or more). County and City Data Book 1967, Table 4; page image."
+   ],
+   [
+    1970,
+    null,
+    "https://www2.census.gov/library/publications/decennial/1970/population-volume-1/1970a_fl1-05.pdf",
+    "Household median not read. Median FAMILY income in 1969: $7,304 for Miami city (84,679 families; mean $8,827); Dade County (Miami SMSA) $9,245 (329,695 families; mean $11,458). 1970 Census, General Social and Economic Characteristics, Florida, Table 89; page image. Miami Beach: median $7,099 but mean $12,954."
+   ],
+   [
+    1980,
+    11075,
+    "https://archive.org/details/countycitydatabo00unit/page/n765/mode/1up",
+    "Median household income in 1979, Miami city (ranked 924th of the cities listed); median family income $13,355; per capita $6,084. County and City Data Book 1983; page image. Dade County: household $15,571, family $18,642, per capita $7,723 (https://archive.org/details/countycitydatabo00unit/page/n150/mode/1up)."
+   ],
+   [
+    1990,
+    16925,
+    "https://www2.census.gov/library/publications/decennial/1990/cph-5/cph-5-11.pdf",
+    "Median household income in 1989, Miami city; families $19,725; per capita $9,799. 1990 Census CPH-5-11 (Summary Social, Economic, and Housing Characteristics, Florida), Table 10; scanned page read by eye. Dade County: household $26,909, family $31,113, per capita $13,686 (Table 9)."
+   ],
+   [
+    2000,
+    23483,
+    "https://data.census.gov/api/access/data/table?id=DECENNIALDPSF32000.DP3&g=1600000US1245000",
+    "Census 2000 SF3 DP3, income in 1999; median family income $27,225. Miami-Dade County: $35,966. Miami was the poorest large city in the country on this measure."
+   ],
+   [
+    2010,
+    29621,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2010.DP03&g=1600000US1245000",
+    "ACS 2006-2010 5-year estimate (period average, 2010 dollars). Miami-Dade County: $43,605; metro $48,839."
+   ],
+   [
+    2020,
+    44268,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2020.DP03&g=1600000US1245000",
+    "ACS 2016-2020 5-year estimate (2020 dollars). Miami-Dade County: $53,975; metro $59,030."
+   ],
+   [
+    2024,
+    62462,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2024.DP03&g=1600000US1245000",
+    "ACS 2020-2024 5-year estimate (latest 5-year), in 2024 dollars. Miami-Dade County: $71,753; metro $76,527."
+   ],
+   [
+    2025,
+    71368,
+    "https://data.census.gov/api/access/data/table?id=ACSDP1Y2025.DP03&g=1600000US1245000",
+    "ACS 2025 1-year estimate (latest 1-year), in 2025 dollars. Miami-Dade County: $77,859; metro $83,261."
+   ]
+  ],
+  "poverty_pct": [
+   [
+    1940,
+    null,
+    "",
+    "Not extracted: the 1940 and earlier census volumes for Florida were not read for this item; the earliest confirmed figure is 1950."
+   ],
+   [
+    1950,
+    null,
+    "https://archive.org/details/aah3435.1952.001.umich.edu/page/n484/mode/1up",
+    "The official poverty measure did not exist yet. 1949 proxy: 30.7% of Miami families had income under $2,000 (Dade County 27.9%)."
+   ],
+   [
+    1960,
+    null,
+    "https://archive.org/details/dli.ernet.168689/page/n523/mode/1up",
+    "The official poverty measure starts with 1959 income but the 1960 data book gives only a proxy: 29.7% of Miami families had income under $3,000 in 1959."
+   ],
+   [
+    1970,
+    20.6,
+    "https://www2.census.gov/library/publications/decennial/1970/population-volume-1/1970a_fl1-05.pdf",
+    "Persons below the poverty level in 1969, Miami city: 68,294 of 331,748; families 16.4% (13,880). 1970 Census, General Social and Economic Characteristics, Florida, Table 90; sample data; page image. Dade County (Miami SMSA): 177,886 persons, 14.2%; families 10.9%."
+   ],
+   [
+    1980,
+    24.5,
+    "https://archive.org/details/countycitydatabo00unit/page/n766/mode/1up",
+    "Persons below poverty level in 1979, Miami city: 83.7 thousand, 24.5%; families 19.9%; children 34.1%. County and City Data Book 1983; page image. Dade County: 240.9 thousand, 15.0%; families 11.9%."
+   ],
+   [
+    1990,
+    31.2,
+    "https://www2.census.gov/library/publications/decennial/1990/cph-5/cph-5-11.pdf",
+    "Persons below poverty in 1989, Miami city: 109,594 of 351,656; families 25.7%; children 43.7%. CPH-5-11 Table 10; scanned page read by eye. Dade County: 341,261 of 1,902,642 = 17.9%; families 14.2%."
+   ],
+   [
+    2000,
+    28.5,
+    "https://data.census.gov/api/access/data/table?id=DECENNIALDPSF32000.DP3&g=1600000US1245000",
+    "Individuals below poverty in 1999: 100,405; families 23.5%. Miami-Dade County: 18.0%."
+   ],
+   [
+    2010,
+    27.3,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2010.DP03&g=1600000US1245000",
+    "ACS 2006-2010 5-year estimate (period average); families 22.2%. Miami-Dade County: 17.2%; metro 14.4%."
+   ],
+   [
+    2020,
+    21.5,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2020.DP03&g=1600000US1245000",
+    "ACS 2016-2020 5-year estimate; families 17.1%. Miami-Dade County: 16.0%; metro 13.9%."
+   ],
+   [
+    2024,
+    19.4,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2024.DP03&g=1600000US1245000",
+    "ACS 2020-2024 5-year estimate (latest 5-year); families 15.0%. Miami-Dade County: 14.7%."
+   ],
+   [
+    2025,
+    17.8,
+    "https://data.census.gov/api/access/data/table?id=ACSDP1Y2025.DP03&g=1600000US1245000",
+    "ACS 2025 1-year estimate (latest 1-year); families 13.8%. Miami-Dade County: 12.7%; metro 11.3%."
+   ]
+  ],
+  "bachelors_pct": [
+   [
+    1940,
+    null,
+    "",
+    "Not extracted: the 1940 and earlier census volumes for Florida were not read for this item; the earliest confirmed figure is 1950."
+   ],
+   [
+    1950,
+    null,
+    "https://archive.org/details/aah3435.1952.001.umich.edu/page/n484/mode/1up",
+    "College share not in the 1952 data book. It gives, for persons 25 and over in Miami city, median school years 11.0 and high school or more 43.6% (Dade County 11.2 years, 45.0%)."
+   ],
+   [
+    1960,
+    null,
+    "https://archive.org/details/dli.ernet.168689/page/n523/mode/1up",
+    "College share not in the 1967 data book. Persons 25 and over, Miami city, 1960: median school years 10.6; high school or more 40.4%; less than 5 years of school 8.4%. Dade County: 5.5% college graduates (29,773 of 541,737; https://omb.report/icr/200903-0925-002/doc/11007401.pdf)."
+   ],
+   [
+    1970,
+    9.0,
+    "https://www2.census.gov/library/publications/decennial/1970/population-volume-1/1970a_fl1-05.pdf",
+    "Four years of college or more, persons 25 and over (217,790), Miami city; high school or more 43.1%; less than 5 years of school 8.9%. 1970 Census, General Social and Economic Characteristics, Florida, Table 83; sample data; page image. The component counts (19,542 with 4+ years of college) give 8.97%. Dade County: 11.1% (https://omb.report/icr/200903-0925-002/doc/11007401.pdf)."
+   ],
+   [
+    1980,
+    13.0,
+    "https://archive.org/details/countycitydatabo00unit/page/n763/mode/1up",
+    "16 or more years of school, persons 25+ (233,360), Miami city; 50.0% had 12 years or more. County and City Data Book 1983; page image. Dade County: 16.8% college graduates (county profile, https://omb.report/icr/200903-0925-002/doc/11007401.pdf)."
+   ],
+   [
+    1990,
+    12.8,
+    "https://www2.census.gov/library/publications/decennial/1990/cph-5/cph-5-11.pdf",
+    "Bachelor's degree or higher, persons 25+ (243,436), Miami city; high school graduate or higher 47.6%. CPH-5-11 Table 4; scanned page read by eye. Dade County: 18.8% of 1,281,295 (Table 3). The city's share was flat across the 1980s (13.0% in 1980) while the county's rose."
+   ],
+   [
+    2000,
+    16.2,
+    "https://data.census.gov/api/access/data/table?id=DECENNIALDPSF32000.DP2&g=1600000US1245000",
+    "Census 2000 SF3 DP2, persons 25+. Miami-Dade County: 21.7%."
+   ],
+   [
+    2010,
+    22.2,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2010.DP02&g=1600000US1245000",
+    "ACS 2006-2010 5-year estimate (period average). Miami-Dade County: 26.2%; metro 28.7%."
+   ],
+   [
+    2020,
+    31.5,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2020.DP02&g=1600000US1245000",
+    "ACS 2016-2020 5-year estimate. Miami-Dade County: 30.7%; metro 33.0%."
+   ],
+   [
+    2024,
+    37.4,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2024.DP02&g=1600000US1245000",
+    "ACS 2020-2024 5-year estimate (latest 5-year). Miami-Dade County: 34.4%."
+   ],
+   [
+    2025,
+    43.9,
+    "https://data.census.gov/api/access/data/table?id=ACSDP1Y2025.DP02&g=1600000US1245000",
+    "ACS 2025 1-year estimate (latest 1-year): 168,737 of 384,033 persons 25+. Miami-Dade County: 39.2%; metro 40.4%. The city passed the county only in the late 2010s."
+   ]
+  ],
+  "housing_units": [
+   [
+    1940,
+    55271,
+    "https://archive.org/details/aah3435.1952.001.umich.edu/page/n486/mode/1up",
+    "'Total dwelling units, 1940' column of the County and City Data Book 1952, Miami city; page image. Dade County: 90,472."
+   ],
+   [
+    1950,
+    87532,
+    "https://archive.org/details/aah3435.1952.001.umich.edu/page/n486/mode/1up",
+    "Dwelling units, 1950 census, Miami city; 78,385 occupied. County and City Data Book 1952; page image. Dade County: 180,658 (154,462 occupied): the county had already built more homes outside the city than in it."
+   ],
+   [
+    1960,
+    120017,
+    "https://archive.org/details/dli.ernet.168689/page/n524/mode/1up",
+    "Housing units, 1960 census, Miami city (107,825 occupied; 51.3% in one-unit structures). County and City Data Book 1967, Table 4; page image."
+   ],
+   [
+    1970,
+    125278,
+    "https://www2.census.gov/library/publications/decennial/1970/housing-volume-1/38133699v1p11ch1.pdf",
+    "Total housing units, Miami city (124,910 year-round; 120,393 occupied). 1970 Census of Housing, HC(1)-A11 Florida, Table 1; scanned page read by eye. Dade County (Miami SMSA): 453,908 (428,026 occupied)."
+   ],
+   [
+    1980,
+    145762,
+    "https://archive.org/details/countycitydatabo00unit/page/n762/mode/1up",
+    "Total housing units, 1980 census, Miami city (145,064 year-round; 134,046 occupied). County and City Data Book 1983; page image. Dade County: 665,382 (609,830 occupied)."
+   ],
+   [
+    1990,
+    144550,
+    "https://www2.census.gov/library/publications/decennial/1990/ch-1/ch-1-11.pdf",
+    "1990 Census CH-1-11 (General Housing Characteristics, Florida), Table 1, Miami city; 130,252 occupied. Dade County: 771,288."
+   ],
+   [
+    2000,
+    148388,
+    "https://data.census.gov/api/access/data/table?id=DECENNIALSF12000.H003&g=1600000US1245000",
+    "Census 2000 SF1 H003; 134,198 occupied. Miami-Dade County: 852,278."
+   ],
+   [
+    2010,
+    183994,
+    "https://data.census.gov/api/access/data/table?id=DECENNIALSF12010.H1&g=1600000US1245000",
+    "Census 2010 SF1 H1; 158,317 occupied. Miami-Dade County: 989,435. The 2000s condominium boom added 35,606 units in the city."
+   ],
+   [
+    2020,
+    212146,
+    "https://data.census.gov/api/access/data/table?id=DECENNIALPL2020.H1&g=1600000US1245000",
+    "2020 Census H1; 187,379 occupied. Miami-Dade County: 1,074,685; metro 2,641,002."
+   ],
+   [
+    2024,
+    223826,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2024.DP04&g=1600000US1245000",
+    "ACS 2020-2024 5-year estimate (latest 5-year). Miami-Dade County: 1,094,983."
+   ],
+   [
+    2025,
+    252178,
+    "https://data.census.gov/api/access/data/table?id=ACSDP1Y2025.DP04&g=1600000US1245000",
+    "ACS 2025 1-year estimate (latest 1-year). Miami-Dade County: 1,125,223; metro 2,728,951."
+   ]
+  ],
+  "homeownership_pct": [
+   [
+    1940,
+    null,
+    "",
+    "Not extracted: the 1940 and earlier census volumes for Florida were not read for this item; the earliest confirmed figure is 1950."
+   ],
+   [
+    1950,
+    48.3,
+    "https://archive.org/details/aah3435.1952.001.umich.edu/page/n486/mode/1up",
+    "Owner-occupied share of occupied dwelling units, Miami city. County and City Data Book 1952; page image. Dade County: 53.9%."
+   ],
+   [
+    1960,
+    42.4,
+    "https://archive.org/details/dli.ernet.168689/page/n524/mode/1up",
+    "Owner-occupied share of occupied units, Miami city. County and City Data Book 1967, Table 4; page image."
+   ],
+   [
+    1970,
+    35.8,
+    "https://www2.census.gov/library/publications/decennial/1970/housing-volume-1/38133699v1p11ch1.pdf",
+    "Owner-occupied share of occupied units, Miami city. 1970 Census of Housing, HC(1)-A11 Florida, Table 1; scanned page read by eye. Dade County: 54.1%. Miami Beach: 20.5%."
+   ],
+   [
+    1980,
+    34.1,
+    "https://archive.org/details/countycitydatabo00unit/page/n763/mode/1up",
+    "Owner-occupied share of occupied units, Miami city. County and City Data Book 1983; page image. Dade County: 54.5%."
+   ],
+   [
+    1990,
+    33.1,
+    "https://www2.census.gov/library/publications/decennial/1990/ch-1/ch-1-11.pdf",
+    "1990 Census CH-1-11 Table 1, Miami city: percent of occupied units owner-occupied. Dade County: 54.3%."
+   ],
+   [
+    2000,
+    34.9,
+    "https://data.census.gov/api/access/data/table?id=DECENNIALSF12000.H004&g=1600000US1245000",
+    "Computed: 46,836 owner-occupied / 134,198 occupied (SF1 H004). Miami-Dade County: 449,325 / 776,774 = 57.8%."
+   ],
+   [
+    2010,
+    32.3,
+    "https://data.census.gov/api/access/data/table?id=DECENNIALSF12010.H4&g=1600000US1245000",
+    "Computed: 51,186 owner-occupied (34,453 with a mortgage + 16,733 free and clear) / 158,317 occupied (SF1 H4). Miami-Dade County: 483,874 / 867,352 = 55.8%."
+   ],
+   [
+    2020,
+    28.3,
+    "https://data.census.gov/api/access/data/table?id=DECENNIALDHC2020.H4&g=1600000US1245000",
+    "Computed: 53,107 owner-occupied / 187,379 occupied (DHC H4). ACS 2016-2020 gives 30.4%. Miami-Dade County: 491,139 / 967,414 = 50.8%."
+   ],
+   [
+    2024,
+    30.8,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2024.DP04&g=1600000US1245000",
+    "ACS 2020-2024 5-year estimate (latest 5-year). Miami-Dade County: 52.2%; metro 60.5%."
+   ],
+   [
+    2025,
+    35.4,
+    "https://data.census.gov/api/access/data/table?id=ACSDP1Y2025.DP04&g=1600000US1245000",
+    "ACS 2025 1-year estimate (latest 1-year): 76,858 of 216,823. Miami-Dade County: 52.4%; metro 60.4%."
+   ]
+  ],
+  "median_home_value_usd": [
+   [
+    1940,
+    null,
+    "",
+    "Not extracted: the 1940 and earlier census volumes for Florida were not read for this item; the earliest confirmed figure is 1950."
+   ],
+   [
+    1950,
+    10440,
+    "https://archive.org/details/aah3435.1952.001.umich.edu/page/n486/mode/1up",
+    "Median value of owner-occupied one-dwelling-unit nonfarm structures, 1950, Miami city. County and City Data Book 1952; page image. Dade County: $9,473."
+   ],
+   [
+    1960,
+    13100,
+    "https://archive.org/details/dli.ernet.168689/page/n524/mode/1up",
+    "Median value, owner-occupied units, Miami city, 1960. County and City Data Book 1967, Table 4; page image. Miami Beach: $32,600."
+   ],
+   [
+    1970,
+    16500,
+    "https://www2.census.gov/library/publications/decennial/1970/housing-volume-1/38133699v1p11ch1.pdf",
+    "Median value, owner-occupied units, Miami city. 1970 Census of Housing, HC(1)-A11 Florida, Table 1; scanned page read by eye. Dade County: $19,000. Miami Beach: $38,100."
+   ],
+   [
+    1980,
+    47500,
+    "https://archive.org/details/countycitydatabo00unit/page/n763/mode/1up",
+    "Median value, owner-occupied units, Miami city. County and City Data Book 1983; page image. Dade County: $57,200."
+   ],
+   [
+    1990,
+    78400,
+    "https://www2.census.gov/library/publications/decennial/1990/ch-1/ch-1-11.pdf",
+    "Median value, specified owner-occupied units. 1990 Census CH-1-11 Table 1, Miami city. Dade County: $85,300."
+   ],
+   [
+    2000,
+    120100,
+    "https://data.census.gov/api/access/data/table?id=DECENNIALDPSF32000.DP4&g=1600000US1245000",
+    "Median value, specified owner-occupied units. SF3 DP4. Miami-Dade County: $124,000."
+   ],
+   [
+    2010,
+    278600,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2010.DP04&g=1600000US1245000",
+    "ACS 2006-2010 5-year estimate (period average spanning the peak and the crash). Miami-Dade County: $269,600; metro $260,000."
+   ],
+   [
+    2020,
+    344300,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2020.DP04&g=1600000US1245000",
+    "ACS 2016-2020 5-year estimate. Miami-Dade County: $310,700; metro $298,400."
+   ],
+   [
+    2024,
+    518100,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2024.DP04&g=1600000US1245000",
+    "ACS 2020-2024 5-year estimate (latest 5-year). Miami-Dade County: $463,000; metro $443,300."
+   ],
+   [
+    2025,
+    648300,
+    "https://data.census.gov/api/access/data/table?id=ACSDP1Y2025.DP04&g=1600000US1245000",
+    "ACS 2025 1-year estimate (latest 1-year). Miami-Dade County: $568,700; metro $525,700."
+   ]
+  ],
+  "median_gross_rent_usd": [
+   [
+    1940,
+    null,
+    "",
+    "Not extracted: the 1940 and earlier census volumes for Florida were not read for this item; the earliest confirmed figure is 1950."
+   ],
+   [
+    1950,
+    51.43,
+    "https://archive.org/details/aah3435.1952.001.umich.edu/page/n486/mode/1up",
+    "Median gross monthly rent, renter-occupied nonfarm units, 1950, Miami city. The median CONTRACT rent was higher, $56.80, because the 1950 gross-rent figure leaves out the part of the rent paid for furniture and Miami had many furnished seasonal lets. County and City Data Book 1952; page image. Dade County: gross $56.46, contract $62.37."
+   ],
+   [
+    1960,
+    78,
+    "https://archive.org/details/dli.ernet.168689/page/n524/mode/1up",
+    "Median gross monthly rent, renter-occupied units, Miami city, 1960. County and City Data Book 1967, Table 4; page image. Miami Beach: $110."
+   ],
+   [
+    1970,
+    null,
+    "https://www2.census.gov/library/publications/decennial/1970/housing-volume-1/38133699v1p11ch1.pdf",
+    "Median GROSS rent not read (it is in the HC(1)-B volume). Found instead: median CONTRACT rent $100 for Miami city and $122 for Dade County (HC(1)-A11 Table 1); MEAN gross rent $116 city, $142 county (1970 population census Table 90, sample)."
+   ],
+   [
+    1980,
+    227,
+    "https://archive.org/details/countycitydatabo00unit/page/n763/mode/1up",
+    "Median gross rent, renter-occupied units (88,308), Miami city. County and City Data Book 1983; page image. Dade County: $272."
+   ],
+   [
+    1990,
+    404,
+    "https://www2.census.gov/library/publications/decennial/1990/cph-5/cph-5-11.pdf",
+    "Median gross rent, Miami city. CPH-5-11 Table 16; scanned page read by eye. Median contract rent $346 (CH-1-11). Dade County: gross $493, contract $419."
+   ],
+   [
+    2000,
+    535,
+    "https://data.census.gov/api/access/data/table?id=DECENNIALDPSF32000.DP4&g=1600000US1245000",
+    "SF3 DP4. Miami-Dade County: $647."
+   ],
+   [
+    2010,
+    875,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2010.DP04&g=1600000US1245000",
+    "ACS 2006-2010 5-year estimate (period average). Miami-Dade County: $1,004; metro $1,072."
+   ],
+   [
+    2020,
+    1242,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2020.DP04&g=1600000US1245000",
+    "ACS 2016-2020 5-year estimate. Miami-Dade County: $1,373; metro $1,408."
+   ],
+   [
+    2024,
+    1758,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2024.DP04&g=1600000US1245000",
+    "ACS 2020-2024 5-year estimate (latest 5-year). Miami-Dade County: $1,829; metro $1,869."
+   ],
+   [
+    2025,
+    2102,
+    "https://data.census.gov/api/access/data/table?id=ACSDP1Y2025.DP04&g=1600000US1245000",
+    "ACS 2025 1-year estimate (latest 1-year). Miami-Dade County: $2,143; metro $2,151."
+   ]
+  ],
+  "mean_commute_minutes": [
+   [
+    1940,
+    null,
+    "",
+    "Travel time to work was first asked in the 1980 census."
+   ],
+   [
+    1950,
+    null,
+    "",
+    "Travel time to work was first asked in the 1980 census."
+   ],
+   [
+    1960,
+    null,
+    "",
+    "Travel time was first asked in the 1980 census; no 1960 or 1970 figure exists."
+   ],
+   [
+    1970,
+    null,
+    "",
+    "Travel time was first asked in the 1980 census."
+   ],
+   [
+    1980,
+    null,
+    "https://archive.org/details/countycitydatabo00unit/page/n763/mode/1up",
+    "City travel time not found (the 1983 data book gives only how people travelled). Miami city 1980: 59.5% drove alone, 19.3% carpooled, 13.8% public transport. Dade County: 67.4%, 19.6%, 6.6%."
+   ],
+   [
+    1990,
+    null,
+    "https://www2.census.gov/library/publications/decennial/1990/cph-5/cph-5-11.pdf",
+    "City travel time not found in the reports read (CPH-5-11 Table 6 gives only the mode). Miami city 1990: 78.9% of 147,970 workers used a car, truck or van (18.0% in carpools), 12.9% public transport."
+   ],
+   [
+    2000,
+    28.1,
+    "https://data.census.gov/api/access/data/table?id=DECENNIALDPSF32000.DP3&g=1600000US1245000",
+    "Census 2000 SF3 DP3. City. Miami-Dade County: 30.1 minutes. Mode: 64.5% drove alone, 16.3% carpooled, 11.4% public transport, 3.7% walked."
+   ],
+   [
+    2010,
+    27.3,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2010.DP03&g=1600000US1245000",
+    "ACS 2006-2010 5-year estimate (period average). City. Miami-Dade County: 29.5; metro 27.5."
+   ],
+   [
+    2020,
+    28.6,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2020.DP03&g=1600000US1245000",
+    "ACS 2016-2020 5-year estimate. City. Miami-Dade County: 32.5; metro 29.9. Mode: 67.9% drove alone, 8.3% public transport, 7.4% worked from home."
+   ],
+   [
+    2024,
+    27.3,
+    "https://data.census.gov/api/access/data/table?id=ACSDP5Y2024.DP03&g=1600000US1245000",
+    "ACS 2020-2024 5-year estimate (latest 5-year). City. Miami-Dade County: 30.9; metro 29.3. Mode: 59.3% drove alone, 7.1% public transport, 16.0% worked from home."
+   ],
+   [
+    2025,
+    29.0,
+    "https://data.census.gov/api/access/data/table?id=ACSDP1Y2025.DP03&g=1600000US1245000",
+    "ACS 2025 1-year estimate (latest 1-year). City. Miami-Dade County: 32.9; metro 30.6."
+   ]
+  ],
+  "vehicles_registered": [
+   [
+    1930,
+    null,
+    "",
+    "Not found. No county registration series before 2018 was located online (the Florida Statistical Abstract and the old state Motor Vehicle Commissioner reports were not reachable). The County and City Data Book 1952 county table has no registration item."
+   ],
+   [
+    1950,
+    null,
+    "",
+    "Not found (see 1930)."
+   ],
+   [
+    1960,
+    null,
+    "",
+    "Not found (see 1930)."
+   ],
+   [
+    1970,
+    null,
+    "",
+    "Not found (see 1930)."
+   ],
+   [
+    1980,
+    null,
+    "",
+    "Not found (see 1930)."
+   ],
+   [
+    1990,
+    null,
+    "",
+    "Not found (see 1930)."
+   ],
+   [
+    2000,
+    null,
+    "",
+    "Registrations not found. Census 2000 (SF3 DP4) counts vehicles AVAILABLE to households instead - see the commute notes; the state's online county reports start in 2018."
+   ],
+   [
+    2010,
+    null,
+    "",
+    "Not found: the state's online county reports start in 2018."
+   ],
+   [
+    2018,
+    1917626,
+    "https://www.flhsmv.gov/pdf/vehicle-vesselreports/cvr_07_2018_ada.pdf",
+    "Miami-Dade County, Florida Highway Safety and Motor Vehicles 'Current Registered Vehicles' report, July 2018: autos and pickups 1,732,391 + heavy trucks 129,429 + motorcycles 47,867 + buses 7,939 (the four motor-vehicle classes added here; trailers, vessels, mobile homes and 'tools' left out)."
+   ],
+   [
+    2020,
+    1944561,
+    "https://www.flhsmv.gov/pdf/vehicle-vesselreports/cvr_01_2020_ada.pdf",
+    "Miami-Dade County, Florida Highway Safety and Motor Vehicles 'Current Registered Vehicles' report, January 2020: autos and pickups 1,770,191 + heavy trucks 116,056 + motorcycles 50,614 + buses 7,700 (the four motor-vehicle classes added here; trailers, vessels, mobile homes and 'tools' left out)."
+   ],
+   [
+    2022,
+    2026878,
+    "https://www.flhsmv.gov/pdf/vehicle-vesselreports/cvr_01_2022_ada.pdf",
+    "Miami-Dade County, Florida Highway Safety and Motor Vehicles 'Current Registered Vehicles' report, January 2022: autos and pickups 1,820,393 + heavy trucks 144,358 + motorcycles 54,920 + buses 7,207 (the four motor-vehicle classes added here; trailers, vessels, mobile homes and 'tools' left out)."
+   ],
+   [
+    2024,
+    2096658,
+    "https://www.flhsmv.gov/pdf/vehicle-vesselreports/cvr_01_2024_ada.pdf",
+    "Miami-Dade County, Florida Highway Safety and Motor Vehicles 'Current Registered Vehicles' report, data refreshed 7 January 2024: autos and pickups 1,875,517 + heavy trucks 147,866 + motorcycles 66,018 + buses 7,257 (the four motor-vehicle classes added here; trailers, vessels, mobile homes and 'tools' left out)."
+   ],
+   [
+    2025,
+    2153868,
+    "https://www.flhsmv.gov/pdf/vehicle-vesselreports/cvr_01_2025_ada.pdf",
+    "Miami-Dade County, Florida Highway Safety and Motor Vehicles 'Current Registered Vehicles' report, data refreshed 5 January 2025: autos and pickups 1,914,015 + heavy trucks 162,590 + motorcycles 70,127 + buses 7,136 (the four motor-vehicle classes added here; trailers, vessels, mobile homes and 'tools' left out)."
+   ],
+   [
+    2026,
+    2216405,
+    "https://www.flhsmv.gov/pdf/vehicle-vesselreports/12-2026_ADA.pdf",
+    "Miami-Dade County, Florida Highway Safety and Motor Vehicles 'Current Registered Vehicles' report, data refreshed 14 December 2026: autos and pickups 1,945,136 + heavy trucks 201,867 + motorcycles 62,033 + buses 7,369 (the four motor-vehicle classes added here; trailers, vessels, mobile homes and 'tools' left out)."
+   ]
+  ],
+  "county_series_before_2000": {
+   "note": "Dade County (the Miami Standard Metropolitan Area of the 1950-1980 censuses). Rows are [year, value, source]. Figures for 2000 on are in the notes of the city rows. Scanned sources were read by eye from page images.",
+   "population": [
+    [
+     1900,
+     4955,
+     "https://fcit.usf.edu/florida/docs/c/census/1900.htm"
+    ],
+    [
+     1950,
+     495084,
+     "https://archive.org/details/aah3435.1952.001.umich.edu/page/n155/mode/1up"
+    ],
+    [
+     1960,
+     935047,
+     "https://www2.census.gov/library/publications/decennial/1960/pc-s1-supplementary-reports/pc-s1-52.pdf"
+    ],
+    [
+     1970,
+     1267792,
+     "https://www2.census.gov/library/publications/decennial/1970/housing-volume-1/38133699v1p11ch1.pdf"
+    ],
+    [
+     1980,
+     1625781,
+     "https://archive.org/details/countycitydatabo00unit/page/n142/mode/1up"
+    ],
+    [
+     1990,
+     1937094,
+     "https://www2.census.gov/library/publications/decennial/1990/cp-1/cp-1-11-1.pdf"
+    ]
+   ],
+   "median_age": [
+    [
+     1950,
+     34.0,
+     "https://archive.org/details/aah3435.1952.001.umich.edu/page/n155/mode/1up"
+    ],
+    [
+     1960,
+     33.3,
+     "https://omb.report/icr/200903-0925-002/doc/11007401.pdf"
+    ],
+    [
+     1970,
+     34.1,
+     "https://omb.report/icr/200903-0925-002/doc/11007401.pdf"
+    ],
+    [
+     1980,
+     34.7,
+     "https://omb.report/icr/200903-0925-002/doc/11007401.pdf"
+    ],
+    [
+     1990,
+     34.2,
+     "https://www2.census.gov/library/publications/decennial/1990/cp-1/cp-1-11-1.pdf"
+    ]
+   ],
+   "household_size": [
+    [
+     1960,
+     2.98,
+     "https://omb.report/icr/200903-0925-002/doc/11007401.pdf"
+    ],
+    [
+     1970,
+     2.91,
+     "https://omb.report/icr/200903-0925-002/doc/11007401.pdf"
+    ],
+    [
+     1980,
+     2.62,
+     "https://omb.report/icr/200903-0925-002/doc/11007401.pdf"
+    ],
+    [
+     1990,
+     2.75,
+     "https://www2.census.gov/library/publications/decennial/1990/cp-1/cp-1-11-1.pdf"
+    ]
+   ],
+   "median_family_income_usd": [
+    [
+     1950,
+     3130,
+     "https://archive.org/details/aah3435.1952.001.umich.edu/page/n156/mode/1up"
+    ],
+    [
+     1970,
+     9245,
+     "https://www2.census.gov/library/publications/decennial/1970/population-volume-1/1970a_fl1-05.pdf"
+    ],
+    [
+     1980,
+     18642,
+     "https://archive.org/details/countycitydatabo00unit/page/n150/mode/1up"
+    ],
+    [
+     1990,
+     31113,
+     "https://www2.census.gov/library/publications/decennial/1990/cph-5/cph-5-11.pdf"
+    ]
+   ],
+   "median_household_income_usd": [
+    [
+     1980,
+     15571,
+     "https://archive.org/details/countycitydatabo00unit/page/n150/mode/1up"
+    ],
+    [
+     1990,
+     26909,
+     "https://www2.census.gov/library/publications/decennial/1990/cph-5/cph-5-11.pdf"
+    ]
+   ],
+   "poverty_pct": [
+    [
+     1970,
+     14.2,
+     "https://www2.census.gov/library/publications/decennial/1970/population-volume-1/1970a_fl1-05.pdf"
+    ],
+    [
+     1980,
+     15.0,
+     "https://archive.org/details/countycitydatabo00unit/page/n150/mode/1up"
+    ],
+    [
+     1990,
+     17.9,
+     "https://www2.census.gov/library/publications/decennial/1990/cph-5/cph-5-11.pdf"
+    ]
+   ],
+   "bachelors_pct": [
+    [
+     1960,
+     5.5,
+     "https://omb.report/icr/200903-0925-002/doc/11007401.pdf"
+    ],
+    [
+     1970,
+     11.1,
+     "https://omb.report/icr/200903-0925-002/doc/11007401.pdf"
+    ],
+    [
+     1980,
+     16.8,
+     "https://omb.report/icr/200903-0925-002/doc/11007401.pdf"
+    ],
+    [
+     1990,
+     18.8,
+     "https://www2.census.gov/library/publications/decennial/1990/cph-5/cph-5-11.pdf"
+    ]
+   ],
+   "housing_units": [
+    [
+     1940,
+     90472,
+     "https://archive.org/details/aah3435.1952.001.umich.edu/page/n158/mode/1up"
+    ],
+    [
+     1950,
+     180658,
+     "https://archive.org/details/aah3435.1952.001.umich.edu/page/n158/mode/1up"
+    ],
+    [
+     1970,
+     453908,
+     "https://www2.census.gov/library/publications/decennial/1970/housing-volume-1/38133699v1p11ch1.pdf"
+    ],
+    [
+     1980,
+     665382,
+     "https://archive.org/details/countycitydatabo00unit/page/n146/mode/1up"
+    ],
+    [
+     1990,
+     771288,
+     "https://www2.census.gov/library/publications/decennial/1990/ch-1/ch-1-11.pdf"
+    ]
+   ],
+   "homeownership_pct": [
+    [
+     1950,
+     53.9,
+     "https://archive.org/details/aah3435.1952.001.umich.edu/page/n158/mode/1up"
+    ],
+    [
+     1970,
+     54.1,
+     "https://www2.census.gov/library/publications/decennial/1970/housing-volume-1/38133699v1p11ch1.pdf"
+    ],
+    [
+     1980,
+     54.5,
+     "https://archive.org/details/countycitydatabo00unit/page/n147/mode/1up"
+    ],
+    [
+     1990,
+     54.3,
+     "https://www2.census.gov/library/publications/decennial/1990/ch-1/ch-1-11.pdf"
+    ]
+   ],
+   "median_home_value_usd": [
+    [
+     1950,
+     9473,
+     "https://archive.org/details/aah3435.1952.001.umich.edu/page/n158/mode/1up"
+    ],
+    [
+     1970,
+     19000,
+     "https://www2.census.gov/library/publications/decennial/1970/housing-volume-1/38133699v1p11ch1.pdf"
+    ],
+    [
+     1980,
+     57200,
+     "https://archive.org/details/countycitydatabo00unit/page/n147/mode/1up"
+    ],
+    [
+     1990,
+     85300,
+     "https://www2.census.gov/library/publications/decennial/1990/ch-1/ch-1-11.pdf"
+    ]
+   ],
+   "median_gross_rent_usd": [
+    [
+     1950,
+     56.46,
+     "https://archive.org/details/aah3435.1952.001.umich.edu/page/n158/mode/1up"
+    ],
+    [
+     1980,
+     272,
+     "https://archive.org/details/countycitydatabo00unit/page/n147/mode/1up"
+    ],
+    [
+     1990,
+     493,
+     "https://www2.census.gov/library/publications/decennial/1990/cph-5/cph-5-11.pdf"
+    ]
+   ],
+   "not_confirmed": "1960 county income, poverty and housing; 1970 county median gross rent (contract rent was $122); 1950-1970 county household income (family income only)."
+  }
+ },
+ "migration_waves": [
+  {
+   "id": "bahamians",
+   "years": "1880s-1920s",
+   "title": "Bahamians who built early Miami and Coconut Grove",
+   "summary": "Black Bahamians were on Biscayne Bay before the railway: from the 1880s they worked at the inn and the farms of Coconut Grove and knew how to build with the local coral rock and farm its thin soil. After 1896 many more crossed from Nassau and the out islands, some to stay in Colored Town (Overtown), Coconut Grove and Lemon City, others for a season of farm or building work before going home. For its first generation Miami had a larger share of foreign-born Black residents than almost any American city, and the foreign-born share of the whole city only fell when the 1920s boom brought in tens of thousands of native-born Americans.",
+   "numbers": "Of the 368 men who voted on incorporation in July 1896, 162 were Black (George 1978). Miami city in 1920: 29,571 people, 9,270 of them Black (Census Working Paper 76) and 7,398 foreign-born, 25.0% of the city (Working Paper 29); by 1930 the foreign-born share was 12.4%. A museum summary citing Marvin Dunn's 'Black Miami in the Twentieth Century' says islanders, mostly Bahamian, were 52% of Miami's Black community in 1920 and that up to 400 Bahamian seasonal farm workers came at a time. An encyclopedia summary (citing Conlin 2018) puts Bahamian migration to all of Florida at 10,000 to 12,000 between 1900 and 1920.",
+   "sources": [
+    "https://media.bahaiteachings.org/2018/08/Colored_Town_Florida_Historical_Quarterly_1978.pdf",
+    "https://www2.census.gov/library/working-papers/2005/demo/pop-twps0076/fltab.xls",
+    "https://www2.census.gov/library/working-papers/1999/demo/pop-twps0029/table22.xlsx",
+    "https://vizcaya.org/fr/beyond-vizcaya/the-great-freeze-copy-2/",
+    "https://en.wikipedia.org/wiki/Bahamian_Americans",
+    "https://stars.library.ucf.edu/fhq/vol65/iss3/3"
+   ],
+   "not_confirmed": "The exact count of Bahamian-born residents in 1910 and 1920: the standard source, Raymond Mohl's 'Black Immigrants: Bahamians in Early Twentieth-Century Miami' (Florida Historical Quarterly 65:3, at the last source URL), refused automated download and was not read, so the 52% share rests on a secondary citation. No 1900 race or birthplace count for the town was confirmed."
+  },
+  {
+   "id": "railway_southerners",
+   "years": "1896-1920",
+   "title": "Black and white Southerners of the railway years",
+   "summary": "Flagler's Florida East Coast Railway reached the Miami River in April 1896 and the town was incorporated three months later. The people who followed the line south were overwhelmingly Southern: white merchants, clerks and growers from north Florida and Georgia, and Black labourers who cleared the hammock, graded the streets and built the Royal Palm Hotel, then stayed on in the segregated quarter west of the tracks. Black residents voted at the incorporation meeting and were shut out of politics within a few years by the white primary and the poll tax.",
+   "numbers": "Dade County: 861 people in 1890, 4,955 in 1900, 11,933 in 1910, 42,753 in 1920 (the county lost Palm Beach in 1909 and Broward in 1915). Miami city: 1,681 in 1900; 5,471 in 1910 (3,209 white, 2,258 Black, 41.3%); 29,571 in 1920 (20,269 white, 9,270 Black, 31.3%). Paul George puts Black Miami at 25 to 40 per cent of the city through its first generation.",
+   "sources": [
+    "https://fcit.usf.edu/florida/docs/c/census/Miami-Dade.htm",
+    "https://www2.census.gov/library/working-papers/2005/demo/pop-twps0076/fltab.xls",
+    "https://media.bahaiteachings.org/2018/08/Colored_Town_Florida_Historical_Quarterly_1978.pdf"
+   ],
+   "not_confirmed": "Where the newcomers were born (the state-of-birth tables of the 1900-1920 censuses were not read), and how many railway construction workers stayed."
+  },
+  {
+   "id": "boom_1920s",
+   "years": "1920-1926",
+   "title": "The 1920s land-boom arrivals",
+   "summary": "The Florida land boom turned a town into a city in half a decade. Northerners and Midwesterners came by train and by the new Dixie Highway to sell lots, build and speculate; Coral Gables, Miami Shores, Hialeah and Opa-locka were laid out, Miami Beach filled in, and the city annexed its neighbours in 1925. The boom broke in 1926 with a freight embargo, falling prices and the September hurricane, but most of the people stayed.",
+   "numbers": "Miami city 29,571 (1920) to 110,637 (1930); Dade County 42,753 to 142,955. White residents 20,269 to 85,468; Black residents 9,270 to 25,116. The foreign-born share halved, 25.0% to 12.4%, as native-born Americans poured in. Dwelling units in the city reached 55,271 by 1940. The Encyclopaedia Judaica entry counts about 3,500 Jews in Miami at the 1925 peak and says the city's population then passed 130,000.",
+   "sources": [
+    "https://www2.census.gov/library/working-papers/2005/demo/pop-twps0076/fltab.xls",
+    "https://fcit.usf.edu/florida/docs/c/census/Miami-Dade.htm",
+    "https://www2.census.gov/library/working-papers/1999/demo/pop-twps0029/table22.xlsx",
+    "https://www.jewishvirtuallibrary.org/miami-dade-county",
+    "https://archive.org/details/aah3435.1952.001.umich.edu/page/n486/mode/1up"
+   ],
+   "not_confirmed": "The 1925 Florida state census figure for Miami was not confirmed (the scanned state census was not read); the 130,000 boom-peak figure is from a tertiary source and is higher than the 1930 federal count, so treat it as a claim about the peak, not a census. No sourced count of people who left after the 1926 crash."
+  },
+  {
+   "id": "retirees_and_jewish_miami_beach",
+   "years": "1930s-1970s",
+   "title": "Northern retirees and the Jewish community of Miami Beach",
+   "summary": "Through the Depression the small Art Deco hotels and apartment houses of South Beach filled each winter with working- and middle-class visitors from New York, many of them Jewish, although much of the island still advertised itself as restricted until Florida outlawed the practice in 1949. After the war the winter visitors became residents: pensioners on Social Security, garment workers and shopkeepers from the Northeast, later Holocaust survivors and, after 1959, Cuban Jews. By 1970 nearly half of Miami Beach's residents were 65 or older, and it was the retirees' departure and deaths in the 1980s that emptied South Beach before its revival.",
+   "numbers": "Jews in Miami: about 4,500 in the 1930s; 29,325 in Dade County in the mid-1940s, nearly half on Miami Beach; 55,000 of the county's 495,000 in 1950, with about 650 more arriving each month from 1950 to 1955; about 80% of Miami Beach in the 1970s; a peak of 230,000 in Greater Miami in 1980, 209,000 in 1985 and about 121,000 in 2005 (Encyclopaedia Judaica entry). Miami Beach had 28,012 residents in 1940; in 1960 it had 63,145, a median age of 54.0, 28.2% aged 65 or over and 32.9% foreign-born (County and City Data Book 1967); in 1970 87,072 residents, 48.7% aged 65 or over and 1.88 persons per household (1970 census, Table 16). The City of Miami was 12.7% aged 65 or over in 1960, 14.5% in 1970 and 17.0% in 1980.",
+   "sources": [
+    "https://www.jewishvirtuallibrary.org/miami-dade-county",
+    "https://archive.org/details/dli.ernet.168689/page/n522/mode/1up",
+    "https://www2.census.gov/library/publications/decennial/1970/population-volume-1/1970a_fl1-02.pdf",
+    "https://archive.org/details/countycitydatabo00unit/page/n760/mode/1up",
+    "https://www.jta.org/archive/as-overall-community-shrinks-jewish-miami-has-a-foreign-face"
+   ],
+   "not_confirmed": "The peak of the Jewish population: the Encyclopaedia Judaica entry says 230,000 in 1980, while news reports of Ira Sheskin's surveys give a 1975 peak of 248,000 in one story and 218,500 in another; the survey reports themselves were not read. No sourced count of non-Jewish retirees or of annual winter residents."
+  },
+  {
+   "id": "ww2_servicemen",
+   "years": "1942-1950s",
+   "title": "Servicemen who trained here and came back",
+   "summary": "From February 1942 the Army Air Forces turned Miami Beach into a training camp, leasing hotels and apartment houses as barracks and drilling recruits on the golf courses and the beach; the Navy ran a submarine-chaser school from the Miami waterfront and Pan American's base trained aircrews. Hundreds of thousands of young men and women saw South Florida in winter, and the common account is that many came back with the GI Bill and a veterans' mortgage, filling new subdivisions in the unincorporated county, Hialeah, North Miami and Coral Gables and the classrooms of the University of Miami.",
+   "numbers": "The state museum's account: 300 hotels and apartment buildings taken over, nearly half a million trainees during the war and 78,000 housed at one time. The City of Miami Beach's own exhibit says more than 600,000. Local histories add that a quarter of the Army Air Forces' officers and a fifth of its enlisted men trained there. What the census shows afterwards: Miami city 172,172 (1940) to 249,276 (1950), up 44.8%; Dade County 267,739 to 495,084, up 84.9%; the county's dwelling units doubled from 90,472 to 180,658, more than half of the new ones outside the city.",
+   "sources": [
+    "https://www.museumoffloridahistory.com/explore/exhibits/permanent-exhibits/world-war-ii/historical-sites/southeast-listing/miami-beach-hotels/",
+    "https://www.miamibeachfl.gov/galeria/ww2-in-miami-beach/",
+    "https://flashbackmiami.com/2015/02/25/miami-beach-wartime-training-center/",
+    "https://archive.org/details/aah3435.1952.001.umich.edu/page/n483/mode/1up",
+    "https://archive.org/details/aah3435.1952.001.umich.edu/page/n158/mode/1up",
+    "https://fcit.usf.edu/florida/docs/c/census/Miami-Dade.htm"
+   ],
+   "not_confirmed": "No count was found of veterans who had trained in Miami and later settled there: the link between wartime training and post-war growth is the standard account, not a measured figure. The trainee total is disputed (nearly 500,000 versus more than 600,000); the state museum's figure is used here."
+  },
+  {
+   "id": "cuban_exiles_1959_1962",
+   "years": "1959-1962",
+   "title": "The first Cuban exiles",
+   "summary": "The first to leave after the revolution were officials of the old government, then landowners, managers, doctors, lawyers and shopkeepers as businesses were nationalised. They flew to Miami on scheduled flights expecting to go home soon, rented in the fading neighbourhood around SW 8th Street that became Little Havana, and took whatever work there was. Washington opened the Cuban Refugee Emergency Center in December 1960 (in the old Miami News tower, the 'Freedom Tower', from 1962) and paid for relief, schooling, retraining and resettlement in other states. The flights stopped with the missile crisis of October 1962.",
+   "numbers": "About 10,000 Cubans lived in Miami around 1958 (Levine and Asis, 'Cuban Miami', as cited). The Congressional Research Service puts the peak year's exodus at about 78,000 in 1962; one encyclopedia (Powell 2005, as cited) has about 200,000 reaching South Florida in the first years, another says nearly 250,000 had arrived in the United States by October 1962. Dade County's planners estimate 50,000 Hispanic residents in 1960 (5.3%). In the April 1960 census the City of Miami was 16.9% foreign-born (49,246 people). By 1980 the refugee program had resettled about 304,000 Cubans, some 60% of those it processed, outside Miami in 38 states.",
+   "sources": [
+    "https://www.everycrsreport.com/reports/R40566.html",
+    "https://en.wikipedia.org/wiki/Cuban_migration_to_Miami",
+    "https://en.wikipedia.org/wiki/Cuban_exodus",
+    "https://omb.report/icr/200903-0925-002/doc/11007401.pdf",
+    "https://www2.census.gov/library/working-papers/1999/demo/pop-twps0029/table22.xlsx",
+    "https://scholar.library.miami.edu/digital/exhibits/show/freedom/resettlement",
+    "https://www.archives.gov/research/immigration/cuban-refugee-program"
+   ],
+   "not_confirmed": "The total for 1959-1962: sources give about 200,000, nearly 250,000, and (one summary) 119,922; the Cuban Refugee Program's own registration counts (Social Security Bulletin, March 1962; National Archives Record Group 363) could not be opened. There was no census count of Cubans in Miami in 1960: the question was not asked."
+  },
+  {
+   "id": "operation_pedro_pan",
+   "years": "1960-1962",
+   "title": "Operation Pedro Pan",
+   "summary": "Parents who feared for their children under the new government sent them ahead alone on commercial flights with visa waivers arranged through the Catholic Welfare Bureau of Miami and Father Bryan Walsh. About half were met at the airport by relatives or friends; the rest went to the Bureau's camps and shelters in the county - Camp Matecumbe, Florida City, the St. Raphael home and the old Marine barracks at Opa-locka - and on to foster homes and orphanages across the country, most rejoining their parents when the Freedom Flights began.",
+   "numbers": "14,048 unaccompanied children between 26 December 1960 and 23 October 1962; about 7,000 taken into the Catholic Welfare Bureau's care; close to 90% of those still in care reunited with their parents by June 1966 (Operation Pedro Pan Group).",
+   "sources": [
+    "https://www.pedropan.org/history",
+    "https://scholar.library.miami.edu/digital/exhibits/show/freedom/resettlement",
+    "https://en.wikipedia.org/wiki/Operation_Peter_Pan"
+   ],
+   "not_confirmed": "How many states the children were sent to (the group's own pages say 30, 35 and 48 in different places), and reunion figures for the half who went to relatives."
+  },
+  {
+   "id": "freedom_flights",
+   "years": "1965-1973",
+   "title": "Camarioca and the Freedom Flights",
+   "summary": "In autumn 1965 Castro opened the port of Camarioca to exiles who came by boat for their relatives; the two governments replaced the boatlift with an airlift from Varadero to Miami, two flights a day, five days a week, giving priority to close relatives of people already in the United States. The passengers were more middle- and working-class than the first exiles and more of them stayed in Miami, where there were now Cuban employers, clinics, schools and banks. The Cuban Adjustment Act of 1966 let them become residents after a year. This is the wave that made Miami a Spanish-speaking city, Hialeah a Cuban one, and sent the older white population north.",
+   "numbers": "First flight 1 December 1965, last 6 April 1973. Passenger totals differ: 265,297 in the Miami Herald's database of the passenger lists, 297,318 on 3,048 flights in the Columbia History of Latinos (both as cited). The Camarioca boatlift before it brought about 5,000 people on about 160 boats. The federal cost is given as about $12 million. Census: Dade County's Hispanic population rose from an estimated 50,000 in 1960 to 299,065 in 1970 (23.6%) and 580,994 in 1980 (35.7%); the City of Miami went from 16.9% foreign-born in 1960 to 41.8% in 1970 (140,207 people) and 53.7% in 1980, and was 45.4% Hispanic in 1970 (151,914, sample count) and 55.9% in 1980 (194,037).",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Freedom_Flights",
+    "https://en.wikipedia.org/wiki/Cuban_exodus",
+    "https://www.everycrsreport.com/reports/R40566.html",
+    "https://omb.report/icr/200903-0925-002/doc/11007401.pdf",
+    "https://www2.census.gov/library/working-papers/1999/demo/pop-twps0029/table22.xlsx",
+    "https://www2.census.gov/library/working-papers/2005/demo/pop-twps0076/fltab.xls"
+   ],
+   "not_confirmed": "The exact passenger total: 265,297 is used here because it comes from the passenger lists, but 297,318 and 'about 260,000' also circulate and the Cuban Refugee Program's own count was not seen. How many airlift arrivals stayed in Dade County rather than being resettled."
+  },
+  {
+   "id": "mariel_1980",
+   "years": "1980",
+   "title": "The Mariel boatlift",
+   "summary": "After thousands of Cubans crowded into the Peruvian embassy in Havana, Castro announced that anyone could leave from the port of Mariel, and Miami Cubans chartered everything that floated to fetch relatives. Boat captains were made to carry strangers too, including people released from prisons and hospitals. The arrivals were younger, poorer, more often Black and more often single men than earlier Cubans. Processing spilled into the Orange Bowl and a tent city under I-95; about half the newcomers settled in Miami, concentrated in Little Havana, South Beach and Hialeah. The boatlift, the Haitian landings and the Liberty City riot all fell in the same spring, and in November county voters passed an anti-bilingual ordinance.",
+   "numbers": "About 125,000 Cubans and about 25,000 Haitians reached South Florida over roughly six months from April 1980 (Congressional Research Service); about 1,700 boats. David Card's 1990 study, as cited, found that about half settled in Miami and that the city's labour force grew by 7%. Dade County's net migration in the year to March 1981 was 100,443, the highest of any year from 1960 to 2000, and was followed by net losses of 1,003 and 10,985 in the next two years (county planning department). Because census day was 1 April 1980, the 1980 census (county 1,625,781; 580,994 Hispanic) does not include them; by 1990 the county had 953,407 Hispanic residents, 49.2%. One cited classification counts 2,746 arrivals (2.2%) as serious or violent criminals.",
+   "sources": [
+    "https://www.everycrsreport.com/reports/R40566.html",
+    "https://www.everycrsreport.com/reports/RS21349.html",
+    "https://en.wikipedia.org/wiki/Mariel_boatlift",
+    "https://omb.report/icr/200903-0925-002/doc/11007401.pdf",
+    "https://www2.census.gov/library/publications/decennial/1990/cp-1/cp-1-11-1.pdf"
+   ],
+   "not_confirmed": "The exact total (124,779 and 125,266 also appear in the literature; only 'about 125,000' was confirmed here), Card's paper itself (the NBER page refused automated access, so the 7% is taken from a secondary citation), and the numbers housed at the Orange Bowl and the tent city."
+  },
+  {
+   "id": "balseros_1994",
+   "years": "1994-1995",
+   "title": "The 1994 rafters",
+   "summary": "With the Soviet subsidy gone and Havana rioting in August 1994, Castro again let people leave, this time on rafts and inner tubes. The United States stopped admitting those picked up at sea and held them at Guantanamo and in Panama; the accords of September 1994 and May 1995 ended the crisis, admitted most of the detainees, promised a floor of legal visas each year and set the 'wet foot, dry foot' rule that lasted until January 2017. From then on Cuban migration to Miami was a steady flow rather than a single wave, by visa lottery, family petition, smuggler's speedboat and, later, the land border.",
+   "numbers": "Almost 40,000 Cubans were intercepted by the Coast Guard or Border Patrol in 1994, a post-Mariel high; about 33,000 were encamped at Guantanamo by May 1995; the accords set a minimum of 20,000 immigrant visas a year (Congressional Research Service). An encyclopedia summary counts more than 35,000 rafters in all, about 5,000 before August, and 3,676 interceptions in 1993. Census 2000 found 525,841 Cuban-born residents in Miami-Dade County and 650,601 people of Cuban origin; the City of Miami had 109,855 Cuban-born residents.",
+   "sources": [
+    "https://www.everycrsreport.com/reports/R40566.html",
+    "https://en.wikipedia.org/wiki/1994_Cuban_rafter_crisis",
+    "https://data.census.gov/api/access/data/table?id=DECENNIALSF32000.PCT019&g=0500000US12086",
+    "https://data.census.gov/api/access/data/table?id=DECENNIALSF12000.PCT011&g=0500000US12086"
+   ],
+   "not_confirmed": "How many of the Guantanamo detainees settled in Miami-Dade; the '35,000' and 'almost 40,000' totals count slightly different things (rafters who left versus all interceptions that year)."
+  },
+  {
+   "id": "haitians",
+   "years": "1972-present",
+   "title": "Haitians",
+   "summary": "Haitians fleeing the Duvalier dictatorship began landing in South Florida by sailboat in the 1970s and, unlike Cubans, were treated as economic migrants: held at the Krome camp, denied asylum and, from 1981, intercepted at sea. Those who stayed settled in Lemon City and Edison, which became Little Haiti, and later moved north into North Miami, North Miami Beach and Miami Gardens. Further surges followed the 1991 coup against Aristide, the 2010 earthquake and the collapse of public order in the 2020s.",
+   "numbers": "About 25,000 Haitians arrived by boat during the 1980 boatlift months; 22,940 were interdicted at sea from 1981 to 1990, of whom the immigration service judged 11 qualified to apply for asylum; about 10,490 were paroled in after screening at Guantanamo following the 1991 coup (Congressional Research Service). Census 2000 counted 71,054 Haitian-born residents in Miami-Dade County and 14,103 in the City of Miami; the 2020-2024 survey 74,691 in the county and 233,960 in the three-county metropolitan area, most of them by then in Broward and Palm Beach. Temporary Protected Status was granted after the January 2010 earthquake.",
+   "sources": [
+    "https://www.everycrsreport.com/reports/RS21349.html",
+    "https://data.census.gov/api/access/data/table?id=DECENNIALSF32000.PCT019&g=0500000US12086",
+    "https://data.census.gov/api/access/data/table?id=DECENNIALSF32000.PCT019&g=1600000US1245000",
+    "https://data.census.gov/api/access/data/table?id=ACSDT5Y2024.B05006&g=0500000US12086",
+    "https://data.census.gov/api/access/data/table?id=ACSDT5Y2024.B05006&g=310XX00US33100",
+    "https://en.wikipedia.org/wiki/Haitian_Americans"
+   ],
+   "not_confirmed": "Arrivals in the 1970s: no sourced count was found (an unsourced encyclopedia line claiming 200,000 landings in 1972-1977 was rejected as implausible against the census). The date of the first boat (usually given as December 1972) and the population of Little Haiti at its height were not confirmed."
+  },
+  {
+   "id": "nicaraguans",
+   "years": "1979-1990s",
+   "title": "Nicaraguans",
+   "summary": "The Sandinista victory of 1979 sent a first, well-off group of Nicaraguans to Miami, much as 1959 had sent Cubans; the contra war, conscription, Hurricane Joan and economic collapse sent far more in the later 1980s, many overland through Mexico and Texas. They settled in Sweetwater and Fontainebleau in the west of the county - 'Little Managua' - and in East Little Havana, in a legal limbo that lasted until the 1997 relief act let most become residents.",
+   "numbers": "Dade County residents of Nicaraguan origin: an estimated 7,000 in 1980, 74,244 in the 1990 census, 69,257 in 2000 (county planning department); 105,495 in 2010 and 115,910 in the 2020-2024 survey. Born in Nicaragua: 86,108 in the county and 26,026 in the City of Miami in 2000; 79,417 in the county in 2020-2024. The City of Miami had 28,618 residents of Nicaraguan origin in 2010. A 1990 newspaper report put the community at more than 100,000, above the census count. Sweetwater was 23% Nicaraguan in 2010 (as cited).",
+   "sources": [
+    "https://omb.report/icr/200903-0925-002/doc/11007401.pdf",
+    "https://data.census.gov/api/access/data/table?id=DECENNIALSF12010.PCT11&g=0500000US12086",
+    "https://data.census.gov/api/access/data/table?id=ACSDT5Y2024.B03001&g=0500000US12086",
+    "https://data.census.gov/api/access/data/table?id=DECENNIALSF32000.PCT019&g=0500000US12086",
+    "https://data.census.gov/api/access/data/table?id=ACSDT5Y2024.B05006&g=0500000US12086",
+    "https://www.csmonitor.com/1990/0425/acom.html",
+    "https://en.wikipedia.org/wiki/Nicaraguan_Americans"
+   ],
+   "not_confirmed": "The peak inflow of 1988-1989: web summaries quote an immigration-service estimate of up to 300 arrivals a week settling in Dade County from mid-1988, but the original could not be traced. The 2000 origin count (69,257) is lower than the 2000 count of people born in Nicaragua (86,108) because many wrote only 'Hispanic' on the census form."
+  },
+  {
+   "id": "south_americans",
+   "years": "1990s-present",
+   "title": "Colombians, Venezuelans and other South Americans",
+   "summary": "Colombians came through the drug-war and guerrilla violence of the 1980s and 1990s and the recession of 1999; Venezuelans in three widening circles after Chavez took office - oil-company professionals after the 2002-2003 strike, the middle class in the 2010s, and after 2017 people with little money at all. Peruvians, Argentines after the 2001 crash, Ecuadorians and Brazilians came too. They settled less in the old city than in the western and northern suburbs - Kendall, Doral ('Doralzuela'), Fontainebleau, Aventura - and across the line in Weston.",
+   "numbers": "Miami-Dade residents of Colombian origin: an estimated 19,000 in 1980, 53,582 in 1990, 70,066 in 2000, 114,701 in 2010, 143,214 in 2020-2024 and 153,053 in the 2025 one-year survey. Venezuelan origin: 21,593 in 2000, 46,851 in 2010, 135,906 in 2020-2024, 145,688 in 2025. Born in Venezuela: 25,376 in 2000, 119,447 in 2020-2024; born in Colombia: 81,377 and 105,537; born in Peru: 27,823 in 2000. In the City of Miami itself the numbers stay small: 5,784 Colombians and 1,959 Venezuelans in 2000, 12,966 and 5,770 in 2010.",
+   "sources": [
+    "https://omb.report/icr/200903-0925-002/doc/11007401.pdf",
+    "https://data.census.gov/api/access/data/table?id=DECENNIALSF12000.PCT011&g=0500000US12086",
+    "https://data.census.gov/api/access/data/table?id=DECENNIALSF12010.PCT11&g=0500000US12086",
+    "https://data.census.gov/api/access/data/table?id=ACSDT5Y2024.B03001&g=0500000US12086",
+    "https://data.census.gov/api/access/data/table?id=ACSDT1Y2025.B03001&g=0500000US12086",
+    "https://data.census.gov/api/access/data/table?id=DECENNIALSF32000.PCT019&g=0500000US12086",
+    "https://data.census.gov/api/access/data/table?id=ACSDT5Y2024.B05006&g=0500000US12086"
+   ],
+   "not_confirmed": "Year-by-year arrivals, and how many came on tourist or investor visas and stayed. The 2000 census origin counts understate South Americans who wrote only 'Hispanic'."
+  },
+  {
+   "id": "anglo_out_migration",
+   "years": "1970s-1990s",
+   "title": "The Anglo out-migration",
+   "summary": "Non-Hispanic whites stopped growing in number in Dade County in the 1970s and then left in large numbers: north to Broward and Palm Beach counties, to Central Florida and out of the state. Retirees who died or moved were not replaced, and families cited schools, crime, the 1980 riot and boatlift, and a city that now did its business in Spanish. The 1980 anti-bilingual vote and the bumper sticker asking the last American to bring the flag belong to these years. Black non-Hispanic residents did not leave in the same way; their numbers kept rising with Caribbean immigration.",
+   "numbers": "Dade County's 'white and other non-Hispanic' population (county planning department, from the censuses): 782,358 in 1970 (61.7%), 773,038 in 1980 (47.6%), 614,066 in 1990 (31.7%), 534,485 in 2000. Non-Hispanic whites alone: 585,607 in 1990 (30.2%), 465,772 in 2000, 383,551 in 2010, 361,517 in 2020 (13.4%). In the City of Miami: 110,145 in 1970 (a sample figure), 67,249 in 1980, 43,752 in 1990, 42,897 in 2000, then a return to 47,622 in 2010 and 61,829 in 2020 as downtown and Brickell filled with towers. Movers into the county from New York fell from 71,700 in 1975-1980 to 43,300 in 1985-1990 and 27,584 in 1995-2000.",
+   "sources": [
+    "https://omb.report/icr/200903-0925-002/doc/11007401.pdf",
+    "https://www2.census.gov/library/publications/decennial/1990/cp-1/cp-1-11-1.pdf",
+    "https://www2.census.gov/library/working-papers/2005/demo/pop-twps0076/fltab.xls",
+    "https://data.census.gov/api/access/data/table?id=DECENNIALSF12000.P004&g=0500000US12086",
+    "https://data.census.gov/api/access/data/table?id=DECENNIALSF12010.P5&g=0500000US12086",
+    "https://data.census.gov/api/access/data/table?id=DECENNIALPL2020.P2&g=0500000US12086"
+   ],
+   "not_confirmed": "How many of the leavers went to Broward County (the county-to-county flow tables were not read), and how much of the fall was deaths of elderly residents rather than moves. The 1970 city figure comes from the census sample and two samples disagree (110,145 and 117,260)."
+  },
+  {
+   "id": "puerto_ricans",
+   "years": "1940s-present",
+   "title": "Puerto Ricans",
+   "summary": "Puerto Ricans, citizens who needed no visa, came from the island and from New York from the 1940s: wealthy families to Brickell, farm workers to the south of the county, and working families to Wynwood beside the garment district, which was 'Little San Juan' before it was a gallery quarter. The clothing factories closed in the 1980s and the community thinned; since the 1990s Puerto Rican migration to Florida has gone mostly to Orlando and Tampa, and Miami-Dade's Puerto Rican population has been flat or falling.",
+   "numbers": "More than 17,000 Puerto Ricans in Dade County in 1970 (as reported from the census); Puerto Rican ancestry or origin 44,656 in 1980, 68,634 in 1990, 80,327 in 2000 (county planning department), 92,358 in 2010, 83,738 in 2020-2024 and 75,018 in the 2025 one-year survey. City of Miami: 10,257 in 2000, 12,789 in 2010. A local historian (Victor Vasquez, as reported) says Puerto Rican women were 40% of the garment-factory workforce.",
+   "sources": [
+    "https://www.nbcmiami.com/news/local/whats-now-wynwood-used-to-be-little-san-juan-heres-a-look-back/3135133/",
+    "https://omb.report/icr/200903-0925-002/doc/11007401.pdf",
+    "https://data.census.gov/api/access/data/table?id=DECENNIALSF12000.PCT011&g=0500000US12086",
+    "https://data.census.gov/api/access/data/table?id=DECENNIALSF12010.PCT11&g=0500000US12086",
+    "https://data.census.gov/api/access/data/table?id=ACSDT5Y2024.B03001&g=0500000US12086",
+    "https://data.census.gov/api/access/data/table?id=ACSDT1Y2025.B03001&g=0500000US12086",
+    "https://theculturetrip.com/north-america/usa/florida/articles/a-brief-history-of-the-puerto-rican-community-in-miami-fl"
+   ],
+   "not_confirmed": "The 1950s: one travel article gives 3,000 Puerto Ricans in Miami in 1953 without a source; no census count before 1970 was confirmed."
+  },
+  {
+   "id": "black_southerners_and_county_spread",
+   "years": "1930-1970",
+   "title": "Black Southerners, and the move out of Overtown",
+   "summary": "Black migration from Georgia, north Florida, Alabama and the Carolinas continued for decades after the railway years, drawn by hotel, port and building work. Hemmed into Overtown, Coconut Grove and a few other districts by custom and zoning, the population spilled first into the public housing of Liberty Square (1937) and then, when the expressways were cut through Overtown in the 1960s, into Liberty City, Brownsville, Opa-locka and Carol City in the unincorporated north-west.",
+   "numbers": "Black residents of Miami city: 25,116 in 1930, 36,857 in 1940, 40,262 in 1950, 65,213 in 1960, 76,156 in 1970, 87,110 in 1980. Dade County: 64,947 in 1950 and 137,299 in 1960, a rise of 111.4%, so that by 1960 more than half lived outside the city limits; 186,369 Black non-Hispanic residents in 1970 and 271,749 in 1980.",
+   "sources": [
+    "https://www2.census.gov/library/working-papers/2005/demo/pop-twps0076/fltab.xls",
+    "https://www2.census.gov/library/publications/decennial/1960/pc-s1-supplementary-reports/pc-s1-52.pdf",
+    "https://omb.report/icr/200903-0925-002/doc/11007401.pdf",
+    "https://media.bahaiteachings.org/2018/08/Colored_Town_Florida_Historical_Quarterly_1978.pdf"
+   ],
+   "not_confirmed": "The number of Overtown residents displaced by I-95 and I-395 (figures of 10,000 to 30,000 circulate; none was traced to a source here), and the states of birth of the migrants."
+  },
+  {
+   "id": "hondurans_and_other_central_americans",
+   "years": "1980s-present",
+   "title": "Hondurans and other Central Americans",
+   "summary": "Hondurans, Guatemalans and Salvadorans arrived alongside the Nicaraguans in the 1980s and in larger numbers after Hurricane Mitch in 1998. In the City of Miami they took the cheap rental housing of East Little Havana and Allapattah as Cuban families moved to the suburbs, which is why the old Cuban neighbourhood is now as much Central American as Cuban.",
+   "numbers": "Residents of Honduran origin: City of Miami 12,118 in 2000 and 23,209 in 2010; Miami-Dade County 26,829 in 2000, 54,192 in 2010 and 61,949 in 2020-2024. Born in Honduras, county: 34,689 in 2000 and 44,955 in 2020-2024.",
+   "sources": [
+    "https://data.census.gov/api/access/data/table?id=DECENNIALSF12000.PCT011&g=0500000US12086",
+    "https://data.census.gov/api/access/data/table?id=DECENNIALSF12010.PCT11&g=0500000US12086",
+    "https://data.census.gov/api/access/data/table?id=ACSDT5Y2024.B03001&g=0500000US12086",
+    "https://data.census.gov/api/access/data/table?id=DECENNIALSF32000.PCT019&g=0500000US12086",
+    "https://data.census.gov/api/access/data/table?id=ACSDT5Y2024.B05006&g=0500000US12086",
+    "https://data.census.gov/api/access/data/table?id=DECENNIALSF12000.PCT011&g=1600000US1245000",
+    "https://data.census.gov/api/access/data/table?id=DECENNIALSF12010.PCT11&g=1600000US1245000"
+   ],
+   "not_confirmed": "Counts for Guatemalans and Salvadorans were not extracted. No sourced figure for arrivals after Hurricane Mitch."
+  },
+  {
+   "id": "dominicans_jamaicans_other_caribbean",
+   "years": "1970s-present",
+   "title": "Dominicans, Jamaicans and other islanders",
+   "summary": "English-speaking West Indians, mostly Jamaicans, settled the north of the county and southern Broward from the 1970s, and Dominicans the Allapattah district of the city, where NW 17th Avenue is 'Little Santo Domingo'.",
+   "numbers": "Born in Jamaica, Miami-Dade County: 34,450 in 2000. Born in the Dominican Republic: 36,870 in 2000. Dominican origin: 36,454 in the county and 6,370 in the City of Miami in 2000; 65,471 in the county in 2020-2024.",
+   "sources": [
+    "https://omb.report/icr/200903-0925-002/doc/11007401.pdf",
+    "https://data.census.gov/api/access/data/table?id=DECENNIALSF12000.PCT011&g=0500000US12086",
+    "https://data.census.gov/api/access/data/table?id=ACSDT5Y2024.B03001&g=0500000US12086"
+   ],
+   "not_confirmed": "Later Jamaican-born counts were not extracted; most of the metropolitan area's Jamaicans now live in Broward County, which this file does not cover."
+  },
+  {
+   "id": "hurricane_andrew_1992",
+   "years": "1992-1993",
+   "title": "Hurricane Andrew's displaced",
+   "summary": "Andrew destroyed much of Homestead, Florida City, Cutler Ridge and Country Walk on 24 August 1992. Tens of thousands of south Dade households left, many of them permanently for Broward County, and Homestead Air Force Base did not reopen as a full base.",
+   "numbers": "Dade County's net migration in the year to March 1993 was a loss of 41,971, the largest of the three losing years in the county planning department's 1960-2000 series (the others were 1982 and 1983); the gain resumed at 27,677 the year after.",
+   "sources": [
+    "https://omb.report/icr/200903-0925-002/doc/11007401.pdf"
+   ],
+   "not_confirmed": "The number of homes destroyed and the number of households that moved to Broward were not sourced here."
+  },
+  {
+   "id": "new_yorkers_and_californians_2020s",
+   "years": "2020-2023",
+   "title": "Pandemic-era arrivals from New York and California",
+   "summary": "When offices closed in 2020, finance, technology and professional households from New York, New Jersey, Illinois and California moved to Miami, Miami Beach and Coconut Grove, some with their firms. They were few in number but very rich, and they came into a county that was losing more ordinary households than it gained: rents and prices rose faster than almost anywhere in the country and working families left for Broward, Central Florida and other states.",
+   "numbers": "Tax returns moving into Miami-Dade from counties in New York State: 4,086 returns (6,695 people) in 2019-2020, 5,756 (8,895) in 2020-2021, 5,482 (8,119) in 2021-2022 and 4,345 (6,362) in 2022-2023. Manhattan alone sent 2,519 returns in 2020-2021 carrying $3.0 billion of income, about $1.2 million a return. From California counties: 1,949 returns (3,074 people) in 2019-2020, 2,805 (4,255) in 2020-2021, 2,749 (4,157) in 2021-2022, 2,303 (3,434) in 2022-2023. From all other states: 20,415 returns in 2019-2020, 25,600 in 2020-2021 (income $9.0 billion, against $3.3 billion the year before), 26,337 in 2021-2022, 23,379 in 2022-2023 (IRS county-to-county migration data; state sums add only the county pairs the IRS lists, so they are slightly low). Yet the Census Bureau's estimates show net domestic migration out of the county every year: -40,322 in 2021, -39,112 in 2022, -50,881 in 2023, -68,246 in 2024, -72,254 in 2025.",
+   "sources": [
+    "https://www.irs.gov/pub/irs-soi/countyinflow1920.csv",
+    "https://www.irs.gov/pub/irs-soi/countyinflow2021.csv",
+    "https://www.irs.gov/pub/irs-soi/countyinflow2122.csv",
+    "https://www.irs.gov/pub/irs-soi/countyinflow2223.csv",
+    "https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/counties/totals/co-est2025-alldata.csv"
+   ],
+   "not_confirmed": "Outflows by destination were not extracted, so net figures by state are not given. IRS counts cover tax filers only. Nothing later than 2022-2023 was available from the IRS."
+  },
+  {
+   "id": "parole_era_arrivals_2021_2025",
+   "years": "2021-2025",
+   "title": "The new exodus: Cubans, Venezuelans, Haitians and Nicaraguans",
+   "summary": "After Cuba's July 2021 protests and Nicaragua's lifting of visas for Cubans, the largest Cuban emigration since the revolution came by way of the Mexican border, joined by Venezuelans, Nicaraguans and Haitians; from January 2023 a federal parole programme let people from those four countries fly in if someone in the United States sponsored them. In 2022 and 2023 immigration more than made up for the households the county was losing to other states; by 2025 arrivals had fallen and the county's population dipped.",
+   "numbers": "United States border authorities recorded 224,607 encounters with Cubans in fiscal 2022 against 39,303 the year before (as cited). Net international migration to Miami-Dade County (Census Bureau, Vintage 2025): 15,106 in 2021, 98,977 in 2022, 101,531 in 2023, 78,261 in 2024, 54,204 in 2025; county population 2,701,762 in April 2020, a peak of 2,812,144 in 2024 and 2,802,029 in 2025. More than 20,000 newly arrived immigrant pupils enrolled in the county's public schools in 2022-2023, including over 9,500 Cubans by February 2023 against 2,977 in the whole of the previous year (district figures, as reported). Cuban-born residents of the county: 574,020 in 2006-2010, 682,735 in 2020-2024, 720,614 in the 2025 one-year survey; people of Cuban origin 856,007 in 2010 and 1,017,251 in 2025.",
+   "sources": [
+    "https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/counties/totals/co-est2025-alldata.csv",
+    "https://www.wusf.org/education/2023-05-28/20000-immigrant-children-join-miami-dade-schools",
+    "https://www.npr.org/2023/06/02/1179612094/more-than-20-000-new-migrant-students-have-enrolled-in-miami-dade-county-schools",
+    "https://en.wikipedia.org/wiki/Cuban_migration_to_Miami",
+    "https://data.census.gov/api/access/data/table?id=ACSDT5Y2010.B05006&g=0500000US12086",
+    "https://data.census.gov/api/access/data/table?id=ACSDT5Y2024.B05006&g=0500000US12086",
+    "https://data.census.gov/api/access/data/table?id=ACSDT1Y2025.B05006&g=0500000US12086",
+    "https://data.census.gov/api/access/data/table?id=DECENNIALSF12010.PCT11&g=0500000US12086",
+    "https://data.census.gov/api/access/data/table?id=ACSDT1Y2025.B03001&g=0500000US12086"
+   ],
+   "not_confirmed": "How many parole beneficiaries named a Miami-Dade sponsor (South Florida is widely reported as the leading destination, but no published county figure was found). The school figures were read from search summaries of the news reports, not the district's own data. The 2025 one-year survey figures carry wide margins of error."
+  }
+ ],
+ "miami_source_notes": [
+  "Keyless Census tables (2000 on): https://data.census.gov/api/access/data/table?id={TABLE}&g={GEOID} with 1600000US1245000 (city), 0500000US12086 (county), 310XX00US33100 (metro). Used: DP02-DP05 (ACS 5-year 2010, 2020, 2024; 1-year 2025), 2000 SF1/SF3, 2010 SF1, 2020 PL/DHC/DP, B05006 (place of birth), B03001 and PCT011/PCT11 (Hispanic origin).",
+  "Race 1910-1990: Census Working Paper 76, Florida table (Miami is absent for 1900). Foreign-born 1920-1990: Working Paper 29, Table 22.",
+  "1950, 1960 and 1980 city and county items: County and City Data Books 1952, 1967 and 1983 at archive.org (scanned; rows located by OCR, values read by eye from page images).",
+  "1970: Census of Population PC(1) Florida parts at www2.census.gov/library/publications/decennial/1970/population-volume-1/1970a_fl1-0N.pdf (Tables 16, 24, 83, 89, 90) and Census of Housing HC(1)-A11 chapter 1 (Table 1). In 1950-1980 the Miami Standard Metropolitan (Statistical) Area was Dade County, so its SMSA columns are county figures.",
+  "1990: CP-1-11 and CH-1-11 have a text layer; CPH-5-11 (income, poverty, education, gross rent) is a scan and its Tables 5-6 are rotated.",
+  "County race before 1970: Census supplementary report PC(S1)-52, 'Negro Population, by County: 1960 and 1950'. County ethnic composition, median age, college share, household size, components of change and birthplace 1960-2000: Miami-Dade Planning and Zoning, 'Demographic Profile 1960-2000' (2003).",
+  "Vehicles: Florida Highway Safety and Motor Vehicles 'Current Registered Vehicles' by county, monthly from 2018. Migration: IRS SOI county inflow files and Census county population-estimate components.",
+  "Blocked to automated fetches during this research: stars.library.ucf.edu and core.ac.uk PDFs (Florida Historical Quarterly), ssa.gov bulletins, migrationpolicy.org, heritage.org, nber.org, loc.gov classroom pages."
+ ]
+}

@@ -1,0 +1,297 @@
+{
+ "sources": [
+  {
+   "what": "Downtown tower positions",
+   "name": "OpenStreetMap contributors, via the Overpass API",
+   "url": "https://www.openstreetmap.org/copyright",
+   "licence": "ODbL 1.0"
+  },
+  {
+   "what": "Downtown tower completion years and heights",
+   "name": "Wikipedia, List of tallest buildings in Houston",
+   "url": "https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_Houston",
+   "licence": "CC BY-SA 4.0; facts only"
+  }
+ ],
+ "towers": [
+  {
+   "name": "Wells Fargo Plaza",
+   "year": 1983,
+   "height_ft": 992,
+   "lat": 29.7584343,
+   "lon": -95.3682971,
+   "style": "glass",
+   "color": "#4f8f7a"
+  },
+  {
+   "name": "Heritage Plaza",
+   "year": 1987,
+   "height_ft": 762,
+   "lat": 29.7587824,
+   "lon": -95.3707249,
+   "style": "crown",
+   "color": "#8d97a3"
+  },
+  {
+   "name": "Enterprise Plaza",
+   "year": 1980,
+   "height_ft": 756,
+   "lat": 29.757653,
+   "lon": -95.3689334,
+   "style": "glass",
+   "color": "#3c4c60"
+  },
+  {
+   "name": "609 Main",
+   "year": 2017,
+   "height_ft": 755,
+   "lat": 29.7591454,
+   "lon": -95.3625249,
+   "style": "glass",
+   "color": "#7fa9c4"
+  },
+  {
+   "name": "CenterPoint Energy Plaza",
+   "year": 1973,
+   "height_ft": 741,
+   "lat": 29.7571274,
+   "lon": -95.3679884,
+   "style": "slab",
+   "color": "#8f9aa0"
+  },
+  {
+   "name": "Fulbright Tower",
+   "year": 1982,
+   "height_ft": 725,
+   "lat": 29.7555131,
+   "lon": -95.3616297,
+   "style": "slab",
+   "color": "#b59a86"
+  },
+  {
+   "name": "One Shell Plaza",
+   "year": 1970,
+   "height_ft": 714,
+   "lat": 29.7591521,
+   "lon": -95.3676646,
+   "style": "stone",
+   "color": "#e2ddd0"
+  },
+  {
+   "name": "1400 Smith Street",
+   "year": 1983,
+   "height_ft": 691,
+   "lat": 29.7555616,
+   "lon": -95.371814,
+   "style": "glass",
+   "color": "#3d6f8e"
+  },
+  {
+   "name": "Three Allen Center",
+   "year": 1980,
+   "height_ft": 685,
+   "lat": 29.7573532,
+   "lon": -95.3719148,
+   "style": "glass",
+   "color": "#44525e"
+  },
+  {
+   "name": "LyondellBasell Tower",
+   "year": 1978,
+   "height_ft": 678,
+   "lat": 29.7560604,
+   "lon": -95.3623324,
+   "style": "slab",
+   "color": "#a7a9ac"
+  },
+  {
+   "name": "First City Tower",
+   "year": 1984,
+   "height_ft": 662,
+   "lat": 29.7557945,
+   "lon": -95.3639256,
+   "style": "glass",
+   "color": "#9ab4c6"
+  },
+  {
+   "name": "811 Main",
+   "year": 2011,
+   "height_ft": 632,
+   "lat": 29.7579384,
+   "lon": -95.3635039,
+   "style": "glass",
+   "color": "#6aa3a0"
+  },
+  {
+   "name": "ExxonMobil Building",
+   "year": 1963,
+   "height_ft": 606,
+   "lat": 29.7535871,
+   "lon": -95.3695647,
+   "style": "stone",
+   "color": "#d8d2c4"
+  },
+  {
+   "name": "1500 Louisiana Street",
+   "year": 2002,
+   "height_ft": 600,
+   "lat": 29.754582,
+   "lon": -95.3712301,
+   "style": "glass",
+   "color": "#5b86a8"
+  },
+  {
+   "name": "2 Houston Center",
+   "year": 1974,
+   "height_ft": 579,
+   "lat": 29.7563205,
+   "lon": -95.3633319,
+   "style": "slab",
+   "color": "#9a938a"
+  },
+  {
+   "name": "Bank of America Tower",
+   "year": 2019,
+   "height_ft": 579,
+   "lat": 29.7597159,
+   "lon": -95.3646623,
+   "style": "glass",
+   "color": "#86b8d0"
+  },
+  {
+   "name": "KBR Tower",
+   "year": 1973,
+   "height_ft": 550,
+   "lat": 29.753253,
+   "lon": -95.3723379,
+   "style": "slab",
+   "color": "#6d5a50"
+  },
+  {
+   "name": "Wedge International Tower",
+   "year": 1983,
+   "height_ft": 550,
+   "lat": 29.7547778,
+   "lon": -95.3698097,
+   "style": "glass",
+   "color": "#8a6650"
+  },
+  {
+   "name": "1000 Main",
+   "year": 2003,
+   "height_ft": 518,
+   "lat": 29.7569958,
+   "lon": -95.3655613,
+   "style": "glass",
+   "color": "#4f8cab"
+  },
+  {
+   "name": "Total Plaza",
+   "year": 1971,
+   "height_ft": 518,
+   "lat": 29.7565593,
+   "lon": -95.3684496,
+   "style": "stone",
+   "color": "#c9c2b4"
+  },
+  {
+   "name": "El Paso Energy Building",
+   "year": 1962,
+   "height_ft": 502,
+   "lat": 29.7578892,
+   "lon": -95.3673868,
+   "style": "slab",
+   "color": "#7f9fc0"
+  },
+  {
+   "name": "Market Square Tower",
+   "year": 2017,
+   "height_ft": 502,
+   "lat": 29.7630362,
+   "lon": -95.363309,
+   "style": "glass",
+   "color": "#b9c6cc"
+  },
+  {
+   "name": "One Park Place",
+   "year": 2009,
+   "height_ft": 501,
+   "lat": 29.7540872,
+   "lon": -95.361159,
+   "style": "stone",
+   "color": "#c9b48e"
+  },
+  {
+   "name": "Hess Tower",
+   "year": 2010,
+   "height_ft": 490,
+   "lat": 29.7546235,
+   "lon": -95.3598298,
+   "style": "glass",
+   "color": "#5f97b4"
+  },
+  {
+   "name": "Parkside Residences",
+   "year": 2022,
+   "height_ft": 480,
+   "lat": 29.7550713,
+   "lon": -95.3590714,
+   "style": "glass",
+   "color": "#a9c4d0"
+  },
+  {
+   "name": "717 Texas",
+   "year": 2003,
+   "height_ft": 453,
+   "lat": 29.7615939,
+   "lon": -95.3642548,
+   "style": "glass",
+   "color": "#64788c"
+  },
+  {
+   "name": "One Allen Center",
+   "year": 1972,
+   "height_ft": 452,
+   "lat": 29.7576613,
+   "lon": -95.3707427,
+   "style": "slab",
+   "color": "#59616b"
+  },
+  {
+   "name": "Residences at The Allen",
+   "year": 2023,
+   "height_ft": 430,
+   "lat": 29.760595,
+   "lon": -95.382074,
+   "style": "glass",
+   "color": "#93a8b4"
+  },
+  {
+   "name": "One City Centre",
+   "year": 1961,
+   "height_ft": 410,
+   "lat": 29.7561596,
+   "lon": -95.3649055,
+   "style": "stone",
+   "color": "#d9cdb0"
+  },
+  {
+   "name": "Public Works Building",
+   "year": 1968,
+   "height_ft": 410,
+   "lat": 29.7599782,
+   "lon": -95.3670034,
+   "style": "slab",
+   "color": "#b8b2a2"
+  },
+  {
+   "name": "Hyatt Regency",
+   "year": 1972,
+   "height_ft": 401,
+   "lat": 29.7569247,
+   "lon": -95.369307,
+   "style": "stone",
+   "color": "#a8684c"
+  }
+ ]
+}

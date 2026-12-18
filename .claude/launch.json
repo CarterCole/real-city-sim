@@ -9,6 +9,15 @@
         "8765"
       ],
       "port": 8765
+    },
+    {
+      "name": "real-city-sim-engine",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": [
+        ".claude/worktrees/engine/tools/serve.py",
+        "8766"
+      ],
+      "port": 8766
     }
   ]
 }

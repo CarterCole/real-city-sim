@@ -62,6 +62,7 @@ the city and the game year, and nothing about the player:
 | `land` | land is opened, zoned, built on or cleared | the tool, how many tiles, the building or zone |
 | `budget` | the tax rate, a service budget or the council is changed | which one and its new value |
 | `tool`, `panel`, `lens`, `pace`, `pause` | those controls | which one |
+| `tour` | the tour of the screen is closed | where it was opened from, the step reached, whether it was finished |
 | `save_export` | "Save to a file" | |
 | `city_pick` | another city is chosen | which city, and from where (the start screen or a game) |
 | `outbound` | a source link in the Almanac is followed | the host and path |

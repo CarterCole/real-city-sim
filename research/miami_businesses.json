@@ -1,0 +1,4494 @@
+{
+  "businesses": [
+    {
+      "id": "bank_of_bay_biscayne",
+      "name": "Bank of Bay Biscayne",
+      "category": "bank",
+      "tile_use": "office",
+      "founded_year": 1896,
+      "local_from_year": 1896,
+      "local_until_year": 1930,
+      "founders": "Not confirmed in the sources read",
+      "what": "Miami's first bank, a state bank that opened on Avenue D in May 1896, two months before the city was incorporated.",
+      "origin_place": "Avenue D (South Miami Avenue from 1920), downtown Miami",
+      "lat": null,
+      "lon": null,
+      "scale": [],
+      "fate": "Its first quarters were among the 28 buildings lost in the Christmas Day 1896 fire. By the 1920s it was known as the city's oldest bank and put up a new building in 1925. After runs it failed to open on 11 June 1930, taking three affiliates with it (Biscayne Trust, Miami Beach Bank & Trust and the Bank of Coral Gables). Its March 1930 statement showed deposits of $15,037,198; another report put deposits at $10,254,934 on the last day. President James H. Gilman was later tried over false entries.",
+      "precondition": "A railway terminus with payrolls to meet and no bank nearer than Palm Beach.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://finhist.com/bank-runs/episodes/63005771566.html",
+        "https://www.miami-history.com/p/avenue-d-business-district-in-1896",
+        "https://communitynewspapers.com/?p=215406"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "brickell_trading_post",
+      "name": "Brickell Trading Post",
+      "category": "merchant",
+      "tile_use": "commercial",
+      "founded_year": 1871,
+      "local_from_year": 1896,
+      "local_until_year": null,
+      "founders": "William Brickell and Mary Brickell",
+      "what": "Trading post and post office that the Brickell family ran from their home on the south bank of the Miami River after arriving from Cleveland in 1871; it was the settlement's store before there was a city.",
+      "origin_place": "South bank of the Miami River at its mouth (Brickell Point), near the Fort Dallas site",
+      "lat": null,
+      "lon": null,
+      "scale": [],
+      "fate": "The Brickells gave land to Flagler's railway alongside Julia Tuttle, and after William died in 1908 Mary Brickell turned to developing the family's land south of the river. The year the trading post itself stopped trading was not found, so local_until_year is null for lack of a date. founded_year is the family's 1871 arrival; local_from_year is set to 1896 only because that is the year the city was incorporated around it.",
+      "precondition": "A river mouth where all trade came by boat, a quarter-century before the railway reached Biscayne Bay.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/William_Brickell"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "budges_hardware",
+      "name": "Budge's Hardware (Frank T. Budge)",
+      "category": "merchant",
+      "tile_use": "commercial",
+      "founded_year": 1895,
+      "local_from_year": 1896,
+      "local_until_year": null,
+      "founders": "Frank T. Budge",
+      "what": "Hardware store started by a Titusville merchant who followed the railway south; for many years it stood on the north-east corner of Miami Avenue and Flagler Street.",
+      "origin_place": "North-east corner of Miami Avenue (then Avenue D) and Flagler Street (then Twelfth Street)",
+      "lat": null,
+      "lon": null,
+      "scale": [],
+      "fate": "A historical marker in Titusville says Budge, in the hardware trade there since 1886, decided in 1895 to open in Miami, found it profitable and stayed, selling the Titusville store to Captain Pritchard. The exact opening date in Miami and the year the store closed were not found; the corner location comes from a Miami history article that could not be re-opened directly. local_from_year is 1896, the year the city was incorporated; local_until_year is null for lack of a date.",
+      "precondition": "A town being built from nothing: every hotel, house and dock needed nails, tools and pipe.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://www.hmdb.org/m.asp?m=197026"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "florida_east_coast_railway",
+      "name": "Florida East Coast Railway",
+      "category": "rail",
+      "tile_use": "industrial",
+      "founded_year": 1895,
+      "local_from_year": 1896,
+      "local_until_year": null,
+      "founders": "Henry M. Flagler",
+      "what": "Flagler's railway down the Atlantic coast, whose track reached Biscayne Bay on 15 April 1896 and caused the city to be founded three months later.",
+      "origin_place": "Downtown Miami",
+      "lat": null,
+      "lon": null,
+      "scale": [],
+      "fate": "Extended to Key West in 1912; that extension was wrecked by the Labor Day hurricane of 1935 and its right-of-way became the Overseas Highway. The railway still hauls freight on the same line into Miami, and Brightline passenger trains have used it since 2018. Still operating.",
+      "precondition": "A settlement of fewer than 50 people on Biscayne Bay whose landowners wanted the railway.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Florida_East_Coast_Railway"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "isidor_cohen_store",
+      "name": "Isidor Cohen's clothing store",
+      "category": "merchant",
+      "tile_use": "commercial",
+      "founded_year": 1896,
+      "local_from_year": 1896,
+      "local_until_year": null,
+      "founders": "Isidor Cohen",
+      "what": "Clothing shop opened by one of Miami's first Jewish merchants, who arrived on 6 February 1896 and first sold from a small building on Brickell Point before crossing the river.",
+      "origin_place": "Brickell Point, south side of the Miami River; by the end of March 1896 at 303 Twelfth Street (today's Flagler Street, west of East First Avenue)",
+      "lat": null,
+      "lon": null,
+      "scale": [],
+      "fate": "Cohen moved to the north bank within weeks, as the railway town grew up there. The year the store closed was not found in the sources read; local_until_year is null for lack of a date.",
+      "precondition": "The crowd of railway and hotel labourers who needed work clothes in the months before the first train arrived.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://www.miami-history.com/p/miami-pioneer-merchant-arrives-in-1896"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "j_byrons",
+      "name": "Byrons (Jackson Byrons, J. Byrons)",
+      "category": "retail",
+      "tile_use": "commercial",
+      "founded_year": 1896,
+      "local_from_year": 1896,
+      "local_until_year": 1996,
+      "founders": "Not confirmed in the text read",
+      "what": "Mid-priced Miami department-store chain that began in 1896 as a pharmacy called Byrons Red Cross.",
+      "origin_place": "Flagler Street, downtown Miami (flagship renamed Byrons Department Store in 1947)",
+      "lat": null,
+      "lon": null,
+      "scale": [
+        {
+          "year": 1968,
+          "metric": "locations",
+          "value": 12,
+          "source": "https://en.wikipedia.org/wiki/J._Byrons"
+        }
+      ],
+      "fate": "Jackson's Stores bought Byron's in April 1958, added it to its six-store chain and renamed the stores Jackson-Byron's. The Eckerd drug chain owned the 12-store business from 1968 to 1985. Wikipedia's summary gives 54 stores in Florida (year not stated) and names Uptons as the successor in 1996.",
+      "precondition": "Flagler Street's retail trade from the city's first year.",
+      "is_chain": true,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [
+        {
+          "text": "The right look, the right price, JByrons",
+          "years": "years not found (advertising jingle)",
+          "trademark": null,
+          "source": "https://en.wikipedia.org/wiki/J._Byrons"
+        },
+        {
+          "text": "At Byrons the magic, the magic is in the prices",
+          "years": "years not found (advertising jingle)",
+          "trademark": null,
+          "source": "https://en.wikipedia.org/wiki/J._Byrons"
+        }
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/J._Byrons"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "miami_metropolis_news",
+      "name": "The Miami Metropolis (The Miami News)",
+      "category": "media",
+      "tile_use": "office",
+      "founded_year": 1896,
+      "local_from_year": 1896,
+      "local_until_year": 1988,
+      "founders": "Walter S. Graham (first editor); James M. Cox owned it from 1923",
+      "what": "Miami's first newspaper, a weekly that began on 15 May 1896, two months before the city was incorporated, and ended as the evening rival of the Herald.",
+      "origin_place": "Downtown Miami; from 1925 the Miami News Tower at 600 Biscayne Boulevard (now the Freedom Tower)",
+      "lat": 25.78,
+      "lon": -80.18972,
+      "scale": [],
+      "fate": "Became a daily in 1903. Former Ohio governor James M. Cox bought it on 18 April 1923, renamed it the Miami Daily News and dedicated the News Tower on 25 July 1925, marking the day with a 508-page edition. From 1966 it shared the Herald's plant at One Herald Plaza under a joint operating agreement. Circulation fell from 112,000 in 1966 to 48,000 in 1988 and Cox closed it on 31 December 1988. Coordinates are for the News Tower.",
+      "precondition": "A railway town about to vote itself into existence needed a paper to print the notices.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Miami_News",
+        "https://en.wikipedia.org/wiki/Freedom_Tower_(Miami)"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "sewell_brothers",
+      "name": "John Sewell & Brother (Sewell Brothers store)",
+      "category": "merchant",
+      "tile_use": "commercial",
+      "founded_year": 1896,
+      "local_from_year": 1896,
+      "local_until_year": null,
+      "founders": "John Sewell and Everest G. (E.G.) Sewell",
+      "what": "Shoe and men's furnishings store opened on 26 March 1896 on Twelfth Street, remembered as the first store on the north side of the river in what became downtown Miami.",
+      "origin_place": "Twelfth Street (renamed Flagler Street in 1920), downtown Miami",
+      "lat": null,
+      "lon": null,
+      "scale": [],
+      "fate": "John Sewell, Flagler's construction foreman for the Royal Palm Hotel, left the railway in 1899 to work in the store full time; the brothers came to run three shops on Flagler Street; John was mayor from 1903 to 1907 and E.G. was elected mayor three times from 1927. Isidor Cohen's shop south of the river opened a few weeks earlier, so 'first store' holds only for the north bank. The closing year was not found; local_until_year is null for lack of a date.",
+      "precondition": "Flagler's decision to bring the railway and a resort hotel to the north bank, which put thousands of workers on Twelfth Street.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/John_Sewell_(Miami)",
+        "https://en.wikipedia.org/wiki/E._G._Sewell",
+        "https://www.miami-history.com/p/week-in-history-march-26-31",
+        "https://www.miami-history.com/p/miami-pioneer-merchant-arrives-in-1896"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "royal_palm_hotel",
+      "name": "Royal Palm Hotel",
+      "category": "hotel",
+      "tile_use": "commercial",
+      "founded_year": 1897,
+      "local_from_year": 1897,
+      "local_until_year": 1930,
+      "founders": "Henry M. Flagler",
+      "what": "Flagler's five-storey resort hotel at the mouth of the Miami River, opened on 16 January 1897 with 450 rooms; it had the city's first electric lights, elevators and swimming pool.",
+      "origin_place": "North bank of the Miami River at Biscayne Bay, downtown Miami",
+      "lat": 25.77136,
+      "lon": -80.18861,
+      "scale": [
+        {
+          "year": 1897,
+          "metric": "employees",
+          "value": 300,
+          "source": "https://en.wikipedia.org/wiki/Royal_Palm_Hotel_(Miami)"
+        }
+      ],
+      "fate": "It had a staff of 300, sixteen of them cooks. Badly damaged by the 1926 hurricane and infested with termites, it was condemned and pulled down in 1930.",
+      "precondition": "The railway that reached the river in April 1896, built by the same man.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Royal_Palm_Hotel_(Miami)"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "burdines",
+      "name": "Burdines",
+      "category": "retail",
+      "tile_use": "commercial",
+      "founded_year": 1898,
+      "local_from_year": 1898,
+      "local_until_year": 2005,
+      "founders": "William M. Burdine and his son John Burdine",
+      "what": "Dry-goods store opened in 1898 that became 'The Florida Store', the state's own department-store chain, with its flagship and headquarters in downtown Miami.",
+      "origin_place": "South Miami Avenue, one block south of Flagler Street, downtown Miami",
+      "lat": null,
+      "lon": null,
+      "scale": [],
+      "fate": "William Burdine, a Bartow merchant, bought a block on South Miami Avenue in 1898 and opened there that year. Wikipedia gives 58 stores at the peak in the 1990s without naming the year, so the count is not in scale. The 1920s boom paid for a first branch in Miami Beach. Federated Department Stores bought the chain in 1956 and pushed it across Florida; it took over the Jordan Marsh and Maas Brothers stores in 1991. Federated co-branded it Burdines-Macy's in 2004 and dropped the name on 6 March 2005.",
+      "precondition": "A two-year-old railway town short of dry goods, then a winter-resort clientele wanting light clothes.",
+      "is_chain": true,
+      "sign_colors": {
+        "words": "pink and blue, with palm trees and other subtropical motifs in the stores (store decor as described by Wikipedia; the sign colour itself was not separately sourced)",
+        "hex": [],
+        "source": "https://en.wikipedia.org/wiki/Burdines"
+      },
+      "slogans": [
+        {
+          "text": "The Florida Store",
+          "years": "nickname in use for decades; registered 1993 with first use claimed April 1987",
+          "trademark": {
+            "registration_or_serial": "1763501",
+            "owner": "Macy's, Inc.",
+            "status": "DEAD - registered 6 Apr 1993 for retail department store services; cancelled 12 Feb 2016 (no Section 8 declaration); serial 74293219",
+            "url": "https://tsdr.uspto.gov/statusview/sn74293219"
+          },
+          "source": "https://tsdr.uspto.gov/statusview/sn74293219"
+        },
+        {
+          "text": "BURDINES",
+          "years": "name mark (first use claimed 16 Dec 1904)",
+          "trademark": {
+            "registration_or_serial": "1799777",
+            "owner": "Macy's IP Holdings, LLC",
+            "status": "DEAD - registered 19 Oct 1993; cancelled 18 Feb 2022 (no Section 8 declaration); serial 74293243",
+            "url": "https://tsdr.uspto.gov/statusview/sn74293243"
+          },
+          "source": "https://tsdr.uspto.gov/statusview/sn74293243"
+        }
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Burdines",
+        "https://tsdr.uspto.gov/statusview/sn74293219",
+        "https://tsdr.uspto.gov/statusview/sn74293243"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "miami_telephone_southern_bell",
+      "name": "Miami Telephone Company (Southern Bell from 1924)",
+      "category": "services",
+      "tile_use": "office",
+      "founded_year": 1899,
+      "local_from_year": 1899,
+      "local_until_year": null,
+      "founders": "Not confirmed in the text read",
+      "what": "The city's telephone service, begun by the Miami Telephone Company in 1899 and taken over by Southern Bell in December 1924.",
+      "origin_place": "Downtown Miami",
+      "lat": null,
+      "lon": null,
+      "scale": [],
+      "fate": "Reorganised as the South Atlantic Telephone Company in 1917 and absorbed by Southern Bell Telephone & Telegraph at the height of the boom; accounts give 6 December or 31 December 1924 for the takeover. Southern Bell became BellSouth in 1984 and is now part of AT&T. The service continues under AT&T, so local_until_year is null (still operating). The facts here come from a search-engine summary of a Miami history article that could not be opened directly.",
+      "precondition": "A three-year-old town with a hotel, a railway office and merchants wanting to be connected.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://www.miami-history.com/p/miami-telephone-service-in-1899"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "first_national_bank_of_miami",
+      "name": "First National Bank of Miami (Southeast Bank)",
+      "category": "bank",
+      "tile_use": "office",
+      "founded_year": 1902,
+      "local_from_year": 1902,
+      "local_until_year": 1991,
+      "founders": "Not confirmed in the sources read",
+      "what": "National bank opened on 1 December 1902 that was one of only two Miami banks to survive the Depression, became Florida's largest by 1946 and, as Southeast Banking Corporation, put a 55-storey tower on the skyline.",
+      "origin_place": "Downtown Miami; from 1983 the Southeast Financial Center on Biscayne Boulevard",
+      "lat": null,
+      "lon": null,
+      "scale": [],
+      "fate": "Later organised under the holding company Southeast Banking Corporation. Opened the 55-storey, 765-foot Southeast Financial Center in 1983. During the savings-and-loan crisis regulators seized it on 19 September 1991 and the FDIC sold nearly all of it to First Union, in one of the first uses of loss-sharing. It had $10.5 billion in assets; what is left is part of Wells Fargo.",
+      "precondition": "A city big enough by 1902 to need a federally chartered bank, and conservative management that kept cash on hand through the 1926 bust.",
+      "is_chain": true,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Southeast_Banking_Corporation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "miami_herald",
+      "name": "Miami Herald",
+      "category": "media",
+      "tile_use": "office",
+      "founded_year": 1903,
+      "local_from_year": 1903,
+      "local_until_year": null,
+      "founders": "Frank B. Shutts (as the Herald, 1910); John S. Knight owner from the late 1930s",
+      "what": "Morning daily that began on 15 September 1903 as the Miami Evening Record and has been the region's paper of record since, with 24 Pulitzer Prizes.",
+      "origin_place": "Downtown Miami; One Herald Plaza on Biscayne Bay from 1963; now in Doral",
+      "lat": null,
+      "lon": null,
+      "scale": [
+        {
+          "year": 1937,
+          "metric": "employees",
+          "value": 383,
+          "source": "https://en.wikipedia.org/wiki/Miami_Herald"
+        }
+      ],
+      "fate": "Lawyer Frank B. Shutts took the bankrupt paper over with a loan from Henry Flagler and renamed it the Miami Herald on 1 December 1910. John S. Knight bought it from Shutts when it had 383 employees: Wikipedia's Herald article dates the sale 25 October 1939 but its Knight Ridder article says 1937, and 1937 is used here for the staff figure. The paper moved into One Herald Plaza on Biscayne Bay on 23-24 March 1963 and is now based in Doral; McClatchy has owned it since buying Knight Ridder in 2006. Still publishing.",
+      "precondition": "A city that grew by booms: during the 1920s land rush the Herald carried more lines of advertising than any other newspaper in the world.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Miami_Herald",
+        "https://en.wikipedia.org/wiki/Knight_Ridder"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "sun_sentinel",
+      "name": "Sun Sentinel (Fort Lauderdale)",
+      "category": "media",
+      "tile_use": "office",
+      "founded_year": 1910,
+      "local_from_year": 1910,
+      "local_until_year": null,
+      "founders": "Not confirmed in the text read",
+      "what": "Fort Lauderdale and Broward County's main daily newspaper, founded in 1910.",
+      "origin_place": "Fort Lauderdale; headquarters now in Deerfield Beach",
+      "lat": null,
+      "lon": null,
+      "scale": [],
+      "fate": "Known as the Sun-Sentinel until a 2008 redesign. Its owner Tribune Publishing was bought by Alden Global Capital in May 2021. Still publishing.",
+      "precondition": "Fort Lauderdale's growth from a railway stop into a county seat.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Sun_Sentinel"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "carl_fisher_miami_beach",
+      "name": "Carl G. Fisher's Miami Beach companies",
+      "category": "developer",
+      "tile_use": "office",
+      "founded_year": 1912,
+      "local_from_year": 1912,
+      "local_until_year": null,
+      "founders": "Carl G. Fisher",
+      "what": "The Indianapolis car-parts millionaire's land, dredging and hotel businesses, which turned a mangrove sandbar into the resort of Miami Beach.",
+      "origin_place": "Lincoln Road, Miami Beach (Fisher's sales office)",
+      "lat": 25.790556,
+      "lon": -80.136389,
+      "scale": [],
+      "fate": "Fisher cleared Lincoln Road through the mangroves in 1912, lent the Collins family the money to finish the first bridge across the bay, paid for the dredging that made the residential islands and built hotels, the Flamingo among them. He was worth an estimated $50-100 million before the hurricane of September 1926; his finances never recovered and he died in 1939. The names and dates of his individual companies were not confirmed in the text read, and no end date for the business was found (local_until_year null for lack of a date). Coordinates are for Lincoln Road.",
+      "precondition": "The Collins and Lummus families' unfinished bridge and beach lots, and the Dixie Highway that Fisher himself promoted to bring motorists south.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Carl_G._Fisher",
+        "https://en.wikipedia.org/wiki/Lincoln_Road",
+        "https://en.wikipedia.org/wiki/Miami_Beach,_Florida"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "tobacco_road",
+      "name": "Tobacco Road",
+      "category": "restaurant",
+      "tile_use": "commercial",
+      "founded_year": 1912,
+      "local_from_year": 1912,
+      "local_until_year": 2014,
+      "founders": "Not confirmed in the text read",
+      "what": "Dive bar near the Miami River, popularly called the city's oldest, whose liquor licence was first issued in November 1912.",
+      "origin_place": "626 South Miami Avenue, Brickell",
+      "lat": 25.7678,
+      "lon": -80.1935,
+      "scale": [],
+      "fate": "Property records date the building itself to 1915, as a bakery. The land was sold for $12.5 million in 2012 and the bar closed on 26 October 2014 and was demolished.",
+      "precondition": "The working district on the south bank of the Miami River.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Tobacco_Road_(bar)"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "joes_stone_crab",
+      "name": "Joe's Stone Crab",
+      "category": "restaurant",
+      "tile_use": "commercial",
+      "founded_year": 1913,
+      "local_from_year": 1913,
+      "local_until_year": null,
+      "founders": "Joe Weiss and Jennie Weiss",
+      "what": "The start of the restaurant trade on Miami Beach: a seafood counter the Weisses opened in 1913 at Smith's Bathing Casino, which became famous for stone-crab claws.",
+      "origin_place": "Smith's Bathing Casino, south end of Miami Beach",
+      "lat": 25.7692,
+      "lon": -80.135,
+      "scale": [],
+      "fate": "The couple bought a small house across the street in 1918 and opened Joe's Diner there in 1920; stone crab went on the menu in the early 1920s. Still owned by the fourth generation of the family; 2024 sales were reported as approaching $50 million, among the highest of any single restaurant in the country, and it is the biggest buyer of Florida stone-crab claws. It won a James Beard America's Classic award in 1998.",
+      "precondition": "Day-trippers ferried across the bay to the bathing casinos before there was a city of Miami Beach.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [
+        {
+          "text": "JOE'S STONE CRAB",
+          "years": "name mark (first use claimed 1 Jan 1946)",
+          "trademark": {
+            "registration_or_serial": "1553307",
+            "owner": "Joe's Stone Crabs, Inc.",
+            "status": "LIVE - registered 22 Aug 1989 for restaurant services; renewed (status date 19 May 2020); serial 73647719",
+            "url": "https://tsdr.uspto.gov/statusview/sn73647719"
+          },
+          "source": "https://tsdr.uspto.gov/statusview/sn73647719"
+        }
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Joe's_Stone_Crab",
+        "https://tsdr.uspto.gov/statusview/sn73647719"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "chalks",
+      "name": "Chalk's Flying Service (Chalk's Ocean Airways)",
+      "category": "airline",
+      "tile_use": "commercial",
+      "founded_year": 1917,
+      "local_from_year": 1917,
+      "local_until_year": 2007,
+      "founders": "Arthur B. 'Pappy' Chalk",
+      "what": "Seaplane airline to Bimini and Nassau that started in 1917 as the Red Arrow Flying Service and flew from Watson Island for three-quarters of a century.",
+      "origin_place": "Miami bayfront; from 1926 a seaplane base on Watson Island",
+      "lat": null,
+      "lon": null,
+      "scale": [
+        {
+          "year": 1986,
+          "metric": "revenue_usd",
+          "value": 7500000,
+          "source": "https://en.wikipedia.org/wiki/Chalk's_International_Airlines"
+        }
+      ],
+      "fate": "The airline dated its scheduled Miami-Bimini service from February 1919. It carried 130,000 passengers for $7.5 million in revenue in 1986. Watson Island was its main base until 2001, after which flights ran from Fort Lauderdale. Operations were suspended after the crash of Flight 101 on 19 December 2005, and the federal government revoked its authority on 30 September 2007.",
+      "precondition": "Sheltered bay water for seaplanes and the Bahamas a short hop away; during Prohibition the airline was a major carrier of smuggled liquor.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Chalk's_International_Airlines"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "jackson_memorial_hospital",
+      "name": "Jackson Memorial Hospital (Miami City Hospital)",
+      "category": "hospital",
+      "tile_use": "institution",
+      "founded_year": 1918,
+      "local_from_year": 1918,
+      "local_until_year": null,
+      "founders": "City of Miami",
+      "what": "Public hospital founded in 1918, now the county-owned teaching hospital of the University of Miami medical school and, by bed count, the largest hospital in the United States in 2021.",
+      "origin_place": "1611 NW 12th Avenue, Miami",
+      "lat": 25.791525,
+      "lon": -80.212575,
+      "scale": [],
+      "fate": "The centre of the Jackson Health System, owned by Miami-Dade County, and the main teaching hospital of the University of Miami medical school, with the county's only Level 1 trauma centre for adults and children. Wikipedia lists 1,488 beds (year not stated). Still open.",
+      "precondition": "A fast-growing city that needed a public hospital.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Jackson_Memorial_Hospital"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "mcallister_hotel",
+      "name": "McAllister Hotel",
+      "category": "hotel",
+      "tile_use": "commercial",
+      "founded_year": 1919,
+      "local_from_year": 1919,
+      "local_until_year": 1988,
+      "founders": "Not confirmed in the text read",
+      "what": "Ten-storey hotel on the bayfront that opened on 31 December 1919 and was the tallest building in Miami until 1925.",
+      "origin_place": "Biscayne Boulevard, downtown Miami (the site of today's 50 Biscayne tower)",
+      "lat": 25.7749,
+      "lon": -80.188,
+      "scale": [],
+      "fate": "Radio station WQAM broadcast from it for many years. Demolished in 1988.",
+      "precondition": "Downtown's first run of prosperity after the First World War.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/McAllister_Hotel"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "curtiss_bright",
+      "name": "Curtiss-Bright developments (Hialeah, Miami Springs, Opa-locka)",
+      "category": "developer",
+      "tile_use": "office",
+      "founded_year": 1921,
+      "local_from_year": 1921,
+      "local_until_year": null,
+      "founders": "Glenn H. Curtiss and James H. Bright",
+      "what": "Partnership of the aviation pioneer and a Missouri cattleman that platted Hialeah in 1921, then built Country Club Estates (Miami Springs) and the Arabian Nights-themed Opa-locka of 1926.",
+      "origin_place": "Hialeah; Opa-locka Company administration building, 777 Sharazad Boulevard, Opa-locka",
+      "lat": 25.9047,
+      "lon": -80.2531,
+      "scale": [],
+      "fate": "The pair also opened Hialeah Park. Hialeah was incorporated in 1925, Miami Springs in 1926, and Opa-locka was founded in 1926. Curtiss died on 23 July 1930; no end date for the companies was found (local_until_year null for lack of a date). Coordinates are for the Opa-locka administration building.",
+      "precondition": "Bright's cattle prairie north-west of Miami, and the 1920s land boom.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Glenn_Curtiss",
+        "https://en.wikipedia.org/wiki/Hialeah,_Florida",
+        "https://en.wikipedia.org/wiki/Opa-locka,_Florida",
+        "https://en.wikipedia.org/wiki/Miami_Springs,_Florida"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "hollywood_by_the_sea",
+      "name": "Joseph W. Young's Hollywood-by-the-Sea",
+      "category": "developer",
+      "tile_use": "office",
+      "founded_year": 1921,
+      "local_from_year": 1921,
+      "local_until_year": null,
+      "founders": "Joseph Wesley Young",
+      "what": "Planned resort city platted in 1921 on Young's land between Miami and Fort Lauderdale; at the height of construction 1,500 trucks and tractors were clearing and grading it.",
+      "origin_place": "Hollywood (Broward County)",
+      "lat": 26.030278,
+      "lon": -80.156389,
+      "scale": [],
+      "fate": "Incorporated in 1925, when Young was elected its first mayor, and wrecked by the hurricane of 18 September 1926, when it was second only to Miami in losses. No end date for Young's company was found (local_until_year null for lack of a date). Coordinates are for the city centre.",
+      "precondition": "The 1920s land boom and empty land on the coast road between Miami and Fort Lauderdale.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Hollywood,_Florida"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "coral_gables_merrick",
+      "name": "George E. Merrick's Coral Gables",
+      "category": "developer",
+      "tile_use": "office",
+      "founded_year": 1922,
+      "local_from_year": 1922,
+      "local_until_year": 1928,
+      "founders": "George E. Merrick",
+      "what": "The planned 'City Beautiful' that Merrick began carving out of his family's 3,000 acres of citrus grove and pineland in 1922, with Mediterranean Revival architecture required by the plan.",
+      "origin_place": "Coral Gables",
+      "lat": null,
+      "lon": null,
+      "scale": [],
+      "fate": "By 1926 the city covered 10,000 acres and had taken $150 million in sales, with over $100 million spent on development; it was incorporated on 29 April 1925. The 1926 hurricane and the collapse of the boom left Merrick deep in debt, and in 1928 he was asked to leave the city commission (local_until_year). The corporate name 'Coral Gables Corporation' and its dates were not confirmed in the text read.",
+      "precondition": "A family plantation a few miles from a booming city, and buyers arriving by the trainload.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/George_E._Merrick",
+        "https://en.wikipedia.org/wiki/Coral_Gables,_Florida"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "hialeah_park",
+      "name": "Hialeah Park (Miami Jockey Club)",
+      "category": "sports",
+      "tile_use": "commercial",
+      "founded_year": 1922,
+      "local_from_year": 1922,
+      "local_until_year": null,
+      "founders": "Glenn Curtiss and James H. Bright; rebuilt by Joseph E. Widener from 1930",
+      "what": "Racecourse in Hialeah that opened in January 1922 with greyhound racing, held its first thoroughbred races on 25 January 1925 and became the most fashionable winter track in America, known for its flock of flamingos.",
+      "origin_place": "Hialeah",
+      "lat": 25.848,
+      "lon": -80.278,
+      "scale": [],
+      "fate": "Damaged by the 1926 hurricane, it was sold in 1930 to Philadelphia horseman Joseph Widener, who built a new grandstand and Renaissance Revival clubhouse and stocked the infield lake with flamingos. Thoroughbred racing ended on 22 May 2001; quarter-horse meets ran from 2009 to 2016 and a casino now operates on the grounds, so the park is still open. Wikipedia gives both 14 and 15 January 1922 for the opening day.",
+      "precondition": "Curtiss and Bright's open prairie land north-west of the city, and trainloads of winter visitors.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Hialeah_Park_Race_Track",
+        "https://en.wikipedia.org/wiki/Hialeah,_Florida"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "wqam",
+      "name": "WQAM",
+      "category": "media",
+      "tile_use": "office",
+      "founded_year": 1923,
+      "local_from_year": 1923,
+      "local_until_year": null,
+      "founders": "Fred W. Borton (Electrical Equipment Company)",
+      "what": "One of Florida's oldest radio stations, first licensed on 23 January 1923 to the Electrical Equipment Company; its owner traced it back to WFAW, a station the Miami Metropolis was licensed to run in 1922-23.",
+      "origin_place": "Miami; for many years in the McAllister Hotel",
+      "lat": null,
+      "lon": null,
+      "scale": [],
+      "fate": "Station histories claim a start as early as 1920 or 1921 under the call letters WFAW, but regulators treated WFAW and WQAM as separate stations and FCC records give January 1923. For years it broadcast from the McAllister Hotel as a top-40 station; it is now a sports station owned by Audacy. Still on the air.",
+      "precondition": "A boom town's appetite for anything new, and a newspaper willing to back an electrician's transmitter.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/WQAM",
+        "https://en.wikipedia.org/wiki/McAllister_Hotel"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "florida_power_and_light",
+      "name": "Florida Power & Light",
+      "category": "energy",
+      "tile_use": "office",
+      "founded_year": 1925,
+      "local_from_year": 1925,
+      "local_until_year": null,
+      "founders": "American Power & Light Company",
+      "what": "Electric utility created on 28 December 1925, when American Power & Light put the Florida power plants it had bought in 1924-25 into one subsidiary, replacing the Miami Beach Electric Company.",
+      "origin_place": "Miami",
+      "lat": null,
+      "lon": null,
+      "scale": [
+        {
+          "year": 2023,
+          "metric": "employees",
+          "value": 9500,
+          "source": "https://en.wikipedia.org/wiki/Florida_Power_&_Light"
+        },
+        {
+          "year": 2023,
+          "metric": "revenue_usd",
+          "value": 18370000000,
+          "source": "https://en.wikipedia.org/wiki/Florida_Power_&_Light"
+        }
+      ],
+      "fate": "FPL's own history gives 76,000 customers in 58 communities at the start; it had 115,000 by early 1927 after rebuilding from the 1926 hurricane. It became independent of American Power & Light in 1950. The headquarters is now in Juno Beach, Palm Beach County (the year of the move from Miami was not found); it employs about 9,500 people and had $18.37 billion in operating revenue in 2023. Still the area's electric utility.",
+      "precondition": "The land boom, which outran the ice plants and small generators that had supplied power.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Florida_Power_&_Light",
+        "https://www.nexteraenergy.com/about-us/our-history/beginnings.html",
+        "https://www.fpl.com/landing/centennial.html"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "winn_dixie",
+      "name": "Winn-Dixie (Rockmoor Grocery, Table Supply)",
+      "category": "grocery",
+      "tile_use": "commercial",
+      "founded_year": 1925,
+      "local_from_year": 1925,
+      "local_until_year": null,
+      "founders": "William M. Davis and his sons",
+      "what": "Supermarket chain that began when William Davis bought the Rockmoor Grocery in Lemon City, Miami, in 1925 with a $10,000 loan from his father.",
+      "origin_place": "Lemon City, Miami",
+      "lat": null,
+      "lon": null,
+      "scale": [
+        {
+          "year": 1931,
+          "metric": "locations",
+          "value": 33,
+          "source": "https://en.wikipedia.org/wiki/Winn-Dixie"
+        }
+      ],
+      "fate": "Renamed Table Supply in 1927 with four more stores; the 1931 purchase of the Lively Stores chain brought it to 33 stores. Davis died in 1934 and his four sons built the business into Winn-Dixie, now headquartered in Jacksonville. The chain still has stores in the Miami area.",
+      "precondition": "The 1925 land boom, which filled Miami's outlying neighbourhoods with new households.",
+      "is_chain": true,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Winn-Dixie",
+        "https://www.fundinguniverse.com/company-histories/winn-dixie-stores-inc-history/"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "wometco",
+      "name": "Wometco Enterprises (Wolfson-Meyer Theater Company)",
+      "category": "media",
+      "tile_use": "commercial",
+      "founded_year": 1925,
+      "local_from_year": 1925,
+      "local_until_year": null,
+      "founders": "Mitchell Wolfson and Sidney Meyer",
+      "what": "Cinema chain founded in 1925 that built the Capitol Theater downtown in 1926, grew into the largest cinema chain in South Florida and then a broadcasting and attractions company.",
+      "origin_place": "Capitol Theater, downtown Miami",
+      "lat": null,
+      "lon": null,
+      "scale": [],
+      "fate": "Put Florida's first television station, WTVJ, on the air in March 1949 from studios inside the Capitol, and opened the Miami Seaquarium in 1955. After Mitchell Wolfson died in January 1983 the family sold to Kohlberg Kravis Roberts on 21 September 1983 in a $1 billion buyout, and the pieces were sold off. A remnant company based in Coral Gables kept the Seaquarium until 2014 and still exists, so local_until_year is null.",
+      "precondition": "Boom-time crowds with money for picture shows, and later a monopoly on Miami television for four years.",
+      "is_chain": true,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Wometco_Enterprises"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "biltmore_hotel",
+      "name": "Miami Biltmore Hotel",
+      "category": "hotel",
+      "tile_use": "commercial",
+      "founded_year": 1926,
+      "local_from_year": 1926,
+      "local_until_year": null,
+      "founders": "George E. Merrick and John McEntee Bowman",
+      "what": "Luxury resort hotel with a tower modelled on Seville's Giralda, opened in January 1926 at a cost of $10 million; at 315 feet it was then the tallest building in Florida.",
+      "origin_place": "Coral Gables",
+      "lat": 25.7411,
+      "lon": -80.2792,
+      "scale": [],
+      "fate": "It became a military hospital in November 1942 and stayed a Veterans Administration hospital until 1968. The City of Coral Gables took ownership in 1973 and the hotel reopened on 31 December 1987. Still open as a hotel.",
+      "precondition": "Merrick's Coral Gables, which needed a landmark to sell lots around.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Miami_Biltmore_Hotel"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "miami_hurricanes_football",
+      "name": "University of Miami Hurricanes football",
+      "category": "sports",
+      "tile_use": "institution",
+      "founded_year": 1925,
+      "local_from_year": 1926,
+      "local_until_year": null,
+      "founders": "University of Miami (chartered 1925 on land and money pledged by George Merrick)",
+      "what": "College football team of the University of Miami, which played its first game, a 7-0 win over Rollins College, on 23 October 1926 before 304 spectators and won five national championships between 1983 and 2001.",
+      "origin_place": "Coral Gables; home games at the Orange Bowl 1937-2007",
+      "lat": null,
+      "lon": null,
+      "scale": [],
+      "fate": "The university was chartered on 8 April 1925 with land and a pledge of about $5 million from Merrick (his Wikipedia article says 600 acres, the university's says 160), and enrolled its first 372 students in 1926. The team has played at Hard Rock Stadium in Miami Gardens since 2008. Still playing.",
+      "precondition": "Merrick's wish for a university to anchor Coral Gables, and a city stadium built for a New Year's bowl game.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": "orange, green and white",
+        "hex": [],
+        "source": "https://en.wikipedia.org/wiki/Miami_Hurricanes_football"
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Miami_Hurricanes_football",
+        "https://en.wikipedia.org/wiki/University_of_Miami",
+        "https://en.wikipedia.org/wiki/George_E._Merrick"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "olympia_theater",
+      "name": "Olympia Theater (Paramount Enterprises)",
+      "category": "services",
+      "tile_use": "commercial",
+      "founded_year": 1926,
+      "local_from_year": 1926,
+      "local_until_year": null,
+      "founders": "Paramount Enterprises",
+      "what": "Picture palace and office building, designed by John Eberson in his 'atmospheric' style to look like a Spanish garden, that opened as a silent cinema on 18 February 1926.",
+      "origin_place": "East Flagler Street, downtown Miami",
+      "lat": 25.7742,
+      "lon": -80.1905,
+      "scale": [],
+      "fate": "Built on the site of an open-air cinema, the Airdome; one of four atmospheric theatres left in Florida and still used for films and concerts.",
+      "precondition": "Boom-year crowds on Flagler Street.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Olympia_Theater_(Miami)"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "roney_plaza",
+      "name": "Roney Plaza Hotel",
+      "category": "hotel",
+      "tile_use": "commercial",
+      "founded_year": 1926,
+      "local_from_year": 1926,
+      "local_until_year": 1968,
+      "founders": "N. B. T. Roney",
+      "what": "Oceanfront hotel on Collins Avenue, opened in February 1926 at a cost of about $2 million, that was one of the grand hotels of the Miami Beach boom.",
+      "origin_place": "Collins Avenue, Miami Beach",
+      "lat": null,
+      "lon": null,
+      "scale": [],
+      "fate": "Had about 350 rooms. Demolished in 1968. Some accounts date the opening to 1925; the Miami Design Preservation League gives February 1926.",
+      "precondition": "The peak of the land boom, months before the hurricane ended it.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://mdpl.org/?p=15046"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "eastern_air_lines",
+      "name": "Eastern Air Lines",
+      "category": "airline",
+      "tile_use": "office",
+      "founded_year": 1926,
+      "local_from_year": 1928,
+      "local_until_year": 1991,
+      "founders": "Harold Pitcairn (Pitcairn Aviation); later Eddie Rickenbacker",
+      "what": "One of the 'big four' domestic airlines, which had a near monopoly on New York-Florida air travel from the 1930s to the 1950s and became the largest corporate employer in the Miami area.",
+      "origin_place": "Miami International Airport (36th Street side)",
+      "lat": null,
+      "lon": null,
+      "scale": [],
+      "fate": "Founded on 19 April 1926 as Pitcairn Aviation, which took over the Atlanta-Jacksonville-Miami airmail route on 1 December 1928 (local_from_year; passenger flights followed about 1930, exact date not confirmed). Frank Borman moved the headquarters from Rockefeller Center to Miami-Dade after he became president in late 1975. Frank Lorenzo acquired the airline in the mid-1980s; after a lockout on 4 March 1989 it went bankrupt and stopped flying on 18 January 1991.",
+      "precondition": "Winter holidaymakers from New York, the busiest air route in the country for years.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Eastern_Air_Lines",
+        "https://sunshineskies.com/imeson1.html",
+        "https://en.wikipedia.org/wiki/Miami_International_Airport"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "pan_american_airways",
+      "name": "Pan American Airways",
+      "category": "airline",
+      "tile_use": "commercial",
+      "founded_year": 1927,
+      "local_from_year": 1928,
+      "local_until_year": 1991,
+      "founders": "Henry 'Hap' Arnold, Carl Spaatz and John Jouett (1927 shell company); Juan Trippe ran it from 1928",
+      "what": "The country's international flag airline, which began on the Key West-Havana mail run in 1927 and moved its base to Miami in 1928, building first a land airport on NW 36th Street and then the Dinner Key flying-boat terminal.",
+      "origin_place": "Pan American Field, NW 36th Street (now Miami International Airport); seaplane base at Dinner Key, Coconut Grove",
+      "lat": 25.72773,
+      "lon": -80.2338,
+      "scale": [],
+      "fate": "Pan Am bought 116 acres on NW 36th Street in June 1928, was flying scheduled airmail from Miami to Havana by September and dedicated Pan American Field on 9 January 1929. The Dinner Key terminal, built in 1934, handled the Clippers until the last flight on 9 August 1945; the building has been Miami City Hall since 1954. Pan Am's corporate headquarters was in New York, but Miami was its Latin American gateway until the airline ceased flying on 4 December 1991. Coordinates are for the Dinner Key terminal.",
+      "precondition": "The nearest mainland city to Cuba and the Caribbean, with calm bay water for flying boats.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Pan_Am",
+        "https://en.wikipedia.org/wiki/Miami_International_Airport",
+        "https://en.wikipedia.org/wiki/Miami_City_Hall"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "mcarthur_dairy",
+      "name": "McArthur Dairy",
+      "category": "manufacturing",
+      "tile_use": "industrial",
+      "founded_year": 1929,
+      "local_from_year": 1929,
+      "local_until_year": null,
+      "founders": "J. Neville McArthur",
+      "what": "Miami dairy started in 1929 with a herd of 20 Jersey cows.",
+      "origin_place": "Miami area (original farm site not confirmed)",
+      "lat": null,
+      "lon": null,
+      "scale": [],
+      "fate": "Dean Foods bought the business in 1980. In May 2020 developer Moishe Mana closed on the $16.5 million purchase of the McArthur Dairy property. The brand is still sold; whether milk is still processed in the county was not confirmed, so local_until_year is null for lack of a date.",
+      "precondition": "A fast-growing city that had to be supplied with fresh milk from nearby pasture before refrigerated trucking.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://therealdeal.com/miami/2020/05/06/got-milk-moishe-mana-closes-on-acquisition-of-mcarthur-dairy",
+        "https://perishablenews.com/?p=118921"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "sears_biscayne",
+      "name": "Sears, Roebuck and Company (Biscayne Boulevard store)",
+      "category": "retail",
+      "tile_use": "commercial",
+      "founded_year": 1929,
+      "local_from_year": 1929,
+      "local_until_year": 1983,
+      "founders": "Sears, Roebuck and Co.",
+      "what": "The national chain's Miami department store, built in 1929 on Biscayne Boulevard at NE 13th Street and the first Art Deco building in the county.",
+      "origin_place": "Biscayne Boulevard at NE 13th Street, Miami",
+      "lat": 25.787222,
+      "lon": -80.19,
+      "scale": [],
+      "fate": "The neighbourhood declined and the store closed in 1983; Sears gave the empty building to the county, and its seven-storey tower was kept as part of the Adrienne Arsht Center, built in 2006. A national chain, included because its arrival year in Miami is sourced.",
+      "precondition": "The new Biscayne Boulevard, laid out in the late 1920s as a shopping street north of downtown.",
+      "is_chain": true,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://www.aol.com/news/inside-last-sears-dominant-miami-090000114.html",
+        "https://en.wikipedia.org/wiki/Sears,_Roebuck_and_Company_Department_Store_(Miami,_Florida)"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "tropical_park",
+      "name": "Tropical Park Race Track",
+      "category": "sports",
+      "tile_use": "commercial",
+      "founded_year": 1931,
+      "local_from_year": 1931,
+      "local_until_year": 1972,
+      "founders": "Frank Bruen and partners, with backing from the Canadian distiller Samuel Bronfman",
+      "what": "Horse-racing track on Bird Road that ran from 26 December 1931 to 15 January 1972 and shared the winter racing dates with Hialeah and Gulfstream.",
+      "origin_place": "Bird Road at today's Palmetto Expressway, Miami-Dade County",
+      "lat": 25.7295,
+      "lon": -80.3202,
+      "scale": [],
+      "fate": "Its racing dates went to the new Calder Race Course; in 1979 the county parks department turned the 245 acres into Tropical Park.",
+      "precondition": "The 1931 legalisation of pari-mutuel betting in Florida.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Tropical_Park_Race_Track"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "first_federal_miami",
+      "name": "First Federal Savings and Loan Association of Miami (AmeriFirst)",
+      "category": "bank",
+      "tile_use": "office",
+      "founded_year": 1933,
+      "local_from_year": 1933,
+      "local_until_year": null,
+      "founders": "Dr. William Homer Walker",
+      "what": "The first federally chartered savings and loan in the United States, organised in Miami in 1933.",
+      "origin_place": "Downtown Miami; from 1937 in the old U.S. Post Office and Courthouse on NE First Avenue",
+      "lat": 25.775385,
+      "lon": -80.192178,
+      "scale": [],
+      "fate": "Having outgrown two earlier offices, Walker bought the abandoned Post Office and Federal Court building in May 1937. In 1973 the association moved to its own 32-storey First Federal Building at One SE 3rd Avenue, later called the AmeriFirst Building after the name it took. The charter number and the year the institution closed were not confirmed in the sources read (an FDIC-derived listing shows a successor, AmeriFirst Bank FSB), so local_until_year is null for lack of a date. Coordinates are for the old Post Office building.",
+      "precondition": "The collapse of every Miami building-and-loan after 1926, and a federal programme offering charters to restart home lending.",
+      "is_chain": true,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Old_United_States_Post_Office_and_Courthouse_(Miami,_Florida)",
+        "https://theclio.com/tour/266/11/reverse"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "monkey_jungle",
+      "name": "Monkey Jungle",
+      "category": "services",
+      "tile_use": "commercial",
+      "founded_year": 1933,
+      "local_from_year": 1933,
+      "local_until_year": null,
+      "founders": "Joseph DuMond",
+      "what": "Primate park in south Dade, begun in 1933 with six Java macaques released into a hammock, where the monkeys roam and the visitors walk through caged tunnels.",
+      "origin_place": "South Miami-Dade County",
+      "lat": 25.5664,
+      "lon": -80.4313,
+      "scale": [],
+      "fate": "Now home to more than 300 primates. About 20 miles south-west of downtown. Still open, as far as the source read shows.",
+      "precondition": "Motor tourists heading down the Dixie Highway toward the Keys.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Monkey_Jungle"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "ryder",
+      "name": "Ryder System",
+      "category": "services",
+      "tile_use": "office",
+      "founded_year": 1933,
+      "local_from_year": 1933,
+      "local_until_year": null,
+      "founders": "James A. Ryder",
+      "what": "Truck leasing and logistics company that began in Miami in 1933 with one Ford Model A truck hauling concrete.",
+      "origin_place": "Miami",
+      "lat": null,
+      "lon": null,
+      "scale": [
+        {
+          "year": 2019,
+          "metric": "employees",
+          "value": 39900,
+          "source": "https://en.wikipedia.org/wiki/Ryder"
+        },
+        {
+          "year": 2019,
+          "metric": "revenue_usd",
+          "value": 8925000000,
+          "source": "https://en.wikipedia.org/wiki/Ryder"
+        }
+      ],
+      "fate": "A five-truck lease to a beer distributor in 1938 turned the firm toward leasing. Ryder System was formed and went public in 1955. The headquarters is now in Coral Gables; the company had 39,900 employees and $8.9 billion in revenue in 2019. Still operating.",
+      "precondition": "Construction haulage in a growing city, then a state with no heavy rail network for local freight.",
+      "is_chain": true,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ryder"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "dade_savings_centrust",
+      "name": "Dade Savings and Loan (CenTrust Bank)",
+      "category": "bank",
+      "tile_use": "office",
+      "founded_year": 1934,
+      "local_from_year": 1934,
+      "local_until_year": 1990,
+      "founders": "Founders of Dade Savings not found; David L. Paul bought it in 1983",
+      "what": "Depression-era Miami thrift that a developer turned into CenTrust, the largest savings and loan in the Southeast and one of the costliest failures of the S&L crisis.",
+      "origin_place": "CenTrust Tower (now Miami Tower), 100 SE 2nd Street, downtown Miami",
+      "lat": 25.772,
+      "lon": -80.1912,
+      "scale": [
+        {
+          "year": 1983,
+          "metric": "locations",
+          "value": 32,
+          "source": "https://en.wikipedia.org/wiki/CenTrust_Bank"
+        }
+      ],
+      "fate": "Failing in 1983 with 32 branches and $2.2 billion in assets, Dade Savings was bought by David Paul for $32 million and renamed CenTrust the next year. Fuelled by junk bonds it passed $9 billion in assets by 1989 and built the 47-storey CenTrust Tower, finished in 1987. Regulators took it over in February 1990 and Great Western bought the branches that June; the loss was put at $1.7 billion. Paul was convicted in 1993.",
+      "precondition": "Deregulated thrifts, Drexel's junk-bond market and Miami's 1980s skyline boom.",
+      "is_chain": true,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/CenTrust_Bank",
+        "https://en.wikipedia.org/wiki/Miami_Tower"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "holsum_bakery",
+      "name": "Fuchs Baking Company (Holsum Bakery)",
+      "category": "manufacturing",
+      "tile_use": "industrial",
+      "founded_year": 1912,
+      "local_from_year": 1934,
+      "local_until_year": 1983,
+      "founders": "Charles Fuchs",
+      "what": "Family bakery, started in Homestead in 1912 and moved to South Miami in 1934, whose Holsum bread plant was a landmark of the town.",
+      "origin_place": "Homestead; from 1934 in South Miami, on the site of today's Shops at Sunset Place",
+      "lat": null,
+      "lon": null,
+      "scale": [],
+      "fate": "The South Miami plant closed in 1983 and was replaced by the Bakery Centre shopping and office complex, itself replaced in 1999 by the Shops at Sunset Place. The 1912 Homestead founding rests on a single local-history source.",
+      "precondition": "The farm town of Homestead, then the highway suburbs that grew along US 1.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://somimag.com/chronicling-south-miamis-history-part-iv-the-bakery-centre/",
+        "https://theclio.com/entry/122996"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "parrot_jungle",
+      "name": "Parrot Jungle (Jungle Island)",
+      "category": "services",
+      "tile_use": "commercial",
+      "founded_year": 1936,
+      "local_from_year": 1936,
+      "local_until_year": null,
+      "founders": "Franz and Louise Scherr",
+      "what": "Bird park opened on 20 December 1936 in a hammock in what is now Pinecrest, where trained macaws flew free; it moved to Watson Island on 28 June 2003.",
+      "origin_place": "Killian Drive and South Red Road (now Pinecrest); since 2003 on Watson Island",
+      "lat": 25.7861,
+      "lon": -80.1742,
+      "scale": [],
+      "fate": "Scherr, a Homestead feed-store owner, leased the 20 acres of hammock for $25. Renamed Jungle Island in 2007; the old site became Pinecrest Gardens. Coordinates are for the Watson Island site. Still open.",
+      "precondition": "The winter tourist trade and cheap land south of the city.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Jungle_Island"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "mackle_general_development",
+      "name": "Mackle Company and General Development Corporation",
+      "category": "developer",
+      "tile_use": "office",
+      "founded_year": 1908,
+      "local_from_year": 1937,
+      "local_until_year": 1991,
+      "founders": "Frank E. Mackle Sr.; sons Elliott, Robert and Frank Jr.",
+      "what": "House builders who came to Miami in 1937, sold Key Biscayne homes for $9,540 in 1951 and then popularised selling Florida lots on instalment plans, building whole towns such as Port Charlotte and Port St. Lucie.",
+      "origin_place": "Miami; Key Biscayne",
+      "lat": null,
+      "lon": null,
+      "scale": [
+        {
+          "year": 1970,
+          "metric": "employees",
+          "value": 5000,
+          "source": "https://en.wikipedia.org/wiki/General_Development_Corporation"
+        }
+      ],
+      "fate": "The Mackle Company was founded in Jacksonville in 1908. It merged with Florida Canada Corporation in 1958 to form General Development Corporation; the brothers left in 1962 after a dispute with the chairman and started the Deltona Corporation. GDC had 5,000 employees in 1970 and went bankrupt in 1991, re-emerging as Atlantic Gulf Communities.",
+      "precondition": "Post-war veterans and northern retirees wanting a small house in the sun on instalments.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mackle_Brothers",
+        "https://en.wikipedia.org/wiki/General_Development_Corporation",
+        "https://en.wikipedia.org/wiki/Key_Biscayne,_Florida"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "orange_bowl",
+      "name": "Miami Orange Bowl (stadium and festival)",
+      "category": "sports",
+      "tile_use": "institution",
+      "founded_year": 1937,
+      "local_from_year": 1937,
+      "local_until_year": 2008,
+      "founders": "City of Miami",
+      "what": "City-built football stadium in Little Havana, opened in December 1937 as Burdine Stadium (after Roddy Burdine of the department store) and renamed in 1949; home of the New Year's Day bowl game, the Hurricanes and, for their first 21 seasons, the Dolphins.",
+      "origin_place": "Little Havana, Miami",
+      "lat": 25.778,
+      "lon": -80.22,
+      "scale": [],
+      "fate": "Demolished in 2008; the Marlins' ballpark opened on the site on 5 March 2012.",
+      "precondition": "A New Year's football game begun in the 1930s to bring visitors in the Depression.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Miami_Orange_Bowl"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "royal_castle",
+      "name": "Royal Castle",
+      "category": "food_chain",
+      "tile_use": "commercial",
+      "founded_year": 1938,
+      "local_from_year": 1938,
+      "local_until_year": 2025,
+      "founders": "William Singer",
+      "what": "Miami's own hamburger-stand chain: small counters selling little square burgers and birch beer, begun in 1938 at NE 2nd Avenue and 79th Street.",
+      "origin_place": "NE 2nd Avenue at 79th Street, Miami",
+      "lat": null,
+      "lon": null,
+      "scale": [],
+      "fate": "Grew to 175 stands (year of the peak not stated) across Florida, Georgia, Louisiana and Ohio, most of them in Miami; a burger still cost 15 cents in 1961. Singer sold in 1969 to Performance Systems of Nashville for about $9.1 million, and the chain was liquidated in 1975. One independently owned Royal Castle, at 2700 NW 79th Street, kept the name going until it closed in late 2025.",
+      "precondition": "A growing working city that wanted a cheap hot meal at a counter.",
+      "is_chain": true,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [
+        {
+          "text": "Fit for a king!",
+          "years": "years not found",
+          "trademark": null,
+          "source": "https://en.wikipedia.org/wiki/Royal_Castle_(restaurant_chain)"
+        }
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Royal_Castle_(restaurant_chain)"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "gulfstream_park",
+      "name": "Gulfstream Park",
+      "category": "sports",
+      "tile_use": "commercial",
+      "founded_year": 1939,
+      "local_from_year": 1939,
+      "local_until_year": null,
+      "founders": "Not confirmed in the text read; reopened by James Donn Sr. in 1944",
+      "what": "Thoroughbred racetrack in Hallandale Beach that opened on 1 February 1939 with a four-day meeting before a crowd of 18,000 and was revived in 1944.",
+      "origin_place": "Hallandale Beach (Broward County)",
+      "lat": 25.9785,
+      "lon": -80.138,
+      "scale": [],
+      "fate": "Home of the Florida Derby, first run in 1952; owned by the Stronach Group. Still racing.",
+      "precondition": "The Broward-Dade county line on US 1, within reach of both resort populations.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Gulfstream_Park"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "coppertone",
+      "name": "Coppertone",
+      "category": "manufacturing",
+      "tile_use": "industrial",
+      "founded_year": 1944,
+      "local_from_year": 1944,
+      "local_until_year": null,
+      "founders": "Benjamin Green",
+      "what": "Suntan lotion developed in 1944 by a Miami-area pharmacist; its advertisement of a little girl whose swimsuit is tugged by a puppy became one of the best-known images in American advertising.",
+      "origin_place": "Miami (sources say Miami or Miami Beach)",
+      "lat": null,
+      "lon": null,
+      "scale": [],
+      "fate": "Accounts call Green a pharmacist 'from Miami' or 'of Miami Beach'; the exact premises were not confirmed. The 'Coppertone girl' was created in 1953 by the Florida agency Tally Embry and redrawn by Joyce Ballantyne in 1959. Plough, Inc. of Memphis bought the brand in 1957; it has belonged to Beiersdorf since 2019. The year production left Miami was not found, so local_until_year is null for lack of a date.",
+      "precondition": "A beach resort full of visitors who wanted a tan in a week.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [
+        {
+          "text": "Tan, don't burn",
+          "years": "years not found",
+          "trademark": null,
+          "source": "https://en.wikipedia.org/wiki/Coppertone_(sunscreen)"
+        },
+        {
+          "text": "COPPERTONE",
+          "years": "name mark (first use claimed Nov 1944)",
+          "trademark": {
+            "registration_or_serial": "917825",
+            "owner": "Beiersdorf AG",
+            "status": "LIVE - registered 3 Aug 1971 for suntan oil and lotion; renewed (status date 12 Oct 2021); serial 72375781",
+            "url": "https://tsdr.uspto.gov/statusview/sn72375781"
+          },
+          "source": "https://tsdr.uspto.gov/statusview/sn72375781"
+        }
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Coppertone_(sunscreen)",
+        "https://www.pharmacytimes.com/view/coppertone-owes-its-success-to-a-pharmacist",
+        "https://tsdr.uspto.gov/statusview/sn72375781"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "city_national_bank_of_florida",
+      "name": "City National Bank of Florida",
+      "category": "bank",
+      "tile_use": "office",
+      "founded_year": 1946,
+      "local_from_year": 1946,
+      "local_until_year": null,
+      "founders": "Leonard L. Abess Sr., Max Orovitz and Baron de Hirsch Meyer",
+      "what": "Bank begun in 1946 as the North Shore Bank on 71st Street in Miami Beach, now the third-largest financial institution in Florida, with over $26 billion in assets, 30 branches and nearly 1,000 employees.",
+      "origin_place": "71st Street, Miami Beach (North Shore Bank); headquarters now in Miami Tower, downtown Miami",
+      "lat": null,
+      "lon": null,
+      "scale": [],
+      "fate": "Still operating. Spain's Caja Madrid bought it in 2008; its successor Bankia agreed in May 2013 to sell to Chile's Banco de Credito e Inversiones, which has owned it since 2015. It bought TotalBank in December 2017.",
+      "precondition": "The post-war growth of Miami Beach's northern neighbourhoods.",
+      "is_chain": true,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/City_National_Bank_of_Florida"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "mount_sinai_medical_center",
+      "name": "Mount Sinai Medical Center",
+      "category": "hospital",
+      "tile_use": "institution",
+      "founded_year": 1946,
+      "local_from_year": 1946,
+      "local_until_year": null,
+      "founders": "Not confirmed in the text read",
+      "what": "Non-profit teaching hospital incorporated on 11 March 1946; its Alton Road campus on the bay opened on 4 December 1949.",
+      "origin_place": "4300 Alton Road, Miami Beach",
+      "lat": 25.8131,
+      "lon": -80.1408,
+      "scale": [],
+      "fate": "The largest private, independent not-for-profit teaching hospital in Florida and, as of 2020, the only hospital and the largest employer on Miami Beach. Still open.",
+      "precondition": "The fast growth of Miami Beach's year-round population after the war.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mount_Sinai_Medical_Center_(Miami)"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "national_airlines",
+      "name": "National Airlines",
+      "category": "airline",
+      "tile_use": "office",
+      "founded_year": 1934,
+      "local_from_year": 1946,
+      "local_until_year": 1980,
+      "founders": "George T. Baker",
+      "what": "Trunk airline, founded in St. Petersburg in 1934, that moved its headquarters to Miami International Airport in 1946 and sold the Florida sun to the north-east.",
+      "origin_place": "Miami International Airport",
+      "lat": null,
+      "lon": null,
+      "scale": [],
+      "fate": "Headquartered in Jacksonville from 1939 until the 1946 move. Merged into Pan Am on 7 January 1980. local_from_year is the headquarters move.",
+      "precondition": "The post-war tourist rush and an airport with room for a maintenance base.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [
+        {
+          "text": "I'm (name). Fly me. Fly National.",
+          "years": "1970s campaign (exact years not given in the source; not checked against a registry)",
+          "trademark": null,
+          "source": "https://en.wikipedia.org/wiki/National_Airlines_(1934%E2%80%931980)"
+        }
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/National_Airlines_(1934%E2%80%931980)"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "wolfies",
+      "name": "Wolfie's",
+      "category": "restaurant",
+      "tile_use": "commercial",
+      "founded_year": 1947,
+      "local_from_year": 1947,
+      "local_until_year": 2002,
+      "founders": "Wilfred 'Wolfie' Cohen",
+      "what": "New York-style delicatessen at Collins Avenue and 21st Street that was the late-night meeting place of Miami Beach from 1947.",
+      "origin_place": "Collins Avenue at 21st Street, Miami Beach",
+      "lat": null,
+      "lon": null,
+      "scale": [],
+      "fate": "Cohen sold it within a year to Meyer Yedlin and went on to open other restaurants, including the Rascal House. Sources give the closing as 2001 or 2002; 2002 is used here.",
+      "precondition": "The post-war wave of Jewish visitors and retirees from the north-east.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Wolfie_Cohen's_Rascal_House",
+        "https://restaurant-ingthroughhistory.com/2011/03/27/famous-in-its-day-wolfies/",
+        "https://historymiami.org/?p=29383"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "specs_music",
+      "name": "Spec's Music",
+      "category": "retail",
+      "tile_use": "commercial",
+      "founded_year": 1948,
+      "local_from_year": 1948,
+      "local_until_year": 2013,
+      "founders": "Martin Spector",
+      "what": "Record shop opened in 1948 in a 1,500-square-foot store on South Dixie Highway in Coral Gables that grew into Florida's leading music chain.",
+      "origin_place": "South Dixie Highway, Coral Gables",
+      "lat": null,
+      "lon": null,
+      "scale": [],
+      "fate": "Reached Broward and Palm Beach counties by 1967 and 80 stores at its height (year not stated). It merged with Camelot Music under a deal announced on 4 June 1998 and most stores became FYE; the original Coral Gables store, the last in South Florida, closed in early 2013.",
+      "precondition": "Post-war suburbs along US 1 and, later, the teenagers of the rock-and-roll years.",
+      "is_chain": true,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Spec's_Music"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "wtvj",
+      "name": "WTVJ (channel 4, later 6)",
+      "category": "media",
+      "tile_use": "office",
+      "founded_year": 1949,
+      "local_from_year": 1949,
+      "local_until_year": null,
+      "founders": "Wometco Enterprises (Mitchell Wolfson)",
+      "what": "Florida's first television station, on the air from 21 March 1949 and Miami's only station for its first four years.",
+      "origin_place": "Capitol Theater, downtown Miami (studios now in Miramar)",
+      "lat": null,
+      "lon": null,
+      "scale": [],
+      "fate": "A CBS affiliate until NBC bought it in 1987; on 1 January 1989 it became the NBC station in a six-station affiliation swap, and in 1995 it moved from channel 4 to channel 6. Still broadcasting as NBC 6.",
+      "precondition": "A cinema company with a theatre it could convert to studios, and a city of new arrivals buying their first sets.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/WTVJ",
+        "https://en.wikipedia.org/wiki/Wometco_Enterprises"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "mercy_hospital",
+      "name": "Mercy Hospital",
+      "category": "hospital",
+      "tile_use": "institution",
+      "founded_year": 1950,
+      "local_from_year": 1950,
+      "local_until_year": null,
+      "founders": "Sisters of St. Joseph of St. Augustine",
+      "what": "Catholic hospital on the bay in Coconut Grove, established in 1950 and still the county's only Catholic hospital.",
+      "origin_place": "Coconut Grove, Miami",
+      "lat": 25.740142,
+      "lon": -80.213886,
+      "scale": [],
+      "fate": "HCA bought it from Catholic Health East and took over on 2 May 2011; renamed HCA Florida Mercy Hospital in March 2022. It has 488 beds. Still open.",
+      "precondition": "Miami's Catholic population, enlarged by post-war migration from the north-east.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/HCA_Florida_Mercy_Hospital"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "variety_childrens_hospital",
+      "name": "Variety Children's Hospital (Nicklaus Children's)",
+      "category": "hospital",
+      "tile_use": "institution",
+      "founded_year": 1950,
+      "local_from_year": 1950,
+      "local_until_year": null,
+      "founders": "Variety, the Children's Charity (Miami chapter)",
+      "what": "Children's hospital that opened on 20 March 1950 near Coral Gables, in time to become the South's main polio treatment centre.",
+      "origin_place": "Near Coral Gables, Miami-Dade County",
+      "lat": 25.741458,
+      "lon": -80.294267,
+      "scale": [
+        {
+          "year": 2014,
+          "metric": "employees",
+          "value": 3500,
+          "source": "https://en.wikipedia.org/wiki/Nicklaus_Children's_Hospital"
+        }
+      ],
+      "fate": "Renamed Miami Children's Hospital in 1983 and Nicklaus Children's Hospital in 2015 after a pledge from Jack and Barbara Nicklaus. It had more than 3,500 employees in 2014. Still open.",
+      "precondition": "The post-war baby boom in a county short of paediatric beds.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Nicklaus_Children's_Hospital"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "diario_las_americas",
+      "name": "Diario Las Américas",
+      "category": "media",
+      "tile_use": "office",
+      "founded_year": 1953,
+      "local_from_year": 1953,
+      "local_until_year": null,
+      "founders": "Horacio Aguirre and Francisco Aguirre",
+      "what": "The first Spanish-language newspaper founded in South Florida, first printed on 4 July 1953 by two Nicaraguan-born brothers; it is the second-oldest Spanish-language daily in the United States.",
+      "origin_place": "Miami; offices now at 2150 Coral Way",
+      "lat": null,
+      "lon": null,
+      "scale": [],
+      "fate": "Bought at the end of 2012 by the Mezerhane Group of Venezuelan-born businessman Nelson J. Mezerhane; a morning edition began in May 2013. Still publishing.",
+      "precondition": "Miami's air links to Latin America, which let a paper printed at noon be read in other capitals.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Diario_Las_Am%C3%A9ricas"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "burger_king",
+      "name": "Burger King",
+      "category": "food_chain",
+      "tile_use": "commercial",
+      "founded_year": 1953,
+      "local_from_year": 1954,
+      "local_until_year": null,
+      "founders": "Keith G. Cramer and Matthew Burns (Insta-Burger King, Jacksonville); James McLamore and David Edgerton in Miami",
+      "what": "Hamburger chain built from Miami: two franchisees opened an Insta-Burger King at 3090 NW 36th Street on 4 December 1954, invented the Whopper in 1957 and bought the whole company in 1959.",
+      "origin_place": "3090 NW 36th Street, Miami; headquarters now 5707 Blue Lagoon Drive",
+      "lat": 25.7828,
+      "lon": -80.29,
+      "scale": [
+        {
+          "year": 1967,
+          "metric": "locations",
+          "value": 250,
+          "source": "https://en.wikipedia.org/wiki/History_of_Burger_King"
+        },
+        {
+          "year": 2023,
+          "metric": "locations",
+          "value": 19384,
+          "source": "https://en.wikipedia.org/wiki/Burger_King"
+        }
+      ],
+      "fate": "McLamore and Edgerton had over 250 restaurants in the United States when they sold to Pillsbury in 1967. The company has stayed in Miami-Dade through a series of owners and is now part of Restaurant Brands International. Coordinates are for the present headquarters. Still operating.",
+      "precondition": "Cheap roadside land and car-borne families in the 1950s suburbs.",
+      "is_chain": true,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [
+        {
+          "text": "Have it your way",
+          "years": "from 1971 (first use claimed 28 Jul 1971; registered 1973)",
+          "trademark": {
+            "registration_or_serial": "961016",
+            "owner": "Burger King Company LLC",
+            "status": "LIVE - registered 12 Jun 1973; renewed (status date 6 Sep 2023); serial 72413798",
+            "url": "https://tsdr.uspto.gov/statusview/sn72413798"
+          },
+          "source": "https://tsdr.uspto.gov/statusview/sn72413798"
+        },
+        {
+          "text": "BURGER KING",
+          "years": "name mark (first use claimed 1 Jun 1969 for this registration)",
+          "trademark": {
+            "registration_or_serial": "1057250",
+            "owner": "Burger King Company LLC",
+            "status": "LIVE - registered 25 Jan 1977 for restaurant and carry-out food services; renewed (status date 5 Sep 2017); serial 73076655. An earlier mark BURGER-KING (reg. 722375, 3 Oct 1961, first use 28 Jul 1953) was cancelled in 2002.",
+            "url": "https://tsdr.uspto.gov/statusview/sn73076655"
+          },
+          "source": "https://tsdr.uspto.gov/statusview/sn73076655"
+        }
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Burger_King",
+        "https://en.wikipedia.org/wiki/History_of_Burger_King",
+        "https://tsdr.uspto.gov/statusview/sn73076655",
+        "https://tsdr.uspto.gov/statusview/sn72413798"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "fontainebleau",
+      "name": "Fontainebleau Hotel",
+      "category": "hotel",
+      "tile_use": "commercial",
+      "founded_year": 1954,
+      "local_from_year": 1954,
+      "local_until_year": null,
+      "founders": "Ben Novack; Morris Lapidus, architect",
+      "what": "Oceanfront resort built on the old Harvey Firestone estate and opened in 1954, the best-known work of architect Morris Lapidus and of the Miami Modern style.",
+      "origin_place": "Collins Avenue, Miami Beach",
+      "lat": 25.8181,
+      "lon": -80.1222,
+      "scale": [],
+      "fate": "Novack ran it until it went bankrupt in 1977; Stephen Muss bought it in 1978 for $27 million, and Turnberry Associates bought it in 2005 for $165 million. Still open.",
+      "precondition": "Post-war prosperity, air conditioning and airliners that turned Miami Beach into a mass resort.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Fontainebleau_Miami_Beach"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "lennar",
+      "name": "Lennar (F&R Builders)",
+      "category": "developer",
+      "tile_use": "office",
+      "founded_year": 1954,
+      "local_from_year": 1954,
+      "local_until_year": null,
+      "founders": "Gene Fisher and Arnold P. Rosen; Leonard M. Miller from 1956",
+      "what": "Miami house builder founded in 1954 as F&R Builders that became one of the largest home builders in the United States.",
+      "origin_place": "Miami-Dade County",
+      "lat": null,
+      "lon": null,
+      "scale": [
+        {
+          "year": 2025,
+          "metric": "employees",
+          "value": 12532,
+          "source": "https://en.wikipedia.org/wiki/Lennar"
+        },
+        {
+          "year": 2025,
+          "metric": "revenue_usd",
+          "value": 34190000000,
+          "source": "https://en.wikipedia.org/wiki/Lennar"
+        }
+      ],
+      "fate": "Leonard Miller, then 23, put in $10,000 in 1956; the firm was renamed Lennar, from Leonard and Arnold, and went public in 1971, raising $8.7 million. It reported 12,532 employees and $34.19 billion in revenue for 2025. Still headquartered in Miami-Dade.",
+      "precondition": "The subdivisions of post-war Dade County.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Lennar"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "rascal_house",
+      "name": "Wolfie Cohen's Rascal House",
+      "category": "restaurant",
+      "tile_use": "commercial",
+      "founded_year": 1954,
+      "local_from_year": 1954,
+      "local_until_year": 2008,
+      "founders": "Wilfred 'Wolfie' Cohen",
+      "what": "Big Jewish delicatessen on Collins Avenue in Sunny Isles, open from May 1954.",
+      "origin_place": "172nd Street and Collins Avenue, Sunny Isles Beach",
+      "lat": 25.9353,
+      "lon": -80.1218,
+      "scale": [],
+      "fate": "Closed on 30 March 2008.",
+      "precondition": "The motel row of Sunny Isles and the seasonal crowd from the north-east.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Wolfie_Cohen's_Rascal_House"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "wackenhut",
+      "name": "The Wackenhut Corporation",
+      "category": "services",
+      "tile_use": "office",
+      "founded_year": 1954,
+      "local_from_year": 1954,
+      "local_until_year": null,
+      "founders": "George Wackenhut and three partners, all former FBI agents",
+      "what": "Private security company founded in Coral Gables in 1954 that grew into a worldwide guard and prison contractor.",
+      "origin_place": "Coral Gables",
+      "lat": null,
+      "lon": null,
+      "scale": [],
+      "fate": "Went public in 1966. Denmark's Group 4 Falck bought it for $570 million in 2002 and it became G4S Secure Solutions (USA), with headquarters in Jupiter, Palm Beach County. The year the headquarters left Coral Gables was not found (local_until_year null for lack of a date).",
+      "precondition": "Demand for private guards and investigators from Florida businesses and, later, government agencies.",
+      "is_chain": true,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/G4S_Secure_Solutions"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "miami_seaquarium",
+      "name": "Miami Seaquarium",
+      "category": "services",
+      "tile_use": "commercial",
+      "founded_year": 1955,
+      "local_from_year": 1955,
+      "local_until_year": 2025,
+      "founders": "Fred D. Coppock and Captain W. B. Gray",
+      "what": "Oceanarium on Virginia Key, the largest marine-life attraction in the world when it opened in 1955, where the television series Flipper was filmed from 1963 to 1967.",
+      "origin_place": "Virginia Key",
+      "lat": 25.733,
+      "lon": -80.1655,
+      "scale": [],
+      "fate": "Wometco owned it until 2014, when Palace Entertainment bought it; the Dolphin Company took over in 2022. It drew more than 500,000 visitors a year and had about 225 employees (year of that count not given). The park closed on 12 October 2025.",
+      "precondition": "The Rickenbacker Causeway, which made Virginia Key reachable by car.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Miami_Seaquarium"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "milgo",
+      "name": "Milgo Electronic (Racal-Milgo)",
+      "category": "tech",
+      "tile_use": "industrial",
+      "founded_year": 1955,
+      "local_from_year": 1955,
+      "local_until_year": null,
+      "founders": "Monroe A. Miller",
+      "what": "Miami electronics firm, founded in 1955, that made electronics, including equipment for NASA, and in 1966 produced a modem sending 2,400 bits a second over an ordinary telephone line.",
+      "origin_place": "Miami; later 1601 North Harrison Parkway, Sunrise",
+      "lat": null,
+      "lon": null,
+      "scale": [
+        {
+          "year": 1979,
+          "metric": "revenue_usd",
+          "value": 100000000,
+          "source": "https://www.fundinguniverse.com/company-histories/racal-datacom-inc-history/"
+        }
+      ],
+      "fate": "Britain's Racal bought the company in 1977 for about $60 million (another account says $62 million) and renamed it Racal-Milgo, which reported $100 million in sales in 1979. Its successor, Racal-Datacom, was based in Sunrise. The year operations ended was not found (local_until_year null for lack of a date).",
+      "precondition": "The space programme's demand for Florida-made electronics.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://www.fundinguniverse.com/company-histories/racal-datacom-inc-history/",
+        "https://historyofcomputercommunications.info/section/3.8/Codex-and-Milgo-Become-Public-Companies-1968/"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "eden_roc",
+      "name": "Eden Roc Hotel",
+      "category": "hotel",
+      "tile_use": "commercial",
+      "founded_year": 1956,
+      "local_from_year": 1956,
+      "local_until_year": null,
+      "founders": "Harry Mufson; Morris Lapidus, architect",
+      "what": "Resort hotel built next door to the Fontainebleau in 1955-56 by Ben Novack's former partner, with 621 rooms.",
+      "origin_place": "Collins Avenue, Miami Beach (the former Warner estate)",
+      "lat": 25.8196,
+      "lon": -80.1223,
+      "scale": [],
+      "fate": "Renovated in 2008; still open.",
+      "precondition": "The same 1950s hotel boom, and a feud between two former partners.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Eden_Roc_Miami_Beach_Hotel"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "jordan_marsh_florida",
+      "name": "Jordan Marsh Florida",
+      "category": "retail",
+      "tile_use": "commercial",
+      "founded_year": 1956,
+      "local_from_year": 1956,
+      "local_until_year": 1991,
+      "founders": "Allied Stores Corporation",
+      "what": "Florida division of the Boston department store, opened by Allied Stores with a three-level, 195,000-square-foot store on Biscayne Boulevard at NE 15th Street dedicated on 6 February 1956.",
+      "origin_place": "Biscayne Boulevard at NE 15th Street, Miami (later part of the Omni complex)",
+      "lat": null,
+      "lon": null,
+      "scale": [],
+      "fate": "Allied ran the Florida stores separately from New England and grew the division to 13 stores (year of that count not given). It was merged with Tampa's Maas Brothers in February 1987; after Campeau's takeover and bankruptcy the stores were absorbed by Burdines in 1991, and the Omni store was rebadged on 20 October 1991.",
+      "precondition": "A national chain's bet that post-war Miami could carry a second big department store north of Flagler Street.",
+      "is_chain": true,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Jordan_Marsh",
+        "https://mall-hall-of-fame.blogspot.com/2009/12/omni-international-mall-biscayne.html"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "lums",
+      "name": "Lum's",
+      "category": "food_chain",
+      "tile_use": "commercial",
+      "founded_year": 1956,
+      "local_from_year": 1956,
+      "local_until_year": 1983,
+      "founders": "Clifford Perlman and Stuart Perlman",
+      "what": "Family restaurant chain that grew from a Miami Beach hot-dog stand the Perlman brothers bought for $10,000 in 1956; its signature was hot dogs steamed in beer.",
+      "origin_place": "Miami Beach (street address not confirmed)",
+      "lat": null,
+      "lon": null,
+      "scale": [
+        {
+          "year": 1961,
+          "metric": "locations",
+          "value": 4,
+          "source": "https://en.wikipedia.org/wiki/Lum's"
+        },
+        {
+          "year": 1971,
+          "metric": "locations",
+          "value": 400,
+          "source": "https://en.wikipedia.org/wiki/Lum's"
+        },
+        {
+          "year": 1978,
+          "metric": "locations",
+          "value": 273,
+          "source": "https://en.wikipedia.org/wiki/Lum's"
+        }
+      ],
+      "fate": "Four restaurants by 1961; listed on the New York Stock Exchange in 1969, the year the company bought Caesars Palace in Las Vegas for $60 million. The restaurants were sold in 1971 to John Y. Brown Jr., when there were about 400. Germany's Wienerwald bought 273 of them in 1978 and went bankrupt in 1982; the original Miami Beach stand closed in 1983.",
+      "precondition": "Miami Beach's tourist strip, where a counter could feed crowds all year.",
+      "is_chain": true,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Lum's"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "mai_kai",
+      "name": "Mai-Kai",
+      "category": "restaurant",
+      "tile_use": "commercial",
+      "founded_year": 1956,
+      "local_from_year": 1956,
+      "local_until_year": null,
+      "founders": "Bob Thornton and Jack Thornton",
+      "what": "Polynesian-themed restaurant and floor show on Federal Highway that opened on 28 December 1956.",
+      "origin_place": "3599 North Federal Highway, Oakland Park (Broward County)",
+      "lat": 26.1725,
+      "lon": -80.1198,
+      "scale": [],
+      "fate": "On the National Register of Historic Places. The building closed in 2020 after flooding from a burst pipe and reopened in November 2024 after a $20 million renovation under new partners. Still open.",
+      "precondition": "Fort Lauderdale's 1950s tourist boom along US 1.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mai-Kai_Restaurant"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "watsco",
+      "name": "Watsco",
+      "category": "services",
+      "tile_use": "industrial",
+      "founded_year": 1956,
+      "local_from_year": 1956,
+      "local_until_year": null,
+      "founders": "Not confirmed in the text read; Albert H. Nahmad has led it since 1972",
+      "what": "Air-conditioning parts maker incorporated in Florida in 1956 that switched to distribution in 1989 and grew by buying up air-conditioning, heating and refrigeration distributors.",
+      "origin_place": "Miami area",
+      "lat": null,
+      "lon": null,
+      "scale": [
+        {
+          "year": 2022,
+          "metric": "revenue_usd",
+          "value": 7270000000,
+          "source": "https://en.wikipedia.org/wiki/Watsco"
+        }
+      ],
+      "fate": "Went public in 1963. Revenue passed $1 billion in 1998 and reached $7.27 billion in 2022, the year it entered the Fortune 500. Still headquartered in Miami.",
+      "precondition": "A climate where air conditioning went from luxury to necessity in the 1950s.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Watsco"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "wsvn_sunbeam",
+      "name": "Sunbeam Television (WSVN, formerly WCKT, channel 7)",
+      "category": "media",
+      "tile_use": "office",
+      "founded_year": 1956,
+      "local_from_year": 1956,
+      "local_until_year": null,
+      "founders": "Biscayne Television Corporation (1956); Sunbeam Television Corporation from 1962",
+      "what": "Miami's channel 7, signed on 29 July 1956 by a partnership that included the publishers of the Herald and the News, and relaunched in 1962 by the locally owned Sunbeam company after the first licence was revoked.",
+      "origin_place": "79th Street Causeway, North Bay Village",
+      "lat": null,
+      "lon": null,
+      "scale": [],
+      "fate": "The FCC stripped Biscayne Television of the licence over ethics violations in the application; Sunbeam took over on 19 December 1962 without a break in service. It was the NBC station until 1989, when it lost the network to WTVJ and became an independent station affiliated with Fox. Renamed WSVN in 1983. Still broadcasting.",
+      "precondition": "A television market large enough by the mid-1950s for three network stations.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/WSVN"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "cordis",
+      "name": "Cordis Corporation",
+      "category": "manufacturing",
+      "tile_use": "industrial",
+      "founded_year": 1957,
+      "local_from_year": 1957,
+      "local_until_year": null,
+      "founders": "Dr William P. Murphy Jr.",
+      "what": "Medical-device maker founded in Miami in 1957 as the Medical Development Corporation and renamed Cordis in 1959; it makes devices for diagnosing and treating heart and blood-vessel disease.",
+      "origin_place": "Miami; now Miami Lakes",
+      "lat": null,
+      "lon": null,
+      "scale": [],
+      "fate": "Johnson & Johnson bought it in 1996, Cardinal Health in 2015 for $1.944 billion and Hellman & Friedman with KKR in 2021 for about $1 billion. It employs over 4,000 people worldwide. Still headquartered in Miami Lakes.",
+      "precondition": "Miami's medical community, which gave a physician-inventor doctors to work with.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Cordis_(medical)"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "farm_stores",
+      "name": "Farm Stores",
+      "category": "retail",
+      "tile_use": "commercial",
+      "founded_year": 1957,
+      "local_from_year": 1957,
+      "local_until_year": null,
+      "founders": "Land O' Sun Dairies",
+      "what": "Drive-through convenience stores that began in Miami in 1957 as 350-square-foot dairy kiosks selling milk and bread to customers in their cars; Cuban Miami nicknamed them La Vaquita.",
+      "origin_place": "Miami (first kiosk address not found)",
+      "lat": null,
+      "lon": null,
+      "scale": [
+        {
+          "year": 2021,
+          "metric": "locations",
+          "value": 70,
+          "source": "https://www.convenience.org/Media/Daily/2021/Jul/12/4-Floridas-Farm-Stores-Head-to-Arizona_Operations"
+        },
+        {
+          "year": 2026,
+          "metric": "locations",
+          "value": 47,
+          "source": "https://www.cspdailynews.com/top-202-convenience-stores-2026/farm-stores-grocery-inc"
+        }
+      ],
+      "fate": "The parent dairy dated from 1935. The chain went through bankruptcy in the early 1990s and began franchising in 2015. Still operating, headquartered in Miami.",
+      "precondition": "A car-bound suburb and a local dairy looking for its own outlets.",
+      "is_chain": true,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://supermarketnews.com/grocery-operations/farm-stores-look-to-national-expansion",
+        "https://www.cspdailynews.com/top-202-convenience-stores-2026/farm-stores-grocery-inc",
+        "https://www.convenience.org/Media/Daily/2021/Jul/12/4-Floridas-Farm-Stores-Head-to-Arizona_Operations",
+        "https://cstoredecisions.com/2019/04/29/farm-stores-to-open-drive-thru-c-store-made-from-recycled-shipping-container/"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "heico",
+      "name": "HEICO (Heinicke Instruments)",
+      "category": "manufacturing",
+      "tile_use": "industrial",
+      "founded_year": 1957,
+      "local_from_year": 1957,
+      "local_until_year": null,
+      "founders": "Not confirmed in the text read",
+      "what": "Founded in 1957 as Heinicke Instruments, a maker of laboratory equipment in Hollywood, it moved into aircraft parts in 1974 and is now a large aerospace and electronics supplier.",
+      "origin_place": "3000 Taft Street, Hollywood (Broward County)",
+      "lat": null,
+      "lon": null,
+      "scale": [
+        {
+          "year": 2024,
+          "metric": "revenue_usd",
+          "value": 3858000000,
+          "source": "https://en.wikipedia.org/wiki/HEICO"
+        }
+      ],
+      "fate": "Run by the Mendelson family; revenue was $3.858 billion in fiscal 2024. Still headquartered in Hollywood.",
+      "precondition": "Miami's airline maintenance bases, a ready market for replacement parts.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/HEICO"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "arvida",
+      "name": "Arvida Corporation",
+      "category": "developer",
+      "tile_use": "office",
+      "founded_year": 1958,
+      "local_from_year": 1958,
+      "local_until_year": null,
+      "founders": "Arthur Vining Davis",
+      "what": "Land company formed in 1958 when the retired Alcoa chairman put his Florida holdings, said to include an eighth of Dade County, into a public company named from the first letters of his names.",
+      "origin_place": "Miami area",
+      "lat": null,
+      "lon": null,
+      "scale": [],
+      "fate": "Davis kept 60 per cent. The Walt Disney Company, a later owner, sold it to JMB Realty in 1987 for $404 million. Where its offices were, and when it left the area, were not confirmed (local_until_year null for lack of a date).",
+      "precondition": "A single buyer who had assembled enormous tracts of cheap land in the early 1950s.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://d23.com/a-to-z/arvida-corporation/",
+        "https://en.wikipedia.org/wiki/Arthur_Vining_Davis"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "flanigans",
+      "name": "Flanigan's (Big Daddy's)",
+      "category": "food_chain",
+      "tile_use": "commercial",
+      "founded_year": 1959,
+      "local_from_year": 1959,
+      "local_until_year": null,
+      "founders": "Joseph 'Big Daddy' Flanigan",
+      "what": "South Florida chain of liquor shops and lounges founded in 1959 as Big Daddy's, which turned itself into neighbourhood seafood-and-ribs restaurants from 1985.",
+      "origin_place": "South Florida (accounts differ on whether the first store was in Hialeah, Miami or Fort Lauderdale)",
+      "lat": null,
+      "lon": null,
+      "scale": [],
+      "fate": "The first Flanigan's Seafood Bar and Grill opened in Pompano Beach in 1985. The public company, Flanigan's Enterprises, is headquartered in Fort Lauderdale and still runs restaurants and Big Daddy's liquor stores across South Florida.",
+      "precondition": "A drinking town of tourists, servicemen and retirees.",
+      "is_chain": true,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [
+        {
+          "text": "FLANIGAN'S",
+          "years": "name mark (first use claimed 22 Jun 1976)",
+          "trademark": {
+            "registration_or_serial": "2119521",
+            "owner": "Flanigan's Enterprises, Inc.",
+            "status": "LIVE - registered 9 Dec 1997 for restaurant and bar services; renewed (status date 1 Nov 2017); serial 75189418",
+            "url": "https://tsdr.uspto.gov/statusview/sn75189418"
+          },
+          "source": "https://tsdr.uspto.gov/statusview/sn75189418"
+        }
+      ],
+      "sources": [
+        "https://www.fundinguniverse.com/company-histories/flanigan-s-enterprises-inc-history/",
+        "https://www.flanigans.net/our-story/",
+        "https://tsdr.uspto.gov/statusview/sn75189418"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "publix_miami",
+      "name": "Publix Super Markets (arrival in Miami)",
+      "category": "grocery",
+      "tile_use": "commercial",
+      "founded_year": 1930,
+      "local_from_year": 1959,
+      "local_until_year": null,
+      "founders": "George W. Jenkins",
+      "what": "Florida's employee-owned supermarket chain, founded in Winter Haven in 1930, which opened its first Miami-area store in May 1959.",
+      "origin_place": "Miami area (address of the first store not found)",
+      "lat": null,
+      "lon": null,
+      "scale": [],
+      "fate": "Publix's own history says two more stores followed in 1959, that it bought six Grand Union supermarkets that November and opened 14 more stores in the area over the next four years. A 2009 retail-history blog gives 5 July 1959 for the first opening; the company's account is used. Still operating throughout the area. No count of its Miami-area stores was found.",
+      "precondition": "Air-conditioned suburbs spreading across Dade County in the 1950s.",
+      "is_chain": true,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [
+        {
+          "text": "Where shopping is a pleasure",
+          "years": "from 1950 (first use 1 Aug 1950 per the registration)",
+          "trademark": {
+            "registration_or_serial": "1794017",
+            "owner": "Publix Asset Management Company",
+            "status": "LIVE - registered 21 Sep 1993 for grocery store retail services; renewed (status date 19 Jan 2024); serial 74355550",
+            "url": "https://tsdr.uspto.gov/statusview/sn74355550"
+          },
+          "source": "https://tsdr.uspto.gov/statusview/sn74355550"
+        }
+      ],
+      "sources": [
+        "https://news.publix.org/memory-lane/april-22-1963-the-most-important-day-in-miami/",
+        "https://en.wikipedia.org/wiki/Publix",
+        "https://pleasantfamilyshopping.blogspot.com/2009/08/publix-earns-its-wings.html",
+        "https://tsdr.uspto.gov/statusview/sn74355550"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "baptist_hospital",
+      "name": "Baptist Hospital of Miami (Baptist Health South Florida)",
+      "category": "hospital",
+      "tile_use": "institution",
+      "founded_year": 1960,
+      "local_from_year": 1960,
+      "local_until_year": null,
+      "founders": "Not confirmed in the text read",
+      "what": "Hospital founded in 1960 on North Kendall Drive in suburban Miami, the first of what became an 11-hospital non-profit system.",
+      "origin_place": "North Kendall Drive, Kendall",
+      "lat": 25.6856,
+      "lon": -80.3394,
+      "scale": [
+        {
+          "year": 2023,
+          "metric": "locations",
+          "value": 11,
+          "source": "https://en.wikipedia.org/wiki/Baptist_Health_South_Florida"
+        },
+        {
+          "year": 2015,
+          "metric": "revenue_usd",
+          "value": 2400000000,
+          "source": "https://en.wikipedia.org/wiki/Baptist_Health_South_Florida"
+        }
+      ],
+      "fate": "Baptist Health South Florida had 11 hospitals in 2023 and about 23,000 employees (year of that count not given), with $2.4 billion in revenue in 2015. Still open.",
+      "precondition": "The spread of subdivisions into Kendall.",
+      "is_chain": true,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Baptist_Hospital_of_Miami",
+        "https://en.wikipedia.org/wiki/Baptist_Health_South_Florida"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "lincoln_road_mall",
+      "name": "Lincoln Road Mall",
+      "category": "retail",
+      "tile_use": "commercial",
+      "founded_year": 1960,
+      "local_from_year": 1960,
+      "local_until_year": null,
+      "founders": "Carl Fisher laid out the street; Morris Lapidus designed the pedestrian mall",
+      "what": "Miami Beach's main shopping street, closed to cars and reopened as one of the country's first pedestrian malls on 28 November 1960.",
+      "origin_place": "Lincoln Road, Miami Beach",
+      "lat": 25.7906,
+      "lon": -80.1364,
+      "scale": [],
+      "fate": "Carl Fisher cut the street through the mangroves in 1912 and kept his sales office on it. Still open. local_from_year is the pedestrian mall.",
+      "precondition": "Fisher's main street for his resort, which had become the town's social centre.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Lincoln_Road"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "coulter_electronics",
+      "name": "Coulter Electronics (Coulter Corporation)",
+      "category": "manufacturing",
+      "tile_use": "industrial",
+      "founded_year": 1958,
+      "local_from_year": 1961,
+      "local_until_year": null,
+      "founders": "Wallace H. Coulter (with his brother Joseph R. Coulter Jr.)",
+      "what": "Maker of the Coulter Counter, the machine that automated the blood count; the brothers incorporated in Chicago in 1958 and moved the business to Hialeah in 1961.",
+      "origin_place": "Hialeah",
+      "lat": null,
+      "lon": null,
+      "scale": [
+        {
+          "year": 2009,
+          "metric": "employees",
+          "value": 1800,
+          "source": "https://en.wikipedia.org/wiki/Wallace_H._Coulter"
+        }
+      ],
+      "fate": "Beckman Instruments bought the family company in October 1997, forming Beckman Coulter, which still had about 1,800 employees in Miami-Dade in 2009. The year Beckman Coulter's Miami operations ended, if they have, was not found (local_until_year null for lack of a date).",
+      "precondition": "Industrial space in Hialeah and room to grow.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Wallace_H._Coulter",
+        "https://en.wikipedia.org/wiki/Beckman_Coulter"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "lurias",
+      "name": "L. Luria & Son (Luria's)",
+      "category": "retail",
+      "tile_use": "commercial",
+      "founded_year": 1961,
+      "local_from_year": 1961,
+      "local_until_year": 1997,
+      "founders": "Leonard Luria",
+      "what": "Catalogue-showroom chain that traded across Florida from 1961 to 1997, headquartered in Miami Lakes.",
+      "origin_place": "Miami Lakes",
+      "lat": null,
+      "lon": null,
+      "scale": [
+        {
+          "year": 1979,
+          "metric": "locations",
+          "value": 10,
+          "source": "https://en.wikipedia.org/wiki/Luria's"
+        },
+        {
+          "year": 1987,
+          "metric": "locations",
+          "value": 39,
+          "source": "https://en.wikipedia.org/wiki/Luria's"
+        },
+        {
+          "year": 1990,
+          "metric": "locations",
+          "value": 60,
+          "source": "https://en.wikipedia.org/wiki/Luria's"
+        },
+        {
+          "year": 1995,
+          "metric": "locations",
+          "value": 48,
+          "source": "https://en.wikipedia.org/wiki/Luria's"
+        }
+      ],
+      "fate": "Grew to 60 showrooms by 1990. A wave of 17 closures in 1997 left 17 stores; late that year, down to six, it filed for Chapter 11.",
+      "precondition": "Florida's fast household formation in the 1960s to 1980s.",
+      "is_chain": true,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Luria's"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "navarro_discount_pharmacies",
+      "name": "Navarro Discount Pharmacies",
+      "category": "retail",
+      "tile_use": "commercial",
+      "founded_year": 1940,
+      "local_from_year": 1961,
+      "local_until_year": null,
+      "founders": "José Navarro Sr.",
+      "what": "Cuban pharmacy chain, founded in Havana in 1940 and confiscated in 1961, that restarted in Miami with a single shop on SW 8th Street opened with $4,000 from a cashed-in insurance policy.",
+      "origin_place": "SW 8th Street and 15th Avenue, opposite the Tower Theater, Little Havana",
+      "lat": null,
+      "lon": null,
+      "scale": [
+        {
+          "year": 2010,
+          "metric": "locations",
+          "value": 28,
+          "source": "https://en.wikipedia.org/wiki/Navarro_Discount_Pharmacies"
+        },
+        {
+          "year": 2026,
+          "metric": "locations",
+          "value": 34,
+          "source": "https://en.wikipedia.org/wiki/Navarro_Discount_Pharmacies"
+        }
+      ],
+      "fate": "Moved to 13th Avenue in the heart of Little Havana. The family ceded control to MBF Healthcare Partners in 2007; CVS bought the chain in September 2014 and kept the Navarro name. Sales were reported at more than $350 million with over 2,000 employees. Still operating as a CVS brand.",
+      "precondition": "Calle Ocho's exile neighbourhood, whose residents knew the Navarro name from Havana.",
+      "is_chain": true,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Navarro_Discount_Pharmacies"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "sedanos",
+      "name": "Sedano's Supermarkets",
+      "category": "grocery",
+      "tile_use": "commercial",
+      "founded_year": 1961,
+      "local_from_year": 1961,
+      "local_until_year": null,
+      "founders": "René Sedano; Armando Guerra Sr. from 1962",
+      "what": "Hispanic supermarket chain that started as a 4,000-square-foot bodega opened by a Cuban exile in Hialeah in 1961.",
+      "origin_place": "Hialeah",
+      "lat": null,
+      "lon": null,
+      "scale": [
+        {
+          "year": 2019,
+          "metric": "locations",
+          "value": 35,
+          "source": "https://en.wikipedia.org/wiki/Sedano's"
+        }
+      ],
+      "fate": "Armando Guerra Sr., a banker and grocer in Cuba, bought the store in 1962 and kept the name; Manuel Herrán took over after Guerra's death in 1979 and expanded it. Now the largest Hispanic-owned supermarket chain in the country, with about 3,000 employees; the 35th store opened in Hialeah on 6 November 2019. Still operating. Wikipedia gives 1961; the brief's 1962 is the year Guerra bought it.",
+      "precondition": "Hialeah's Cuban exile population and the foods mainstream chains did not stock.",
+      "is_chain": true,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Sedano's"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "cawy_bottling",
+      "name": "Cawy Bottling Company",
+      "category": "manufacturing",
+      "tile_use": "industrial",
+      "founded_year": 1948,
+      "local_from_year": 1962,
+      "local_until_year": null,
+      "founders": "Not confirmed in the text read",
+      "what": "Cuban soft-drink maker, founded in Cuba in 1948 and restarted in Miami in 1962 by two of its executives after it was nationalised, which bottles Cawy lemon-lime, Materva, Jupiña and other Cuban sodas.",
+      "origin_place": "Miami",
+      "lat": null,
+      "lon": null,
+      "scale": [],
+      "fate": "Still bottling in Miami.",
+      "precondition": "Exiles who wanted the soft drinks they had grown up with.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Cawy_Bottling_Company"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "dadeland_mall",
+      "name": "Dadeland Mall",
+      "category": "retail",
+      "tile_use": "commercial",
+      "founded_year": 1962,
+      "local_from_year": 1962,
+      "local_until_year": null,
+      "founders": "Joseph Meyerhoff Company of Baltimore",
+      "what": "Regional shopping centre in Kendall that opened on 1 October 1962 as an open-air complex of 60 stores and is now about three times that size.",
+      "origin_place": "7535 North Kendall Drive, Kendall",
+      "lat": 25.690278,
+      "lon": -80.311944,
+      "scale": [
+        {
+          "year": 1962,
+          "metric": "locations",
+          "value": 60,
+          "source": "https://en.wikipedia.org/wiki/Dadeland_Mall"
+        }
+      ],
+      "fate": "Later enclosed and expanded to about 1.5 million square feet; owned by Simon Property Group and Morgan Stanley. Still open.",
+      "precondition": "The subdivisions filling south Dade in the early 1960s.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Dadeland_Mall"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "bacardi_usa",
+      "name": "Bacardi (American headquarters)",
+      "category": "manufacturing",
+      "tile_use": "office",
+      "founded_year": 1862,
+      "local_from_year": 1964,
+      "local_until_year": null,
+      "founders": "Facundo Bacardí Massó (Santiago de Cuba, 1862)",
+      "what": "Rum company founded in Cuba in 1862 that set up its United States offices in Miami in 1964, after its Cuban assets were seized, in a blue-and-white tiled tower on Biscayne Boulevard.",
+      "origin_place": "2100 Biscayne Boulevard, Miami",
+      "lat": 25.7974,
+      "lon": -80.1894,
+      "scale": [],
+      "fate": "The tower was finished in 1963 and a square annex added in 1973. In 2006 Bacardi leased a new headquarters at 2701 Le Jeune Road in Coral Gables; the old buildings have housed the National YoungArts Foundation since 2012. Still headquartered in Coral Gables for the Americas.",
+      "precondition": "The Cuban exile community, and Miami's position as the nearest American city to the Caribbean.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": "blue-and-white azulejo tile murals cover two walls of the tower, the 'blue tile building' (building, not a sign)",
+        "hex": [],
+        "source": "https://en.wikipedia.org/wiki/Bacardi_Buildings_(Miami)"
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bacardi",
+        "https://en.wikipedia.org/wiki/Bacardi_Buildings_(Miami)"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "padron_cigars",
+      "name": "Padrón Cigars",
+      "category": "manufacturing",
+      "tile_use": "industrial",
+      "founded_year": 1964,
+      "local_from_year": 1964,
+      "local_until_year": null,
+      "founders": "José Orlando Padrón",
+      "what": "Cigar maker founded in Miami on 8 September 1964 by a Cuban exile whose family tobacco farm had been nationalised.",
+      "origin_place": "Miami",
+      "lat": null,
+      "lon": null,
+      "scale": [],
+      "fate": "Padrón moved production to Estelí, Nicaragua, in 1970; the company is still run by the family. Whether it still counts as a Miami business rests on its Miami headquarters, which was not confirmed in the text read.",
+      "precondition": "Exiled Cuban cigar smokers and rollers gathered in one neighbourhood.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Padr%C3%B3n_Cigars"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "bal_harbour_shops",
+      "name": "Bal Harbour Shops",
+      "category": "retail",
+      "tile_use": "commercial",
+      "founded_year": 1965,
+      "local_from_year": 1965,
+      "local_until_year": null,
+      "founders": "Whitman family",
+      "what": "Open-air luxury shopping centre on Collins Avenue that opened in 1965 and ranks among the highest-grossing retail centres in the world per square foot.",
+      "origin_place": "9700 Collins Avenue, Bal Harbour",
+      "lat": 25.88825,
+      "lon": -80.12519,
+      "scale": [],
+      "fate": "Still owned by the Whitman family; sales were reported at $3,000 per square foot in 2015. Still open.",
+      "precondition": "The wealthy oceanfront suburbs north of Miami Beach.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bal_Harbour_Shops"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "republic_national_bank_of_miami",
+      "name": "Republic National Bank of Miami",
+      "category": "bank",
+      "tile_use": "office",
+      "founded_year": 1965,
+      "local_from_year": 1965,
+      "local_until_year": 1999,
+      "founders": "Founders not confirmed in the sources read; chaired for many years by Cuban exile Luis Botifoll",
+      "what": "Miami bank founded in 1965 one of the first of the Hispanic-run banks that multiplied in the city afterwards; its controlling shareholder by the 1990s was Ecuador's Roberto Isaias.",
+      "origin_place": "Miami (original office address not found)",
+      "lat": null,
+      "lon": null,
+      "scale": [],
+      "fate": "Union Planters of Memphis agreed on 22 February 1999 to buy the parent, Republic Banking Corp. of Florida, for $412 million in cash; the bank then had $1.6 billion in assets. The founders' names were not confirmed.",
+      "precondition": "The Cuban exile community that formed in Miami after 1959 and needed banks of its own.",
+      "is_chain": true,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://www.americanbanker.com/news/union-planters-poised-to-challenge-leaders-in-miami-with-412m-deal",
+        "https://www.americanbanker.com/news/republic-of-miamis-botifoll-foresees-in-market-growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "miami_dolphins",
+      "name": "Miami Dolphins",
+      "category": "sports",
+      "tile_use": "commercial",
+      "founded_year": 1965,
+      "local_from_year": 1966,
+      "local_until_year": null,
+      "founders": "Joe Robbie and Danny Thomas",
+      "what": "Professional football team awarded to Miami in 1965 for $7.5 million; it began play in 1966 and in 1972 had the only perfect season in NFL history.",
+      "origin_place": "Orange Bowl, Miami (until 1986); now Hard Rock Stadium, Miami Gardens",
+      "lat": 25.958056,
+      "lon": -80.238889,
+      "scale": [],
+      "fate": "Robbie built his own stadium, opened in 1987, after the city tried to quadruple the rent at the Orange Bowl. Coordinates are for Hard Rock Stadium. Still playing.",
+      "precondition": "A large metropolitan area with a big city stadium and no major-league team.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": "aqua, orange, white and marine blue",
+        "hex": [],
+        "source": "https://en.wikipedia.org/wiki/Miami_Dolphins"
+      },
+      "slogans": [
+        {
+          "text": "MIAMI DOLPHINS",
+          "years": "name mark (first use claimed 1 Feb 1966)",
+          "trademark": {
+            "registration_or_serial": "991671",
+            "owner": "Miami Dolphins, Ltd.",
+            "status": "LIVE - registered 20 Aug 1974 for professional football entertainment services; renewed (status date 6 Oct 2024); serial 72460596",
+            "url": "https://tsdr.uspto.gov/statusview/sn72460596"
+          },
+          "source": "https://tsdr.uspto.gov/statusview/sn72460596"
+        }
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Miami_Dolphins",
+        "https://en.wikipedia.org/wiki/Hard_Rock_Stadium",
+        "https://tsdr.uspto.gov/statusview/sn72460596"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "norwegian_cruise_line",
+      "name": "Norwegian Caribbean Line (Norwegian Cruise Line)",
+      "category": "shipping",
+      "tile_use": "commercial",
+      "founded_year": 1966,
+      "local_from_year": 1966,
+      "local_until_year": null,
+      "founders": "Knut Kloster and Ted Arison",
+      "what": "The line that started the modern Miami cruise business: founded in 1966 by the Norwegian shipowner Knut Kloster and the Israeli Ted Arison, with the car ferry Sunward as its first ship.",
+      "origin_place": "Port of Miami (Dodge Island)",
+      "lat": null,
+      "lon": null,
+      "scale": [],
+      "fate": "Arison soon left to start Carnival, and Kloster added ships for Caribbean service under the Norwegian Caribbean Lines name. Now Norwegian Cruise Line, the fourth-largest cruise line in the world, still headquartered in Miami-Dade.",
+      "precondition": "The new seaport on Dodge Island, approved by the county and city in April 1960, and jet flights that could deliver passengers to the dock.",
+      "is_chain": true,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Norwegian_Cruise_Line"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "badia_spices",
+      "name": "Badia Spices",
+      "category": "manufacturing",
+      "tile_use": "industrial",
+      "founded_year": 1967,
+      "local_from_year": 1967,
+      "local_until_year": null,
+      "founders": "José Badía",
+      "what": "Spice and herb packer begun in 1967 by a Cuban exile in a small shop in Little Havana and now made in Doral.",
+      "origin_place": "Little Havana, Miami; now Doral",
+      "lat": null,
+      "lon": null,
+      "scale": [],
+      "fate": "José Badía had run a hardware business in Cuba; his son Joseph 'Pepe' Badía joined in 1970 and is now the majority owner. Still operating from Doral.",
+      "precondition": "Latin grocers that needed the seasonings of Cuban cooking.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Badia_Spices"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "perry_ellis_international",
+      "name": "Supreme International (Perry Ellis International)",
+      "category": "manufacturing",
+      "tile_use": "office",
+      "founded_year": 1967,
+      "local_from_year": 1967,
+      "local_until_year": null,
+      "founders": "George Feldenkreis",
+      "what": "Clothing company started in Miami in 1967 by a Cuban exile; it bought the Perry Ellis brand in 1999 and took its name.",
+      "origin_place": "Miami; now Doral",
+      "lat": null,
+      "lon": null,
+      "scale": [
+        {
+          "year": 1992,
+          "metric": "revenue_usd",
+          "value": 33000000,
+          "source": "https://en.wikipedia.org/wiki/Perry_Ellis_International"
+        }
+      ],
+      "fate": "Went public on Nasdaq in 1993, after a year with $33 million in revenue. Feldenkreis had arrived from Havana in 1961. Still headquartered in Doral.",
+      "precondition": "Miami's place as a clothing import and trading centre for Latin America.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Perry_Ellis_International"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "turnberry_associates",
+      "name": "Turnberry Associates",
+      "category": "developer",
+      "tile_use": "office",
+      "founded_year": 1967,
+      "local_from_year": 1967,
+      "local_until_year": null,
+      "founders": "Donald Soffer",
+      "what": "Developer that bought 785 acres of swamp and submerged land on the Intracoastal Waterway in north Dade in 1967 and built the city of Aventura on it.",
+      "origin_place": "Aventura",
+      "lat": null,
+      "lon": null,
+      "scale": [],
+      "fate": "Soffer's partner in the purchase was Edward J. Lewis of Oxford Development. The firm developed Turnberry Isle and Aventura Mall and bought the Fontainebleau in 2005. Now run by Jackie Soffer. Still operating.",
+      "precondition": "Unbuilt marsh on the Intracoastal Waterway between Miami and Fort Lauderdale.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Turnberry_Associates"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "mastec",
+      "name": "MasTec (Church & Tower)",
+      "category": "services",
+      "tile_use": "office",
+      "founded_year": 1968,
+      "local_from_year": 1968,
+      "local_until_year": null,
+      "founders": "Jorge Mas Canosa",
+      "what": "Infrastructure contractor formed in March 1994 when Jorge Mas Canosa's Church & Tower, a telephone-line builder incorporated in Miami in 1968, merged with the older Burnup & Sims.",
+      "origin_place": "Coral Gables",
+      "lat": 25.763969,
+      "lon": -80.25622,
+      "scale": [],
+      "fate": "Listed on the New York Stock Exchange in 1998; now the second-largest Hispanic-owned company in the country, with over 20,000 employees. founded_year is Church & Tower's Miami incorporation. Still headquartered in Coral Gables.",
+      "precondition": "Telephone companies' need for contractors to build networks in Miami and Puerto Rico.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/MasTec"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "royal_caribbean",
+      "name": "Royal Caribbean",
+      "category": "shipping",
+      "tile_use": "office",
+      "founded_year": 1968,
+      "local_from_year": 1968,
+      "local_until_year": null,
+      "founders": "Anders Wilhelmsen & Co., I.M. Skaugen & Co. and Gotaas Larsen",
+      "what": "Cruise company formed in 1968 by three Norwegian shipping firms and based in Miami; its first ship, Song of Norway, entered service in 1970.",
+      "origin_place": "Port of Miami (Dodge Island)",
+      "lat": 25.7753,
+      "lon": -80.178,
+      "scale": [
+        {
+          "year": 2025,
+          "metric": "employees",
+          "value": 108000,
+          "source": "https://en.wikipedia.org/wiki/Royal_Caribbean_Group"
+        },
+        {
+          "year": 2025,
+          "metric": "revenue_usd",
+          "value": 17900000000,
+          "source": "https://en.wikipedia.org/wiki/Royal_Caribbean_Group"
+        }
+      ],
+      "fate": "Now Royal Caribbean Group, the world's second-largest cruise operator, with about 108,000 employees and $17.9 billion in revenue in 2025. It broke ground on a new headquarters at the port on 1 February 2024. Still operating.",
+      "precondition": "A deep-water port fifteen minutes from an international airport.",
+      "is_chain": true,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Royal_Caribbean_Group",
+        "https://en.wikipedia.org/wiki/Royal_Caribbean_International"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "southern_wine_spirits",
+      "name": "Southern Wine & Spirits (Southern Glazer's)",
+      "category": "services",
+      "tile_use": "industrial",
+      "founded_year": 1968,
+      "local_from_year": 1968,
+      "local_until_year": null,
+      "founders": "Jay W. Weiss, Harvey R. Chaplin and Howard Preuss",
+      "what": "Liquor wholesaler founded in Florida in 1968 that became the largest wine and spirits distributor in the United States.",
+      "origin_place": "South Florida; headquarters in Miramar",
+      "lat": null,
+      "lon": null,
+      "scale": [],
+      "fate": "Expanded to California in 1969 and merged with Glazer's of Dallas in 2016 to form Southern Glazer's Wine & Spirits, the tenth-largest private company in the country in 2022. Still headquartered in South Florida.",
+      "precondition": "A resort economy of hotels, bars and restaurants.",
+      "is_chain": true,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Southern_Glazer's_Wine_and_Spirits"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "sunglass_hut",
+      "name": "Sunglass Hut",
+      "category": "retail",
+      "tile_use": "commercial",
+      "founded_year": 1971,
+      "local_from_year": 1971,
+      "local_until_year": null,
+      "founders": "Sanford L. Ziff",
+      "what": "Sunglasses retailer that began in 1971 as an optometrist's free-standing kiosk in Dadeland Mall.",
+      "origin_place": "Dadeland Mall, Kendall",
+      "lat": 25.690278,
+      "lon": -80.311944,
+      "scale": [
+        {
+          "year": 1986,
+          "metric": "locations",
+          "value": 100,
+          "source": "https://en.wikipedia.org/wiki/Sunglass_Hut"
+        },
+        {
+          "year": 1986,
+          "metric": "revenue_usd",
+          "value": 24000000,
+          "source": "https://en.wikipedia.org/wiki/Sunglass_Hut"
+        }
+      ],
+      "fate": "Ziff had about 100 outlets and $24 million in annual sales by 1986. Italy's Luxottica bought the company in February 2001 for $653 million including debt. The brand continues worldwide; the year its headquarters left South Florida was not found, so local_until_year is null for lack of a date. Coordinates are for Dadeland Mall.",
+      "precondition": "Year-round sun and the enclosed shopping mall.",
+      "is_chain": true,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Sunglass_Hut",
+        "https://en.wikipedia.org/wiki/Dadeland_Mall"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "univision_miami",
+      "name": "Univision (WLTV channel 23 and the Doral studios)",
+      "category": "media",
+      "tile_use": "office",
+      "founded_year": 1962,
+      "local_from_year": 1971,
+      "local_until_year": null,
+      "founders": "Spanish International Network (Emilio Azcárraga and partners)",
+      "what": "Spanish-language network whose owners bought Miami's channel 23, WLTV, in 1971; its main studios, production and business operations are now in Doral.",
+      "origin_place": "WLTV, Miami; studios in Doral",
+      "lat": null,
+      "lon": null,
+      "scale": [],
+      "fate": "The network began as the Spanish International Network in 1962 and took the Univision name in 1987. Its legal headquarters is in New York but the news, entertainment and business operations are in Doral. founded_year is the network's launch; local_from_year is the WLTV purchase. Still operating.",
+      "precondition": "The Cuban exile audience of the 1960s, later the hemisphere's largest pool of Spanish-language talent.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Univision",
+        "https://en.wikipedia.org/wiki/WLTV-DT"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "versailles_restaurant",
+      "name": "Versailles",
+      "category": "restaurant",
+      "tile_use": "commercial",
+      "founded_year": 1971,
+      "local_from_year": 1971,
+      "local_until_year": null,
+      "founders": "Felipe A. Valls Sr.",
+      "what": "Cuban restaurant and coffee window on Calle Ocho, opened in 1971, that became the unofficial town square of the exile community and a required stop for politicians.",
+      "origin_place": "3555 SW 8th Street, Little Havana",
+      "lat": 25.7651,
+      "lon": -80.2526,
+      "scale": [],
+      "fate": "Seats 370 among etched glass and statuettes, with a bakery and a walk-up coffee window. Still open.",
+      "precondition": "A decade of Cuban arrivals that had turned SW 8th Street into Calle Ocho.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Versailles_(restaurant)"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "air_florida",
+      "name": "Air Florida",
+      "category": "airline",
+      "tile_use": "office",
+      "founded_year": 1971,
+      "local_from_year": 1972,
+      "local_until_year": 1984,
+      "founders": "Eli Timoner",
+      "what": "Low-fare airline based at Miami International that flew from 27 September 1972 until it went bankrupt on 3 July 1984.",
+      "origin_place": "Miami International Airport",
+      "lat": null,
+      "lon": null,
+      "scale": [],
+      "fate": "Organised on 4 November 1971 as an intrastate carrier by a group chaired by Miami native Eli Timoner; it struggled after a 1982 crash in Washington and went bankrupt two and a half years later.",
+      "precondition": "Busy Miami-Orlando-Tampa traffic that the big airlines priced high.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Air_Florida"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "carnival_cruise_line",
+      "name": "Carnival Cruise Line",
+      "category": "shipping",
+      "tile_use": "office",
+      "founded_year": 1972,
+      "local_from_year": 1972,
+      "local_until_year": null,
+      "founders": "Ted Arison",
+      "what": "Cruise line founded on 11 March 1972 with one second-hand liner, the Mardi Gras, sailing from Miami; it now carries more passengers than any other cruise line.",
+      "origin_place": "Port of Miami; headquarters in Doral",
+      "lat": null,
+      "lon": null,
+      "scale": [
+        {
+          "year": 2022,
+          "metric": "employees",
+          "value": 40000,
+          "source": "https://en.wikipedia.org/wiki/Carnival_Corporation"
+        }
+      ],
+      "fate": "Carnival took the green livery of the liner's former owner, Canadian Pacific, and recoloured it red, white and blue. The parent, Carnival Corporation & plc, has about 40,000 employees and announced in May 2025 that it would leave Doral for a new headquarters campus. Still operating from Miami-Dade.",
+      "precondition": "Arison's departure from Norwegian Caribbean Line and a port already set up for weekly cruises.",
+      "is_chain": true,
+      "sign_colors": {
+        "words": "red, white and blue; the logo is a funnel shaped like a whale's tail, built onto every ship",
+        "hex": [],
+        "source": "https://en.wikipedia.org/wiki/Carnival_Cruise_Line"
+      },
+      "slogans": [
+        {
+          "text": "The Fun Ships",
+          "years": "from 1973 (first use claimed Nov 1973; registered 1979)",
+          "trademark": {
+            "registration_or_serial": "1112889",
+            "owner": "Carnival Corporation",
+            "status": "LIVE - registered 6 Feb 1979 for cruise ship services; renewed (status date 11 Mar 2019); serial 73146220",
+            "url": "https://tsdr.uspto.gov/statusview/sn73146220"
+          },
+          "source": "https://tsdr.uspto.gov/statusview/sn73146220"
+        }
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Carnival_Cruise_Line",
+        "https://en.wikipedia.org/wiki/Carnival_Corporation",
+        "https://tsdr.uspto.gov/statusview/sn73146220"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "tony_romas",
+      "name": "Tony Roma's",
+      "category": "food_chain",
+      "tile_use": "commercial",
+      "founded_year": 1972,
+      "local_from_year": 1972,
+      "local_until_year": null,
+      "founders": "Tony Roma",
+      "what": "Baby-back-rib restaurant chain that began as a single steak-and-burger house opened in North Miami on 20 January 1972.",
+      "origin_place": "North Miami",
+      "lat": null,
+      "lon": null,
+      "scale": [],
+      "fate": "Clint Murchison Jr., owner of the Dallas Cowboys, was in Miami for Super Bowl X in 1976, bought a majority stake and took the name national and then overseas. The headquarters is now in Orlando; the year the original North Miami restaurant closed was not found, so local_until_year is null for lack of a date.",
+      "precondition": "North Dade's restaurant row and the visitors the big games brought.",
+      "is_chain": true,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Tony_Roma's"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "capital_bank_miami",
+      "name": "Capital Bank (Capital Bancorp)",
+      "category": "bank",
+      "tile_use": "office",
+      "founded_year": 1974,
+      "local_from_year": 1974,
+      "local_until_year": 1998,
+      "founders": "Abel Holtz",
+      "what": "Bank founded in 1974 by Abel Holtz and controlled by his family; by 1997 it had 28 offices in South Florida and about $1.2 billion in deposits.",
+      "origin_place": "Miami (original office address not found)",
+      "lat": null,
+      "lon": null,
+      "scale": [
+        {
+          "year": 1997,
+          "metric": "locations",
+          "value": 28,
+          "source": "https://money.cnn.com/1997/08/13/deals/planters/"
+        }
+      ],
+      "fate": "Holtz resigned in 1994 after pleading guilty to perjury. Union Planters announced a stock deal worth about $358 million in August 1997 and completed it on 31 December 1997; the bank was renamed Union Planters Bank of Florida on 19 January 1998.",
+      "precondition": "Miami's emergence in the 1970s as the banking and trade centre for Latin America.",
+      "is_chain": true,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://www.americanbanker.com/news/family-controlling-miami-bank-may-be-eying-sale",
+        "https://money.cnn.com/1997/08/13/deals/planters/",
+        "https://fraser.stlouisfed.org/title/federal-reserve-bank-st-louis-news-releases-6265/announcement-regarding-union-planters-corporation-memphis-tennessee-capital-bancorp-miami-florida-capital-bank-miami-florida-654321"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "knight_ridder",
+      "name": "Knight Ridder (Knight Newspapers)",
+      "category": "media",
+      "tile_use": "office",
+      "founded_year": 1974,
+      "local_from_year": 1974,
+      "local_until_year": 1998,
+      "founders": "John S. Knight and the Ridder family (merger of Knight Newspapers and Ridder Publications)",
+      "what": "Newspaper chain formed on 11 July 1974 and run from Miami, where Knight's flagship was the Herald; it owned 32 dailies when it was sold.",
+      "origin_place": "One Herald Plaza, Miami",
+      "lat": null,
+      "lon": null,
+      "scale": [],
+      "fate": "Announced in April 1998 that the headquarters would leave Miami for San Jose, California, to recast itself as a technology-minded information company. McClatchy bought the company on 27 June 2006. local_until_year is the year of the announced move.",
+      "precondition": "John S. Knight's purchase of the Herald, which made Miami the base of his chain.",
+      "is_chain": true,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Knight_Ridder"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "la_carreta",
+      "name": "La Carreta",
+      "category": "food_chain",
+      "tile_use": "commercial",
+      "founded_year": 1976,
+      "local_from_year": 1976,
+      "local_until_year": null,
+      "founders": "Felipe A. Valls Sr. and family",
+      "what": "Chain of Cuban family restaurants started on Calle Ocho by the owners of Versailles; the name means 'the cart'.",
+      "origin_place": "SW 8th Street (Calle Ocho), Miami",
+      "lat": null,
+      "lon": null,
+      "scale": [],
+      "fate": "The company gives 1976 for the first restaurant; another account says 1972. It has grown to several branches across Miami-Dade. Still operating.",
+      "precondition": "Cuban Miami spreading west from Little Havana into the suburbs.",
+      "is_chain": true,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://www.lacarreta.com/about",
+        "https://3guysfrommiami.com/mobile/la_carreta.html"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "el_nuevo_herald",
+      "name": "el Nuevo Herald",
+      "category": "media",
+      "tile_use": "office",
+      "founded_year": 1977,
+      "local_from_year": 1977,
+      "local_until_year": null,
+      "founders": "The Miami Herald (Knight Ridder)",
+      "what": "Spanish-language daily started in 1977 as El Herald, the sister paper of the Miami Herald for South Florida's Spanish-speaking readers.",
+      "origin_place": "Miami; now Doral",
+      "lat": null,
+      "lon": null,
+      "scale": [],
+      "fate": "Still publishing, owned by McClatchy alongside the Herald.",
+      "precondition": "A county where Spanish had become the first language of a large share of readers.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/El_Nuevo_Herald"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "amerant_bank",
+      "name": "Amerant Bank (Mercantil Commercebank)",
+      "category": "bank",
+      "tile_use": "office",
+      "founded_year": 1979,
+      "local_from_year": 1979,
+      "local_until_year": null,
+      "founders": "Founders not found in the sources read",
+      "what": "Coral Gables bank founded in 1979, known as Mercantil Bank until it was rebranded Amerant in October 2018.",
+      "origin_place": "Coral Gables",
+      "lat": null,
+      "lon": null,
+      "scale": [
+        {
+          "year": 2023,
+          "metric": "employees",
+          "value": 692,
+          "source": "https://en.wikipedia.org/wiki/Amerant_Bank"
+        }
+      ],
+      "fate": "Still operating; passed $10 billion in assets in October 2024.",
+      "precondition": "Miami's role as a banking centre for Latin America.",
+      "is_chain": true,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Amerant_Bank"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "codina_group",
+      "name": "Codina Group (Codina Partners)",
+      "category": "developer",
+      "tile_use": "office",
+      "founded_year": 1979,
+      "local_from_year": 1979,
+      "local_until_year": null,
+      "founders": "Armando Codina",
+      "what": "Commercial developer founded in 1979 by Armando Codina; its successor firm is building the 250-acre Downtown Doral.",
+      "origin_place": "Miami-Dade County",
+      "lat": null,
+      "lon": null,
+      "scale": [],
+      "fate": "Merged into Florida East Coast Industries in 2006 as Flagler Development; Codina then formed Codina Partners. Still operating.",
+      "precondition": "Open land in west Dade as offices and warehouses moved out toward the airport.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://www.bisnow.com/news/south-florida/commercial-real-estate/codina-barlick-codina-partners-doral-florida-108634",
+        "https://globest.com/2010/06/15/codina-becomes-jv-partner-at-downtown-doral"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "related_group",
+      "name": "The Related Group",
+      "category": "developer",
+      "tile_use": "office",
+      "founded_year": 1979,
+      "local_from_year": 1979,
+      "local_until_year": null,
+      "founders": "Jorge M. Pérez and Stephen M. Ross",
+      "what": "Development firm started in 1979 to build affordable housing, which became Florida's largest affordable-housing builder and then the main builder of Miami's condominium towers.",
+      "origin_place": "Miami",
+      "lat": null,
+      "lon": null,
+      "scale": [],
+      "fate": "Still operating, headquartered in Miami.",
+      "precondition": "Demand for affordable housing in the 1980s, then buyers for condominiums on the bay.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Related_Group"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "swire_brickell_key",
+      "name": "Swire Properties (Brickell Key)",
+      "category": "developer",
+      "tile_use": "office",
+      "founded_year": null,
+      "local_from_year": 1979,
+      "local_until_year": null,
+      "founders": "Swire Group of Hong Kong",
+      "what": "Hong Kong developer established in Miami since 1979, which bought most of Claughton Island at the mouth of the Miami River and built it out as Brickell Key.",
+      "origin_place": "Brickell Key, Miami",
+      "lat": 25.766288,
+      "lon": -80.185152,
+      "scale": [],
+      "fate": "The island was created by the channel Flagler had dredged in 1896 and bought by Edward Claughton Sr. in 1943. Swire has put about $1 billion into Brickell Key and later built Brickell City Centre. founded_year is null: the Hong Kong parent's founding year was not confirmed in the text read. Still operating.",
+      "precondition": "Miami's rise as a banking centre for Latin America, which made Brickell a skyline.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Swire_Properties",
+        "https://en.wikipedia.org/wiki/Brickell_Key"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "terremark",
+      "name": "Terremark (NAP of the Americas)",
+      "category": "tech",
+      "tile_use": "office",
+      "founded_year": 1980,
+      "local_from_year": 1980,
+      "local_until_year": null,
+      "founders": "Manuel D. 'Manny' Medina",
+      "what": "Property company founded in 1980 that reinvented itself in 2001 by opening the NAP of the Americas, a huge downtown data centre and internet exchange point.",
+      "origin_place": "50 NE 9th Street, downtown Miami",
+      "lat": 25.7824,
+      "lon": -80.1931,
+      "scale": [
+        {
+          "year": 2011,
+          "metric": "employees",
+          "value": 750,
+          "source": "https://en.wikipedia.org/wiki/Terremark"
+        }
+      ],
+      "fate": "The building has 750,000 square feet. Verizon bought Terremark for $1.4 billion in 2011, when it had over 750 employees at its Miami-Dade headquarters, and later sold the data centre to Equinix. local_until_year is null because the NAP still operates under Equinix; the Terremark name itself has gone.",
+      "precondition": "Miami's position as the communications gateway between the United States and Latin America.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Terremark",
+        "https://en.wikipedia.org/wiki/NAP_of_the_Americas"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "ocean_bank",
+      "name": "Ocean Bank",
+      "category": "bank",
+      "tile_use": "office",
+      "founded_year": 1982,
+      "local_from_year": 1982,
+      "local_until_year": null,
+      "founders": "Founders not confirmed in the sources read",
+      "what": "State-chartered commercial bank founded on 8 December 1982, the largest independent bank of its kind headquartered in Florida.",
+      "origin_place": "780 NW 42nd Avenue (Le Jeune Road), Miami",
+      "lat": null,
+      "lon": null,
+      "scale": [
+        {
+          "year": 2024,
+          "metric": "locations",
+          "value": 23,
+          "source": "https://en.wikipedia.org/wiki/Ocean_Bank"
+        }
+      ],
+      "fate": "Still operating, privately owned, with 23 branches in Miami-Dade, Broward and Orlando.",
+      "precondition": "The Latin American capital and Cuban-American small businesses that made 1980s Miami a banking town.",
+      "is_chain": true,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ocean_Bank"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "aventura_mall",
+      "name": "Aventura Mall",
+      "category": "retail",
+      "tile_use": "commercial",
+      "founded_year": 1983,
+      "local_from_year": 1983,
+      "local_until_year": null,
+      "founders": "Oxford Development Co. and Edward J. DeBartolo Corp. (with Turnberry Associates)",
+      "what": "Super-regional mall that opened on 29 April 1983 and is now the largest in Florida, with 2.7 million square feet.",
+      "origin_place": "19501 Biscayne Boulevard, Aventura",
+      "lat": 25.958056,
+      "lon": -80.143056,
+      "scale": [],
+      "fate": "Owned by Turnberry Associates with Simon Property Group as a minority partner. Still open.",
+      "precondition": "The condominium city Turnberry built on drained marsh in north-east Dade.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Aventura_Mall"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "seaboard_marine",
+      "name": "Seaboard Marine",
+      "category": "shipping",
+      "tile_use": "industrial",
+      "founded_year": 1983,
+      "local_from_year": 1983,
+      "local_until_year": null,
+      "founders": "Seaboard Corporation",
+      "what": "Container shipping line formed in 1983, with its main office in Miami, that links the United States with Caribbean and Latin American ports.",
+      "origin_place": "Port of Miami",
+      "lat": null,
+      "lon": null,
+      "scale": [],
+      "fate": "A subsidiary of Seaboard Corporation of Kansas. Still operating.",
+      "precondition": "The trade of the Caribbean basin, most of which passes through South Florida.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Seaboard_Corporation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "bankunited",
+      "name": "BankUnited",
+      "category": "bank",
+      "tile_use": "office",
+      "founded_year": 1984,
+      "local_from_year": 1984,
+      "local_until_year": null,
+      "founders": "Not confirmed in the sources read",
+      "what": "Savings bank started in 1984 that failed in 2009 and was rebuilt as a national bank by private-equity investors.",
+      "origin_place": "Miami area (original office not found); headquarters now in Miami Lakes",
+      "lat": null,
+      "lon": null,
+      "scale": [],
+      "fate": "On 21 May 2009 regulators closed BankUnited FSB and a group led by John Kanas, with W. L. Ross, Blackstone, Carlyle and Centerbridge, took over its deposits and assets with $945 million of new capital. The new company went public on 2 February 2011 and is based in Miami Lakes. Still operating.",
+      "precondition": "South Florida's housing market, the source of both its growth and its 2009 losses.",
+      "is_chain": true,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/BankUnited"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "world_fuel_services",
+      "name": "World Fuel Services (World Kinect)",
+      "category": "energy",
+      "tile_use": "office",
+      "founded_year": 1984,
+      "local_from_year": 1984,
+      "local_until_year": null,
+      "founders": "Ralph Weiser and Jerrold Blair",
+      "what": "Fuel broker incorporated on 20 July 1984 as International Recovery Corp., a used-oil recycler in Miami Springs, that became one of the largest American companies by revenue selling aviation and marine fuel.",
+      "origin_place": "Miami Springs; headquarters now in Doral",
+      "lat": null,
+      "lon": null,
+      "scale": [
+        {
+          "year": 2018,
+          "metric": "revenue_usd",
+          "value": 39750000000,
+          "source": "https://en.wikipedia.org/wiki/World_Kinect_Corporation"
+        },
+        {
+          "year": 2018,
+          "metric": "employees",
+          "value": 5000,
+          "source": "https://en.wikipedia.org/wiki/World_Kinect_Corporation"
+        }
+      ],
+      "fate": "Went public in 1986, the year it entered aviation fuel by buying Advance Petroleum; bought the marine-fuel broker Trans-Tec in 1995 and took the World Fuel Services name that August. It reported $39.8 billion in revenue for 2018 and ranked 70th in the 2022 Fortune 500. Renamed World Kinect Corporation in June 2023. Still headquartered in Doral.",
+      "precondition": "An airport and seaport full of ships and aircraft needing fuel in foreign ports.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/World_Kinect_Corporation",
+        "https://www.fundinguniverse.com/company-histories/world-fuel-services-corporation-history/"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "office_depot",
+      "name": "Office Depot",
+      "category": "retail",
+      "tile_use": "commercial",
+      "founded_year": 1986,
+      "local_from_year": 1986,
+      "local_until_year": null,
+      "founders": "F. Patrick Sher, Stephen Dougherty and Jack Kopkin",
+      "what": "Office-supply superstore chain whose first store opened in October 1986 at the Lakes Mall in Lauderdale Lakes.",
+      "origin_place": "Lakes Mall, Lauderdale Lakes (Broward County)",
+      "lat": null,
+      "lon": null,
+      "scale": [],
+      "fate": "Went public in December 1988 and grew into a national chain. The headquarters is now in Boca Raton, outside the area covered here; the year it left Broward County was not found, so local_until_year is null for lack of a date. Atlas Holdings took the company private in December 2025.",
+      "precondition": "Broward's small-business growth in the 1980s.",
+      "is_chain": true,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Office_Depot"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "bayside_marketplace",
+      "name": "Bayside Marketplace",
+      "category": "retail",
+      "tile_use": "commercial",
+      "founded_year": 1987,
+      "local_from_year": 1987,
+      "local_until_year": null,
+      "founders": "The Rouse Company",
+      "what": "Open-air 'festival marketplace' on the downtown bayfront that opened on 8 April 1987.",
+      "origin_place": "401 Biscayne Boulevard, downtown Miami",
+      "lat": 25.77831,
+      "lon": -80.186452,
+      "scale": [],
+      "fate": "Built as a festival marketplace meant to revive downtown, at first with local businesses as tenants; owned since 2017 by Ashkenazy Acquisition Corporation. Still open.",
+      "precondition": "The cruise port next door and a city trying to bring people back downtown.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bayside_Marketplace"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "miami_new_times",
+      "name": "Miami New Times",
+      "category": "media",
+      "tile_use": "office",
+      "founded_year": null,
+      "local_from_year": 1987,
+      "local_until_year": null,
+      "founders": "New Times Media (bought the paper in 1987)",
+      "what": "Alternative weekly covering local news, arts and food; New Times Media bought it in 1987, when it was a fortnightly called the Wave.",
+      "origin_place": "Miami; now in the Wynwood district",
+      "lat": null,
+      "lon": null,
+      "scale": [],
+      "fate": "Owned since 2012 by Voice Media Group. founded_year is null: the year the Wave began was not found. Still publishing.",
+      "precondition": "A city with enough nightlife and politics by the late 1980s to support a second, irreverent paper.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Miami_New_Times"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "telemundo",
+      "name": "Telemundo",
+      "category": "media",
+      "tile_use": "office",
+      "founded_year": 1984,
+      "local_from_year": 1987,
+      "local_until_year": null,
+      "founders": "Not confirmed in the text read",
+      "what": "Spanish-language network formed in 1987 from a group of stations that included Fort Lauderdale's WSCV, headquartered in Miami with its studios in Doral.",
+      "origin_place": "Miami; studio and production centre in Doral",
+      "lat": null,
+      "lon": null,
+      "scale": [],
+      "fate": "Began as NetSpan in 1984 and was renamed in 1987, when it started producing telenovelas in Miami. Sony and Liberty Media took control in 1997 and NBC bought it in 2001. It has about 1,900 employees worldwide. founded_year is NetSpan's; local_from_year is the 1987 formation with WSCV. Still operating.",
+      "precondition": "A bilingual city with actors, writers and crews from every Spanish-speaking country.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Telemundo",
+        "https://en.wikipedia.org/wiki/WSCV"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "miami_heat",
+      "name": "Miami Heat",
+      "category": "sports",
+      "tile_use": "commercial",
+      "founded_year": 1987,
+      "local_from_year": 1988,
+      "local_until_year": null,
+      "founders": "Founding ownership group not confirmed in the text read; Micky Arison has owned the team since 1995",
+      "what": "NBA expansion team granted in 1987 that played its first game on 5 November 1988 at the new Miami Arena.",
+      "origin_place": "Miami Arena (1988-1999); now Kaseya Center on Biscayne Boulevard",
+      "lat": 25.781389,
+      "lon": -80.188056,
+      "scale": [],
+      "fate": "Carnival chairman Micky Arison bought the franchise in 1995 and hired Pat Riley. The team moved to the bayfront American Airlines Arena, which opened on 31 December 1999 at a cost of $213 million, and has won three championships. Coordinates are for the present arena. Still playing.",
+      "precondition": "The $52.5 million Miami Arena, completed in 1988.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": "black, red and yellow",
+        "hex": [],
+        "source": "https://en.wikipedia.org/wiki/Miami_Heat"
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Miami_Heat",
+        "https://en.wikipedia.org/wiki/Miami_Arena",
+        "https://en.wikipedia.org/wiki/Kaseya_Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "miami_subs",
+      "name": "Miami Subs (Miami Grill)",
+      "category": "food_chain",
+      "tile_use": "commercial",
+      "founded_year": 1988,
+      "local_from_year": 1988,
+      "local_until_year": null,
+      "founders": "Konstantinos 'Gus' Boulis",
+      "what": "Fast-food chain selling submarine sandwiches, gyros and wings from pastel buildings trimmed in neon; it grew out of a Mr. Submarine shop Boulis opened in Key West in 1980.",
+      "origin_place": "Fort Lauderdale (headquarters)",
+      "lat": null,
+      "lon": null,
+      "scale": [],
+      "fate": "Wikipedia dates the company to 1988 with a Key West forerunner in 1980; the brief's 1983 could not be confirmed. Nathan's Famous bought the chain in 1999 for $14.4 million and sold it to a private group in 2007; it was renamed Miami Grill and has about 30 locations, mostly in Miami-Dade, Broward and Palm Beach counties. Still operating.",
+      "precondition": "The South Beach pastel look of the 1980s, which the buildings copied.",
+      "is_chain": true,
+      "sign_colors": {
+        "words": "South Beach-style pastels trimmed with pink and blue neon lights",
+        "hex": [],
+        "source": "https://en.wikipedia.org/wiki/Miami_Grill"
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Miami_Grill"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "pollo_tropical",
+      "name": "Pollo Tropical",
+      "category": "food_chain",
+      "tile_use": "commercial",
+      "founded_year": 1988,
+      "local_from_year": 1988,
+      "local_until_year": null,
+      "founders": "Larry Harris and Stuart Harris",
+      "what": "Quick-service chain serving marinated grilled chicken with black beans and rice, started in Miami in 1988.",
+      "origin_place": "Miami (the first restaurant's address was not confirmed)",
+      "lat": null,
+      "lon": null,
+      "scale": [
+        {
+          "year": 1993,
+          "metric": "locations",
+          "value": 8,
+          "source": "https://en.wikipedia.org/wiki/Pollo_Tropical"
+        },
+        {
+          "year": 2017,
+          "metric": "employees",
+          "value": 5600,
+          "source": "https://en.wikipedia.org/wiki/Pollo_Tropical"
+        }
+      ],
+      "fate": "Had eight restaurants when it went public in 1993. Carrols Restaurant Group bought it in 1998 and spun it off inside Fiesta Restaurant Group in 2012; the headquarters has been in Doral since 2017. Still operating.",
+      "precondition": "A city where Cuban home cooking was already the everyday lunch.",
+      "is_chain": true,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [
+        {
+          "text": "POLLO TROPICAL",
+          "years": "name mark (first use claimed 8 Sep 1988)",
+          "trademark": {
+            "registration_or_serial": "1795420",
+            "owner": "Pollo Operations, Inc.",
+            "status": "LIVE - registered 28 Sep 1993 for restaurant services; renewed (status date 12 Apr 2023); serial 74352237",
+            "url": "https://tsdr.uspto.gov/statusview/sn74352237"
+          },
+          "source": "https://tsdr.uspto.gov/statusview/sn74352237"
+        }
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Pollo_Tropical",
+        "https://tsdr.uspto.gov/statusview/sn74352237"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "sawgrass_mills",
+      "name": "Sawgrass Mills",
+      "category": "retail",
+      "tile_use": "commercial",
+      "founded_year": 1990,
+      "local_from_year": 1990,
+      "local_until_year": null,
+      "founders": "Western Development Corporation (later the Mills Corporation)",
+      "what": "Outlet mall in Sunrise, named for the Everglades beside it, that opened on 4 October 1990 and ranks as the twelfth-largest shopping mall in the country.",
+      "origin_place": "12801 West Sunrise Boulevard, Sunrise",
+      "lat": 26.151353,
+      "lon": -80.320778,
+      "scale": [],
+      "fate": "Now owned by Simon Property Group, with about 2.37 million square feet. Still open.",
+      "precondition": "Open land in west Broward and the region's tourist trade.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Sawgrass_Mills"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "florida_marlins",
+      "name": "Florida Marlins (Miami Marlins)",
+      "category": "sports",
+      "tile_use": "commercial",
+      "founded_year": 1991,
+      "local_from_year": 1993,
+      "local_until_year": null,
+      "founders": "H. Wayne Huizenga",
+      "what": "Major League Baseball expansion team awarded on 10 June 1991 for a $95 million fee; it began play in 1993 at Joe Robbie Stadium.",
+      "origin_place": "Joe Robbie Stadium, Miami Gardens (1993-2011); now LoanDepot Park, Little Havana",
+      "lat": null,
+      "lon": null,
+      "scale": [],
+      "fate": "Won the World Series in 1997 and 2003. Renamed the Miami Marlins in 2012 on moving to a new ballpark built on the site of the Orange Bowl. Still playing.",
+      "precondition": "Huizenga, then head of Blockbuster Entertainment, and a stadium already standing.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Miami_Marlins",
+        "https://en.wikipedia.org/wiki/Miami_Orange_Bowl"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "florida_panthers",
+      "name": "Florida Panthers",
+      "category": "sports",
+      "tile_use": "commercial",
+      "founded_year": 1992,
+      "local_from_year": 1993,
+      "local_until_year": null,
+      "founders": "H. Wayne Huizenga",
+      "what": "National Hockey League expansion team awarded on 10 December 1992 for $50 million; it played at the Miami Arena from 1993 and moved to a new arena in Sunrise in 1998.",
+      "origin_place": "Miami Arena (1993-1998); now Amerant Bank Arena, Sunrise",
+      "lat": null,
+      "lon": null,
+      "scale": [],
+      "fate": "Won the Stanley Cup in 2024 and 2025. Still playing in Sunrise.",
+      "precondition": "A northern-born population large enough to support ice hockey in the subtropics.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Florida_Panthers",
+        "https://en.wikipedia.org/wiki/Miami_Arena"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "alienware",
+      "name": "Alienware",
+      "category": "tech",
+      "tile_use": "industrial",
+      "founded_year": 1996,
+      "local_from_year": 1996,
+      "local_until_year": null,
+      "founders": "Nelson Gonzalez and Alex Aguila",
+      "what": "Maker of high-performance gaming computers, started by two childhood friends on 15 October 1996 as Sakai of Miami.",
+      "origin_place": "The Hammocks, Miami-Dade County",
+      "lat": null,
+      "lon": null,
+      "scale": [],
+      "fate": "Dell bought the company in March 2006 and kept the brand and its Miami base. Still operating.",
+      "precondition": "Two Miami friends and the mid-1990s market for custom-built gaming PCs.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Alienware"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "autonation",
+      "name": "AutoNation",
+      "category": "retail",
+      "tile_use": "commercial",
+      "founded_year": 1996,
+      "local_from_year": 1996,
+      "local_until_year": null,
+      "founders": "H. Wayne Huizenga",
+      "what": "Car-dealership chain founded in Fort Lauderdale in 1996 with twelve locations, now with more than 300 outlets.",
+      "origin_place": "Fort Lauderdale",
+      "lat": null,
+      "lon": null,
+      "scale": [
+        {
+          "year": 1996,
+          "metric": "locations",
+          "value": 12,
+          "source": "https://en.wikipedia.org/wiki/AutoNation"
+        }
+      ],
+      "fate": "Still headquartered in Fort Lauderdale.",
+      "precondition": "Huizenga's method of rolling up local businesses, already used for rubbish hauling and video rental.",
+      "is_chain": true,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/AutoNation"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "citrix",
+      "name": "Citrix Systems",
+      "category": "tech",
+      "tile_use": "office",
+      "founded_year": 1989,
+      "local_from_year": 1997,
+      "local_until_year": null,
+      "founders": "Ed Iacobucci",
+      "what": "Remote-access software company started by a former IBM developer in 1989 and soon moved to Coral Springs; it opened its Fort Lauderdale headquarters in 1997.",
+      "origin_place": "Fort Lauderdale",
+      "lat": null,
+      "lon": null,
+      "scale": [],
+      "fate": "Had 9,700 employees and $3.2 billion in revenue (year not captured) before Vista Equity Partners and Evergreen took it private on 30 September 2022 and merged it with TIBCO as Cloud Software Group. local_from_year is the Fort Lauderdale headquarters; Coral Springs, the earlier base, is just outside the 30-mile circle. Still based in Fort Lauderdale.",
+      "precondition": "Former IBM engineers living in Broward County, five of whom were its first employees.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Citrix_Systems"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "spirit_airlines",
+      "name": "Spirit Airlines",
+      "category": "airline",
+      "tile_use": "office",
+      "founded_year": 1964,
+      "local_from_year": 1999,
+      "local_until_year": 2026,
+      "founders": "Ned Homfeld (Charter One Airlines, 1983)",
+      "what": "Ultra-low-cost airline that moved its headquarters to Miramar in December 1999 and made Fort Lauderdale its main base.",
+      "origin_place": "Miramar (Broward County)",
+      "lat": null,
+      "lon": null,
+      "scale": [],
+      "fate": "The business began in 1964 as Clippert Trucking Company in Michigan, became a charter airline in 1983 and took the Spirit name in 1992. It moved to a new headquarters in Dania Beach in April 2024, filed for Chapter 11 that November after a merger with JetBlue was blocked, and ceased all scheduled flights on 2 May 2026.",
+      "precondition": "Fort Lauderdale's cheaper, less crowded airport next to the Miami market.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Spirit_Airlines"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "seminole_hard_rock",
+      "name": "Seminole Hard Rock Hotel & Casino Hollywood",
+      "category": "hotel",
+      "tile_use": "commercial",
+      "founded_year": 2004,
+      "local_from_year": 2004,
+      "local_until_year": null,
+      "founders": "Seminole Tribe of Florida",
+      "what": "Casino resort on the Seminole reservation at Hollywood that opened on 11 May 2004; its guitar-shaped hotel tower was added in October 2019.",
+      "origin_place": "Seminole Hollywood Reservation (Broward County)",
+      "lat": 26.0513,
+      "lon": -80.21,
+      "scale": [],
+      "fate": "Stands on 100 acres of the tribe's Hollywood Reservation. Still open.",
+      "precondition": "Tribal sovereignty, which lets the Seminoles run gaming on reservation land.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Seminole_Hard_Rock_Hotel_&_Casino_Hollywood"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "magic_leap",
+      "name": "Magic Leap",
+      "category": "tech",
+      "tile_use": "office",
+      "founded_year": 2010,
+      "local_from_year": 2010,
+      "local_until_year": null,
+      "founders": "Rony Abovitz",
+      "what": "Augmented-reality headset company founded in 2010 that raised $2.6 billion from investors including Google and Alibaba.",
+      "origin_place": "Plantation (Broward County)",
+      "lat": null,
+      "lon": null,
+      "scale": [],
+      "fate": "Laid off half its staff in April 2020 and turned to business customers. Still operating in Plantation.",
+      "precondition": "A South Florida founder who kept the company at home rather than move it to California.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Magic_Leap"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "brightline",
+      "name": "Brightline",
+      "category": "rail",
+      "tile_use": "commercial",
+      "founded_year": 2018,
+      "local_from_year": 2018,
+      "local_until_year": null,
+      "founders": "Florida East Coast Industries (Fortress Investment Group)",
+      "what": "Privately run inter-city passenger railway on the Florida East Coast line; trains reached the new MiamiCentral station downtown in May 2018.",
+      "origin_place": "MiamiCentral station, downtown Miami",
+      "lat": null,
+      "lon": null,
+      "scale": [],
+      "fate": "Service began between Fort Lauderdale and West Palm Beach in January 2018 and was extended to Orlando in September 2023. Still operating.",
+      "precondition": "Flagler's original right-of-way through the coastal downtowns, still in one company's hands.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Brightline"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "kaseya",
+      "name": "Kaseya",
+      "category": "tech",
+      "tile_use": "office",
+      "founded_year": null,
+      "local_from_year": 2018,
+      "local_until_year": null,
+      "founders": "Not confirmed in the text read",
+      "what": "IT-management software company that moved its United States headquarters from Boston to Brickell in 2018 and put its name on the Heat's arena in 2023.",
+      "origin_place": "Brickell, Miami",
+      "lat": null,
+      "lon": null,
+      "scale": [
+        {
+          "year": 2023,
+          "metric": "employees",
+          "value": 800,
+          "source": "https://en.wikipedia.org/wiki/Kaseya"
+        }
+      ],
+      "fate": "Had about 4,500 employees worldwide in 2023, 800 of them in Miami. founded_year is null: the founding year was not confirmed in the text read. Still headquartered in Miami.",
+      "precondition": "County tax credits for new jobs and the late-2010s move of technology firms to Miami.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Kaseya",
+        "https://en.wikipedia.org/wiki/Kaseya_Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "inter_miami",
+      "name": "Inter Miami CF",
+      "category": "sports",
+      "tile_use": "commercial",
+      "founded_year": 2018,
+      "local_from_year": 2020,
+      "local_until_year": null,
+      "founders": "David Beckham and partners, among them the Mas family of MasTec",
+      "what": "Major League Soccer club approved on 29 January 2018 after David Beckham exercised a $25 million expansion option; its first match was on 1 March 2020.",
+      "origin_place": "Interim Chase Stadium, Fort Lauderdale; since April 2026 Nu Stadium, Miami",
+      "lat": null,
+      "lon": null,
+      "scale": [],
+      "fate": "Signed Lionel Messi in 2023 and moved from its interim Fort Lauderdale ground to Nu Stadium in Miami in April 2026. Still playing.",
+      "precondition": "A largely Latin American population that follows the game, and local backers.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": "pink and black",
+        "hex": [],
+        "source": "https://en.wikipedia.org/wiki/Inter_Miami_CF"
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Inter_Miami_CF"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "citadel",
+      "name": "Citadel and Citadel Securities",
+      "category": "bank",
+      "tile_use": "office",
+      "founded_year": 1990,
+      "local_from_year": 2022,
+      "local_until_year": null,
+      "founders": "Kenneth C. Griffin",
+      "what": "Hedge fund and market-making group founded in Chicago in 1990, whose founder announced on 23 June 2022 that the headquarters would move to Miami.",
+      "origin_place": "830 Brickell Plaza, Brickell, Miami",
+      "lat": null,
+      "lon": null,
+      "scale": [
+        {
+          "year": 2024,
+          "metric": "employees",
+          "value": 3153,
+          "source": "https://en.wikipedia.org/wiki/Citadel_LLC"
+        }
+      ],
+      "fate": "Still headquartered in Miami since the 2022 move. founded_year is the Chicago founding; local_from_year is the move. The employee figure is the worldwide total, not the Miami office.",
+      "precondition": "What Griffin called a better business climate than Chicago's, citing crime there; part of a wider move of finance firms to South Florida after 2020.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Citadel_LLC"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "miami_jai_alai",
+      "name": "Miami Jai-Alai (Casino Miami)",
+      "category": "sports",
+      "tile_use": "commercial",
+      "founded_year": null,
+      "local_from_year": null,
+      "local_until_year": null,
+      "founders": "Not found",
+      "what": "Fronton near the airport where crowds bet on the Basque ball game; attendance peaked at over 15,000 on a night in 1975.",
+      "origin_place": "3500 NW 37th Avenue, Miami",
+      "lat": 25.8073,
+      "lon": -80.2568,
+      "scale": [],
+      "fate": "The 1926 opening year usually given for the fronton could not be confirmed in the sources read, so founded_year and local_from_year are null (dates not found, not 'still open' in doubt: the building is open). Jai-alai stopped in 2021; Phil Ruffin bought the property on 3 December 2018, and the fronton reopened on 13 February 2026 with 1,500 seats.",
+      "precondition": "Legal pari-mutuel betting and a winter crowd looking for a night out.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Casino_Miami"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "richards_department_store",
+      "name": "Richards",
+      "category": "retail",
+      "tile_use": "commercial",
+      "founded_year": null,
+      "local_from_year": null,
+      "local_until_year": 1979,
+      "founders": "Not found",
+      "what": "Miami-based department store, Burdines' downtown rival, which anchored the west end of the 163rd Street Shopping Center opposite Burdines.",
+      "origin_place": "Downtown Miami (address not confirmed); branch at the 163rd Street Shopping Center, North Miami Beach",
+      "lat": null,
+      "lon": null,
+      "scale": [
+        {
+          "year": 1979,
+          "metric": "locations",
+          "value": 8,
+          "source": "https://en.wikipedia.org/wiki/CSS_Industries"
+        }
+      ],
+      "fate": "Its two-level 163rd Street store opened about five months after the centre's November 1956 dedication. City Stores Company bought Richards of Miami in 1946; when City Stores filed for Chapter 11 in July 1979 its reorganisation plan closed all eight Richards stores. Whether the last one shut in 1979 or early 1980 was not confirmed; 1979, the bankruptcy year, is used. The year Richards was founded was not found in any source read, so founded_year and local_from_year are null (the store existed by 1946).",
+      "precondition": "A downtown shopping street busy enough to support two full department stores, then the first suburban centres.",
+      "is_chain": true,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://mall-hall-of-fame.blogspot.com/2009/12/",
+        "https://en.wikipedia.org/wiki/CSS_Industries",
+        "https://en.wikipedia.org/wiki/The_Mall_at_163rd_Street"
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "seybold_bakery",
+      "name": "Seybold's Bakery and the Seybold Arcade",
+      "category": "merchant",
+      "tile_use": "commercial",
+      "founded_year": null,
+      "local_from_year": null,
+      "local_until_year": 1941,
+      "founders": "John Seybold",
+      "what": "Bakery, confectionery and ice-cream parlour on Twelfth (Flagler) Street whose owner rebuilt it as a shopping arcade and then a ten-storey office building.",
+      "origin_place": "Seybold Building, East Flagler Street, downtown Miami",
+      "lat": null,
+      "lon": null,
+      "scale": [],
+      "fate": "Seybold came to Miami in the late nineteenth century; the year his first bakery opened was not confirmed (the brief's 1896 was not found in any source read), so founded_year and local_from_year are null. The first three floors of the Seybold Building were finished in 1921 with the bakery on the ground floor, and seven more storeys were added in 1925. Seybold sold the complex in 1941; it later became Miami's jewellery centre and is a city landmark. One source dates the three-storey bakery building to 1915 rather than 1921.",
+      "precondition": "Flagler Street's rise as the one shopping street of a boom town.",
+      "is_chain": false,
+      "sign_colors": {
+        "words": null,
+        "hex": [],
+        "source": null
+      },
+      "slogans": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Seybold_Building"
+      ],
+      "confidence": "low"
+    }
+  ]
+}
